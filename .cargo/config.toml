@@ -1,0 +1,9 @@
+[build]
+target = "thumbv7em-none-eabihf"
+CC_thumbv7em-none-eabihf = "arm-none-eabi-gcc"
+
+[target.thumbv7em-none-eabihf]
+rustflags = [
+        "-C", "linker=arm-none-eabi-ld", 
+        "-C", "link-arg=-Tlink.x", 
+        ]
