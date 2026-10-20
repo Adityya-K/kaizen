@@ -41,9 +41,11 @@
 #ifndef INCLUDE_ERRATA_SSWF021_45_H_
 #define INCLUDE_ERRATA_SSWF021_45_H_
 
-uint32 _errata_SSWF021_45_both_plls(uint32 count);
-uint32 _errata_SSWF021_45_pll1(uint32 count);
-uint32 _errata_SSWF021_45_pll2(uint32 count);
+#include <stdint.h>
+
+uint32_t _errata_SSWF021_45_both_plls(uint32_t count);
+uint32_t _errata_SSWF021_45_pll1(uint32_t count);
+uint32_t _errata_SSWF021_45_pll2(uint32_t count);
 
 
 #endif /* INCLUDE_ERRATA_SSWF021_45_H_ */

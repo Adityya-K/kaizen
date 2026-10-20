@@ -61,6 +61,8 @@
 #define DEVICE_TYPES_H
 
 #include "hal_stdtypes.h"
+#include "Types.h"
+#include "Device_RM46.h"
 
 /* Enum to describe the type of error handling on the device */
 typedef enum

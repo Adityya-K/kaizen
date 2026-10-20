@@ -48,13 +48,15 @@
 #include "sys_selftest.h"
 #include "sys_core.h"
 #include "sys_pmu.h"
+#include <stdint.h>
+#include <stdbool.h>
 
-/** @fn void selftestFailNotification(uint32 flag)
+/** @fn void selftestFailNotification(uint32_t flag)
 *   @brief Self test fail service routine
 *
 *    This function is called if there is a self test fail with appropriate flag
 */
-void selftestFailNotification(uint32 flag)
+void selftestFailNotification(uint32_t flag)
 {
 
 /* USER CODE BEGIN (1) */
@@ -172,7 +174,7 @@ void ccmSelfCheck(void)
 /* USER CODE END */
 
 
-/** @fn void memoryInit(uint32 ram)
+/** @fn void memoryInit(uint32_t ram)
 *   @brief Memory Initialization Driver
 *
 *   This function is called to perform Memory initialization of selected RAM's.
@@ -180,7 +182,7 @@ void ccmSelfCheck(void)
 /* SourceId : SELFTEST_SourceId_002 */
 /* DesignId : SELFTEST_DesignId_004 */
 /* Requirements : HL_SR396 */
-void memoryInit(uint32 ram)
+void memoryInit(uint32_t ram)
 {
 /* USER CODE BEGIN (6) */
 /* USER CODE END */
@@ -216,7 +218,7 @@ void stcSelfCheck(void)
 {
 /* USER CODE BEGIN (8) */
 /* USER CODE END */
-    volatile uint32 i = 0U;
+    volatile uint32_t i = 0U;
 
     /* Run a diagnostic check on the CPU self-test controller */
     /* First set up the STC clock divider as STC is only supported up to 90MHz */
@@ -251,7 +253,7 @@ void stcSelfCheck(void)
 /* USER CODE END */
 }
 
-/** @fn void cpuSelfTest(uint32 no_of_intervals, uint32 max_timeout, boolean restart_test)
+/** @fn void cpuSelfTest(uint32_t no_of_intervals, uint32_t max_timeout, bool restart_test)
 *   @brief CPU self test Driver
 *   @param[in] no_of_intervals - Number of Test Intervals to be
 *   @param[in] max_timeout     - Maximum Timeout to complete selected test Intervals
@@ -262,9 +264,9 @@ void stcSelfCheck(void)
 /* SourceId : SELFTEST_SourceId_004 */
 /* DesignId : SELFTEST_DesignId_003 */
 /* Requirements : HL_SR398 */
-void cpuSelfTest(uint32 no_of_intervals, uint32 max_timeout, boolean restart_test)
+void cpuSelfTest(uint32_t no_of_intervals, uint32_t max_timeout, bool restart_test)
 {
-    volatile uint32 i = 0U;
+    volatile uint32_t i = 0U;
 
 /* USER CODE BEGIN (11) */
 /* USER CODE END */
@@ -310,8 +312,8 @@ void cpuSelfTest(uint32 no_of_intervals, uint32 max_timeout, boolean restart_tes
 /* Requirements : HL_SR399 */
 void pbistSelfCheck(void)
 {
-    volatile uint32 i = 0U;
-    uint32 PBIST_wait_done_loop = 0U;
+    volatile uint32_t i = 0U;
+    uint32_t PBIST_wait_done_loop = 0U;
 /* USER CODE BEGIN (13) */
 /* USER CODE END */
     /* Run a diagnostic check on the memory self-test controller */
@@ -352,20 +354,20 @@ void pbistSelfCheck(void)
 
     /* Custom always fail algo, this will not use the ROM and just set a fail */
     pbistREG->RAMT         = 0x00002000U;
-    *(volatile uint32 *)0xFFFFE400U = 0x4C000001U;
-    *(volatile uint32 *)0xFFFFE440U = 0x00000075U;
-    *(volatile uint32 *)0xFFFFE404U = 0x4C000002U;
-    *(volatile uint32 *)0xFFFFE444U = 0x00000075U;
-    *(volatile uint32 *)0xFFFFE408U = 0x4C000003U;
-    *(volatile uint32 *)0xFFFFE448U = 0x00000075U;
-    *(volatile uint32 *)0xFFFFE40CU = 0x4C000004U;
-    *(volatile uint32 *)0xFFFFE44CU = 0x00000075U;
-    *(volatile uint32 *)0xFFFFE410U = 0x4C000005U;
-    *(volatile uint32 *)0xFFFFE450U = 0x00000075U;
-    *(volatile uint32 *)0xFFFFE414U = 0x4C000006U;
-    *(volatile uint32 *)0xFFFFE454U = 0x00000075U;
-    *(volatile uint32 *)0xFFFFE418U = 0x00000000U;
-    *(volatile uint32 *)0xFFFFE458U = 0x00000001U;
+    *(volatile uint32_t *)0xFFFFE400U = 0x4C000001U;
+    *(volatile uint32_t *)0xFFFFE440U = 0x00000075U;
+    *(volatile uint32_t *)0xFFFFE404U = 0x4C000002U;
+    *(volatile uint32_t *)0xFFFFE444U = 0x00000075U;
+    *(volatile uint32_t *)0xFFFFE408U = 0x4C000003U;
+    *(volatile uint32_t *)0xFFFFE448U = 0x00000075U;
+    *(volatile uint32_t *)0xFFFFE40CU = 0x4C000004U;
+    *(volatile uint32_t *)0xFFFFE44CU = 0x00000075U;
+    *(volatile uint32_t *)0xFFFFE410U = 0x4C000005U;
+    *(volatile uint32_t *)0xFFFFE450U = 0x00000075U;
+    *(volatile uint32_t *)0xFFFFE414U = 0x4C000006U;
+    *(volatile uint32_t *)0xFFFFE454U = 0x00000075U;
+    *(volatile uint32_t *)0xFFFFE418U = 0x00000000U;
+    *(volatile uint32_t *)0xFFFFE458U = 0x00000001U;
 
     /* PBIST_RUN */
     pbistREG->rsvd1[1U]    = 1U;
@@ -407,7 +409,7 @@ void pbistSelfCheck(void)
     }
 }
 
-/** @fn void pbistRun(uint32 raminfoL, uint32 algomask)
+/** @fn void pbistRun(uint32_t raminfoL, uint32_t algomask)
 *   @brief CPU self test Driver
 *   @param[in] raminfoL   - Select the list of RAM to be tested.
 *   @param[in] algomask   - Select the list of Algorithm to be run.
@@ -417,9 +419,9 @@ void pbistSelfCheck(void)
 /* SourceId : SELFTEST_SourceId_006 */
 /* DesignId : SELFTEST_DesignId_006 */
 /* Requirements : HL_SR400 */
-void pbistRun(uint32 raminfoL, uint32 algomask)
+void pbistRun(uint32_t raminfoL, uint32_t algomask)
 {
-    volatile uint32 i = 0U;
+    volatile uint32_t i = 0U;
 
 /* USER CODE BEGIN (17) */
 /* USER CODE END */
@@ -490,7 +492,7 @@ void pbistStop(void)
 /* USER CODE END */
 }
 
-/** @fn boolean pbistIsTestCompleted(void)
+/** @fn bool pbistIsTestCompleted(void)
 *   @brief Checks to see if the PBIST test is completed.
 *   @return 1 if PBIST test completed, otherwise 0.
 *
@@ -499,7 +501,7 @@ void pbistStop(void)
 /* SourceId : SELFTEST_SourceId_008 */
 /* DesignId : SELFTEST_DesignId_008 */
 /* Requirements : HL_SR401 */
-boolean pbistIsTestCompleted(void)
+bool pbistIsTestCompleted(void)
 {
 /* USER CODE BEGIN (22) */
 /* USER CODE END */
@@ -509,7 +511,7 @@ boolean pbistIsTestCompleted(void)
 /* USER CODE END */
 }
 
-/** @fn boolean pbistIsTestPassed(void)
+/** @fn bool pbistIsTestPassed(void)
 *   @brief Checks to see if the PBIST test is completed successfully.
 *   @return 1 if PBIST test passed, otherwise 0.
 *
@@ -518,11 +520,11 @@ boolean pbistIsTestCompleted(void)
 /* SourceId : SELFTEST_SourceId_009 */
 /* DesignId : SELFTEST_DesignId_009 */
 /* Requirements : HL_SR401 */
-boolean pbistIsTestPassed(void)
+bool pbistIsTestPassed(void)
 {
 /* USER CODE BEGIN (24) */
 /* USER CODE END */
-	boolean status;
+	bool status;
 
     if (pbistREG->FSRF0 == 0U)
 	{
@@ -537,7 +539,7 @@ boolean pbistIsTestPassed(void)
 	return status;
 }
 
-/** @fn boolean pbistPortTestStatus(uint32 port)
+/** @fn bool pbistPortTestStatus(uint32_t port)
 *   @brief Checks to see if the PBIST Port test is completed successfully.
 *   @param[in] port   - Select the port to get the status.
 *   @return 1 if PBIST Port test completed successfully, otherwise 0.
@@ -547,13 +549,13 @@ boolean pbistIsTestPassed(void)
 /* SourceId : SELFTEST_SourceId_010 */
 /* DesignId : SELFTEST_DesignId_010 */
 /* Requirements : HL_SR401 */
-boolean pbistPortTestStatus(uint32 port)
+bool pbistPortTestStatus(uint32_t port)
 {
-    boolean status;
+    bool status;
 /* USER CODE BEGIN (26) */
 /* USER CODE END */
 
-    if(port == (uint32)PBIST_PORT0)
+    if(port == (uint32_t)PBIST_PORT0)
     {
       status =  (pbistREG->FSRF0 == 0U);
     }
@@ -566,7 +568,7 @@ boolean pbistPortTestStatus(uint32 port)
     return  status;
 }
 
-/** @fn uint32 efcCheck(void)
+/** @fn uint32_t efcCheck(void)
 *   @brief EFUSE module self check Driver
 *   @return Returns 0 if no error was detected during autoload and Stuck At Zero Test passed
 *                   1 if no error was detected during autoload but Stuck At Zero Test failed
@@ -578,10 +580,10 @@ boolean pbistPortTestStatus(uint32 port)
 /* SourceId : SELFTEST_SourceId_011 */
 /* DesignId : SELFTEST_DesignId_012 */
 /* Requirements : HL_SR402 */
-uint32 efcCheck(void)
+uint32_t efcCheck(void)
 {
-    uint32 efcStatus = 0U;
-    uint32 status;
+    uint32_t efcStatus = 0U;
+    uint32_t status;
     
 /* USER CODE BEGIN (27) */
 /* USER CODE END */
@@ -628,7 +630,7 @@ uint32 efcCheck(void)
     return status;
 }
 
-/** @fn boolean efcStuckZeroTest(void)
+/** @fn bool efcStuckZeroTest(void)
 *   @brief Checks to see if the EFUSE Stuck at zero test is completed successfully.
 *   @return 1 if EFUSE Stuck at zero test completed, otherwise 0.
 *
@@ -637,15 +639,15 @@ uint32 efcCheck(void)
 /* SourceId : SELFTEST_SourceId_012 */
 /* DesignId : SELFTEST_DesignId_014 */
 /* Requirements : HL_SR402 */
-boolean efcStuckZeroTest(void)
+bool efcStuckZeroTest(void)
 {
 /* USER CODE BEGIN (29) */
 /* USER CODE END */
 
-    uint32 ESM_ESTATUS4, ESM_ESTATUS1;
+    uint32_t ESM_ESTATUS4, ESM_ESTATUS1;
 
-    boolean result = FALSE;
-    uint32 error_checks = EFC_INSTRUCTION_INFO_EN  |
+    bool result = FALSE;
+    uint32_t error_checks = EFC_INSTRUCTION_INFO_EN  |
                                   EFC_INSTRUCTION_ERROR_EN |
                                   EFC_AUTOLOAD_ERROR_EN      |
                                   EFC_SELF_TEST_ERROR_EN   ;
@@ -653,7 +655,7 @@ boolean efcStuckZeroTest(void)
     /* configure the output enable for auto load error , instruction info,
          instruction error, and self test error using boundary register
          and drive values one across all the errors */
-    efcREG->BOUNDARY = ((uint32)OUTPUT_ENABLE | error_checks);
+    efcREG->BOUNDARY = ((uint32_t)OUTPUT_ENABLE | error_checks);
 
     /* Read from the pin register. This register holds the current values
          of above errors. This value should be 0x5c00.If not at least one of
@@ -707,7 +709,7 @@ void efcSelfTest(void)
     efcREG->BOUNDARY = 0x0000200FU;
 }
 
-/** @fn boolean checkefcSelfTest(void)
+/** @fn bool checkefcSelfTest(void)
 *   @brief EFUSE module self check Driver
 *   @return Returns TRUE if EFC Selftest was a PASS, else FALSE
 *
@@ -717,14 +719,14 @@ void efcSelfTest(void)
 /* SourceId : SELFTEST_SourceId_014 */
 /* DesignId : SELFTEST_DesignId_015 */
 /* Requirements : HL_SR403 */
-boolean checkefcSelfTest(void)
+bool checkefcSelfTest(void)
 {
 /* USER CODE BEGIN (31) */
 /* USER CODE END */
-    boolean result = FALSE;
+    bool result = FALSE;
 
-    uint32 EFC_PINS, EFC_ERROR;
-	uint32 esmCh40Stat, esmCh41Stat = 0U;
+    uint32_t EFC_PINS, EFC_ERROR;
+	uint32_t esmCh40Stat, esmCh41Stat = 0U;
 
     /* wait until EFC self-test is done */
     /*SAFETYMCUSW 28 D MR:NA <APPROVED> "Hardware status bit read check" */
@@ -793,8 +795,8 @@ void fmcBus2Check(void)
 /* Requirements : HL_SR404, HL_SR405 */
 void fmcECCcheck(void)
 {
-    volatile uint32 otpread;
-    volatile uint32 temp;
+    volatile uint32_t otpread;
+    volatile uint32_t temp;
 
 /* USER CODE BEGIN (34) */
 /* USER CODE END */
@@ -849,13 +851,13 @@ void fmcECCcheck(void)
 /* Requirements : HL_SR408 */
 void checkB0RAMECC(void)
 {
-    volatile uint64 ramread = 0U;
-	volatile uint32 regread = 0U;
-	uint32 tcram1ErrStat, tcram2ErrStat = 0U;
+    volatile uint64_t ramread = 0U;
+	volatile uint32_t regread = 0U;
+	uint32_t tcram1ErrStat, tcram2ErrStat = 0U;
 	
-    uint64 tcramA1_bk = tcramA1bit;
-    uint64 tcramA2_bk = tcramA2bit;
-    volatile uint32 i;
+    uint64_t tcramA1_bk = tcramA1bit;
+    uint64_t tcramA2_bk = tcramA2bit;
+    volatile uint32_t i;
 /* USER CODE BEGIN (36) */
 /* USER CODE END */
 
@@ -947,13 +949,13 @@ void checkB0RAMECC(void)
 /* Requirements : HL_SR408 */
 void checkB1RAMECC(void)
 {
-    volatile uint64 ramread = 0U;
-	volatile uint32 regread = 0U;
-	uint32 tcram1ErrStat, tcram2ErrStat = 0U;
+    volatile uint64_t ramread = 0U;
+	volatile uint32_t regread = 0U;
+	uint32_t tcram1ErrStat, tcram2ErrStat = 0U;
 
-    uint64 tcramB1_bk = tcramB1bit;
-    uint64 tcramB2_bk = tcramB2bit;
-    volatile uint32 i;
+    uint64_t tcramB1_bk = tcramB1bit;
+    uint64_t tcramB2_bk = tcramB2bit;
+    volatile uint32_t i;
 /* USER CODE BEGIN (38) */
 /* USER CODE END */
 
@@ -1046,7 +1048,7 @@ void checkB1RAMECC(void)
 void checkFlashECC(void)
 {
     /* Routine to check operation of ECC logic inside CPU for accesses to program flash */
-    volatile uint32 flashread = 0U;
+    volatile uint32_t flashread = 0U;
 
 /* USER CODE BEGIN (40) */
 /* USER CODE END */
@@ -1185,8 +1187,8 @@ void cpuSelfTestFail(void)
 /* Requirements : HL_SR385 */
 void vimParityCheck(void)
 {
-    volatile uint32 vimramread = 0U;
-    uint32 vimparctl_bk = VIM_PARCTL;
+    volatile uint32_t vimramread = 0U;
+    uint32_t vimparctl_bk = VIM_PARCTL;
 
 /* USER CODE BEGIN (49) */
 /* USER CODE END */
@@ -1242,8 +1244,8 @@ void vimParityCheck(void)
 /* Requirements : HL_SR388 */
 void dmaParityCheck(void)
 {
-    volatile uint32 dmaread = 0U;
-    uint32 dmaparcr_bk = DMA_PARCR;
+    volatile uint32_t dmaread = 0U;
+    uint32_t dmaparcr_bk = DMA_PARCR;
 
 /* USER CODE BEGIN (51) */
 /* USER CODE END */
@@ -1299,8 +1301,8 @@ void dmaParityCheck(void)
 /* Requirements : HL_SR389 */
 void het1ParityCheck(void)
 {
-    volatile uint32 nhetread = 0U;
-    uint32 hetpcr_bk = hetREG1->PCR;
+    volatile uint32_t nhetread = 0U;
+    uint32_t hetpcr_bk = hetREG1->PCR;
 
 /* USER CODE BEGIN (53) */
 /* USER CODE END */
@@ -1353,8 +1355,8 @@ void het1ParityCheck(void)
 /* Requirements : HL_SR390 */
 void htu1ParityCheck(void)
 {
-    volatile uint32 hturead = 0U;
-    uint32 htupcr_bk = htuREG1->PCR;
+    volatile uint32_t hturead = 0U;
+    uint32_t htupcr_bk = htuREG1->PCR;
 
 /* USER CODE BEGIN (55) */
 /* USER CODE END */
@@ -1409,9 +1411,9 @@ void htu1ParityCheck(void)
 /* Requirements : HL_SR389 */
 void het2ParityCheck(void)
 {
-    volatile uint32 nhetread = 0U;
-    uint32 hetpcr_bk = hetREG2->PCR;
-	uint32 esmCh7Stat, esmCh34Stat = 0U;
+    volatile uint32_t nhetread = 0U;
+    uint32_t hetpcr_bk = hetREG2->PCR;
+	uint32_t esmCh7Stat, esmCh34Stat = 0U;
 	
 /* USER CODE BEGIN (57) */
 /* USER CODE END */
@@ -1469,8 +1471,8 @@ void het2ParityCheck(void)
 /* Requirements : HL_SR390 */
 void htu2ParityCheck(void)
 {
-    volatile uint32 hturead = 0U;
-    uint32 htupcr_bk = htuREG2->PCR;
+    volatile uint32_t hturead = 0U;
+    uint32_t htupcr_bk = htuREG2->PCR;
 
 /* USER CODE BEGIN (59) */
 /* USER CODE END */
@@ -1524,8 +1526,8 @@ void htu2ParityCheck(void)
 /* Requirements : HL_SR387 */
 void adc1ParityCheck(void)
 {
-    volatile uint32 adcramread = 0U;
-    uint32 adcparcr_bk = adcREG1->PARCR;
+    volatile uint32_t adcramread = 0U;
+    uint32_t adcparcr_bk = adcREG1->PARCR;
 
 /* USER CODE BEGIN (61) */
 /* USER CODE END */
@@ -1578,8 +1580,8 @@ void adc1ParityCheck(void)
 /* Requirements : HL_SR387 */
 void adc2ParityCheck(void)
 {
-    volatile uint32 adcramread = 0U;
-    uint32 adcparcr_bk = adcREG2->PARCR;
+    volatile uint32_t adcramread = 0U;
+    uint32_t adcparcr_bk = adcREG2->PARCR;
 
 /* USER CODE BEGIN (63) */
 /* USER CODE END */
@@ -1631,9 +1633,9 @@ void adc2ParityCheck(void)
 /* Requirements : HL_SR393 */
 void can1ParityCheck(void)
 {
-    volatile uint32 canread = 0U;
+    volatile uint32_t canread = 0U;
     /*SAFETYMCUSW 134 S MR:12.2 <APPROVED> "LDRA Tool issue" */
-    uint32 canctl_bk =  canREG1->CTL;
+    uint32_t canctl_bk =  canREG1->CTL;
 
 /* USER CODE BEGIN (65) */
 /* USER CODE END */
@@ -1695,9 +1697,9 @@ void can1ParityCheck(void)
 /* Requirements : HL_SR393 */
 void can2ParityCheck(void)
 {
-    volatile uint32 canread = 0U;
+    volatile uint32_t canread = 0U;
     /*SAFETYMCUSW 134 S MR:12.2 <APPROVED> "LDRA Tool issue" */
-    uint32 canctl_bk = canREG2->CTL;
+    uint32_t canctl_bk = canREG2->CTL;
 
 /* USER CODE BEGIN (67) */
 /* USER CODE END */
@@ -1759,9 +1761,9 @@ void can2ParityCheck(void)
 /* Requirements : HL_SR393 */
 void can3ParityCheck(void)
 {
-    volatile uint32 canread = 0U;
+    volatile uint32_t canread = 0U;
     /*SAFETYMCUSW 134 S MR:12.2 <APPROVED> "LDRA Tool issue" */
-    uint32 canctl_bk = canREG3->CTL;
+    uint32_t canctl_bk = canREG3->CTL;
 
 /* USER CODE BEGIN (69) */
 /* USER CODE END */
@@ -1823,9 +1825,9 @@ void can3ParityCheck(void)
 /* Requirements : HL_SR386 */
 void mibspi1ParityCheck(void)
 {
-    volatile uint32 spiread = 0U;
-    uint32 mibspie_bk = mibspiREG1->MIBSPIE;
-    uint32 mibspictl_bk = mibspiREG1->UERRCTRL;
+    volatile uint32_t spiread = 0U;
+    uint32_t mibspie_bk = mibspiREG1->MIBSPIE;
+    uint32_t mibspictl_bk = mibspiREG1->UERRCTRL;
 
 /* USER CODE BEGIN (71) */
 /* USER CODE END */
@@ -1887,9 +1889,9 @@ void mibspi1ParityCheck(void)
 /* Requirements : HL_SR386 */
 void mibspi3ParityCheck(void)
 {
-    volatile uint32 spiread = 0U;
-    uint32 mibspie_bk = mibspiREG3->MIBSPIE;
-    uint32 mibspictl_bk = mibspiREG3->UERRCTRL;
+    volatile uint32_t spiread = 0U;
+    uint32_t mibspie_bk = mibspiREG3->MIBSPIE;
+    uint32_t mibspictl_bk = mibspiREG3->UERRCTRL;
 
 /* USER CODE BEGIN (73) */
 /* USER CODE END */
@@ -1951,9 +1953,9 @@ void mibspi3ParityCheck(void)
 /* Requirements : HL_SR386 */
 void mibspi5ParityCheck(void)
 {
-    volatile uint32 spiread = 0U;
-    uint32 mibspie_bk = mibspiREG5->MIBSPIE;
-    uint32 mibspictl_bk = mibspiREG5->UERRCTRL;
+    volatile uint32_t spiread = 0U;
+    uint32_t mibspie_bk = mibspiREG5->MIBSPIE;
+    uint32_t mibspictl_bk = mibspiREG5->UERRCTRL;
 
 /* USER CODE BEGIN (75) */
 /* USER CODE END */
@@ -2015,14 +2017,14 @@ void mibspi5ParityCheck(void)
 /* Requirements : HL_SR408 */
 void checkRAMECC(void)
 {
-    volatile uint64 ramread = 0U;
-	volatile uint32 regread = 0U;
-	uint32 tcram1ErrStat, tcram2ErrStat = 0U;
+    volatile uint64_t ramread = 0U;
+	volatile uint32_t regread = 0U;
+	uint32_t tcram1ErrStat, tcram2ErrStat = 0U;
 	
-    uint64 tcramA1_bk = tcramA1bit;
-    uint64 tcramB1_bk = tcramB1bit;
-    uint64 tcramA2_bk = tcramA2bit;
-    uint64 tcramB2_bk = tcramB2bit;
+    uint64_t tcramA1_bk = tcramA1bit;
+    uint64_t tcramB1_bk = tcramB1bit;
+    uint64_t tcramA2_bk = tcramA2bit;
+    uint64_t tcramB2_bk = tcramB2bit;
 
     /* Clear RAMOCUUR before setting RAMTHRESHOLD register */
     tcram1REG->RAMOCCUR = 0U;
@@ -2112,7 +2114,7 @@ void checkRAMECC(void)
 /* Requirements : HL_SR394 */
 void checkClockMonitor(void)
 {
-    uint32 ghvsrc_bk;
+    uint32_t ghvsrc_bk;
 
     /* Enable clock monitor range detection circuitry */
     systemREG1->CLKTEST |= 0x03000000U;
@@ -2171,8 +2173,8 @@ void checkClockMonitor(void)
 /* Requirements : HL_SR406 */
 void checkFlashEEPROMECC(void)
 {
-    uint32 ecc;
-    volatile uint32 regread;
+    uint32_t ecc;
+    volatile uint32_t regread;
 
     /* Set Single Error Correction Threshold as 1 */
     flashWREG->EECTRL2 |= 1U;
@@ -2274,7 +2276,7 @@ void checkFlashEEPROMECC(void)
 /* Requirements : HL_SR384 */
 void checkPLL1Slip(void)
 {
-    uint32 ghvsrc_bk, pllctl1_bk;
+    uint32_t ghvsrc_bk, pllctl1_bk;
 
     /* Back up the the registers GHVSRC and PLLCTRL1 */
     ghvsrc_bk = systemREG1->GHVSRC;
@@ -2347,7 +2349,7 @@ void checkPLL1Slip(void)
 /* Requirements : HL_SR384 */
 void checkPLL2Slip(void)
 {
-    uint32 ghvsrc_bk;
+    uint32_t ghvsrc_bk;
 
     /* Back up the the register GHVSRC */
     ghvsrc_bk = systemREG1->GHVSRC;
@@ -2406,9 +2408,9 @@ void checkPLL2Slip(void)
 /* Requirements : HL_SR409 */
 void checkRAMAddrParity(void)
 {
-    register uint64 ramread;
-	volatile uint32 regread;
-	uint32 tcram1ErrStat, tcram2ErrStat;
+    register uint64_t ramread;
+	  volatile uint32_t regread;
+	  uint32_t tcram1ErrStat, tcram2ErrStat;
 	
     /* Invert Address parity scheme */
     tcram1REG->RAMCTRL = 0x0D05000AU;
@@ -2467,7 +2469,7 @@ void checkRAMAddrParity(void)
 /* Requirements : HL_SR410 */
 void checkRAMUERRTest(void)
 {
-    uint32 tcram1ErrStat, tcram2ErrStat = 0U;
+    uint32_t tcram1ErrStat, tcram2ErrStat = 0U;
 
     /* Trigger equality check */
     tcram1REG->RAMTEST = 0x018AU;
@@ -2530,8 +2532,8 @@ void checkRAMUERRTest(void)
 /* Requirements : HL_SR407 */
 void fmcBus1ParityCheck(void)
 {
-    uint32 regBkupFparOvr,regBckupFdiagctrl;
-    volatile uint32 flashread = 0U;
+    uint32_t regBkupFparOvr,regBckupFdiagctrl;
+    volatile uint32_t flashread = 0U;
 
     /* Backup registers */
     regBkupFparOvr = flashWREG->FPAROVR;
@@ -2544,8 +2546,8 @@ void fmcBus1ParityCheck(void)
     flashWREG->FEDACSTATUS = 0x400U;
 
     /* Enable Parity Error */
-    flashWREG->FPAROVR  = (uint32)((uint32)0x5U << 9U)
-	                    | (uint32)((uint32)0x5U << 12U);
+    flashWREG->FPAROVR  = (uint32_t)((uint32_t)0x5U << 9U)
+	                    | (uint32_t)((uint32_t)0x5U << 12U);
 
     /* set Diag test mode */
     flashWREG->FDIAGCTRL = 0x00050000U | 0x00000007U;
@@ -2602,15 +2604,15 @@ void fmcBus1ParityCheck(void)
 /* Requirements : HL_SR401 */
 void pbistFail(void)
 {
-    uint32 PBIST_RAMT, PBIST_FSRA0, PBIST_FSRDL0;
+    uint32_t PBIST_RAMT, PBIST_FSRA0, PBIST_FSRDL0;
     /*SAFETYMCUSW 134 S MR:12.2 <APPROVED> "LDRA Tool issue" */
     PBIST_RAMT = pbistREG->RAMT;
     PBIST_FSRA0 = pbistREG->FSRA0;
     PBIST_FSRDL0 = pbistREG->FSRDL0;
 
-    if(pbistPortTestStatus((uint32)PBIST_PORT0) != TRUE)
+    if(pbistPortTestStatus((uint32_t)PBIST_PORT0) != TRUE)
     {
-        memoryPort0TestFailNotification((uint32)((PBIST_RAMT & 0xFF000000U) >> 24U), (uint32)((PBIST_RAMT & 0x00FF0000U) >> 16U),(uint32)PBIST_FSRA0, (uint32)PBIST_FSRDL0);
+        memoryPort0TestFailNotification((uint32_t)((PBIST_RAMT & 0xFF000000U) >> 24U), (uint32_t)((PBIST_RAMT & 0x00FF0000U) >> 16U),(uint32_t)PBIST_FSRA0, (uint32_t)PBIST_FSRDL0);
     }
     else
     {
@@ -2783,10 +2785,10 @@ void ccmr4GetConfigValue(ccmr4_config_reg_t *config_reg, config_value_type_t typ
 */
 void errata_PBIST_4(void)
 {
-    volatile uint32 i = 0U;
+    volatile uint32_t i = 0U;
     uint8 ROM_count;
     sint32 PBIST_wait_done_loop;
-    uint32 pmuCalibration, pmuCount;
+    uint32_t pmuCalibration, pmuCount;
 
     /* PMU calibration */
     _pmuEnableCountersGlobal_();
@@ -2797,8 +2799,8 @@ void errata_PBIST_4(void)
 
     /* ROM_init Setup using special reserved registers as part of errata fix */
     /* (Only to be used in this function) */
-    *(volatile uint32 *)0xFFFF0400U = 0x0000000AU;
-    *(volatile uint32 *)0xFFFF040CU = 0x0000EE0AU;
+    *(volatile uint32_t *)0xFFFF0400U = 0x0000000AU;
+    *(volatile uint32_t *)0xFFFF040CU = 0x0000EE0AU;
 
     /* Loop for Executing PBIST ROM and STC ROM */
     for (ROM_count = 0U; ROM_count < 2U; ROM_count++)
@@ -2843,33 +2845,33 @@ void errata_PBIST_4(void)
             pbistREG->DLR = 0x10U;
 
             /* Load PBIST ALGO to initialize the ROMs */
-            *(volatile uint32 *)0xFFFFE400U = 0x00000001U;
-            *(volatile uint32 *)0xFFFFE440U = 0x00000025U;
-            *(volatile uint32 *)0xFFFFE404U = 0x62400001U;
-            *(volatile uint32 *)0xFFFFE444U = 0x00000004U;
-            *(volatile uint32 *)0xFFFFE408U = 0x00068003U;
-            *(volatile uint32 *)0xFFFFE448U = 0x00000000U;
-            *(volatile uint32 *)0xFFFFE40CU = 0x00000004U;
-            *(volatile uint32 *)0xFFFFE44CU = 0x00006860U;
-            *(volatile uint32 *)0xFFFFE410U = 0x00000000U;
-            *(volatile uint32 *)0xFFFFE450U = 0x00000001U;
-            *(volatile uint32 *)0xFFFFE540U = 0x000003E8U;
-            *(volatile uint32 *)0xFFFFE550U = 0x00000001U;
-            *(volatile uint32 *)0xFFFFE530U = 0x00000000U;
+            *(volatile uint32_t *)0xFFFFE400U = 0x00000001U;
+            *(volatile uint32_t *)0xFFFFE440U = 0x00000025U;
+            *(volatile uint32_t *)0xFFFFE404U = 0x62400001U;
+            *(volatile uint32_t *)0xFFFFE444U = 0x00000004U;
+            *(volatile uint32_t *)0xFFFFE408U = 0x00068003U;
+            *(volatile uint32_t *)0xFFFFE448U = 0x00000000U;
+            *(volatile uint32_t *)0xFFFFE40CU = 0x00000004U;
+            *(volatile uint32_t *)0xFFFFE44CU = 0x00006860U;
+            *(volatile uint32_t *)0xFFFFE410U = 0x00000000U;
+            *(volatile uint32_t *)0xFFFFE450U = 0x00000001U;
+            *(volatile uint32_t *)0xFFFFE540U = 0x000003E8U;
+            *(volatile uint32_t *)0xFFFFE550U = 0x00000001U;
+            *(volatile uint32_t *)0xFFFFE530U = 0x00000000U;
             
 			/* SELECT ROM */
             if (ROM_count == 1U)
             {   
                 /* SELECT PBIST ROM */          
-                *(volatile uint32 *)0xFFFFE520U = 0x00000002U;
-                *(volatile uint32 *)0xFFFFE524U = 0x00000000U;
+                *(volatile uint32_t *)0xFFFFE520U = 0x00000002U;
+                *(volatile uint32_t *)0xFFFFE524U = 0x00000000U;
                 pbistREG->RAMT                  = 0x01002008U;
             } 
             else
             {               
                 /* SELECT STC ROM */    
-                *(volatile uint32 *)0xFFFFE520U = 0xFFF0007CU;
-                *(volatile uint32 *)0xFFFFE524U = 0x0A63FFFFU;
+                *(volatile uint32_t *)0xFFFFE520U = 0xFFF0007CU;
+                *(volatile uint32_t *)0xFFFFE524U = 0x0A63FFFFU;
                 pbistREG->RAMT                  = 0x02002008U;
             }
 
@@ -2929,9 +2931,9 @@ void errata_PBIST_4(void)
 
     /* ROM restore default setup */
     /* (must be completed before continuing) */
-    *(volatile uint32 *)0xFFFF040CU = 0x0000AA0AU;
-    *(volatile uint32 *)0xFFFF040CU = 0x0000AA05U;
-	*(volatile uint32 *)0xFFFF0400U = 0x00000005U;
+    *(volatile uint32_t *)0xFFFF040CU = 0x0000AA0AU;
+    *(volatile uint32_t *)0xFFFF040CU = 0x0000AA05U;
+	*(volatile uint32_t *)0xFFFF0400U = 0x00000005U;
 
 	_pmuDisableCountersGlobal_();
 }
@@ -2948,9 +2950,9 @@ void enableParity(void)
 {
     DMA_PARCR = 0xAU;                      /* Enable DMA RAM parity */
     VIM_PARCTL = 0xAU;                     /* Enable VIM RAM parity */
-    canREG1->CTL = ((uint32)0xAU << 10U) | 1U;    /* Enable CAN1 RAM parity */
-    canREG2->CTL = ((uint32)0xAU << 10U) | 1U;    /* Enable CAN2 RAM parity */
-    canREG3->CTL = ((uint32)0xAU << 10U) | 1U;    /* Enable CAN3 RAM parity */
+    canREG1->CTL = ((uint32_t)0xAU << 10U) | 1U;    /* Enable CAN1 RAM parity */
+    canREG2->CTL = ((uint32_t)0xAU << 10U) | 1U;    /* Enable CAN2 RAM parity */
+    canREG3->CTL = ((uint32_t)0xAU << 10U) | 1U;    /* Enable CAN3 RAM parity */
     adcREG1->PARCR = 0xAU;                 /* Enable ADC1 RAM parity */
     adcREG2->PARCR = 0xAU;                 /* Enable ADC2 RAM parity */
     hetREG1->PCR = 0xAU;                   /* Enable HET1 RAM parity */
@@ -2970,9 +2972,9 @@ void disableParity(void)
 {
     DMA_PARCR = 0x5U;                      /* Disable DMA RAM parity */
     VIM_PARCTL = 0x5U;                     /* Disable VIM RAM parity */
-    canREG1->CTL = ((uint32)0x5U << 10U) | 1U;    /* Disable CAN1 RAM parity */
-    canREG2->CTL = ((uint32)0x5U << 10U) | 1U;    /* Disable CAN2 RAM parity */
-    canREG3->CTL = ((uint32)0x5U << 10U) | 1U;    /* Disable CAN3 RAM parity */
+    canREG1->CTL = ((uint32_t)0x5U << 10U) | 1U;    /* Disable CAN1 RAM parity */
+    canREG2->CTL = ((uint32_t)0x5U << 10U) | 1U;    /* Disable CAN2 RAM parity */
+    canREG3->CTL = ((uint32_t)0x5U << 10U) | 1U;    /* Disable CAN3 RAM parity */
     adcREG1->PARCR = 0x5U;                 /* Disable ADC1 RAM parity */
     adcREG2->PARCR = 0x5U;                 /* Disable ADC2 RAM parity */
     hetREG1->PCR = 0x5U;                   /* Disable HET1 RAM parity */

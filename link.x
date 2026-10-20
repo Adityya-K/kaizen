@@ -4,9 +4,6 @@
 /* (c) Texas Instruments 2009-2013, All rights reserved.                      */
 /*                                                                            */
 /*----------------------------------------------------------------------------*/
-/* Entry Point */
-ENTRY(_c_int00)
-
 /* Highest address of the stack */
 _estack = 0x8040000;    /* end of 256K RAM */
 

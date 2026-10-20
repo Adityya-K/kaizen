@@ -40,10 +40,10 @@
 #include "errata_SSWF021_45_defs.h"
 #include "errata_SSWF021_45.h"
 
-static uint32 check_frequency(uint32 cnt1_clksrc);
-static uint32 disable_plls(uint32 plls);
+static uint32_t check_frequency(uint32_t cnt1_clksrc);
+static uint32_t disable_plls(uint32_t plls);
 
-/** @fn uint32 _errata_SSWF021_45_both_plls(uint32 count)
+/** @fn uint32_t _errata_SSWF021_45_both_plls(uint32_t count)
 *   @brief This handles the errata for PLL1 and PLL2. This function is called in device startup
 *   
 *   @param[in] count : Number of retries until both PLLs are locked successfully
@@ -57,9 +57,9 @@ static uint32 disable_plls(uint32 plls);
                 is that a PLL is already being used as a clock source. This can be caused by the workaround function
                 being called from the wrong place in the code.
 */
-uint32 _errata_SSWF021_45_both_plls(uint32 count)
+uint32_t _errata_SSWF021_45_both_plls(uint32_t count)
 {
-    uint32 failCode,retries,clkCntlSav;
+    uint32_t failCode,retries,clkCntlSav;
 	/* save CLKCNTL */
     clkCntlSav = systemREG1->CLKCNTL;
     /* First set VCLK2 = HCLK */ 
@@ -125,7 +125,7 @@ uint32 _errata_SSWF021_45_both_plls(uint32 count)
     systemREG1->CLKCNTL = clkCntlSav;
     return failCode;
 }
-/** @fn uint32 _errata_SSWF021_45_pll1(uint32 count)
+/** @fn uint32_t _errata_SSWF021_45_pll1(uint32_t count)
 *   @brief This handles the errata for PLL1. This function is called in device startup
 *   
 *   @param[in] count : Number of retries until both PLL1 is locked successfully
@@ -139,9 +139,9 @@ uint32 _errata_SSWF021_45_both_plls(uint32 count)
                 is that a PLL is already being used as a clock source. This can be caused by the workaround function
                 being called from the wrong place in the code.
 */
-uint32 _errata_SSWF021_45_pll1(uint32 count)
+uint32_t _errata_SSWF021_45_pll1(uint32_t count)
 {
-    uint32 failCode,retries,clkCntlSav;
+    uint32_t failCode,retries,clkCntlSav;
 	/* save CLKCNTL */
     clkCntlSav = systemREG1->CLKCNTL;
     /* First set VCLK2 = HCLK */ 
@@ -196,7 +196,7 @@ uint32 _errata_SSWF021_45_pll1(uint32 count)
     systemREG1->CLKCNTL = clkCntlSav;
     return failCode;
 }
-/** @fn uint32 _errata_SSWF021_45_pll2(uint32 count)
+/** @fn uint32_t _errata_SSWF021_45_pll2(uint32_t count)
 *   @brief This handles the errata for PLL2. This function is called in device startup
 *   
 *   @param[in] count : Number of retries until PLL2 is locked successfully
@@ -210,9 +210,9 @@ uint32 _errata_SSWF021_45_pll1(uint32 count)
                 is that a PLL is already being used as a clock source. This can be caused by the workaround function
                 being called from the wrong place in the code.
 */
-uint32 _errata_SSWF021_45_pll2(uint32 count)
+uint32_t _errata_SSWF021_45_pll2(uint32_t count)
 {
-    uint32 failCode,retries,clkCntlSav;
+    uint32_t failCode,retries,clkCntlSav;
 	/* save CLKCNTL */
     clkCntlSav = systemREG1->CLKCNTL;
     /* First set VCLK2 = HCLK */ 
@@ -265,7 +265,7 @@ uint32 _errata_SSWF021_45_pll2(uint32 count)
     systemREG1->CLKCNTL = clkCntlSav;
     return failCode;
 }
-/** @fn uint32 check_frequency(uint32 cnt1_clksrc)
+/** @fn uint32_t check_frequency(uint32_t cnt1_clksrc)
 *   @brief This function checks for the PLL frequency.
 *   
 *   @param[in] cnt1_clksrc : Clock source for Counter1 
@@ -276,14 +276,14 @@ uint32 _errata_SSWF021_45_pll2(uint32 count)
 *             0 - DCC error has not occurred
 *             1 - DCC error has occurred
 */
-static uint32 check_frequency(uint32 cnt1_clksrc)
+static uint32_t check_frequency(uint32_t cnt1_clksrc)
 {
     /* Setup DCC1 */
    /** DCC1 Global Control register configuration */
-    dccREG1->GCTRL      = (uint32)0x5U |       /** Disable  DCC1 */
-                          (uint32)((uint32)0x5U << 4U) | /** No Error Interrupt */
-                          (uint32)((uint32)0xAU << 8U) | /** Single Shot mode */
-                          (uint32)((uint32)0x5U << 12U); /** No Done Interrupt */
+    dccREG1->GCTRL      = (uint32_t)0x5U |       /** Disable  DCC1 */
+                          (uint32_t)((uint32_t)0x5U << 4U) | /** No Error Interrupt */
+                          (uint32_t)((uint32_t)0xAU << 8U) | /** Single Shot mode */
+                          (uint32_t)((uint32_t)0x5U << 12U); /** No Done Interrupt */
     /* Clear ERR and DONE bits */
     dccREG1->STAT = 3U;
     /** DCC1 Clock0 Counter Seed value configuration */
@@ -293,23 +293,23 @@ static uint32 check_frequency(uint32 cnt1_clksrc)
     /** DCC1 Clock1 Counter Seed value configuration */
     dccREG1->CNT1SEED   = 972U;
     /** DCC1 Clock1 Source 1 Select */
-    dccREG1->CNT1CLKSRC = (uint32)((uint32)10U << 12U) |     /** DCC Enable / Disable Key */
-                          (uint32) cnt1_clksrc;  /** DCC1 Clock Source 1 */
+    dccREG1->CNT1CLKSRC = (uint32_t)((uint32_t)10U << 12U) |     /** DCC Enable / Disable Key */
+                          (uint32_t) cnt1_clksrc;  /** DCC1 Clock Source 1 */
 
-    dccREG1->CNT0CLKSRC = (uint32)DCC1_CNT0_OSCIN;  /** DCC1 Clock Source 0 */
+    dccREG1->CNT0CLKSRC = (uint32_t)DCC1_CNT0_OSCIN;  /** DCC1 Clock Source 0 */
 
     /** DCC1 Global Control register configuration */
-    dccREG1->GCTRL      = (uint32)0xAU |       /** Enable  DCC1 */
-                          (uint32)((uint32)0x5U << 4U) | /** No Error Interrupt */
-                          (uint32)((uint32)0xAU << 8U) | /** Single Shot mode */
-                          (uint32)((uint32)0x5U << 12U); /** No Done Interrupt */
+    dccREG1->GCTRL      = (uint32_t)0xAU |       /** Enable  DCC1 */
+                          (uint32_t)((uint32_t)0x5U << 4U) | /** No Error Interrupt */
+                          (uint32_t)((uint32_t)0xAU << 8U) | /** Single Shot mode */
+                          (uint32_t)((uint32_t)0x5U << 12U); /** No Done Interrupt */
     while(dccREG1->STAT == 0U)
     {
         /* Wait */
     }
     return (dccREG1->STAT & 0x01U);
 }
-/** @fn uint32 disable_plls(uint32 plls)
+/** @fn uint32_t disable_plls(uint32_t plls)
 *   @brief This function disables plls and clears the respective ESM flags.
 *   
 *   @param[in] plls : Clock source for Counter1 
@@ -322,9 +322,9 @@ static uint32 check_frequency(uint32 cnt1_clksrc)
 *                 is that a PLL is already being used as a clock source. This can be caused by the workaround function
 *                 being called from the wrong place in the code.
 */
-static uint32 disable_plls(uint32 plls)
+static uint32_t disable_plls(uint32_t plls)
 {
-    uint32 timeout,failCode;
+    uint32_t timeout,failCode;
 	
     systemREG1->CSDISSET = plls;
 	failCode = 0U;

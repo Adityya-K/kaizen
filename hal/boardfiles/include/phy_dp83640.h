@@ -39,6 +39,8 @@
 
 #ifndef _PHY_DP83640_H_
 #define _PHY_DP83640_H_
+#include <stdint.h>
+#include <stdbool.h>
 
 /* USER CODE BEGIN (0) */
 /* USER CODE END */
@@ -113,15 +115,15 @@ typedef enum phyTimeStamp
 /**************************************************************************
                         API function Prototypes
 ***************************************************************************/
-extern uint32 Dp83640IDGet(uint32 mdioBaseAddr, uint32 phyAddr);
-extern void Dp83640Reset(uint32 mdioBaseAddr, uint32 phyAddr);
-extern boolean Dp83640AutoNegotiate(uint32 mdioBaseAddr, uint32 phyAddr, uint16 advVal);
-extern boolean Dp83640PartnerAbilityGet(uint32 mdioBaseAddr, uint32 phyAddr,uint16 *ptnerAblty);
-extern boolean Dp83640LinkStatusGet(uint32 mdioBaseAddr, uint32 phyAddr,volatile uint32 retries);
-extern uint64 Dp83640GetTimeStamp(uint32 mdioBaseAddr, uint32 phyAddr, phyTimeStamp_t type);
-extern void Dp83640EnableLoopback(uint32 mdioBaseAddr, uint32 phyAddr);
-extern void Dp83640DisableLoopback(uint32 mdioBaseAddr, uint32 phyAddr);
-extern boolean Dp83640PartnerSpdGet(uint32 mdioBaseAddr, uint32 phyAddr, uint16 *ptnerAblty);
+extern uint32_t Dp83640IDGet(uint32_t mdioBaseAddr, uint32_t phyAddr);
+extern void Dp83640Reset(uint32_t mdioBaseAddr, uint32_t phyAddr);
+extern bool Dp83640AutoNegotiate(uint32_t mdioBaseAddr, uint32_t phyAddr, uint16_t advVal);
+extern bool Dp83640PartnerAbilityGet(uint32_t mdioBaseAddr, uint32_t phyAddr,uint16_t *ptnerAblty);
+extern bool Dp83640LinkStatusGet(uint32_t mdioBaseAddr, uint32_t phyAddr,volatile uint32_t retries);
+extern uint64_t Dp83640GetTimeStamp(uint32_t mdioBaseAddr, uint32_t phyAddr, phyTimeStamp_t type);
+extern void Dp83640EnableLoopback(uint32_t mdioBaseAddr, uint32_t phyAddr);
+extern void Dp83640DisableLoopback(uint32_t mdioBaseAddr, uint32_t phyAddr);
+extern bool Dp83640PartnerSpdGet(uint32_t mdioBaseAddr, uint32_t phyAddr, uint16_t *ptnerAblty);
 
 /* USER CODE BEGIN (2) */
 /* USER CODE END */

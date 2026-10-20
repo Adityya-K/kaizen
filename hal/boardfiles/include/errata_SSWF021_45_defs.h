@@ -41,133 +41,133 @@
 #ifndef INCLUDE_ERRATA_SSWF021_45_DEFS_H_
 #define INCLUDE_ERRATA_SSWF021_45_DEFS_H_
 
-typedef unsigned int uint32_t;
-typedef uint32_t uint32;
+#include <stdint.h>
+
 typedef volatile struct systemBase1
 {
-    uint32 SYSPC1;                 /* 0x0000 */
-    uint32 SYSPC2;                 /* 0x0004 */
-    uint32 SYSPC3;                 /* 0x0008 */
-    uint32 SYSPC4;                 /* 0x000C */
-    uint32 SYSPC5;                 /* 0x0010 */
-    uint32 SYSPC6;                 /* 0x0014 */
-    uint32 SYSPC7;                 /* 0x0018 */
-    uint32 SYSPC8;                 /* 0x001C */
-    uint32 SYSPC9;                 /* 0x0020 */
-    uint32 SSWPLL1;                /* 0x0024 */
-    uint32 SSWPLL2;                /* 0x0028 */
-    uint32 SSWPLL3;                /* 0x002C */
-    uint32 CSDIS;                  /* 0x0030 */
-    uint32 CSDISSET;               /* 0x0034 */
-    uint32 CSDISCLR;               /* 0x0038 */
-    uint32 CDDIS;                  /* 0x003C */
-    uint32 CDDISSET;               /* 0x0040 */
-    uint32 CDDISCLR;               /* 0x0044 */
-    uint32 GHVSRC;                 /* 0x0048 */
-    uint32 VCLKASRC;               /* 0x004C */
-    uint32 RCLKSRC;                /* 0x0050 */
-    uint32 CSVSTAT;                /* 0x0054 */
-    uint32 MSTGCR;                 /* 0x0058 */
-    uint32 MINITGCR;               /* 0x005C */
-    uint32 MSINENA;                /* 0x0060 */
-    uint32 MSTFAIL;                /* 0x0064 */
-    uint32 MSTCGSTAT;              /* 0x0068 */
-    uint32 MINISTAT;               /* 0x006C */
-    uint32 PLLCTL1;                /* 0x0070 */
-    uint32 PLLCTL2;                /* 0x0074 */
-    uint32 SYSPC10;                /* 0x0078 */
-    uint32 DIEIDL;                 /* 0x007C */
-    uint32 DIEIDH;                 /* 0x0080 */
-    uint32 VRCTL;                  /* 0x0084 */
-    uint32 LPOMONCTL;              /* 0x0088 */
-    uint32 CLKTEST;                /* 0x008C */
-    uint32 DFTCTRLREG1;            /* 0x0090 */
-    uint32 DFTCTRLREG2;            /* 0x0094 */
-    uint32   rsvd1;                /* 0x0098 */
-    uint32   rsvd2;                /* 0x009C */
-    uint32 GPREG1;                 /* 0x00A0 */
-    uint32 BTRMSEL;                /* 0x00A4 */
-    uint32 IMPFASTS;               /* 0x00A8 */
-    uint32 IMPFTADD;               /* 0x00AC */
-    uint32 SSISR1;                 /* 0x00B0 */
-    uint32 SSISR2;                 /* 0x00B4 */
-    uint32 SSISR3;                 /* 0x00B8 */
-    uint32 SSISR4;                 /* 0x00BC */
-    uint32 RAMGCR;                 /* 0x00C0 */
-    uint32 BMMCR1;                 /* 0x00C4 */
-    uint32 BMMCR2;                 /* 0x00C8 */
-    uint32 CPURSTCR;               /* 0x00CC */
-	uint32 CLKCNTL;                /* 0x00D0 */
-    uint32 ECPCNTL;                /* 0x00D4 */
-    uint32 DSPGCR;                 /* 0x00D8 */
-    uint32 DEVCR1;                 /* 0x00DC */
-    uint32 SYSECR;                 /* 0x00E0 */
-    uint32 SYSESR;                 /* 0x00E4 */
-    uint32 SYSTASR;                /* 0x00E8 */
-    uint32 GBLSTAT;                /* 0x00EC */
-    uint32 DEV;                    /* 0x00F0 */
-    uint32 SSIVEC;                 /* 0x00F4 */
-    uint32 SSIF;                   /* 0x00F8 */
+    uint32_t SYSPC1;                 /* 0x0000 */
+    uint32_t SYSPC2;                 /* 0x0004 */
+    uint32_t SYSPC3;                 /* 0x0008 */
+    uint32_t SYSPC4;                 /* 0x000C */
+    uint32_t SYSPC5;                 /* 0x0010 */
+    uint32_t SYSPC6;                 /* 0x0014 */
+    uint32_t SYSPC7;                 /* 0x0018 */
+    uint32_t SYSPC8;                 /* 0x001C */
+    uint32_t SYSPC9;                 /* 0x0020 */
+    uint32_t SSWPLL1;                /* 0x0024 */
+    uint32_t SSWPLL2;                /* 0x0028 */
+    uint32_t SSWPLL3;                /* 0x002C */
+    uint32_t CSDIS;                  /* 0x0030 */
+    uint32_t CSDISSET;               /* 0x0034 */
+    uint32_t CSDISCLR;               /* 0x0038 */
+    uint32_t CDDIS;                  /* 0x003C */
+    uint32_t CDDISSET;               /* 0x0040 */
+    uint32_t CDDISCLR;               /* 0x0044 */
+    uint32_t GHVSRC;                 /* 0x0048 */
+    uint32_t VCLKASRC;               /* 0x004C */
+    uint32_t RCLKSRC;                /* 0x0050 */
+    uint32_t CSVSTAT;                /* 0x0054 */
+    uint32_t MSTGCR;                 /* 0x0058 */
+    uint32_t MINITGCR;               /* 0x005C */
+    uint32_t MSINENA;                /* 0x0060 */
+    uint32_t MSTFAIL;                /* 0x0064 */
+    uint32_t MSTCGSTAT;              /* 0x0068 */
+    uint32_t MINISTAT;               /* 0x006C */
+    uint32_t PLLCTL1;                /* 0x0070 */
+    uint32_t PLLCTL2;                /* 0x0074 */
+    uint32_t SYSPC10;                /* 0x0078 */
+    uint32_t DIEIDL;                 /* 0x007C */
+    uint32_t DIEIDH;                 /* 0x0080 */
+    uint32_t VRCTL;                  /* 0x0084 */
+    uint32_t LPOMONCTL;              /* 0x0088 */
+    uint32_t CLKTEST;                /* 0x008C */
+    uint32_t DFTCTRLREG1;            /* 0x0090 */
+    uint32_t DFTCTRLREG2;            /* 0x0094 */
+    uint32_t   rsvd1;                /* 0x0098 */
+    uint32_t   rsvd2;                /* 0x009C */
+    uint32_t GPREG1;                 /* 0x00A0 */
+    uint32_t BTRMSEL;                /* 0x00A4 */
+    uint32_t IMPFASTS;               /* 0x00A8 */
+    uint32_t IMPFTADD;               /* 0x00AC */
+    uint32_t SSISR1;                 /* 0x00B0 */
+    uint32_t SSISR2;                 /* 0x00B4 */
+    uint32_t SSISR3;                 /* 0x00B8 */
+    uint32_t SSISR4;                 /* 0x00BC */
+    uint32_t RAMGCR;                 /* 0x00C0 */
+    uint32_t BMMCR1;                 /* 0x00C4 */
+    uint32_t BMMCR2;                 /* 0x00C8 */
+    uint32_t CPURSTCR;               /* 0x00CC */
+	  uint32_t CLKCNTL;                /* 0x00D0 */
+    uint32_t ECPCNTL;                /* 0x00D4 */
+    uint32_t DSPGCR;                 /* 0x00D8 */
+    uint32_t DEVCR1;                 /* 0x00DC */
+    uint32_t SYSECR;                 /* 0x00E0 */
+    uint32_t SYSESR;                 /* 0x00E4 */
+    uint32_t SYSTASR;                /* 0x00E8 */
+    uint32_t GBLSTAT;                /* 0x00EC */
+    uint32_t DEV;                    /* 0x00F0 */
+    uint32_t SSIVEC;                 /* 0x00F4 */
+    uint32_t SSIF;                   /* 0x00F8 */
 } systemBASE1_t;
 
 typedef volatile struct systemBase2
 {
-    uint32 PLLCTL3;        /* 0x0000 */
-    uint32   rsvd1;        /* 0x0004 */
-    uint32 STCCLKDIV;      /* 0x0008 */
-    uint32   rsvd2[6U];     /* 0x000C */
-    uint32 ECPCNTRL0;      /* 0x0024 */
-    uint32   rsvd3[5U];     /* 0x0028 */
-    uint32 CLK2CNTL;       /* 0x003C */
-    uint32 VCLKACON1;      /* 0x0040 */
-    uint32  rsvd4[11U];     /* 0x0044 */
-    uint32  CLKSLIP;       /* 0x0070 */
-    uint32  rsvd5[30U];   	 /* 0x0074 */
-    uint32  EFC_CTLEN;     /* 0x00EC */
-    uint32  DIEIDL_REG0;   /* 0x00F0 */
-    uint32  DIEIDH_REG1;   /* 0x00F4 */
-    uint32  DIEIDL_REG2;   /* 0x00F8 */
-    uint32  DIEIDH_REG3;   /* 0x00FC */
+    uint32_t PLLCTL3;        /* 0x0000 */
+    uint32_t   rsvd1;        /* 0x0004 */
+    uint32_t STCCLKDIV;      /* 0x0008 */
+    uint32_t   rsvd2[6U];     /* 0x000C */
+    uint32_t ECPCNTRL0;      /* 0x0024 */
+    uint32_t   rsvd3[5U];     /* 0x0028 */
+    uint32_t CLK2CNTL;       /* 0x003C */
+    uint32_t VCLKACON1;      /* 0x0040 */
+    uint32_t  rsvd4[11U];     /* 0x0044 */
+    uint32_t  CLKSLIP;       /* 0x0070 */
+    uint32_t  rsvd5[30U];   	 /* 0x0074 */
+    uint32_t  EFC_CTLEN;     /* 0x00EC */
+    uint32_t  DIEIDL_REG0;   /* 0x00F0 */
+    uint32_t  DIEIDH_REG1;   /* 0x00F4 */
+    uint32_t  DIEIDL_REG2;   /* 0x00F8 */
+    uint32_t  DIEIDH_REG3;   /* 0x00FC */
 } systemBASE2_t;
 
 typedef volatile struct esmBase
 {
-    uint32 EEPAPR1;           /* 0x0000                 */
-    uint32 DEPAPR1;           /* 0x0004                 */
-    uint32 IESR1;             /* 0x0008                 */
-    uint32 IECR1;             /* 0x000C                 */
-    uint32 ILSR1;             /* 0x0010                 */
-    uint32 ILCR1;             /* 0x0014                 */
-    uint32 SR1[3U];           /* 0x0018, 0x001C, 0x0020 */
-    uint32 EPSR;              /* 0x0024                 */
-    uint32 IOFFHR;            /* 0x0028                 */
-    uint32 IOFFLR;            /* 0x002C                 */
-    uint32 LTCR;              /* 0x0030                 */
-    uint32 LTCPR;             /* 0x0034                 */
-    uint32 EKR;               /* 0x0038                 */
-    uint32 SSR2;              /* 0x003C                 */
-    uint32 IEPSR4;            /* 0x0040                 */
-    uint32 IEPCR4;            /* 0x0044                 */
-    uint32 IESR4;             /* 0x0048                 */
-    uint32 IECR4;             /* 0x004C                 */
-    uint32 ILSR4;             /* 0x0050                 */
-    uint32 ILCR4;             /* 0x0054                 */
-    uint32 SR4[3U];           /* 0x0058, 0x005C, 0x0060 */
+    uint32_t EEPAPR1;           /* 0x0000                 */
+    uint32_t DEPAPR1;           /* 0x0004                 */
+    uint32_t IESR1;             /* 0x0008                 */
+    uint32_t IECR1;             /* 0x000C                 */
+    uint32_t ILSR1;             /* 0x0010                 */
+    uint32_t ILCR1;             /* 0x0014                 */
+    uint32_t SR1[3U];           /* 0x0018, 0x001C, 0x0020 */
+    uint32_t EPSR;              /* 0x0024                 */
+    uint32_t IOFFHR;            /* 0x0028                 */
+    uint32_t IOFFLR;            /* 0x002C                 */
+    uint32_t LTCR;              /* 0x0030                 */
+    uint32_t LTCPR;             /* 0x0034                 */
+    uint32_t EKR;               /* 0x0038                 */
+    uint32_t SSR2;              /* 0x003C                 */
+    uint32_t IEPSR4;            /* 0x0040                 */
+    uint32_t IEPCR4;            /* 0x0044                 */
+    uint32_t IESR4;             /* 0x0048                 */
+    uint32_t IECR4;             /* 0x004C                 */
+    uint32_t ILSR4;             /* 0x0050                 */
+    uint32_t ILCR4;             /* 0x0054                 */
+    uint32_t SR4[3U];           /* 0x0058, 0x005C, 0x0060 */
 } esmBASE_t;
 
 typedef volatile struct dccBase
 {
-    uint32 GCTRL;      	    /**< 0x0000: DCC Control Register		*/
-    uint32 REV;      		/**< 0x0004: DCC Revision Id Register 	*/
-    uint32 CNT0SEED;    	/**< 0x0008: DCC Counter0 Seed Register	*/
-    uint32 VALID0SEED;      /**< 0x000C: DCC Valid0 Seed Register 	*/
-    uint32 CNT1SEED;		/**< 0x0010: DCC Counter1 Seed Register 	*/
-    uint32 STAT; 			/**< 0x0014: DCC Status Register 		*/
-    uint32 CNT0;    		/**< 0x0018: DCC Counter0 Value Register 	*/
-    uint32 VALID0;    	    /**< 0x001C: DCC Valid0 Value Register 	*/
-    uint32 CNT1;      	    /**< 0x0020: DCC Counter1 Value Register	*/
-    uint32 CNT1CLKSRC;   	/**< 0x0024: DCC Counter1 Clock Source Selection Register 	*/
-    uint32 CNT0CLKSRC;   	/**< 0x0028: DCC Counter0 Clock Source Selection Register 	*/
+    uint32_t GCTRL;      	    /**< 0x0000: DCC Control Register		*/
+    uint32_t REV;      		/**< 0x0004: DCC Revision Id Register 	*/
+    uint32_t CNT0SEED;    	/**< 0x0008: DCC Counter0 Seed Register	*/
+    uint32_t VALID0SEED;      /**< 0x000C: DCC Valid0 Seed Register 	*/
+    uint32_t CNT1SEED;		/**< 0x0010: DCC Counter1 Seed Register 	*/
+    uint32_t STAT; 			/**< 0x0014: DCC Status Register 		*/
+    uint32_t CNT0;    		/**< 0x0018: DCC Counter0 Value Register 	*/
+    uint32_t VALID0;    	    /**< 0x001C: DCC Valid0 Value Register 	*/
+    uint32_t CNT1;      	    /**< 0x0020: DCC Counter1 Value Register	*/
+    uint32_t CNT1CLKSRC;   	/**< 0x0024: DCC Counter1 Clock Source Selection Register 	*/
+    uint32_t CNT0CLKSRC;   	/**< 0x0028: DCC Counter0 Clock Source Selection Register 	*/
 } dccBASE_t;
 
 enum dcc1clocksource

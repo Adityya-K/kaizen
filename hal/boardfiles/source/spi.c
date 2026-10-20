@@ -43,6 +43,8 @@
 
 #include "spi.h"
 #include "sys_vim.h"
+#include <stdint.h>
+#include <stdbool.h>
 /* USER CODE BEGIN (1) */
 /* USER CODE END */
 
@@ -53,10 +55,10 @@
 static volatile struct g_spiPacket
 {
     spiDAT1_t g_spiDataFormat;
-    uint32  tx_length;
-    uint32  rx_length;
-    uint16  * txdata_ptr;
-    uint16  * rxdata_ptr;
+    uint32_t  tx_length;
+    uint32_t  rx_length;
+    uint16_t  * txdata_ptr;
+    uint16_t  * rxdata_ptr;
     SpiDataStatus_t tx_data_status;
     SpiDataStatus_t rx_data_status;
 } g_spiPacket_t[5U];
@@ -86,129 +88,129 @@ void spiInit(void)
     spiREG4->GCR0 = 1U;
 
     /** SPI4 master mode and clock configuration */
-    spiREG4->GCR1 = (spiREG4->GCR1 & 0xFFFFFFFCU) | ((uint32)((uint32)1U << 1U)  /* CLOKMOD */
+    spiREG4->GCR1 = (spiREG4->GCR1 & 0xFFFFFFFCU) | ((uint32_t)((uint32_t)1U << 1U)  /* CLOKMOD */
                   | 1U);  /* MASTER */
 
     /** SPI4 enable pin configuration */
-    spiREG4->INT0 = (spiREG4->INT0 & 0xFEFFFFFFU) | (uint32)((uint32)0U << 24U);  /* ENABLE HIGHZ */
+    spiREG4->INT0 = (spiREG4->INT0 & 0xFEFFFFFFU) | (uint32_t)((uint32_t)0U << 24U);  /* ENABLE HIGHZ */
 
     /** - Delays */
-    spiREG4->DELAY = (uint32)((uint32)0U << 24U)  /* C2TDELAY */
-                   | (uint32)((uint32)0U << 16U)  /* T2CDELAY */
-                   | (uint32)((uint32)0U << 8U)   /* T2EDELAY */
-                   | (uint32)((uint32)0U << 0U);  /* C2EDELAY */
+    spiREG4->DELAY = (uint32_t)((uint32_t)0U << 24U)  /* C2TDELAY */
+                   | (uint32_t)((uint32_t)0U << 16U)  /* T2CDELAY */
+                   | (uint32_t)((uint32_t)0U << 8U)   /* T2EDELAY */
+                   | (uint32_t)((uint32_t)0U << 0U);  /* C2EDELAY */
 
     /** - Data Format 0 */
-    spiREG4->FMT0 = (uint32)((uint32)0U << 24U)  /* wdelay */
-                  | (uint32)((uint32)0U << 23U)  /* parity Polarity */
-                  | (uint32)((uint32)0U << 22U)  /* parity enable */
-                  | (uint32)((uint32)0U << 21U)  /* wait on enable */
-                  | (uint32)((uint32)0U << 20U)  /* shift direction */
-                  | (uint32)((uint32)0U << 17U)  /* clock polarity */
-                  | (uint32)((uint32)0U << 16U)  /* clock phase */
-                  | (uint32)((uint32)109U << 8U) /* baudrate prescale */
-                  | (uint32)((uint32)16U << 0U);  /* data word length */
+    spiREG4->FMT0 = (uint32_t)((uint32_t)0U << 24U)  /* wdelay */
+                  | (uint32_t)((uint32_t)0U << 23U)  /* parity Polarity */
+                  | (uint32_t)((uint32_t)0U << 22U)  /* parity enable */
+                  | (uint32_t)((uint32_t)0U << 21U)  /* wait on enable */
+                  | (uint32_t)((uint32_t)0U << 20U)  /* shift direction */
+                  | (uint32_t)((uint32_t)0U << 17U)  /* clock polarity */
+                  | (uint32_t)((uint32_t)0U << 16U)  /* clock phase */
+                  | (uint32_t)((uint32_t)109U << 8U) /* baudrate prescale */
+                  | (uint32_t)((uint32_t)16U << 0U);  /* data word length */
 
     /** - Data Format 1 */
-    spiREG4->FMT1 = (uint32)((uint32)0U << 24U)  /* wdelay */
-                  | (uint32)((uint32)0U << 23U)  /* parity Polarity */
-                  | (uint32)((uint32)0U << 22U)  /* parity enable */
-                  | (uint32)((uint32)0U << 21U)  /* wait on enable */
-                  | (uint32)((uint32)0U << 20U)  /* shift direction */
-                  | (uint32)((uint32)0U << 17U)  /* clock polarity */
-                  | (uint32)((uint32)0U << 16U)  /* clock phase */
-                  | (uint32)((uint32)109U << 8U) /* baudrate prescale */
-                  | (uint32)((uint32)16U << 0U);  /* data word length */
+    spiREG4->FMT1 = (uint32_t)((uint32_t)0U << 24U)  /* wdelay */
+                  | (uint32_t)((uint32_t)0U << 23U)  /* parity Polarity */
+                  | (uint32_t)((uint32_t)0U << 22U)  /* parity enable */
+                  | (uint32_t)((uint32_t)0U << 21U)  /* wait on enable */
+                  | (uint32_t)((uint32_t)0U << 20U)  /* shift direction */
+                  | (uint32_t)((uint32_t)0U << 17U)  /* clock polarity */
+                  | (uint32_t)((uint32_t)0U << 16U)  /* clock phase */
+                  | (uint32_t)((uint32_t)109U << 8U) /* baudrate prescale */
+                  | (uint32_t)((uint32_t)16U << 0U);  /* data word length */
 
     /** - Data Format 2 */
-    spiREG4->FMT2 = (uint32)((uint32)0U << 24U)  /* wdelay */
-                  | (uint32)((uint32)0U << 23U)  /* parity Polarity */
-                  | (uint32)((uint32)0U << 22U)  /* parity enable */
-                  | (uint32)((uint32)0U << 21U)  /* wait on enable */
-                  | (uint32)((uint32)0U << 20U)  /* shift direction */
-                  | (uint32)((uint32)0U << 17U)  /* clock polarity */
-                  | (uint32)((uint32)0U << 16U)  /* clock phase */
-                  | (uint32)((uint32)109U << 8U) /* baudrate prescale */
-                  | (uint32)((uint32)16U << 0U);  /* data word length */
+    spiREG4->FMT2 = (uint32_t)((uint32_t)0U << 24U)  /* wdelay */
+                  | (uint32_t)((uint32_t)0U << 23U)  /* parity Polarity */
+                  | (uint32_t)((uint32_t)0U << 22U)  /* parity enable */
+                  | (uint32_t)((uint32_t)0U << 21U)  /* wait on enable */
+                  | (uint32_t)((uint32_t)0U << 20U)  /* shift direction */
+                  | (uint32_t)((uint32_t)0U << 17U)  /* clock polarity */
+                  | (uint32_t)((uint32_t)0U << 16U)  /* clock phase */
+                  | (uint32_t)((uint32_t)109U << 8U) /* baudrate prescale */
+                  | (uint32_t)((uint32_t)16U << 0U);  /* data word length */
 
     /** - Data Format 3 */
-    spiREG4->FMT3 = (uint32)((uint32)0U << 24U)  /* wdelay */
-                  | (uint32)((uint32)0U << 23U)  /* parity Polarity */
-                  | (uint32)((uint32)0U << 22U)  /* parity enable */
-                  | (uint32)((uint32)0U << 21U)  /* wait on enable */
-                  | (uint32)((uint32)0U << 20U)  /* shift direction */
-                  | (uint32)((uint32)0U << 17U)  /* clock polarity */
-                  | (uint32)((uint32)0U << 16U)  /* clock phase */
-                  | (uint32)((uint32)109U << 8U) /* baudrate prescale */
-                  | (uint32)((uint32)16U << 0U);  /* data word length */
+    spiREG4->FMT3 = (uint32_t)((uint32_t)0U << 24U)  /* wdelay */
+                  | (uint32_t)((uint32_t)0U << 23U)  /* parity Polarity */
+                  | (uint32_t)((uint32_t)0U << 22U)  /* parity enable */
+                  | (uint32_t)((uint32_t)0U << 21U)  /* wait on enable */
+                  | (uint32_t)((uint32_t)0U << 20U)  /* shift direction */
+                  | (uint32_t)((uint32_t)0U << 17U)  /* clock polarity */
+                  | (uint32_t)((uint32_t)0U << 16U)  /* clock phase */
+                  | (uint32_t)((uint32_t)109U << 8U) /* baudrate prescale */
+                  | (uint32_t)((uint32_t)16U << 0U);  /* data word length */
 
     /** - set interrupt levels */
-    spiREG4->LVL = (uint32)((uint32)0U << 9U)  /* TXINT */
-                 | (uint32)((uint32)0U << 8U)  /* RXINT */
-                 | (uint32)((uint32)0U << 6U)  /* OVRNINT */
-                 | (uint32)((uint32)0U << 4U)  /* BITERR */
-                 | (uint32)((uint32)0U << 3U)  /* DESYNC */
-                 | (uint32)((uint32)0U << 2U)  /* PARERR */
-                 | (uint32)((uint32)0U << 1U) /* TIMEOUT */
-                 | (uint32)((uint32)0U << 0U);  /* DLENERR */
+    spiREG4->LVL = (uint32_t)((uint32_t)0U << 9U)  /* TXINT */
+                 | (uint32_t)((uint32_t)0U << 8U)  /* RXINT */
+                 | (uint32_t)((uint32_t)0U << 6U)  /* OVRNINT */
+                 | (uint32_t)((uint32_t)0U << 4U)  /* BITERR */
+                 | (uint32_t)((uint32_t)0U << 3U)  /* DESYNC */
+                 | (uint32_t)((uint32_t)0U << 2U)  /* PARERR */
+                 | (uint32_t)((uint32_t)0U << 1U) /* TIMEOUT */
+                 | (uint32_t)((uint32_t)0U << 0U);  /* DLENERR */
 
     /** - clear any pending interrupts */
     spiREG4->FLG |= 0xFFFFU;
 
     /** - enable interrupts */
     spiREG4->INT0 = (spiREG4->INT0 & 0xFFFF0000U)
-                  | (uint32)((uint32)0U << 9U)  /* TXINT */
-                  | (uint32)((uint32)0U << 8U)  /* RXINT */
-                  | (uint32)((uint32)0U << 6U)  /* OVRNINT */
-                  | (uint32)((uint32)0U << 4U)  /* BITERR */
-                  | (uint32)((uint32)0U << 3U)  /* DESYNC */
-                  | (uint32)((uint32)0U << 2U)  /* PARERR */
-                  | (uint32)((uint32)0U << 1U) /* TIMEOUT */
-                  | (uint32)((uint32)0U << 0U);  /* DLENERR */
+                  | (uint32_t)((uint32_t)0U << 9U)  /* TXINT */
+                  | (uint32_t)((uint32_t)0U << 8U)  /* RXINT */
+                  | (uint32_t)((uint32_t)0U << 6U)  /* OVRNINT */
+                  | (uint32_t)((uint32_t)0U << 4U)  /* BITERR */
+                  | (uint32_t)((uint32_t)0U << 3U)  /* DESYNC */
+                  | (uint32_t)((uint32_t)0U << 2U)  /* PARERR */
+                  | (uint32_t)((uint32_t)0U << 1U) /* TIMEOUT */
+                  | (uint32_t)((uint32_t)0U << 0U);  /* DLENERR */
 
     /** @b initialize @b SPI4 @b Port */
 
     /** - SPI4 Port output values */
-    spiREG4->PC3 =    (uint32)((uint32)1U << 0U)  /* SCS[0] */
-                    | (uint32)((uint32)0U << 8U)  /* ENA */
-                    | (uint32)((uint32)0U << 9U)  /* CLK */
-                    | (uint32)((uint32)0U << 10U)  /* SIMO */
-                    | (uint32)((uint32)0U << 11U); /* SOMI */
+    spiREG4->PC3 =    (uint32_t)((uint32_t)1U << 0U)  /* SCS[0] */
+                    | (uint32_t)((uint32_t)0U << 8U)  /* ENA */
+                    | (uint32_t)((uint32_t)0U << 9U)  /* CLK */
+                    | (uint32_t)((uint32_t)0U << 10U)  /* SIMO */
+                    | (uint32_t)((uint32_t)0U << 11U); /* SOMI */
 
     /** - SPI4 Port direction */
-    spiREG4->PC1  =   (uint32)((uint32)1U << 0U)  /* SCS[0] */
-                    | (uint32)((uint32)0U << 8U)  /* ENA */
-                    | (uint32)((uint32)1U << 9U)  /* CLK */
-                    | (uint32)((uint32)1U << 10U)  /* SIMO */
-                    | (uint32)((uint32)0U << 11U); /* SOMI */
+    spiREG4->PC1  =   (uint32_t)((uint32_t)1U << 0U)  /* SCS[0] */
+                    | (uint32_t)((uint32_t)0U << 8U)  /* ENA */
+                    | (uint32_t)((uint32_t)1U << 9U)  /* CLK */
+                    | (uint32_t)((uint32_t)1U << 10U)  /* SIMO */
+                    | (uint32_t)((uint32_t)0U << 11U); /* SOMI */
 
     /** - SPI4 Port open drain enable */
-    spiREG4->PC6  =   (uint32)((uint32)0U << 0U)  /* SCS[0] */
-                    | (uint32)((uint32)0U << 8U)  /* ENA */
-                    | (uint32)((uint32)0U << 9U)  /* CLK */
-                    | (uint32)((uint32)0U << 10U)  /* SIMO */
-                    | (uint32)((uint32)0U << 11U); /* SOMI */
+    spiREG4->PC6  =   (uint32_t)((uint32_t)0U << 0U)  /* SCS[0] */
+                    | (uint32_t)((uint32_t)0U << 8U)  /* ENA */
+                    | (uint32_t)((uint32_t)0U << 9U)  /* CLK */
+                    | (uint32_t)((uint32_t)0U << 10U)  /* SIMO */
+                    | (uint32_t)((uint32_t)0U << 11U); /* SOMI */
 
     /** - SPI4 Port pullup / pulldown selection */
-    spiREG4->PC8  =   (uint32)((uint32)1U << 0U)  /* SCS[0] */
-                    | (uint32)((uint32)1U << 8U)  /* ENA */
-                    | (uint32)((uint32)1U << 9U)  /* CLK */
-                    | (uint32)((uint32)1U << 10U)  /* SIMO */
-                    | (uint32)((uint32)1U << 11U); /* SOMI */
+    spiREG4->PC8  =   (uint32_t)((uint32_t)1U << 0U)  /* SCS[0] */
+                    | (uint32_t)((uint32_t)1U << 8U)  /* ENA */
+                    | (uint32_t)((uint32_t)1U << 9U)  /* CLK */
+                    | (uint32_t)((uint32_t)1U << 10U)  /* SIMO */
+                    | (uint32_t)((uint32_t)1U << 11U); /* SOMI */
 
     /** - SPI4 Port pullup / pulldown enable*/
-    spiREG4->PC7  =   (uint32)((uint32)0U << 0U)  /* SCS[0] */
-                    | (uint32)((uint32)0U << 8U)  /* ENA */
-                    | (uint32)((uint32)0U << 9U)  /* CLK */
-                    | (uint32)((uint32)0U << 10U)  /* SIMO */
-                    | (uint32)((uint32)0U << 11U); /* SOMI */
+    spiREG4->PC7  =   (uint32_t)((uint32_t)0U << 0U)  /* SCS[0] */
+                    | (uint32_t)((uint32_t)0U << 8U)  /* ENA */
+                    | (uint32_t)((uint32_t)0U << 9U)  /* CLK */
+                    | (uint32_t)((uint32_t)0U << 10U)  /* SIMO */
+                    | (uint32_t)((uint32_t)0U << 11U); /* SOMI */
 
     /* SPI4 set all pins to functional */
-    spiREG4->PC0  =   (uint32)((uint32)1U << 0U)  /* SCS[0] */
-                    | (uint32)((uint32)1U << 8U)  /* ENA */
-                    | (uint32)((uint32)1U << 9U)  /* CLK */
-                    | (uint32)((uint32)1U << 10U)  /* SIMO */
-                    | (uint32)((uint32)1U << 11U); /* SOMI */
+    spiREG4->PC0  =   (uint32_t)((uint32_t)1U << 0U)  /* SCS[0] */
+                    | (uint32_t)((uint32_t)1U << 8U)  /* ENA */
+                    | (uint32_t)((uint32_t)1U << 9U)  /* CLK */
+                    | (uint32_t)((uint32_t)1U << 10U)  /* SIMO */
+                    | (uint32_t)((uint32_t)1U << 11U); /* SOMI */
 
     /** - Initialize TX and RX data buffer Status */
     g_spiPacket_t[3U].tx_data_status  = SPI_READY;
@@ -223,7 +225,7 @@ void spiInit(void)
 }
 
 
-/** @fn void spiSetFunctional(spiBASE_t *spi, uint32 port)
+/** @fn void spiSetFunctional(spiBASE_t *spi, uint32_t port)
 *   @brief Change functional behavior of pins at runtime.
 *   @param[in] spi   - Spi module base address
 *   @param[in] port  - Value to write to PC0 register
@@ -235,7 +237,7 @@ void spiInit(void)
 /* SourceId : SPI_SourceId_002 */
 /* DesignId : SPI_DesignId_002 */
 /* Requirements : HL_SR128 */
-void spiSetFunctional(spiBASE_t *spi, uint32 port)
+void spiSetFunctional(spiBASE_t *spi, uint32_t port)
 {
 /* USER CODE BEGIN (4) */
 /* USER CODE END */
@@ -247,7 +249,7 @@ void spiSetFunctional(spiBASE_t *spi, uint32 port)
 }
 
 
-/** @fn uint32 spiReceiveData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32 blocksize, uint16 * destbuff)
+/** @fn uint32_t spiReceiveData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32_t blocksize, uint16_t * destbuff)
 *   @brief Receives Data using polling method
 *   @param[in] spi           - Spi module base address
 *   @param[in] dataconfig_t    - Spi DAT1 register configuration
@@ -261,12 +263,12 @@ void spiSetFunctional(spiBASE_t *spi, uint32 port)
 /* SourceId : SPI_SourceId_003 */
 /* DesignId : SPI_DesignId_007 */
 /* Requirements : HL_SR133 */
-uint32 spiReceiveData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32 blocksize, uint16 * destbuff)
+uint32_t spiReceiveData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32_t blocksize, uint16_t * destbuff)
 {
 /* USER CODE BEGIN (6) */
 /* USER CODE END */
-    uint32 Chip_Select_Hold = (dataconfig_t->CS_HOLD) ? 0x10000000U : 0U;
-    uint32 WDelay = (dataconfig_t->WDEL) ? 0x04000000U : 0U;
+    uint32_t Chip_Select_Hold = (dataconfig_t->CS_HOLD) ? 0x10000000U : 0U;
+    uint32_t WDelay = (dataconfig_t->WDEL) ? 0x04000000U : 0U;
     SPIDATAFMT_t DataFormat = dataconfig_t->DFSEL;
     uint8 ChipSelect = dataconfig_t->CSNR;
 
@@ -282,8 +284,8 @@ uint32 spiReceiveData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32 blocksize,
         }
 		
         /*SAFETYMCUSW 51 S MR:12.3 <APPROVED> "Needs shifting for 32-bit value" */
-        spi->DAT1 = ((uint32)DataFormat << 24U) |
-                    ((uint32)ChipSelect << 16U) |
+        spi->DAT1 = ((uint32_t)DataFormat << 24U) |
+                    ((uint32_t)ChipSelect << 16U) |
                     (WDelay)            |
                     (Chip_Select_Hold)  |
                     (0x00000000U);
@@ -292,7 +294,7 @@ uint32 spiReceiveData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32 blocksize,
         {
         } /* Wait */
         /*SAFETYMCUSW 45 D MR:21.1 <APPROVED> "Valid non NULL input parameters are only allowed in this driver" */
-        *destbuff = (uint16)spi->BUF;
+        *destbuff = (uint16_t)spi->BUF;
         /*SAFETYMCUSW 567 S MR:17.1,17.4 <APPROVED> "Pointer increment needed" */
         destbuff++;
         blocksize--;
@@ -305,7 +307,7 @@ uint32 spiReceiveData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32 blocksize,
 }
 
 
-/** @fn uint32 spiGetData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32 blocksize, uint16 * destbuff)
+/** @fn uint32_t spiGetData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32_t blocksize, uint16_t * destbuff)
 *   @brief Receives Data using interrupt method
 *   @param[in] spi           - Spi module base address
 *   @param[in] dataconfig_t    - Spi DAT1 register configuration
@@ -319,9 +321,9 @@ uint32 spiReceiveData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32 blocksize,
 /* SourceId : SPI_SourceId_004 */
 /* DesignId : SPI_DesignId_008 */
 /* Requirements : HL_SR134 */
-void spiGetData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32 blocksize, uint16 * destbuff)
+void spiGetData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32_t blocksize, uint16_t * destbuff)
 {
-     uint32 index = (spi == spiREG1) ? 0U :((spi==spiREG2) ? 1U : ((spi==spiREG3) ? 2U:((spi==spiREG4) ? 3U:4U)));
+     uint32_t index = (spi == spiREG1) ? 0U :((spi==spiREG2) ? 1U : ((spi==spiREG3) ? 2U:((spi==spiREG4) ? 3U:4U)));
 
 /* USER CODE BEGIN (8) */
 /* USER CODE END */
@@ -338,7 +340,7 @@ void spiGetData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32 blocksize, uint1
 }
 
 
-/** @fn uint32 spiTransmitData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32 blocksize, uint16 * srcbuff)
+/** @fn uint32_t spiTransmitData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32_t blocksize, uint16_t * srcbuff)
 *   @brief Transmits Data using polling method
 *   @param[in] spi           - Spi module base address
 *   @param[in] dataconfig_t    - Spi DAT1 register configuration
@@ -352,12 +354,12 @@ void spiGetData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32 blocksize, uint1
 /* SourceId : SPI_SourceId_005 */
 /* DesignId : SPI_DesignId_005 */
 /* Requirements : HL_SR131 */
-uint32 spiTransmitData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32 blocksize, uint16 * srcbuff)
+uint32_t spiTransmitData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32_t blocksize, uint16_t * srcbuff)
 {
-    volatile uint32 SpiBuf;
-    uint16 Tx_Data;
-    uint32 Chip_Select_Hold = (dataconfig_t->CS_HOLD) ? 0x10000000U : 0U;
-    uint32 WDelay = (dataconfig_t->WDEL) ? 0x04000000U : 0U;
+    volatile uint32_t SpiBuf;
+    uint16_t Tx_Data;
+    uint32_t Chip_Select_Hold = (dataconfig_t->CS_HOLD) ? 0x10000000U : 0U;
+    uint32_t WDelay = (dataconfig_t->WDEL) ? 0x04000000U : 0U;
     SPIDATAFMT_t DataFormat = dataconfig_t->DFSEL;
     uint8 ChipSelect = dataconfig_t->CSNR;
 
@@ -377,11 +379,11 @@ uint32 spiTransmitData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32 blocksize
         /*SAFETYMCUSW 45 D MR:21.1 <APPROVED> "Valid non NULL input parameters are only allowed in this driver" */
         Tx_Data = *srcbuff;
 
-        spi->DAT1 =  ((uint32)DataFormat << 24U) |
-                     ((uint32)ChipSelect << 16U) |
+        spi->DAT1 =  ((uint32_t)DataFormat << 24U) |
+                     ((uint32_t)ChipSelect << 16U) |
                      (WDelay)           |
                      (Chip_Select_Hold) |
-                     (uint32)Tx_Data;
+                     (uint32_t)Tx_Data;
         /*SAFETYMCUSW 567 S MR:17.1,17.4 <APPROVED> "Pointer increment needed" */
         srcbuff++;
         /*SAFETYMCUSW 28 D MR:NA <APPROVED> "Hardware status bit read check" */
@@ -400,7 +402,7 @@ uint32 spiTransmitData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32 blocksize
 }
 
 
-/** @fn void spiSendData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32 blocksize, uint16 * srcbuff)
+/** @fn void spiSendData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32_t blocksize, uint16_t * srcbuff)
 *   @brief Transmits Data using interrupt method
 *   @param[in] spi           - Spi module base address
 *   @param[in] dataconfig_t    - Spi DAT1 register configuration
@@ -414,9 +416,9 @@ uint32 spiTransmitData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32 blocksize
 /* SourceId : SPI_SourceId_006 */
 /* DesignId : SPI_DesignId_006 */
 /* Requirements : HL_SR132 */
-void spiSendData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32 blocksize, uint16 * srcbuff)
+void spiSendData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32_t blocksize, uint16_t * srcbuff)
 {
-        uint32 index = (spi == spiREG1) ? 0U :((spi==spiREG2) ? 1U : ((spi==spiREG3) ? 2U:((spi==spiREG4) ? 3U:4U)));
+        uint32_t index = (spi == spiREG1) ? 0U :((spi==spiREG2) ? 1U : ((spi==spiREG3) ? 2U:((spi==spiREG4) ? 3U:4U)));
 
 /* USER CODE BEGIN (12) */
 /* USER CODE END */
@@ -433,7 +435,7 @@ void spiSendData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32 blocksize, uint
 }
 
 
-/** @fn uint32 spiTransmitAndReceiveData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32 blocksize, uint16 * srcbuff, uint16 * destbuff)
+/** @fn uint32_t spiTransmitAndReceiveData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32_t blocksize, uint16_t * srcbuff, uint16_t * destbuff)
 *   @brief Transmits and Receive Data using polling method
 *   @param[in] spi           - Spi module base address
 *   @param[in] dataconfig_t    - Spi DAT1 register configuration
@@ -448,11 +450,11 @@ void spiSendData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32 blocksize, uint
 /* SourceId : SPI_SourceId_007 */
 /* DesignId : SPI_DesignId_009 */
 /* Requirements : HL_SR135 */
-uint32 spiTransmitAndReceiveData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32 blocksize, uint16 * srcbuff, uint16 * destbuff)
+uint32_t spiTransmitAndReceiveData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32_t blocksize, uint16_t * srcbuff, uint16_t * destbuff)
 {
-    uint16 Tx_Data;
-    uint32 Chip_Select_Hold = (dataconfig_t->CS_HOLD) ? 0x10000000U : 0U;
-    uint32 WDelay = (dataconfig_t->WDEL) ? 0x04000000U : 0U;
+    uint16_t Tx_Data;
+    uint32_t Chip_Select_Hold = (dataconfig_t->CS_HOLD) ? 0x10000000U : 0U;
+    uint32_t WDelay = (dataconfig_t->WDEL) ? 0x04000000U : 0U;
     SPIDATAFMT_t DataFormat = dataconfig_t->DFSEL;
     uint8 ChipSelect = dataconfig_t->CSNR;
 
@@ -472,11 +474,11 @@ uint32 spiTransmitAndReceiveData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32
         /*SAFETYMCUSW 45 D MR:21.1 <APPROVED> "Valid non NULL input parameters are only allowed in this driver" */
         Tx_Data = *srcbuff;
 
-        spi->DAT1 =((uint32)DataFormat << 24U) |
-                   ((uint32)ChipSelect << 16U) |
+        spi->DAT1 =((uint32_t)DataFormat << 24U) |
+                   ((uint32_t)ChipSelect << 16U) |
                    (WDelay)           |
                    (Chip_Select_Hold) |
-                   (uint32)Tx_Data;
+                   (uint32_t)Tx_Data;
         /*SAFETYMCUSW 567 S MR:17.1,17.4 <APPROVED> "Pointer increment needed" */
         srcbuff++;
         /*SAFETYMCUSW 28 D MR:NA <APPROVED> "Hardware status bit read check" */
@@ -484,7 +486,7 @@ uint32 spiTransmitAndReceiveData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32
         {
         } /* Wait */
         /*SAFETYMCUSW 45 D MR:21.1 <APPROVED> "Valid non NULL input parameters are only allowed in this driver" */
-        *destbuff = (uint16)spi->BUF;
+        *destbuff = (uint16_t)spi->BUF;
         /*SAFETYMCUSW 567 S MR:17.1,17.4 <APPROVED> "Pointer increment needed" */
         destbuff++;
 
@@ -500,7 +502,7 @@ uint32 spiTransmitAndReceiveData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32
 /* USER CODE BEGIN (16) */
 /* USER CODE END */
 
-/** @fn void spiSendAndGetData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32 blocksize, uint16 * srcbuff, uint16 * destbuff)
+/** @fn void spiSendAndGetData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32_t blocksize, uint16_t * srcbuff, uint16_t * destbuff)
 *   @brief Initiate SPI Transmits and receive Data using Interrupt mode.
 *   @param[in] spi           - Spi module base address
 *   @param[in] dataconfig_t    - Spi DAT1 register configuration
@@ -513,13 +515,13 @@ uint32 spiTransmitAndReceiveData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32
 /* SourceId : SPI_SourceId_008 */
 /* DesignId : SPI_DesignId_010 */
 /* Requirements : HL_SR136 */
-void spiSendAndGetData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32 blocksize, uint16 * srcbuff, uint16 * destbuff)
+void spiSendAndGetData(spiBASE_t *spi, spiDAT1_t *dataconfig_t, uint32_t blocksize, uint16_t * srcbuff, uint16_t * destbuff)
 {
 
 /* USER CODE BEGIN (17) */
 /* USER CODE END */
 
-    uint32 index = (spi == spiREG1) ? 0U :((spi==spiREG2) ? 1U : ((spi==spiREG3) ? 2U:((spi==spiREG4) ? 3U:4U)));
+    uint32_t index = (spi == spiREG1) ? 0U :((spi==spiREG2) ? 1U : ((spi==spiREG3) ? 2U:((spi==spiREG4) ? 3U:4U)));
 
     g_spiPacket_t[index].tx_length       = blocksize;
     g_spiPacket_t[index].rx_length       = blocksize;
@@ -552,7 +554,7 @@ SpiDataStatus_t SpiTxStatus(spiBASE_t *spi)
 /* USER CODE BEGIN (19) */
 /* USER CODE END */
 
-    uint32 index = (spi == spiREG1) ? 0U :((spi==spiREG2) ? 1U : ((spi==spiREG3) ? 2U:((spi==spiREG4) ? 3U:4U)));
+    uint32_t index = (spi == spiREG1) ? 0U :((spi==spiREG2) ? 1U : ((spi==spiREG3) ? 2U:((spi==spiREG4) ? 3U:4U)));
     return(g_spiPacket_t[index].tx_data_status);
 }
 
@@ -576,7 +578,7 @@ SpiDataStatus_t SpiRxStatus(spiBASE_t *spi)
 /* USER CODE BEGIN (21) */
 /* USER CODE END */
 
-    uint32 index = (spi == spiREG1) ? 0U :((spi==spiREG2) ? 1U : ((spi==spiREG3) ? 2U:((spi==spiREG4) ? 3U:4U)));
+    uint32_t index = (spi == spiREG1) ? 0U :((spi==spiREG2) ? 1U : ((spi==spiREG3) ? 2U:((spi==spiREG4) ? 3U:4U)));
     return(g_spiPacket_t[index].rx_data_status);
 }
 
@@ -602,8 +604,8 @@ void spiEnableLoopback(spiBASE_t *spi, loopBackType_t Loopbacktype)
     spi->IOLPKTSTCR = 0U;
 
     /* Enable Loopback either in Analog or Digital Mode */
-    spi->IOLPKTSTCR = (uint32)0x00000A00U
-                    | (uint32)((uint32)Loopbacktype << 1U);
+    spi->IOLPKTSTCR = (uint32_t)0x00000A00U
+                    | (uint32_t)((uint32_t)Loopbacktype << 1U);
 
 /* USER CODE BEGIN (24) */
 /* USER CODE END */
@@ -636,7 +638,7 @@ void spiDisableLoopback(spiBASE_t *spi)
 /* USER CODE BEGIN (28) */
 /* USER CODE END */
 
-/** @fn spiEnableNotification(spiBASE_t *spi, uint32 flags)
+/** @fn spiEnableNotification(spiBASE_t *spi, uint32_t flags)
 *   @brief Enable interrupts
 *   @param[in] spi   - spi module base address
 *   @param[in] flags - Interrupts to be enabled, can be ored value of:
@@ -644,7 +646,7 @@ void spiDisableLoopback(spiBASE_t *spi)
 /* SourceId : SPI_SourceId_013 */
 /* DesignId : SPI_DesignId_003 */
 /* Requirements : HL_SR129 */
-void spiEnableNotification(spiBASE_t *spi, uint32 flags)
+void spiEnableNotification(spiBASE_t *spi, uint32_t flags)
 {
 /* USER CODE BEGIN (29) */
 /* USER CODE END */
@@ -658,7 +660,7 @@ void spiEnableNotification(spiBASE_t *spi, uint32 flags)
 /* USER CODE BEGIN (31) */
 /* USER CODE END */
 
-/** @fn spiDisableNotification(spiBASE_t *spi, uint32 flags)
+/** @fn spiDisableNotification(spiBASE_t *spi, uint32_t flags)
 *   @brief Enable interrupts
 *   @param[in] spi   - spi module base address
 *   @param[in] flags - Interrupts to be enabled, can be ored value of:
@@ -666,7 +668,7 @@ void spiEnableNotification(spiBASE_t *spi, uint32 flags)
 /* SourceId : SPI_SourceId_014 */
 /* DesignId : SPI_DesignId_004 */
 /* Requirements : HL_SR130 */
-void spiDisableNotification(spiBASE_t *spi, uint32 flags)
+void spiDisableNotification(spiBASE_t *spi, uint32_t flags)
 {
 /* USER CODE BEGIN (32) */
 /* USER CODE END */

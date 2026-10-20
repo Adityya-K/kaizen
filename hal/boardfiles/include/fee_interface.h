@@ -85,8 +85,8 @@
 #include "ti_fee_cfg.h"
 
 #if(TI_FEE_DRIVER == 0U) /* Include following macros only in Autosar Context */
-#include "fee_cfg.h"
-#include "nvm.h" 
+// #include "fee_cfg.h"
+// #include "nvm.h" 
 
 #define Fee_None 0x00U	/* Take no action on single bit errors, (respond with corrected data), */
 						/* return error for uncorrectable error reads (multi bit errors for ECC or parity failures). */
@@ -103,7 +103,13 @@
 							   entry, */
 							/* return error for uncorrectable error reads (multi bit errors for ECC or parity 
 							   failures)*/
-							
+#define FEE_NUMBER_OF_EEPS 0x01U
+#define FEE_TOTAL_BLOCKS_DATASETS 0x01U
+#define FEE_BLOCK_OVERHEAD 0x18U
+#define FEE_NUMBER_OF_BLOCKS 0x01U
+#define FEE_NUMBER_OF_VIRTUAL_SECTORS 0x04U
+#define FEE_VIRTUAL_SECTOR_OVERHEAD 0x00U
+
 
 #if(FEE_FLASH_ERROR_CORRECTION_HANDLING == Fee_Fix)
 /*SAFETYMCUSW 79 S MR:19.4 <APPROVED> "Reason - TI_Fee_Fix is a symbolic constant."*/
