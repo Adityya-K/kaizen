@@ -549,38 +549,38 @@ pub const __int_fast32_t_defined: u32 = 1;
 pub const __int_fast64_t_defined: u32 = 1;
 pub const WINT_MIN: u32 = 0;
 pub const FWP_WRITE_OFFSET: u32 = 288;
-pub type __int8_t = ::std::os::raw::c_schar;
-pub type __uint8_t = ::std::os::raw::c_uchar;
-pub type __int16_t = ::std::os::raw::c_short;
-pub type __uint16_t = ::std::os::raw::c_ushort;
-pub type __int32_t = ::std::os::raw::c_int;
-pub type __uint32_t = ::std::os::raw::c_uint;
-pub type __int64_t = ::std::os::raw::c_longlong;
-pub type __uint64_t = ::std::os::raw::c_ulonglong;
-pub type __int_least8_t = ::std::os::raw::c_schar;
-pub type __uint_least8_t = ::std::os::raw::c_uchar;
-pub type __int_least16_t = ::std::os::raw::c_short;
-pub type __uint_least16_t = ::std::os::raw::c_ushort;
-pub type __int_least32_t = ::std::os::raw::c_int;
-pub type __uint_least32_t = ::std::os::raw::c_uint;
-pub type __int_least64_t = ::std::os::raw::c_longlong;
-pub type __uint_least64_t = ::std::os::raw::c_ulonglong;
-pub type __int_fast8_t = ::std::os::raw::c_schar;
-pub type __uint_fast8_t = ::std::os::raw::c_uchar;
-pub type __int_fast16_t = ::std::os::raw::c_short;
-pub type __uint_fast16_t = ::std::os::raw::c_ushort;
-pub type __int_fast32_t = ::std::os::raw::c_int;
-pub type __uint_fast32_t = ::std::os::raw::c_uint;
-pub type __int_fast64_t = ::std::os::raw::c_longlong;
-pub type __uint_fast64_t = ::std::os::raw::c_ulonglong;
-pub type __intmax_t = ::std::os::raw::c_longlong;
-pub type __uintmax_t = ::std::os::raw::c_ulonglong;
-pub type __intptr_t = ::std::os::raw::c_int;
-pub type __uintptr_t = ::std::os::raw::c_uint;
-pub type __ptrdiff_t = ::std::os::raw::c_int;
-pub type __wchar_t = ::std::os::raw::c_uint;
-pub type __char16_t = ::std::os::raw::c_ushort;
-pub type __char32_t = ::std::os::raw::c_uint;
+pub type __int8_t = ::core::ffi::c_schar;
+pub type __uint8_t = ::core::ffi::c_uchar;
+pub type __int16_t = ::core::ffi::c_short;
+pub type __uint16_t = ::core::ffi::c_ushort;
+pub type __int32_t = ::core::ffi::c_int;
+pub type __uint32_t = ::core::ffi::c_uint;
+pub type __int64_t = ::core::ffi::c_longlong;
+pub type __uint64_t = ::core::ffi::c_ulonglong;
+pub type __int_least8_t = ::core::ffi::c_schar;
+pub type __uint_least8_t = ::core::ffi::c_uchar;
+pub type __int_least16_t = ::core::ffi::c_short;
+pub type __uint_least16_t = ::core::ffi::c_ushort;
+pub type __int_least32_t = ::core::ffi::c_int;
+pub type __uint_least32_t = ::core::ffi::c_uint;
+pub type __int_least64_t = ::core::ffi::c_longlong;
+pub type __uint_least64_t = ::core::ffi::c_ulonglong;
+pub type __int_fast8_t = ::core::ffi::c_schar;
+pub type __uint_fast8_t = ::core::ffi::c_uchar;
+pub type __int_fast16_t = ::core::ffi::c_short;
+pub type __uint_fast16_t = ::core::ffi::c_ushort;
+pub type __int_fast32_t = ::core::ffi::c_int;
+pub type __uint_fast32_t = ::core::ffi::c_uint;
+pub type __int_fast64_t = ::core::ffi::c_longlong;
+pub type __uint_fast64_t = ::core::ffi::c_ulonglong;
+pub type __intmax_t = ::core::ffi::c_longlong;
+pub type __uintmax_t = ::core::ffi::c_ulonglong;
+pub type __intptr_t = ::core::ffi::c_int;
+pub type __uintptr_t = ::core::ffi::c_uint;
+pub type __ptrdiff_t = ::core::ffi::c_int;
+pub type __wchar_t = ::core::ffi::c_uint;
+pub type __char16_t = ::core::ffi::c_ushort;
+pub type __char32_t = ::core::ffi::c_uint;
 pub type intmax_t = __intmax_t;
 pub type uintmax_t = __uintmax_t;
 pub type int_least8_t = __int_least8_t;
@@ -688,21 +688,21 @@ pub struct FMC_REGISTERS_FRDCNTL__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FRDCNTL__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FRDCNTL__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FRDCNTL__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FRDCNTL__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FRDCNTL__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FRDCNTL__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_FRDCNTL__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FRDCNTL_Reserved_31_12(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 20u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 20u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FRDCNTL_Reserved_31_12(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 20u8>(val as u64)
         }
     }
@@ -710,20 +710,20 @@ impl FMC_REGISTERS_FRDCNTL__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FRDCNTL_Reserved_31_12_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 20u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                0usize,
+                20u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FRDCNTL_Reserved_31_12_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 20u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -731,13 +731,13 @@ impl FMC_REGISTERS_FRDCNTL__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn RWAIT(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<20usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<20usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_RWAIT(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<20usize, 4u8>(val as u64)
         }
     }
@@ -745,20 +745,20 @@ impl FMC_REGISTERS_FRDCNTL__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn RWAIT_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<20usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                20usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_RWAIT_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<20usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -766,13 +766,13 @@ impl FMC_REGISTERS_FRDCNTL__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FRDCNTL_Reserved_07_05(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<24usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<24usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FRDCNTL_Reserved_07_05(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<24usize, 3u8>(val as u64)
         }
     }
@@ -780,20 +780,20 @@ impl FMC_REGISTERS_FRDCNTL__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FRDCNTL_Reserved_07_05_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<24usize, 3u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                24usize,
+                3u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FRDCNTL_Reserved_07_05_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<24usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -801,13 +801,13 @@ impl FMC_REGISTERS_FRDCNTL__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn ASWSTEN(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<27usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<27usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_ASWSTEN(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<27usize, 1u8>(val as u64)
         }
     }
@@ -815,20 +815,20 @@ impl FMC_REGISTERS_FRDCNTL__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn ASWSTEN_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<27usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                27usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_ASWSTEN_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<27usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -836,13 +836,13 @@ impl FMC_REGISTERS_FRDCNTL__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FRDCNTL_Reserved_03_01(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<28usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<28usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FRDCNTL_Reserved_03_01(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<28usize, 3u8>(val as u64)
         }
     }
@@ -850,20 +850,20 @@ impl FMC_REGISTERS_FRDCNTL__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FRDCNTL_Reserved_03_01_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<28usize, 3u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                28usize,
+                3u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FRDCNTL_Reserved_03_01_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<28usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -871,13 +871,13 @@ impl FMC_REGISTERS_FRDCNTL__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn ENPIPE(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<31usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<31usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_ENPIPE(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<31usize, 1u8>(val as u64)
         }
     }
@@ -885,20 +885,20 @@ impl FMC_REGISTERS_FRDCNTL__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn ENPIPE_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<31usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                31usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_ENPIPE_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<31usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -916,29 +916,29 @@ impl FMC_REGISTERS_FRDCNTL__bindgen_ty_1 {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 20u8>({
             let _FRDCNTL_Reserved_31_12: u32 =
-                unsafe { ::std::mem::transmute(_FRDCNTL_Reserved_31_12) };
+                unsafe { ::core::mem::transmute(_FRDCNTL_Reserved_31_12) };
             _FRDCNTL_Reserved_31_12 as u64
         });
         __bindgen_bitfield_unit.set_const::<20usize, 4u8>({
-            let RWAIT: u32 = unsafe { ::std::mem::transmute(RWAIT) };
+            let RWAIT: u32 = unsafe { ::core::mem::transmute(RWAIT) };
             RWAIT as u64
         });
         __bindgen_bitfield_unit.set_const::<24usize, 3u8>({
             let _FRDCNTL_Reserved_07_05: u32 =
-                unsafe { ::std::mem::transmute(_FRDCNTL_Reserved_07_05) };
+                unsafe { ::core::mem::transmute(_FRDCNTL_Reserved_07_05) };
             _FRDCNTL_Reserved_07_05 as u64
         });
         __bindgen_bitfield_unit.set_const::<27usize, 1u8>({
-            let ASWSTEN: u32 = unsafe { ::std::mem::transmute(ASWSTEN) };
+            let ASWSTEN: u32 = unsafe { ::core::mem::transmute(ASWSTEN) };
             ASWSTEN as u64
         });
         __bindgen_bitfield_unit.set_const::<28usize, 3u8>({
             let _FRDCNTL_Reserved_03_01: u32 =
-                unsafe { ::std::mem::transmute(_FRDCNTL_Reserved_03_01) };
+                unsafe { ::core::mem::transmute(_FRDCNTL_Reserved_03_01) };
             _FRDCNTL_Reserved_03_01 as u64
         });
         __bindgen_bitfield_unit.set_const::<31usize, 1u8>({
-            let ENPIPE: u32 = unsafe { ::std::mem::transmute(ENPIPE) };
+            let ENPIPE: u32 = unsafe { ::core::mem::transmute(ENPIPE) };
             ENPIPE as u64
         });
         __bindgen_bitfield_unit
@@ -946,13 +946,13 @@ impl FMC_REGISTERS_FRDCNTL__bindgen_ty_1 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of FMC_REGISTERS_FRDCNTL"][::std::mem::size_of::<FMC_REGISTERS_FRDCNTL>() - 4usize];
+    ["Size of FMC_REGISTERS_FRDCNTL"][::core::mem::size_of::<FMC_REGISTERS_FRDCNTL>() - 4usize];
     ["Alignment of FMC_REGISTERS_FRDCNTL"]
-        [::std::mem::align_of::<FMC_REGISTERS_FRDCNTL>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FRDCNTL>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FRDCNTL::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FRDCNTL, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FRDCNTL, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_FRDCNTL::FRDCNTRL_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FRDCNTL, FRDCNTRL_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FRDCNTL, FRDCNTRL_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the Error Correction Control Register1 - 0x08"]
 #[repr(C)]
@@ -970,21 +970,21 @@ pub struct FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FEDACCTRL1_Reserved_31_25(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 7u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 7u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FEDACCTRL1_Reserved_31_25(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 7u8>(val as u64)
         }
     }
@@ -992,9 +992,9 @@ impl FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FEDACCTRL1_Reserved_31_25_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
+            ::core::mem::transmute(
                 <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 7u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
+                    ::core::ptr::addr_of!((*this)._bitfield_1),
                 ) as u32,
             )
         }
@@ -1003,9 +1003,9 @@ impl FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FEDACCTRL1_Reserved_31_25_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 7u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1013,13 +1013,13 @@ impl FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn SUSP_IGNR(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<7usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<7usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_SUSP_IGNR(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<7usize, 1u8>(val as u64)
         }
     }
@@ -1027,9 +1027,9 @@ impl FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn SUSP_IGNR_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
+            ::core::mem::transmute(
                 <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<7usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
+                    ::core::ptr::addr_of!((*this)._bitfield_1),
                 ) as u32,
             )
         }
@@ -1038,9 +1038,9 @@ impl FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_SUSP_IGNR_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<7usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1048,13 +1048,13 @@ impl FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FEDACCTRL1_Reserved_23_20(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<8usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<8usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FEDACCTRL1_Reserved_23_20(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<8usize, 4u8>(val as u64)
         }
     }
@@ -1062,9 +1062,9 @@ impl FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FEDACCTRL1_Reserved_23_20_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
+            ::core::mem::transmute(
                 <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<8usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
+                    ::core::ptr::addr_of!((*this)._bitfield_1),
                 ) as u32,
             )
         }
@@ -1073,9 +1073,9 @@ impl FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FEDACCTRL1_Reserved_23_20_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<8usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1083,13 +1083,13 @@ impl FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn EDACMODE(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<12usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<12usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_EDACMODE(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<12usize, 4u8>(val as u64)
         }
     }
@@ -1097,20 +1097,20 @@ impl FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn EDACMODE_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<12usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                12usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_EDACMODE_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<12usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1118,13 +1118,13 @@ impl FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FEDACCTRL1_Reserved_15_11(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<16usize, 5u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<16usize, 5u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FEDACCTRL1_Reserved_15_11(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<16usize, 5u8>(val as u64)
         }
     }
@@ -1132,20 +1132,20 @@ impl FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FEDACCTRL1_Reserved_15_11_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<16usize, 5u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                16usize,
+                5u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FEDACCTRL1_Reserved_15_11_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<16usize, 5u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1153,13 +1153,13 @@ impl FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn EOFEN(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<21usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<21usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_EOFEN(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<21usize, 1u8>(val as u64)
         }
     }
@@ -1167,20 +1167,20 @@ impl FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn EOFEN_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<21usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                21usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_EOFEN_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<21usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1188,13 +1188,13 @@ impl FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn EZFEN(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_EZFEN(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -1202,20 +1202,20 @@ impl FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn EZFEN_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<22usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                22usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_EZFEN_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1223,13 +1223,13 @@ impl FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn EPEN(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<23usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<23usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_EPEN(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<23usize, 1u8>(val as u64)
         }
     }
@@ -1237,20 +1237,20 @@ impl FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn EPEN_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<23usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                23usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_EPEN_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<23usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1258,13 +1258,13 @@ impl FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FEDACCTRL1_Reserved_07_06(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<24usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<24usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FEDACCTRL1_Reserved_07_06(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<24usize, 2u8>(val as u64)
         }
     }
@@ -1272,20 +1272,20 @@ impl FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FEDACCTRL1_Reserved_07_06_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<24usize, 2u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                24usize,
+                2u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FEDACCTRL1_Reserved_07_06_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<24usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1293,13 +1293,13 @@ impl FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn EOCV(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<26usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<26usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_EOCV(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<26usize, 1u8>(val as u64)
         }
     }
@@ -1307,20 +1307,20 @@ impl FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn EOCV_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<26usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                26usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_EOCV_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<26usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1328,13 +1328,13 @@ impl FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn EZCV(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<27usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<27usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_EZCV(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<27usize, 1u8>(val as u64)
         }
     }
@@ -1342,20 +1342,20 @@ impl FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn EZCV_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<27usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                27usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_EZCV_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<27usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1363,13 +1363,13 @@ impl FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn EDACEN(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<28usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<28usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_EDACEN(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<28usize, 4u8>(val as u64)
         }
     }
@@ -1377,20 +1377,20 @@ impl FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn EDACEN_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<28usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                28usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_EDACEN_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<28usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1414,54 +1414,54 @@ impl FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1 {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 7u8>({
             let _FEDACCTRL1_Reserved_31_25: u32 =
-                unsafe { ::std::mem::transmute(_FEDACCTRL1_Reserved_31_25) };
+                unsafe { ::core::mem::transmute(_FEDACCTRL1_Reserved_31_25) };
             _FEDACCTRL1_Reserved_31_25 as u64
         });
         __bindgen_bitfield_unit.set_const::<7usize, 1u8>({
-            let SUSP_IGNR: u32 = unsafe { ::std::mem::transmute(SUSP_IGNR) };
+            let SUSP_IGNR: u32 = unsafe { ::core::mem::transmute(SUSP_IGNR) };
             SUSP_IGNR as u64
         });
         __bindgen_bitfield_unit.set_const::<8usize, 4u8>({
             let _FEDACCTRL1_Reserved_23_20: u32 =
-                unsafe { ::std::mem::transmute(_FEDACCTRL1_Reserved_23_20) };
+                unsafe { ::core::mem::transmute(_FEDACCTRL1_Reserved_23_20) };
             _FEDACCTRL1_Reserved_23_20 as u64
         });
         __bindgen_bitfield_unit.set_const::<12usize, 4u8>({
-            let EDACMODE: u32 = unsafe { ::std::mem::transmute(EDACMODE) };
+            let EDACMODE: u32 = unsafe { ::core::mem::transmute(EDACMODE) };
             EDACMODE as u64
         });
         __bindgen_bitfield_unit.set_const::<16usize, 5u8>({
             let _FEDACCTRL1_Reserved_15_11: u32 =
-                unsafe { ::std::mem::transmute(_FEDACCTRL1_Reserved_15_11) };
+                unsafe { ::core::mem::transmute(_FEDACCTRL1_Reserved_15_11) };
             _FEDACCTRL1_Reserved_15_11 as u64
         });
         __bindgen_bitfield_unit.set_const::<21usize, 1u8>({
-            let EOFEN: u32 = unsafe { ::std::mem::transmute(EOFEN) };
+            let EOFEN: u32 = unsafe { ::core::mem::transmute(EOFEN) };
             EOFEN as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let EZFEN: u32 = unsafe { ::std::mem::transmute(EZFEN) };
+            let EZFEN: u32 = unsafe { ::core::mem::transmute(EZFEN) };
             EZFEN as u64
         });
         __bindgen_bitfield_unit.set_const::<23usize, 1u8>({
-            let EPEN: u32 = unsafe { ::std::mem::transmute(EPEN) };
+            let EPEN: u32 = unsafe { ::core::mem::transmute(EPEN) };
             EPEN as u64
         });
         __bindgen_bitfield_unit.set_const::<24usize, 2u8>({
             let _FEDACCTRL1_Reserved_07_06: u32 =
-                unsafe { ::std::mem::transmute(_FEDACCTRL1_Reserved_07_06) };
+                unsafe { ::core::mem::transmute(_FEDACCTRL1_Reserved_07_06) };
             _FEDACCTRL1_Reserved_07_06 as u64
         });
         __bindgen_bitfield_unit.set_const::<26usize, 1u8>({
-            let EOCV: u32 = unsafe { ::std::mem::transmute(EOCV) };
+            let EOCV: u32 = unsafe { ::core::mem::transmute(EOCV) };
             EOCV as u64
         });
         __bindgen_bitfield_unit.set_const::<27usize, 1u8>({
-            let EZCV: u32 = unsafe { ::std::mem::transmute(EZCV) };
+            let EZCV: u32 = unsafe { ::core::mem::transmute(EZCV) };
             EZCV as u64
         });
         __bindgen_bitfield_unit.set_const::<28usize, 4u8>({
-            let EDACEN: u32 = unsafe { ::std::mem::transmute(EDACEN) };
+            let EDACEN: u32 = unsafe { ::core::mem::transmute(EDACEN) };
             EDACEN as u64
         });
         __bindgen_bitfield_unit
@@ -1470,13 +1470,13 @@ impl FMC_REGISTERS_FEDACCTRL1__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FEDACCTRL1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FEDACCTRL1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FEDACCTRL1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FEDACCTRL1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FEDACCTRL1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FEDACCTRL1>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FEDACCTRL1::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FEDACCTRL1, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FEDACCTRL1, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_FEDACCTRL1::FEDACCTRL1_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FEDACCTRL1, FEDACCTRL1_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FEDACCTRL1, FEDACCTRL1_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the Error Correction Control Register2 - 0x0C"]
 #[repr(C)]
@@ -1494,21 +1494,21 @@ pub struct FMC_REGISTERS_FEDACCTRL2__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FEDACCTRL2__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FEDACCTRL2__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FEDACCTRL2__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FEDACCTRL2__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FEDACCTRL2__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FEDACCTRL2__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_FEDACCTRL2__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FEDACCTRL2_Reserved_31_16(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 16u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 16u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FEDACCTRL2_Reserved_31_16(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 16u8>(val as u64)
         }
     }
@@ -1516,20 +1516,20 @@ impl FMC_REGISTERS_FEDACCTRL2__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FEDACCTRL2_Reserved_31_16_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 16u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                0usize,
+                16u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FEDACCTRL2_Reserved_31_16_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 16u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1537,13 +1537,13 @@ impl FMC_REGISTERS_FEDACCTRL2__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn SEC_THRESHOLD(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<16usize, 16u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<16usize, 16u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_SEC_THRESHOLD(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<16usize, 16u8>(val as u64)
         }
     }
@@ -1551,10 +1551,10 @@ impl FMC_REGISTERS_FEDACCTRL2__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn SEC_THRESHOLD_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
                 16usize,
                 16u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -1562,9 +1562,9 @@ impl FMC_REGISTERS_FEDACCTRL2__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_SEC_THRESHOLD_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<16usize, 16u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1578,11 +1578,11 @@ impl FMC_REGISTERS_FEDACCTRL2__bindgen_ty_1 {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 16u8>({
             let _FEDACCTRL2_Reserved_31_16: u32 =
-                unsafe { ::std::mem::transmute(_FEDACCTRL2_Reserved_31_16) };
+                unsafe { ::core::mem::transmute(_FEDACCTRL2_Reserved_31_16) };
             _FEDACCTRL2_Reserved_31_16 as u64
         });
         __bindgen_bitfield_unit.set_const::<16usize, 16u8>({
-            let SEC_THRESHOLD: u32 = unsafe { ::std::mem::transmute(SEC_THRESHOLD) };
+            let SEC_THRESHOLD: u32 = unsafe { ::core::mem::transmute(SEC_THRESHOLD) };
             SEC_THRESHOLD as u64
         });
         __bindgen_bitfield_unit
@@ -1591,13 +1591,13 @@ impl FMC_REGISTERS_FEDACCTRL2__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FEDACCTRL2"]
-        [::std::mem::size_of::<FMC_REGISTERS_FEDACCTRL2>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FEDACCTRL2>() - 4usize];
     ["Alignment of FMC_REGISTERS_FEDACCTRL2"]
-        [::std::mem::align_of::<FMC_REGISTERS_FEDACCTRL2>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FEDACCTRL2>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FEDACCTRL2::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FEDACCTRL2, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FEDACCTRL2, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_FEDACCTRL2::FEDACCTRL2_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FEDACCTRL2, FEDACCTRL2_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FEDACCTRL2, FEDACCTRL2_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the Error Correction Counter Register - 0x10"]
 #[repr(C)]
@@ -1615,21 +1615,21 @@ pub struct FMC_REGISTERS_FCOR_ERR_CNT__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FCOR_ERR_CNT__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FCOR_ERR_CNT__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FCOR_ERR_CNT__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FCOR_ERR_CNT__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FCOR_ERR_CNT__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FCOR_ERR_CNT__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_FCOR_ERR_CNT__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FCOR_ERR_CNT_Reserved_31_16(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 16u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 16u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FCOR_ERR_CNT_Reserved_31_16(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 16u8>(val as u64)
         }
     }
@@ -1637,20 +1637,20 @@ impl FMC_REGISTERS_FCOR_ERR_CNT__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FCOR_ERR_CNT_Reserved_31_16_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 16u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                0usize,
+                16u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FCOR_ERR_CNT_Reserved_31_16_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 16u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1658,13 +1658,13 @@ impl FMC_REGISTERS_FCOR_ERR_CNT__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn FERRCNT(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<16usize, 16u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<16usize, 16u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_FERRCNT(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<16usize, 16u8>(val as u64)
         }
     }
@@ -1672,10 +1672,10 @@ impl FMC_REGISTERS_FCOR_ERR_CNT__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn FERRCNT_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
                 16usize,
                 16u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -1683,9 +1683,9 @@ impl FMC_REGISTERS_FCOR_ERR_CNT__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_FERRCNT_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<16usize, 16u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1699,11 +1699,11 @@ impl FMC_REGISTERS_FCOR_ERR_CNT__bindgen_ty_1 {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 16u8>({
             let _FCOR_ERR_CNT_Reserved_31_16: u32 =
-                unsafe { ::std::mem::transmute(_FCOR_ERR_CNT_Reserved_31_16) };
+                unsafe { ::core::mem::transmute(_FCOR_ERR_CNT_Reserved_31_16) };
             _FCOR_ERR_CNT_Reserved_31_16 as u64
         });
         __bindgen_bitfield_unit.set_const::<16usize, 16u8>({
-            let FERRCNT: u32 = unsafe { ::std::mem::transmute(FERRCNT) };
+            let FERRCNT: u32 = unsafe { ::core::mem::transmute(FERRCNT) };
             FERRCNT as u64
         });
         __bindgen_bitfield_unit
@@ -1712,13 +1712,13 @@ impl FMC_REGISTERS_FCOR_ERR_CNT__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FCOR_ERR_CNT"]
-        [::std::mem::size_of::<FMC_REGISTERS_FCOR_ERR_CNT>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FCOR_ERR_CNT>() - 4usize];
     ["Alignment of FMC_REGISTERS_FCOR_ERR_CNT"]
-        [::std::mem::align_of::<FMC_REGISTERS_FCOR_ERR_CNT>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FCOR_ERR_CNT>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FCOR_ERR_CNT::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FCOR_ERR_CNT, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FCOR_ERR_CNT, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_FCOR_ERR_CNT::FCOR_ERR_CNT_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FCOR_ERR_CNT, FCOR_ERR_CNT_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FCOR_ERR_CNT, FCOR_ERR_CNT_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the Correctable Error Address Register - 0x14"]
 #[repr(C)]
@@ -1736,21 +1736,21 @@ pub struct FMC_REGISTERS_FCOR_ERR_ADD__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FCOR_ERR_ADD__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FCOR_ERR_ADD__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FCOR_ERR_ADD__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FCOR_ERR_ADD__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FCOR_ERR_ADD__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FCOR_ERR_ADD__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_FCOR_ERR_ADD__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn COR_ERR_ADD(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 29u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 29u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_COR_ERR_ADD(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 29u8>(val as u64)
         }
     }
@@ -1758,20 +1758,20 @@ impl FMC_REGISTERS_FCOR_ERR_ADD__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn COR_ERR_ADD_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 29u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                0usize,
+                29u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_COR_ERR_ADD_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 29u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1779,13 +1779,13 @@ impl FMC_REGISTERS_FCOR_ERR_ADD__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn B_OFF(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<29usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<29usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_B_OFF(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<29usize, 3u8>(val as u64)
         }
     }
@@ -1793,20 +1793,20 @@ impl FMC_REGISTERS_FCOR_ERR_ADD__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn B_OFF_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<29usize, 3u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                29usize,
+                3u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_B_OFF_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<29usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1816,11 +1816,11 @@ impl FMC_REGISTERS_FCOR_ERR_ADD__bindgen_ty_1 {
     pub fn new_bitfield_1(COR_ERR_ADD: u32, B_OFF: u32) -> __BindgenBitfieldUnit<[u8; 4usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 29u8>({
-            let COR_ERR_ADD: u32 = unsafe { ::std::mem::transmute(COR_ERR_ADD) };
+            let COR_ERR_ADD: u32 = unsafe { ::core::mem::transmute(COR_ERR_ADD) };
             COR_ERR_ADD as u64
         });
         __bindgen_bitfield_unit.set_const::<29usize, 3u8>({
-            let B_OFF: u32 = unsafe { ::std::mem::transmute(B_OFF) };
+            let B_OFF: u32 = unsafe { ::core::mem::transmute(B_OFF) };
             B_OFF as u64
         });
         __bindgen_bitfield_unit
@@ -1829,13 +1829,13 @@ impl FMC_REGISTERS_FCOR_ERR_ADD__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FCOR_ERR_ADD"]
-        [::std::mem::size_of::<FMC_REGISTERS_FCOR_ERR_ADD>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FCOR_ERR_ADD>() - 4usize];
     ["Alignment of FMC_REGISTERS_FCOR_ERR_ADD"]
-        [::std::mem::align_of::<FMC_REGISTERS_FCOR_ERR_ADD>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FCOR_ERR_ADD>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FCOR_ERR_ADD::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FCOR_ERR_ADD, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FCOR_ERR_ADD, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_FCOR_ERR_ADD::FCOR_ERR_ADD_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FCOR_ERR_ADD, FCOR_ERR_ADD_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FCOR_ERR_ADD, FCOR_ERR_ADD_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the Correctable Error Position Register - 0x18"]
 #[repr(C)]
@@ -1853,21 +1853,21 @@ pub struct FMC_REGISTERS_FCOR_ERR_POS__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FCOR_ERR_POS__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FCOR_ERR_POS__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FCOR_ERR_POS__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FCOR_ERR_POS__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FCOR_ERR_POS__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FCOR_ERR_POS__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_FCOR_ERR_POS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FCOR_ERR_POS_Reserved_31_10(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 22u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 22u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FCOR_ERR_POS_Reserved_31_10(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 22u8>(val as u64)
         }
     }
@@ -1875,20 +1875,20 @@ impl FMC_REGISTERS_FCOR_ERR_POS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FCOR_ERR_POS_Reserved_31_10_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 22u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                0usize,
+                22u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FCOR_ERR_POS_Reserved_31_10_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 22u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1896,13 +1896,13 @@ impl FMC_REGISTERS_FCOR_ERR_POS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn BUS2(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_BUS2(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -1910,20 +1910,20 @@ impl FMC_REGISTERS_FCOR_ERR_POS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn BUS2_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<22usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                22usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_BUS2_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1931,13 +1931,13 @@ impl FMC_REGISTERS_FCOR_ERR_POS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn TYPE(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<23usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<23usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_TYPE(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<23usize, 1u8>(val as u64)
         }
     }
@@ -1945,20 +1945,20 @@ impl FMC_REGISTERS_FCOR_ERR_POS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn TYPE_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<23usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                23usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_TYPE_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<23usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1966,13 +1966,13 @@ impl FMC_REGISTERS_FCOR_ERR_POS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn ERR_POS(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<24usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<24usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_ERR_POS(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<24usize, 8u8>(val as u64)
         }
     }
@@ -1980,20 +1980,20 @@ impl FMC_REGISTERS_FCOR_ERR_POS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn ERR_POS_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<24usize, 8u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                24usize,
+                8u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_ERR_POS_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<24usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2009,19 +2009,19 @@ impl FMC_REGISTERS_FCOR_ERR_POS__bindgen_ty_1 {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 22u8>({
             let _FCOR_ERR_POS_Reserved_31_10: u32 =
-                unsafe { ::std::mem::transmute(_FCOR_ERR_POS_Reserved_31_10) };
+                unsafe { ::core::mem::transmute(_FCOR_ERR_POS_Reserved_31_10) };
             _FCOR_ERR_POS_Reserved_31_10 as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let BUS2: u32 = unsafe { ::std::mem::transmute(BUS2) };
+            let BUS2: u32 = unsafe { ::core::mem::transmute(BUS2) };
             BUS2 as u64
         });
         __bindgen_bitfield_unit.set_const::<23usize, 1u8>({
-            let TYPE: u32 = unsafe { ::std::mem::transmute(TYPE) };
+            let TYPE: u32 = unsafe { ::core::mem::transmute(TYPE) };
             TYPE as u64
         });
         __bindgen_bitfield_unit.set_const::<24usize, 8u8>({
-            let ERR_POS: u32 = unsafe { ::std::mem::transmute(ERR_POS) };
+            let ERR_POS: u32 = unsafe { ::core::mem::transmute(ERR_POS) };
             ERR_POS as u64
         });
         __bindgen_bitfield_unit
@@ -2030,13 +2030,13 @@ impl FMC_REGISTERS_FCOR_ERR_POS__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FCOR_ERR_POS"]
-        [::std::mem::size_of::<FMC_REGISTERS_FCOR_ERR_POS>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FCOR_ERR_POS>() - 4usize];
     ["Alignment of FMC_REGISTERS_FCOR_ERR_POS"]
-        [::std::mem::align_of::<FMC_REGISTERS_FCOR_ERR_POS>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FCOR_ERR_POS>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FCOR_ERR_POS::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FCOR_ERR_POS, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FCOR_ERR_POS, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_FCOR_ERR_POS::FCOR_ERR_POS_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FCOR_ERR_POS, FCOR_ERR_POS_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FCOR_ERR_POS, FCOR_ERR_POS_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the Error Status Register - 0x1C"]
 #[repr(C)]
@@ -2054,21 +2054,21 @@ pub struct FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FEDACSTATUS_Reserved_31_25(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 7u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 7u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FEDACSTATUS_Reserved_31_25(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 7u8>(val as u64)
         }
     }
@@ -2076,9 +2076,9 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FEDACSTATUS_Reserved_31_25_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
+            ::core::mem::transmute(
                 <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 7u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
+                    ::core::ptr::addr_of!((*this)._bitfield_1),
                 ) as u32,
             )
         }
@@ -2087,9 +2087,9 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FEDACSTATUS_Reserved_31_25_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 7u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2097,13 +2097,13 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn FSM_DONE(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<7usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<7usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_FSM_DONE(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<7usize, 1u8>(val as u64)
         }
     }
@@ -2111,9 +2111,9 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn FSM_DONE_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
+            ::core::mem::transmute(
                 <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<7usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
+                    ::core::ptr::addr_of!((*this)._bitfield_1),
                 ) as u32,
             )
         }
@@ -2122,9 +2122,9 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_FSM_DONE_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<7usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2132,13 +2132,13 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FEDACSTATUS_Reserved_23_20(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<8usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<8usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FEDACSTATUS_Reserved_23_20(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<8usize, 4u8>(val as u64)
         }
     }
@@ -2146,9 +2146,9 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FEDACSTATUS_Reserved_23_20_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
+            ::core::mem::transmute(
                 <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<8usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
+                    ::core::ptr::addr_of!((*this)._bitfield_1),
                 ) as u32,
             )
         }
@@ -2157,9 +2157,9 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FEDACSTATUS_Reserved_23_20_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<8usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2167,13 +2167,13 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn COMB2_MAL_G(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<12usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<12usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_COMB2_MAL_G(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<12usize, 1u8>(val as u64)
         }
     }
@@ -2181,20 +2181,20 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn COMB2_MAL_G_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<12usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                12usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_COMB2_MAL_G_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<12usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2202,13 +2202,13 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn ECC_B2_MAL_ERR(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<13usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<13usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_ECC_B2_MAL_ERR(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<13usize, 1u8>(val as u64)
         }
     }
@@ -2216,20 +2216,20 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn ECC_B2_MAL_ERR_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<13usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                13usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_ECC_B2_MAL_ERR_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<13usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2237,13 +2237,13 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn B2_UNC_ERR(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<14usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<14usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_B2_UNC_ERR(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<14usize, 1u8>(val as u64)
         }
     }
@@ -2251,20 +2251,20 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn B2_UNC_ERR_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<14usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                14usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_B2_UNC_ERR_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<14usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2272,13 +2272,13 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn B2_COR_ERR(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<15usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<15usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_B2_COR_ERR(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<15usize, 1u8>(val as u64)
         }
     }
@@ -2286,20 +2286,20 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn B2_COR_ERR_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<15usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                15usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_B2_COR_ERR_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<15usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2307,13 +2307,13 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FEDACSTATUS_Reserved_15_13(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<16usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<16usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FEDACSTATUS_Reserved_15_13(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<16usize, 3u8>(val as u64)
         }
     }
@@ -2321,20 +2321,20 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FEDACSTATUS_Reserved_15_13_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<16usize, 3u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                16usize,
+                3u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FEDACSTATUS_Reserved_15_13_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<16usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2342,13 +2342,13 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn D_UNC_ERR(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<19usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<19usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_D_UNC_ERR(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<19usize, 1u8>(val as u64)
         }
     }
@@ -2356,20 +2356,20 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn D_UNC_ERR_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<19usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                19usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_D_UNC_ERR_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<19usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2377,13 +2377,13 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn ADD_TAG_ERR(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<20usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<20usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_ADD_TAG_ERR(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<20usize, 1u8>(val as u64)
         }
     }
@@ -2391,20 +2391,20 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn ADD_TAG_ERR_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<20usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                20usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_ADD_TAG_ERR_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<20usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2412,13 +2412,13 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn ADD_PAR_ERR(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<21usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<21usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_ADD_PAR_ERR(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<21usize, 1u8>(val as u64)
         }
     }
@@ -2426,20 +2426,20 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn ADD_PAR_ERR_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<21usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                21usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_ADD_PAR_ERR_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<21usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2447,13 +2447,13 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FEDACSTATUS_Reserved_9(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FEDACSTATUS_Reserved_9(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -2461,20 +2461,20 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FEDACSTATUS_Reserved_9_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<22usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                22usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FEDACSTATUS_Reserved_9_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2482,13 +2482,13 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn B1_UNC_ERR(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<23usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<23usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_B1_UNC_ERR(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<23usize, 1u8>(val as u64)
         }
     }
@@ -2496,20 +2496,20 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn B1_UNC_ERR_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<23usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                23usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_B1_UNC_ERR_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<23usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2517,13 +2517,13 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FEDACSTATUS_Reserved_7_4(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<24usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<24usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FEDACSTATUS_Reserved_7_4(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<24usize, 4u8>(val as u64)
         }
     }
@@ -2531,20 +2531,20 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FEDACSTATUS_Reserved_7_4_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<24usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                24usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FEDACSTATUS_Reserved_7_4_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<24usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2552,13 +2552,13 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn D_COR_ERR(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<28usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<28usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_D_COR_ERR(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<28usize, 1u8>(val as u64)
         }
     }
@@ -2566,20 +2566,20 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn D_COR_ERR_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<28usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                28usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_D_COR_ERR_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<28usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2587,13 +2587,13 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn ERR_ONE_FLG(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<29usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<29usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_ERR_ONE_FLG(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<29usize, 1u8>(val as u64)
         }
     }
@@ -2601,20 +2601,20 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn ERR_ONE_FLG_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<29usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                29usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_ERR_ONE_FLG_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<29usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2622,13 +2622,13 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn ERR_ZERO_FLG(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<30usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<30usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_ERR_ZERO_FLG(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<30usize, 1u8>(val as u64)
         }
     }
@@ -2636,20 +2636,20 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn ERR_ZERO_FLG_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<30usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                30usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_ERR_ZERO_FLG_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<30usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2657,13 +2657,13 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn ERR_PRF_FLG(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<31usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<31usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_ERR_PRF_FLG(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<31usize, 1u8>(val as u64)
         }
     }
@@ -2671,20 +2671,20 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn ERR_PRF_FLG_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<31usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                31usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_ERR_PRF_FLG_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<31usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2714,79 +2714,79 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 7u8>({
             let _FEDACSTATUS_Reserved_31_25: u32 =
-                unsafe { ::std::mem::transmute(_FEDACSTATUS_Reserved_31_25) };
+                unsafe { ::core::mem::transmute(_FEDACSTATUS_Reserved_31_25) };
             _FEDACSTATUS_Reserved_31_25 as u64
         });
         __bindgen_bitfield_unit.set_const::<7usize, 1u8>({
-            let FSM_DONE: u32 = unsafe { ::std::mem::transmute(FSM_DONE) };
+            let FSM_DONE: u32 = unsafe { ::core::mem::transmute(FSM_DONE) };
             FSM_DONE as u64
         });
         __bindgen_bitfield_unit.set_const::<8usize, 4u8>({
             let _FEDACSTATUS_Reserved_23_20: u32 =
-                unsafe { ::std::mem::transmute(_FEDACSTATUS_Reserved_23_20) };
+                unsafe { ::core::mem::transmute(_FEDACSTATUS_Reserved_23_20) };
             _FEDACSTATUS_Reserved_23_20 as u64
         });
         __bindgen_bitfield_unit.set_const::<12usize, 1u8>({
-            let COMB2_MAL_G: u32 = unsafe { ::std::mem::transmute(COMB2_MAL_G) };
+            let COMB2_MAL_G: u32 = unsafe { ::core::mem::transmute(COMB2_MAL_G) };
             COMB2_MAL_G as u64
         });
         __bindgen_bitfield_unit.set_const::<13usize, 1u8>({
-            let ECC_B2_MAL_ERR: u32 = unsafe { ::std::mem::transmute(ECC_B2_MAL_ERR) };
+            let ECC_B2_MAL_ERR: u32 = unsafe { ::core::mem::transmute(ECC_B2_MAL_ERR) };
             ECC_B2_MAL_ERR as u64
         });
         __bindgen_bitfield_unit.set_const::<14usize, 1u8>({
-            let B2_UNC_ERR: u32 = unsafe { ::std::mem::transmute(B2_UNC_ERR) };
+            let B2_UNC_ERR: u32 = unsafe { ::core::mem::transmute(B2_UNC_ERR) };
             B2_UNC_ERR as u64
         });
         __bindgen_bitfield_unit.set_const::<15usize, 1u8>({
-            let B2_COR_ERR: u32 = unsafe { ::std::mem::transmute(B2_COR_ERR) };
+            let B2_COR_ERR: u32 = unsafe { ::core::mem::transmute(B2_COR_ERR) };
             B2_COR_ERR as u64
         });
         __bindgen_bitfield_unit.set_const::<16usize, 3u8>({
             let _FEDACSTATUS_Reserved_15_13: u32 =
-                unsafe { ::std::mem::transmute(_FEDACSTATUS_Reserved_15_13) };
+                unsafe { ::core::mem::transmute(_FEDACSTATUS_Reserved_15_13) };
             _FEDACSTATUS_Reserved_15_13 as u64
         });
         __bindgen_bitfield_unit.set_const::<19usize, 1u8>({
-            let D_UNC_ERR: u32 = unsafe { ::std::mem::transmute(D_UNC_ERR) };
+            let D_UNC_ERR: u32 = unsafe { ::core::mem::transmute(D_UNC_ERR) };
             D_UNC_ERR as u64
         });
         __bindgen_bitfield_unit.set_const::<20usize, 1u8>({
-            let ADD_TAG_ERR: u32 = unsafe { ::std::mem::transmute(ADD_TAG_ERR) };
+            let ADD_TAG_ERR: u32 = unsafe { ::core::mem::transmute(ADD_TAG_ERR) };
             ADD_TAG_ERR as u64
         });
         __bindgen_bitfield_unit.set_const::<21usize, 1u8>({
-            let ADD_PAR_ERR: u32 = unsafe { ::std::mem::transmute(ADD_PAR_ERR) };
+            let ADD_PAR_ERR: u32 = unsafe { ::core::mem::transmute(ADD_PAR_ERR) };
             ADD_PAR_ERR as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
             let _FEDACSTATUS_Reserved_9: u32 =
-                unsafe { ::std::mem::transmute(_FEDACSTATUS_Reserved_9) };
+                unsafe { ::core::mem::transmute(_FEDACSTATUS_Reserved_9) };
             _FEDACSTATUS_Reserved_9 as u64
         });
         __bindgen_bitfield_unit.set_const::<23usize, 1u8>({
-            let B1_UNC_ERR: u32 = unsafe { ::std::mem::transmute(B1_UNC_ERR) };
+            let B1_UNC_ERR: u32 = unsafe { ::core::mem::transmute(B1_UNC_ERR) };
             B1_UNC_ERR as u64
         });
         __bindgen_bitfield_unit.set_const::<24usize, 4u8>({
             let _FEDACSTATUS_Reserved_7_4: u32 =
-                unsafe { ::std::mem::transmute(_FEDACSTATUS_Reserved_7_4) };
+                unsafe { ::core::mem::transmute(_FEDACSTATUS_Reserved_7_4) };
             _FEDACSTATUS_Reserved_7_4 as u64
         });
         __bindgen_bitfield_unit.set_const::<28usize, 1u8>({
-            let D_COR_ERR: u32 = unsafe { ::std::mem::transmute(D_COR_ERR) };
+            let D_COR_ERR: u32 = unsafe { ::core::mem::transmute(D_COR_ERR) };
             D_COR_ERR as u64
         });
         __bindgen_bitfield_unit.set_const::<29usize, 1u8>({
-            let ERR_ONE_FLG: u32 = unsafe { ::std::mem::transmute(ERR_ONE_FLG) };
+            let ERR_ONE_FLG: u32 = unsafe { ::core::mem::transmute(ERR_ONE_FLG) };
             ERR_ONE_FLG as u64
         });
         __bindgen_bitfield_unit.set_const::<30usize, 1u8>({
-            let ERR_ZERO_FLG: u32 = unsafe { ::std::mem::transmute(ERR_ZERO_FLG) };
+            let ERR_ZERO_FLG: u32 = unsafe { ::core::mem::transmute(ERR_ZERO_FLG) };
             ERR_ZERO_FLG as u64
         });
         __bindgen_bitfield_unit.set_const::<31usize, 1u8>({
-            let ERR_PRF_FLG: u32 = unsafe { ::std::mem::transmute(ERR_PRF_FLG) };
+            let ERR_PRF_FLG: u32 = unsafe { ::core::mem::transmute(ERR_PRF_FLG) };
             ERR_PRF_FLG as u64
         });
         __bindgen_bitfield_unit
@@ -2795,13 +2795,13 @@ impl FMC_REGISTERS_FEDACSTATUS__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FEDACSTATUS"]
-        [::std::mem::size_of::<FMC_REGISTERS_FEDACSTATUS>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FEDACSTATUS>() - 4usize];
     ["Alignment of FMC_REGISTERS_FEDACSTATUS"]
-        [::std::mem::align_of::<FMC_REGISTERS_FEDACSTATUS>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FEDACSTATUS>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FEDACSTATUS::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FEDACSTATUS, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FEDACSTATUS, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_FEDACSTATUS::FEDACSTATUS_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FEDACSTATUS, FEDACSTATUS_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FEDACSTATUS, FEDACSTATUS_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the Un-correctable Error Address Register - 0x20"]
 #[repr(C)]
@@ -2819,21 +2819,21 @@ pub struct FMC_REGISTERS_FUNC_ERR_ADD__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FUNC_ERR_ADD__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FUNC_ERR_ADD__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FUNC_ERR_ADD__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FUNC_ERR_ADD__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FUNC_ERR_ADD__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FUNC_ERR_ADD__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_FUNC_ERR_ADD__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn UNC_ERR_ADD(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 29u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 29u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_UNC_ERR_ADD(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 29u8>(val as u64)
         }
     }
@@ -2841,20 +2841,20 @@ impl FMC_REGISTERS_FUNC_ERR_ADD__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn UNC_ERR_ADD_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 29u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                0usize,
+                29u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_UNC_ERR_ADD_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 29u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2862,13 +2862,13 @@ impl FMC_REGISTERS_FUNC_ERR_ADD__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn B_OFF(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<29usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<29usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_B_OFF(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<29usize, 3u8>(val as u64)
         }
     }
@@ -2876,20 +2876,20 @@ impl FMC_REGISTERS_FUNC_ERR_ADD__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn B_OFF_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<29usize, 3u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                29usize,
+                3u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_B_OFF_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<29usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2899,11 +2899,11 @@ impl FMC_REGISTERS_FUNC_ERR_ADD__bindgen_ty_1 {
     pub fn new_bitfield_1(UNC_ERR_ADD: u32, B_OFF: u32) -> __BindgenBitfieldUnit<[u8; 4usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 29u8>({
-            let UNC_ERR_ADD: u32 = unsafe { ::std::mem::transmute(UNC_ERR_ADD) };
+            let UNC_ERR_ADD: u32 = unsafe { ::core::mem::transmute(UNC_ERR_ADD) };
             UNC_ERR_ADD as u64
         });
         __bindgen_bitfield_unit.set_const::<29usize, 3u8>({
-            let B_OFF: u32 = unsafe { ::std::mem::transmute(B_OFF) };
+            let B_OFF: u32 = unsafe { ::core::mem::transmute(B_OFF) };
             B_OFF as u64
         });
         __bindgen_bitfield_unit
@@ -2912,13 +2912,13 @@ impl FMC_REGISTERS_FUNC_ERR_ADD__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FUNC_ERR_ADD"]
-        [::std::mem::size_of::<FMC_REGISTERS_FUNC_ERR_ADD>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FUNC_ERR_ADD>() - 4usize];
     ["Alignment of FMC_REGISTERS_FUNC_ERR_ADD"]
-        [::std::mem::align_of::<FMC_REGISTERS_FUNC_ERR_ADD>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FUNC_ERR_ADD>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FUNC_ERR_ADD::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FUNC_ERR_ADD, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FUNC_ERR_ADD, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_FUNC_ERR_ADD::FUNC_ERR_ADD_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FUNC_ERR_ADD, FUNC_ERR_ADD_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FUNC_ERR_ADD, FUNC_ERR_ADD_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the Error Detection Sector Disable Register - 0x24"]
 #[repr(C)]
@@ -2936,21 +2936,21 @@ pub struct FMC_REGISTERS_FEDACSDIS__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FEDACSDIS__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FEDACSDIS__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FEDACSDIS__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FEDACSDIS__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FEDACSDIS__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FEDACSDIS__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_FEDACSDIS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn BankID1_inverse(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_BankID1_inverse(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 3u8>(val as u64)
         }
     }
@@ -2958,9 +2958,9 @@ impl FMC_REGISTERS_FEDACSDIS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn BankID1_inverse_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
+            ::core::mem::transmute(
                 <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 3u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
+                    ::core::ptr::addr_of!((*this)._bitfield_1),
                 ) as u32,
             )
         }
@@ -2969,9 +2969,9 @@ impl FMC_REGISTERS_FEDACSDIS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_BankID1_inverse_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2979,13 +2979,13 @@ impl FMC_REGISTERS_FEDACSDIS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FEDACSDIS_Reserved_28(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<3usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<3usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FEDACSDIS_Reserved_28(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<3usize, 1u8>(val as u64)
         }
     }
@@ -2993,9 +2993,9 @@ impl FMC_REGISTERS_FEDACSDIS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FEDACSDIS_Reserved_28_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
+            ::core::mem::transmute(
                 <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<3usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
+                    ::core::ptr::addr_of!((*this)._bitfield_1),
                 ) as u32,
             )
         }
@@ -3004,9 +3004,9 @@ impl FMC_REGISTERS_FEDACSDIS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FEDACSDIS_Reserved_28_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<3usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3014,13 +3014,13 @@ impl FMC_REGISTERS_FEDACSDIS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn SectorID1_inverse(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<4usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<4usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_SectorID1_inverse(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<4usize, 4u8>(val as u64)
         }
     }
@@ -3028,9 +3028,9 @@ impl FMC_REGISTERS_FEDACSDIS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn SectorID1_inverse_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
+            ::core::mem::transmute(
                 <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<4usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
+                    ::core::ptr::addr_of!((*this)._bitfield_1),
                 ) as u32,
             )
         }
@@ -3039,9 +3039,9 @@ impl FMC_REGISTERS_FEDACSDIS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_SectorID1_inverse_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<4usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3049,13 +3049,13 @@ impl FMC_REGISTERS_FEDACSDIS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn BankID1(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<8usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<8usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_BankID1(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<8usize, 3u8>(val as u64)
         }
     }
@@ -3063,9 +3063,9 @@ impl FMC_REGISTERS_FEDACSDIS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn BankID1_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
+            ::core::mem::transmute(
                 <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<8usize, 3u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
+                    ::core::ptr::addr_of!((*this)._bitfield_1),
                 ) as u32,
             )
         }
@@ -3074,9 +3074,9 @@ impl FMC_REGISTERS_FEDACSDIS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_BankID1_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<8usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3084,13 +3084,13 @@ impl FMC_REGISTERS_FEDACSDIS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FEDACSDIS_Reserved_20(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<11usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<11usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FEDACSDIS_Reserved_20(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<11usize, 1u8>(val as u64)
         }
     }
@@ -3098,20 +3098,20 @@ impl FMC_REGISTERS_FEDACSDIS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FEDACSDIS_Reserved_20_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<11usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                11usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FEDACSDIS_Reserved_20_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<11usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3119,13 +3119,13 @@ impl FMC_REGISTERS_FEDACSDIS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn SectorID1(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<12usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<12usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_SectorID1(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<12usize, 4u8>(val as u64)
         }
     }
@@ -3133,20 +3133,20 @@ impl FMC_REGISTERS_FEDACSDIS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn SectorID1_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<12usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                12usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_SectorID1_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<12usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3154,13 +3154,13 @@ impl FMC_REGISTERS_FEDACSDIS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn BankID0_inverse(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<16usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<16usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_BankID0_inverse(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<16usize, 3u8>(val as u64)
         }
     }
@@ -3168,20 +3168,20 @@ impl FMC_REGISTERS_FEDACSDIS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn BankID0_inverse_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<16usize, 3u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                16usize,
+                3u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_BankID0_inverse_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<16usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3189,13 +3189,13 @@ impl FMC_REGISTERS_FEDACSDIS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FEDACSDIS_Reserved_12(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<19usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<19usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FEDACSDIS_Reserved_12(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<19usize, 1u8>(val as u64)
         }
     }
@@ -3203,20 +3203,20 @@ impl FMC_REGISTERS_FEDACSDIS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FEDACSDIS_Reserved_12_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<19usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                19usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FEDACSDIS_Reserved_12_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<19usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3224,13 +3224,13 @@ impl FMC_REGISTERS_FEDACSDIS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn SectorID0_inverse(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<20usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<20usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_SectorID0_inverse(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<20usize, 4u8>(val as u64)
         }
     }
@@ -3238,20 +3238,20 @@ impl FMC_REGISTERS_FEDACSDIS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn SectorID0_inverse_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<20usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                20usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_SectorID0_inverse_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<20usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3259,13 +3259,13 @@ impl FMC_REGISTERS_FEDACSDIS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn BankID0(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<24usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<24usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_BankID0(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<24usize, 3u8>(val as u64)
         }
     }
@@ -3273,20 +3273,20 @@ impl FMC_REGISTERS_FEDACSDIS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn BankID0_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<24usize, 3u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                24usize,
+                3u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_BankID0_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<24usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3294,13 +3294,13 @@ impl FMC_REGISTERS_FEDACSDIS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FEDACSDIS_Reserved_04(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<27usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<27usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FEDACSDIS_Reserved_04(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<27usize, 1u8>(val as u64)
         }
     }
@@ -3308,20 +3308,20 @@ impl FMC_REGISTERS_FEDACSDIS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FEDACSDIS_Reserved_04_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<27usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                27usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FEDACSDIS_Reserved_04_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<27usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3329,13 +3329,13 @@ impl FMC_REGISTERS_FEDACSDIS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn SectorID0(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<28usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<28usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_SectorID0(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<28usize, 4u8>(val as u64)
         }
     }
@@ -3343,20 +3343,20 @@ impl FMC_REGISTERS_FEDACSDIS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn SectorID0_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<28usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                28usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_SectorID0_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<28usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3379,55 +3379,55 @@ impl FMC_REGISTERS_FEDACSDIS__bindgen_ty_1 {
     ) -> __BindgenBitfieldUnit<[u8; 4usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 3u8>({
-            let BankID1_inverse: u32 = unsafe { ::std::mem::transmute(BankID1_inverse) };
+            let BankID1_inverse: u32 = unsafe { ::core::mem::transmute(BankID1_inverse) };
             BankID1_inverse as u64
         });
         __bindgen_bitfield_unit.set_const::<3usize, 1u8>({
             let _FEDACSDIS_Reserved_28: u32 =
-                unsafe { ::std::mem::transmute(_FEDACSDIS_Reserved_28) };
+                unsafe { ::core::mem::transmute(_FEDACSDIS_Reserved_28) };
             _FEDACSDIS_Reserved_28 as u64
         });
         __bindgen_bitfield_unit.set_const::<4usize, 4u8>({
-            let SectorID1_inverse: u32 = unsafe { ::std::mem::transmute(SectorID1_inverse) };
+            let SectorID1_inverse: u32 = unsafe { ::core::mem::transmute(SectorID1_inverse) };
             SectorID1_inverse as u64
         });
         __bindgen_bitfield_unit.set_const::<8usize, 3u8>({
-            let BankID1: u32 = unsafe { ::std::mem::transmute(BankID1) };
+            let BankID1: u32 = unsafe { ::core::mem::transmute(BankID1) };
             BankID1 as u64
         });
         __bindgen_bitfield_unit.set_const::<11usize, 1u8>({
             let _FEDACSDIS_Reserved_20: u32 =
-                unsafe { ::std::mem::transmute(_FEDACSDIS_Reserved_20) };
+                unsafe { ::core::mem::transmute(_FEDACSDIS_Reserved_20) };
             _FEDACSDIS_Reserved_20 as u64
         });
         __bindgen_bitfield_unit.set_const::<12usize, 4u8>({
-            let SectorID1: u32 = unsafe { ::std::mem::transmute(SectorID1) };
+            let SectorID1: u32 = unsafe { ::core::mem::transmute(SectorID1) };
             SectorID1 as u64
         });
         __bindgen_bitfield_unit.set_const::<16usize, 3u8>({
-            let BankID0_inverse: u32 = unsafe { ::std::mem::transmute(BankID0_inverse) };
+            let BankID0_inverse: u32 = unsafe { ::core::mem::transmute(BankID0_inverse) };
             BankID0_inverse as u64
         });
         __bindgen_bitfield_unit.set_const::<19usize, 1u8>({
             let _FEDACSDIS_Reserved_12: u32 =
-                unsafe { ::std::mem::transmute(_FEDACSDIS_Reserved_12) };
+                unsafe { ::core::mem::transmute(_FEDACSDIS_Reserved_12) };
             _FEDACSDIS_Reserved_12 as u64
         });
         __bindgen_bitfield_unit.set_const::<20usize, 4u8>({
-            let SectorID0_inverse: u32 = unsafe { ::std::mem::transmute(SectorID0_inverse) };
+            let SectorID0_inverse: u32 = unsafe { ::core::mem::transmute(SectorID0_inverse) };
             SectorID0_inverse as u64
         });
         __bindgen_bitfield_unit.set_const::<24usize, 3u8>({
-            let BankID0: u32 = unsafe { ::std::mem::transmute(BankID0) };
+            let BankID0: u32 = unsafe { ::core::mem::transmute(BankID0) };
             BankID0 as u64
         });
         __bindgen_bitfield_unit.set_const::<27usize, 1u8>({
             let _FEDACSDIS_Reserved_04: u32 =
-                unsafe { ::std::mem::transmute(_FEDACSDIS_Reserved_04) };
+                unsafe { ::core::mem::transmute(_FEDACSDIS_Reserved_04) };
             _FEDACSDIS_Reserved_04 as u64
         });
         __bindgen_bitfield_unit.set_const::<28usize, 4u8>({
-            let SectorID0: u32 = unsafe { ::std::mem::transmute(SectorID0) };
+            let SectorID0: u32 = unsafe { ::core::mem::transmute(SectorID0) };
             SectorID0 as u64
         });
         __bindgen_bitfield_unit
@@ -3435,13 +3435,13 @@ impl FMC_REGISTERS_FEDACSDIS__bindgen_ty_1 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of FMC_REGISTERS_FEDACSDIS"][::std::mem::size_of::<FMC_REGISTERS_FEDACSDIS>() - 4usize];
+    ["Size of FMC_REGISTERS_FEDACSDIS"][::core::mem::size_of::<FMC_REGISTERS_FEDACSDIS>() - 4usize];
     ["Alignment of FMC_REGISTERS_FEDACSDIS"]
-        [::std::mem::align_of::<FMC_REGISTERS_FEDACSDIS>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FEDACSDIS>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FEDACSDIS::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FEDACSDIS, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FEDACSDIS, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_FEDACSDIS::FEDACSDIS_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FEDACSDIS, FEDACSDIS_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FEDACSDIS, FEDACSDIS_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the Primary Address Tag Register - 0x28"]
 #[repr(C)]
@@ -3459,21 +3459,21 @@ pub struct FMC_REGISTERS_FPRIM_ADD_TAG__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FPRIM_ADD_TAG__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FPRIM_ADD_TAG__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FPRIM_ADD_TAG__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FPRIM_ADD_TAG__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FPRIM_ADD_TAG__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FPRIM_ADD_TAG__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_FPRIM_ADD_TAG__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn PRIM_ADD_TAG(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 28u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 28u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_PRIM_ADD_TAG(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 28u8>(val as u64)
         }
     }
@@ -3481,20 +3481,20 @@ impl FMC_REGISTERS_FPRIM_ADD_TAG__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn PRIM_ADD_TAG_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 28u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                0usize,
+                28u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_PRIM_ADD_TAG_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 28u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3502,13 +3502,13 @@ impl FMC_REGISTERS_FPRIM_ADD_TAG__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn RET_ZERO(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<28usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<28usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_RET_ZERO(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<28usize, 4u8>(val as u64)
         }
     }
@@ -3516,20 +3516,20 @@ impl FMC_REGISTERS_FPRIM_ADD_TAG__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn RET_ZERO_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<28usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                28usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_RET_ZERO_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<28usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3539,11 +3539,11 @@ impl FMC_REGISTERS_FPRIM_ADD_TAG__bindgen_ty_1 {
     pub fn new_bitfield_1(PRIM_ADD_TAG: u32, RET_ZERO: u32) -> __BindgenBitfieldUnit<[u8; 4usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 28u8>({
-            let PRIM_ADD_TAG: u32 = unsafe { ::std::mem::transmute(PRIM_ADD_TAG) };
+            let PRIM_ADD_TAG: u32 = unsafe { ::core::mem::transmute(PRIM_ADD_TAG) };
             PRIM_ADD_TAG as u64
         });
         __bindgen_bitfield_unit.set_const::<28usize, 4u8>({
-            let RET_ZERO: u32 = unsafe { ::std::mem::transmute(RET_ZERO) };
+            let RET_ZERO: u32 = unsafe { ::core::mem::transmute(RET_ZERO) };
             RET_ZERO as u64
         });
         __bindgen_bitfield_unit
@@ -3552,13 +3552,13 @@ impl FMC_REGISTERS_FPRIM_ADD_TAG__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FPRIM_ADD_TAG"]
-        [::std::mem::size_of::<FMC_REGISTERS_FPRIM_ADD_TAG>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FPRIM_ADD_TAG>() - 4usize];
     ["Alignment of FMC_REGISTERS_FPRIM_ADD_TAG"]
-        [::std::mem::align_of::<FMC_REGISTERS_FPRIM_ADD_TAG>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FPRIM_ADD_TAG>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FPRIM_ADD_TAG::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FPRIM_ADD_TAG, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FPRIM_ADD_TAG, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_FPRIM_ADD_TAG::FPRIM_ADD_TAG_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FPRIM_ADD_TAG, FPRIM_ADD_TAG_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FPRIM_ADD_TAG, FPRIM_ADD_TAG_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the Redundant Address Tag Register - 0x2C"]
 #[repr(C)]
@@ -3576,21 +3576,21 @@ pub struct FMC_REGISTERS_FDUP_ADD_TAG__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FDUP_ADD_TAG__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FDUP_ADD_TAG__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FDUP_ADD_TAG__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FDUP_ADD_TAG__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FDUP_ADD_TAG__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FDUP_ADD_TAG__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_FDUP_ADD_TAG__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn DUP_ADD_TAG(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 28u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 28u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_DUP_ADD_TAG(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 28u8>(val as u64)
         }
     }
@@ -3598,20 +3598,20 @@ impl FMC_REGISTERS_FDUP_ADD_TAG__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn DUP_ADD_TAG_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 28u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                0usize,
+                28u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_DUP_ADD_TAG_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 28u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3619,13 +3619,13 @@ impl FMC_REGISTERS_FDUP_ADD_TAG__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn RET_ZERO(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<28usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<28usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_RET_ZERO(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<28usize, 4u8>(val as u64)
         }
     }
@@ -3633,20 +3633,20 @@ impl FMC_REGISTERS_FDUP_ADD_TAG__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn RET_ZERO_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<28usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                28usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_RET_ZERO_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<28usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3656,11 +3656,11 @@ impl FMC_REGISTERS_FDUP_ADD_TAG__bindgen_ty_1 {
     pub fn new_bitfield_1(DUP_ADD_TAG: u32, RET_ZERO: u32) -> __BindgenBitfieldUnit<[u8; 4usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 28u8>({
-            let DUP_ADD_TAG: u32 = unsafe { ::std::mem::transmute(DUP_ADD_TAG) };
+            let DUP_ADD_TAG: u32 = unsafe { ::core::mem::transmute(DUP_ADD_TAG) };
             DUP_ADD_TAG as u64
         });
         __bindgen_bitfield_unit.set_const::<28usize, 4u8>({
-            let RET_ZERO: u32 = unsafe { ::std::mem::transmute(RET_ZERO) };
+            let RET_ZERO: u32 = unsafe { ::core::mem::transmute(RET_ZERO) };
             RET_ZERO as u64
         });
         __bindgen_bitfield_unit
@@ -3669,13 +3669,13 @@ impl FMC_REGISTERS_FDUP_ADD_TAG__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FDUP_ADD_TAG"]
-        [::std::mem::size_of::<FMC_REGISTERS_FDUP_ADD_TAG>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FDUP_ADD_TAG>() - 4usize];
     ["Alignment of FMC_REGISTERS_FDUP_ADD_TAG"]
-        [::std::mem::align_of::<FMC_REGISTERS_FDUP_ADD_TAG>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FDUP_ADD_TAG>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FDUP_ADD_TAG::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FDUP_ADD_TAG, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FDUP_ADD_TAG, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_FDUP_ADD_TAG::FDUP_ADD_TAG_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FDUP_ADD_TAG, FDUP_ADD_TAG_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FDUP_ADD_TAG, FDUP_ADD_TAG_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the Bank Sector Enable Register - 0x30"]
 #[repr(C)]
@@ -3693,21 +3693,21 @@ pub struct FMC_REGISTERS_FBPROT__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FBPROT__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FBPROT__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FBPROT__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FBPROT__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FBPROT__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FBPROT__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_FBPROT__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FBPROT_Reserved_31_01(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 31u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 31u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FBPROT_Reserved_31_01(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 31u8>(val as u64)
         }
     }
@@ -3715,20 +3715,20 @@ impl FMC_REGISTERS_FBPROT__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FBPROT_Reserved_31_01_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 31u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                0usize,
+                31u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FBPROT_Reserved_31_01_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 31u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3736,13 +3736,13 @@ impl FMC_REGISTERS_FBPROT__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn PROTL1DIS(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<31usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<31usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_PROTL1DIS(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<31usize, 1u8>(val as u64)
         }
     }
@@ -3750,20 +3750,20 @@ impl FMC_REGISTERS_FBPROT__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn PROTL1DIS_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<31usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                31usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_PROTL1DIS_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<31usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3777,11 +3777,11 @@ impl FMC_REGISTERS_FBPROT__bindgen_ty_1 {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 31u8>({
             let _FBPROT_Reserved_31_01: u32 =
-                unsafe { ::std::mem::transmute(_FBPROT_Reserved_31_01) };
+                unsafe { ::core::mem::transmute(_FBPROT_Reserved_31_01) };
             _FBPROT_Reserved_31_01 as u64
         });
         __bindgen_bitfield_unit.set_const::<31usize, 1u8>({
-            let PROTL1DIS: u32 = unsafe { ::std::mem::transmute(PROTL1DIS) };
+            let PROTL1DIS: u32 = unsafe { ::core::mem::transmute(PROTL1DIS) };
             PROTL1DIS as u64
         });
         __bindgen_bitfield_unit
@@ -3789,12 +3789,12 @@ impl FMC_REGISTERS_FBPROT__bindgen_ty_1 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of FMC_REGISTERS_FBPROT"][::std::mem::size_of::<FMC_REGISTERS_FBPROT>() - 4usize];
-    ["Alignment of FMC_REGISTERS_FBPROT"][::std::mem::align_of::<FMC_REGISTERS_FBPROT>() - 4usize];
+    ["Size of FMC_REGISTERS_FBPROT"][::core::mem::size_of::<FMC_REGISTERS_FBPROT>() - 4usize];
+    ["Alignment of FMC_REGISTERS_FBPROT"][::core::mem::align_of::<FMC_REGISTERS_FBPROT>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FBPROT::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FBPROT, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FBPROT, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_FBPROT::FBPROT_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FBPROT, FBPROT_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FBPROT, FBPROT_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the Bank Protection Register - 0x34"]
 #[repr(C)]
@@ -3812,21 +3812,21 @@ pub struct FMC_REGISTERS_FBSE__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FBSE__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FBSE__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FBSE__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FBSE__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FBSE__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FBSE__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_FBSE__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FBSE_Reserved_31_16(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 16u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 16u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FBSE_Reserved_31_16(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 16u8>(val as u64)
         }
     }
@@ -3834,20 +3834,20 @@ impl FMC_REGISTERS_FBSE__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FBSE_Reserved_31_16_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 16u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                0usize,
+                16u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FBSE_Reserved_31_16_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 16u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3855,13 +3855,13 @@ impl FMC_REGISTERS_FBSE__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn BSE(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<16usize, 16u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<16usize, 16u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_BSE(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<16usize, 16u8>(val as u64)
         }
     }
@@ -3869,10 +3869,10 @@ impl FMC_REGISTERS_FBSE__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn BSE_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
                 16usize,
                 16u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -3880,9 +3880,9 @@ impl FMC_REGISTERS_FBSE__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_BSE_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<16usize, 16u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3895,11 +3895,11 @@ impl FMC_REGISTERS_FBSE__bindgen_ty_1 {
     ) -> __BindgenBitfieldUnit<[u8; 4usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 16u8>({
-            let _FBSE_Reserved_31_16: u32 = unsafe { ::std::mem::transmute(_FBSE_Reserved_31_16) };
+            let _FBSE_Reserved_31_16: u32 = unsafe { ::core::mem::transmute(_FBSE_Reserved_31_16) };
             _FBSE_Reserved_31_16 as u64
         });
         __bindgen_bitfield_unit.set_const::<16usize, 16u8>({
-            let BSE: u32 = unsafe { ::std::mem::transmute(BSE) };
+            let BSE: u32 = unsafe { ::core::mem::transmute(BSE) };
             BSE as u64
         });
         __bindgen_bitfield_unit
@@ -3907,12 +3907,12 @@ impl FMC_REGISTERS_FBSE__bindgen_ty_1 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of FMC_REGISTERS_FBSE"][::std::mem::size_of::<FMC_REGISTERS_FBSE>() - 4usize];
-    ["Alignment of FMC_REGISTERS_FBSE"][::std::mem::align_of::<FMC_REGISTERS_FBSE>() - 4usize];
+    ["Size of FMC_REGISTERS_FBSE"][::core::mem::size_of::<FMC_REGISTERS_FBSE>() - 4usize];
+    ["Alignment of FMC_REGISTERS_FBSE"][::core::mem::align_of::<FMC_REGISTERS_FBSE>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FBSE::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FBSE, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FBSE, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_FBSE::FBSE_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FBSE, FBSE_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FBSE, FBSE_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the Bank Busy Register - 0x38"]
 #[repr(C)]
@@ -3930,21 +3930,21 @@ pub struct FMC_REGISTERS_FBBUSY__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FBBUSY__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FBBUSY__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FBBUSY__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FBBUSY__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FBBUSY__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FBBUSY__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_FBBUSY__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FBBUSY_Reserved_31_08(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 24u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 24u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FBBUSY_Reserved_31_08(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 24u8>(val as u64)
         }
     }
@@ -3952,20 +3952,20 @@ impl FMC_REGISTERS_FBBUSY__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FBBUSY_Reserved_31_08_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 24u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                0usize,
+                24u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FBBUSY_Reserved_31_08_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 24u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3973,13 +3973,13 @@ impl FMC_REGISTERS_FBBUSY__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn BUSY(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<24usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<24usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_BUSY(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<24usize, 8u8>(val as u64)
         }
     }
@@ -3987,20 +3987,20 @@ impl FMC_REGISTERS_FBBUSY__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn BUSY_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<24usize, 8u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                24usize,
+                8u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_BUSY_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<24usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4014,11 +4014,11 @@ impl FMC_REGISTERS_FBBUSY__bindgen_ty_1 {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 24u8>({
             let _FBBUSY_Reserved_31_08: u32 =
-                unsafe { ::std::mem::transmute(_FBBUSY_Reserved_31_08) };
+                unsafe { ::core::mem::transmute(_FBBUSY_Reserved_31_08) };
             _FBBUSY_Reserved_31_08 as u64
         });
         __bindgen_bitfield_unit.set_const::<24usize, 8u8>({
-            let BUSY: u32 = unsafe { ::std::mem::transmute(BUSY) };
+            let BUSY: u32 = unsafe { ::core::mem::transmute(BUSY) };
             BUSY as u64
         });
         __bindgen_bitfield_unit
@@ -4026,12 +4026,12 @@ impl FMC_REGISTERS_FBBUSY__bindgen_ty_1 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of FMC_REGISTERS_FBBUSY"][::std::mem::size_of::<FMC_REGISTERS_FBBUSY>() - 4usize];
-    ["Alignment of FMC_REGISTERS_FBBUSY"][::std::mem::align_of::<FMC_REGISTERS_FBBUSY>() - 4usize];
+    ["Size of FMC_REGISTERS_FBBUSY"][::core::mem::size_of::<FMC_REGISTERS_FBBUSY>() - 4usize];
+    ["Alignment of FMC_REGISTERS_FBBUSY"][::core::mem::align_of::<FMC_REGISTERS_FBBUSY>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FBBUSY::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FBBUSY, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FBBUSY, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_FBBUSY::FBPROT_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FBBUSY, FBPROT_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FBBUSY, FBPROT_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the Bank Access Control Register - 0x3C"]
 #[repr(C)]
@@ -4049,21 +4049,21 @@ pub struct FMC_REGISTERS_FBAC__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FBAC__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FBAC__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FBAC__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FBAC__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FBAC__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FBAC__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_FBAC__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FBAC_Reserved_31_24(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FBAC_Reserved_31_24(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 8u8>(val as u64)
         }
     }
@@ -4071,9 +4071,9 @@ impl FMC_REGISTERS_FBAC__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FBAC_Reserved_31_24_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
+            ::core::mem::transmute(
                 <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 8u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
+                    ::core::ptr::addr_of!((*this)._bitfield_1),
                 ) as u32,
             )
         }
@@ -4082,9 +4082,9 @@ impl FMC_REGISTERS_FBAC__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FBAC_Reserved_31_24_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4092,13 +4092,13 @@ impl FMC_REGISTERS_FBAC__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn OTPPROTDIS(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<8usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<8usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_OTPPROTDIS(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<8usize, 8u8>(val as u64)
         }
     }
@@ -4106,9 +4106,9 @@ impl FMC_REGISTERS_FBAC__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn OTPPROTDIS_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
+            ::core::mem::transmute(
                 <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<8usize, 8u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
+                    ::core::ptr::addr_of!((*this)._bitfield_1),
                 ) as u32,
             )
         }
@@ -4117,9 +4117,9 @@ impl FMC_REGISTERS_FBAC__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_OTPPROTDIS_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<8usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4127,13 +4127,13 @@ impl FMC_REGISTERS_FBAC__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn BAGP(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<16usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<16usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_BAGP(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<16usize, 8u8>(val as u64)
         }
     }
@@ -4141,20 +4141,20 @@ impl FMC_REGISTERS_FBAC__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn BAGP_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<16usize, 8u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                16usize,
+                8u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_BAGP_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<16usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4162,13 +4162,13 @@ impl FMC_REGISTERS_FBAC__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn VREADS(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<24usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<24usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_VREADS(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<24usize, 8u8>(val as u64)
         }
     }
@@ -4176,20 +4176,20 @@ impl FMC_REGISTERS_FBAC__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn VREADS_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<24usize, 8u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                24usize,
+                8u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_VREADS_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<24usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4204,19 +4204,19 @@ impl FMC_REGISTERS_FBAC__bindgen_ty_1 {
     ) -> __BindgenBitfieldUnit<[u8; 4usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 8u8>({
-            let _FBAC_Reserved_31_24: u32 = unsafe { ::std::mem::transmute(_FBAC_Reserved_31_24) };
+            let _FBAC_Reserved_31_24: u32 = unsafe { ::core::mem::transmute(_FBAC_Reserved_31_24) };
             _FBAC_Reserved_31_24 as u64
         });
         __bindgen_bitfield_unit.set_const::<8usize, 8u8>({
-            let OTPPROTDIS: u32 = unsafe { ::std::mem::transmute(OTPPROTDIS) };
+            let OTPPROTDIS: u32 = unsafe { ::core::mem::transmute(OTPPROTDIS) };
             OTPPROTDIS as u64
         });
         __bindgen_bitfield_unit.set_const::<16usize, 8u8>({
-            let BAGP: u32 = unsafe { ::std::mem::transmute(BAGP) };
+            let BAGP: u32 = unsafe { ::core::mem::transmute(BAGP) };
             BAGP as u64
         });
         __bindgen_bitfield_unit.set_const::<24usize, 8u8>({
-            let VREADS: u32 = unsafe { ::std::mem::transmute(VREADS) };
+            let VREADS: u32 = unsafe { ::core::mem::transmute(VREADS) };
             VREADS as u64
         });
         __bindgen_bitfield_unit
@@ -4224,12 +4224,12 @@ impl FMC_REGISTERS_FBAC__bindgen_ty_1 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of FMC_REGISTERS_FBAC"][::std::mem::size_of::<FMC_REGISTERS_FBAC>() - 4usize];
-    ["Alignment of FMC_REGISTERS_FBAC"][::std::mem::align_of::<FMC_REGISTERS_FBAC>() - 4usize];
+    ["Size of FMC_REGISTERS_FBAC"][::core::mem::size_of::<FMC_REGISTERS_FBAC>() - 4usize];
+    ["Alignment of FMC_REGISTERS_FBAC"][::core::mem::align_of::<FMC_REGISTERS_FBAC>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FBAC::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FBAC, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FBAC, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_FBAC::FBAC_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FBAC, FBAC_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FBAC, FBAC_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the Bank Fallback Power Register - 0x40"]
 #[repr(C)]
@@ -4247,21 +4247,21 @@ pub struct FMC_REGISTERS_FBFALLBACK__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FBFALLBACK__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FBFALLBACK__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FBFALLBACK__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FBFALLBACK__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FBFALLBACK__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FBFALLBACK__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_FBFALLBACK__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FBAC_Reserved_31_28(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FBAC_Reserved_31_28(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 4u8>(val as u64)
         }
     }
@@ -4269,9 +4269,9 @@ impl FMC_REGISTERS_FBFALLBACK__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FBAC_Reserved_31_28_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
+            ::core::mem::transmute(
                 <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
+                    ::core::ptr::addr_of!((*this)._bitfield_1),
                 ) as u32,
             )
         }
@@ -4280,9 +4280,9 @@ impl FMC_REGISTERS_FBFALLBACK__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FBAC_Reserved_31_28_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4290,13 +4290,13 @@ impl FMC_REGISTERS_FBFALLBACK__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn FSM_PWRSAV(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<4usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<4usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_FSM_PWRSAV(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<4usize, 4u8>(val as u64)
         }
     }
@@ -4304,9 +4304,9 @@ impl FMC_REGISTERS_FBFALLBACK__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn FSM_PWRSAV_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
+            ::core::mem::transmute(
                 <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<4usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
+                    ::core::ptr::addr_of!((*this)._bitfield_1),
                 ) as u32,
             )
         }
@@ -4315,9 +4315,9 @@ impl FMC_REGISTERS_FBFALLBACK__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_FSM_PWRSAV_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<4usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4325,13 +4325,13 @@ impl FMC_REGISTERS_FBFALLBACK__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FBAC_Reserved_23_20(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<8usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<8usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FBAC_Reserved_23_20(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<8usize, 4u8>(val as u64)
         }
     }
@@ -4339,9 +4339,9 @@ impl FMC_REGISTERS_FBFALLBACK__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FBAC_Reserved_23_20_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
+            ::core::mem::transmute(
                 <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<8usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
+                    ::core::ptr::addr_of!((*this)._bitfield_1),
                 ) as u32,
             )
         }
@@ -4350,9 +4350,9 @@ impl FMC_REGISTERS_FBFALLBACK__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FBAC_Reserved_23_20_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<8usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4360,13 +4360,13 @@ impl FMC_REGISTERS_FBFALLBACK__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn REG_PWRSAV(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<12usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<12usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_REG_PWRSAV(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<12usize, 4u8>(val as u64)
         }
     }
@@ -4374,20 +4374,20 @@ impl FMC_REGISTERS_FBFALLBACK__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn REG_PWRSAV_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<12usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                12usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_REG_PWRSAV_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<12usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4395,13 +4395,13 @@ impl FMC_REGISTERS_FBFALLBACK__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn BANKPWR7(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<16usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<16usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_BANKPWR7(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<16usize, 2u8>(val as u64)
         }
     }
@@ -4409,20 +4409,20 @@ impl FMC_REGISTERS_FBFALLBACK__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn BANKPWR7_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<16usize, 2u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                16usize,
+                2u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_BANKPWR7_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<16usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4430,13 +4430,13 @@ impl FMC_REGISTERS_FBFALLBACK__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn BANKPWR6(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<18usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<18usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_BANKPWR6(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<18usize, 2u8>(val as u64)
         }
     }
@@ -4444,20 +4444,20 @@ impl FMC_REGISTERS_FBFALLBACK__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn BANKPWR6_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<18usize, 2u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                18usize,
+                2u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_BANKPWR6_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<18usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4465,13 +4465,13 @@ impl FMC_REGISTERS_FBFALLBACK__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn BANKPWR5(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<20usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<20usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_BANKPWR5(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<20usize, 2u8>(val as u64)
         }
     }
@@ -4479,20 +4479,20 @@ impl FMC_REGISTERS_FBFALLBACK__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn BANKPWR5_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<20usize, 2u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                20usize,
+                2u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_BANKPWR5_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<20usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4500,13 +4500,13 @@ impl FMC_REGISTERS_FBFALLBACK__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn BANKPWR4(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_BANKPWR4(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 2u8>(val as u64)
         }
     }
@@ -4514,20 +4514,20 @@ impl FMC_REGISTERS_FBFALLBACK__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn BANKPWR4_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<22usize, 2u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                22usize,
+                2u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_BANKPWR4_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<22usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4535,13 +4535,13 @@ impl FMC_REGISTERS_FBFALLBACK__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn BANKPWR3(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<24usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<24usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_BANKPWR3(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<24usize, 2u8>(val as u64)
         }
     }
@@ -4549,20 +4549,20 @@ impl FMC_REGISTERS_FBFALLBACK__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn BANKPWR3_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<24usize, 2u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                24usize,
+                2u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_BANKPWR3_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<24usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4570,13 +4570,13 @@ impl FMC_REGISTERS_FBFALLBACK__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn BANKPWR2(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<26usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<26usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_BANKPWR2(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<26usize, 2u8>(val as u64)
         }
     }
@@ -4584,20 +4584,20 @@ impl FMC_REGISTERS_FBFALLBACK__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn BANKPWR2_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<26usize, 2u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                26usize,
+                2u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_BANKPWR2_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<26usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4605,13 +4605,13 @@ impl FMC_REGISTERS_FBFALLBACK__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn BANKPWR1(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<28usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<28usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_BANKPWR1(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<28usize, 2u8>(val as u64)
         }
     }
@@ -4619,20 +4619,20 @@ impl FMC_REGISTERS_FBFALLBACK__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn BANKPWR1_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<28usize, 2u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                28usize,
+                2u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_BANKPWR1_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<28usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4640,13 +4640,13 @@ impl FMC_REGISTERS_FBFALLBACK__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn BANKPWR0(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<30usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<30usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_BANKPWR0(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<30usize, 2u8>(val as u64)
         }
     }
@@ -4654,20 +4654,20 @@ impl FMC_REGISTERS_FBFALLBACK__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn BANKPWR0_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<30usize, 2u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                30usize,
+                2u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_BANKPWR0_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<30usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4690,51 +4690,51 @@ impl FMC_REGISTERS_FBFALLBACK__bindgen_ty_1 {
     ) -> __BindgenBitfieldUnit<[u8; 4usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 4u8>({
-            let _FBAC_Reserved_31_28: u32 = unsafe { ::std::mem::transmute(_FBAC_Reserved_31_28) };
+            let _FBAC_Reserved_31_28: u32 = unsafe { ::core::mem::transmute(_FBAC_Reserved_31_28) };
             _FBAC_Reserved_31_28 as u64
         });
         __bindgen_bitfield_unit.set_const::<4usize, 4u8>({
-            let FSM_PWRSAV: u32 = unsafe { ::std::mem::transmute(FSM_PWRSAV) };
+            let FSM_PWRSAV: u32 = unsafe { ::core::mem::transmute(FSM_PWRSAV) };
             FSM_PWRSAV as u64
         });
         __bindgen_bitfield_unit.set_const::<8usize, 4u8>({
-            let _FBAC_Reserved_23_20: u32 = unsafe { ::std::mem::transmute(_FBAC_Reserved_23_20) };
+            let _FBAC_Reserved_23_20: u32 = unsafe { ::core::mem::transmute(_FBAC_Reserved_23_20) };
             _FBAC_Reserved_23_20 as u64
         });
         __bindgen_bitfield_unit.set_const::<12usize, 4u8>({
-            let REG_PWRSAV: u32 = unsafe { ::std::mem::transmute(REG_PWRSAV) };
+            let REG_PWRSAV: u32 = unsafe { ::core::mem::transmute(REG_PWRSAV) };
             REG_PWRSAV as u64
         });
         __bindgen_bitfield_unit.set_const::<16usize, 2u8>({
-            let BANKPWR7: u32 = unsafe { ::std::mem::transmute(BANKPWR7) };
+            let BANKPWR7: u32 = unsafe { ::core::mem::transmute(BANKPWR7) };
             BANKPWR7 as u64
         });
         __bindgen_bitfield_unit.set_const::<18usize, 2u8>({
-            let BANKPWR6: u32 = unsafe { ::std::mem::transmute(BANKPWR6) };
+            let BANKPWR6: u32 = unsafe { ::core::mem::transmute(BANKPWR6) };
             BANKPWR6 as u64
         });
         __bindgen_bitfield_unit.set_const::<20usize, 2u8>({
-            let BANKPWR5: u32 = unsafe { ::std::mem::transmute(BANKPWR5) };
+            let BANKPWR5: u32 = unsafe { ::core::mem::transmute(BANKPWR5) };
             BANKPWR5 as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 2u8>({
-            let BANKPWR4: u32 = unsafe { ::std::mem::transmute(BANKPWR4) };
+            let BANKPWR4: u32 = unsafe { ::core::mem::transmute(BANKPWR4) };
             BANKPWR4 as u64
         });
         __bindgen_bitfield_unit.set_const::<24usize, 2u8>({
-            let BANKPWR3: u32 = unsafe { ::std::mem::transmute(BANKPWR3) };
+            let BANKPWR3: u32 = unsafe { ::core::mem::transmute(BANKPWR3) };
             BANKPWR3 as u64
         });
         __bindgen_bitfield_unit.set_const::<26usize, 2u8>({
-            let BANKPWR2: u32 = unsafe { ::std::mem::transmute(BANKPWR2) };
+            let BANKPWR2: u32 = unsafe { ::core::mem::transmute(BANKPWR2) };
             BANKPWR2 as u64
         });
         __bindgen_bitfield_unit.set_const::<28usize, 2u8>({
-            let BANKPWR1: u32 = unsafe { ::std::mem::transmute(BANKPWR1) };
+            let BANKPWR1: u32 = unsafe { ::core::mem::transmute(BANKPWR1) };
             BANKPWR1 as u64
         });
         __bindgen_bitfield_unit.set_const::<30usize, 2u8>({
-            let BANKPWR0: u32 = unsafe { ::std::mem::transmute(BANKPWR0) };
+            let BANKPWR0: u32 = unsafe { ::core::mem::transmute(BANKPWR0) };
             BANKPWR0 as u64
         });
         __bindgen_bitfield_unit
@@ -4743,13 +4743,13 @@ impl FMC_REGISTERS_FBFALLBACK__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FBFALLBACK"]
-        [::std::mem::size_of::<FMC_REGISTERS_FBFALLBACK>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FBFALLBACK>() - 4usize];
     ["Alignment of FMC_REGISTERS_FBFALLBACK"]
-        [::std::mem::align_of::<FMC_REGISTERS_FBFALLBACK>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FBFALLBACK>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FBFALLBACK::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FBFALLBACK, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FBFALLBACK, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_FBFALLBACK::FBFALLBACK_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FBFALLBACK, FBFALLBACK_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FBFALLBACK, FBFALLBACK_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the Bank/Pump Ready Register - 0x44"]
 #[repr(C)]
@@ -4767,21 +4767,21 @@ pub struct FMC_REGISTERS_FBPRDY__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FBPRDY__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FBPRDY__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FBPRDY__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FBPRDY__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FBPRDY__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FBPRDY__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_FBPRDY__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FBPRDY_Reserved_31_24(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FBPRDY_Reserved_31_24(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 8u8>(val as u64)
         }
     }
@@ -4789,9 +4789,9 @@ impl FMC_REGISTERS_FBPRDY__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FBPRDY_Reserved_31_24_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
+            ::core::mem::transmute(
                 <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 8u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
+                    ::core::ptr::addr_of!((*this)._bitfield_1),
                 ) as u32,
             )
         }
@@ -4800,9 +4800,9 @@ impl FMC_REGISTERS_FBPRDY__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FBPRDY_Reserved_31_24_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4810,13 +4810,13 @@ impl FMC_REGISTERS_FBPRDY__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn BANKBUSY(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<8usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<8usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_BANKBUSY(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<8usize, 8u8>(val as u64)
         }
     }
@@ -4824,9 +4824,9 @@ impl FMC_REGISTERS_FBPRDY__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn BANKBUSY_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
+            ::core::mem::transmute(
                 <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<8usize, 8u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
+                    ::core::ptr::addr_of!((*this)._bitfield_1),
                 ) as u32,
             )
         }
@@ -4835,9 +4835,9 @@ impl FMC_REGISTERS_FBPRDY__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_BANKBUSY_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<8usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4845,13 +4845,13 @@ impl FMC_REGISTERS_FBPRDY__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn PUMPRDY(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<16usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<16usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_PUMPRDY(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<16usize, 1u8>(val as u64)
         }
     }
@@ -4859,20 +4859,20 @@ impl FMC_REGISTERS_FBPRDY__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn PUMPRDY_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<16usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                16usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_PUMPRDY_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<16usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4880,13 +4880,13 @@ impl FMC_REGISTERS_FBPRDY__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FBPRDY_Reserved_14_08(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<17usize, 7u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<17usize, 7u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FBPRDY_Reserved_14_08(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<17usize, 7u8>(val as u64)
         }
     }
@@ -4894,20 +4894,20 @@ impl FMC_REGISTERS_FBPRDY__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FBPRDY_Reserved_14_08_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<17usize, 7u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                17usize,
+                7u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FBPRDY_Reserved_14_08_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<17usize, 7u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4915,13 +4915,13 @@ impl FMC_REGISTERS_FBPRDY__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn BANKRDY(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<24usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<24usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_BANKRDY(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<24usize, 8u8>(val as u64)
         }
     }
@@ -4929,20 +4929,20 @@ impl FMC_REGISTERS_FBPRDY__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn BANKRDY_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<24usize, 8u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                24usize,
+                8u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_BANKRDY_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<24usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4959,24 +4959,24 @@ impl FMC_REGISTERS_FBPRDY__bindgen_ty_1 {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 8u8>({
             let _FBPRDY_Reserved_31_24: u32 =
-                unsafe { ::std::mem::transmute(_FBPRDY_Reserved_31_24) };
+                unsafe { ::core::mem::transmute(_FBPRDY_Reserved_31_24) };
             _FBPRDY_Reserved_31_24 as u64
         });
         __bindgen_bitfield_unit.set_const::<8usize, 8u8>({
-            let BANKBUSY: u32 = unsafe { ::std::mem::transmute(BANKBUSY) };
+            let BANKBUSY: u32 = unsafe { ::core::mem::transmute(BANKBUSY) };
             BANKBUSY as u64
         });
         __bindgen_bitfield_unit.set_const::<16usize, 1u8>({
-            let PUMPRDY: u32 = unsafe { ::std::mem::transmute(PUMPRDY) };
+            let PUMPRDY: u32 = unsafe { ::core::mem::transmute(PUMPRDY) };
             PUMPRDY as u64
         });
         __bindgen_bitfield_unit.set_const::<17usize, 7u8>({
             let _FBPRDY_Reserved_14_08: u32 =
-                unsafe { ::std::mem::transmute(_FBPRDY_Reserved_14_08) };
+                unsafe { ::core::mem::transmute(_FBPRDY_Reserved_14_08) };
             _FBPRDY_Reserved_14_08 as u64
         });
         __bindgen_bitfield_unit.set_const::<24usize, 8u8>({
-            let BANKRDY: u32 = unsafe { ::std::mem::transmute(BANKRDY) };
+            let BANKRDY: u32 = unsafe { ::core::mem::transmute(BANKRDY) };
             BANKRDY as u64
         });
         __bindgen_bitfield_unit
@@ -4984,12 +4984,12 @@ impl FMC_REGISTERS_FBPRDY__bindgen_ty_1 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of FMC_REGISTERS_FBPRDY"][::std::mem::size_of::<FMC_REGISTERS_FBPRDY>() - 4usize];
-    ["Alignment of FMC_REGISTERS_FBPRDY"][::std::mem::align_of::<FMC_REGISTERS_FBPRDY>() - 4usize];
+    ["Size of FMC_REGISTERS_FBPRDY"][::core::mem::size_of::<FMC_REGISTERS_FBPRDY>() - 4usize];
+    ["Alignment of FMC_REGISTERS_FBPRDY"][::core::mem::align_of::<FMC_REGISTERS_FBPRDY>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FBPRDY::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FBPRDY, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FBPRDY, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_FBPRDY::FBPRDY_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FBPRDY, FBPRDY_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FBPRDY, FBPRDY_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the Pump Access Control Register 1 - 0x48"]
 #[repr(C)]
@@ -5007,21 +5007,21 @@ pub struct FMC_REGISTERS_FPAC1__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FPAC1__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FPAC1__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FPAC1__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FPAC1__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FPAC1__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FPAC1__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_FPAC1__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FPAC1_Reserved_31_27(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 5u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 5u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FPAC1_Reserved_31_27(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 5u8>(val as u64)
         }
     }
@@ -5029,9 +5029,9 @@ impl FMC_REGISTERS_FPAC1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FPAC1_Reserved_31_27_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
+            ::core::mem::transmute(
                 <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 5u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
+                    ::core::ptr::addr_of!((*this)._bitfield_1),
                 ) as u32,
             )
         }
@@ -5040,9 +5040,9 @@ impl FMC_REGISTERS_FPAC1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FPAC1_Reserved_31_27_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 5u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5050,13 +5050,13 @@ impl FMC_REGISTERS_FPAC1__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn PSBEEP(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<5usize, 11u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<5usize, 11u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_PSBEEP(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<5usize, 11u8>(val as u64)
         }
     }
@@ -5064,20 +5064,20 @@ impl FMC_REGISTERS_FPAC1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn PSBEEP_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<5usize, 11u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                5usize,
+                11u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_PSBEEP_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<5usize, 11u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5085,13 +5085,13 @@ impl FMC_REGISTERS_FPAC1__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FPAC1_Reserved_15_01(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<16usize, 15u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<16usize, 15u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FPAC1_Reserved_15_01(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<16usize, 15u8>(val as u64)
         }
     }
@@ -5099,10 +5099,10 @@ impl FMC_REGISTERS_FPAC1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FPAC1_Reserved_15_01_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
                 16usize,
                 15u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -5110,9 +5110,9 @@ impl FMC_REGISTERS_FPAC1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FPAC1_Reserved_15_01_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<16usize, 15u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5120,13 +5120,13 @@ impl FMC_REGISTERS_FPAC1__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn PUMPPWR(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<31usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<31usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_PUMPPWR(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<31usize, 1u8>(val as u64)
         }
     }
@@ -5134,20 +5134,20 @@ impl FMC_REGISTERS_FPAC1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn PUMPPWR_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<31usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                31usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_PUMPPWR_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<31usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5163,20 +5163,20 @@ impl FMC_REGISTERS_FPAC1__bindgen_ty_1 {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 5u8>({
             let _FPAC1_Reserved_31_27: u32 =
-                unsafe { ::std::mem::transmute(_FPAC1_Reserved_31_27) };
+                unsafe { ::core::mem::transmute(_FPAC1_Reserved_31_27) };
             _FPAC1_Reserved_31_27 as u64
         });
         __bindgen_bitfield_unit.set_const::<5usize, 11u8>({
-            let PSBEEP: u32 = unsafe { ::std::mem::transmute(PSBEEP) };
+            let PSBEEP: u32 = unsafe { ::core::mem::transmute(PSBEEP) };
             PSBEEP as u64
         });
         __bindgen_bitfield_unit.set_const::<16usize, 15u8>({
             let _FPAC1_Reserved_15_01: u32 =
-                unsafe { ::std::mem::transmute(_FPAC1_Reserved_15_01) };
+                unsafe { ::core::mem::transmute(_FPAC1_Reserved_15_01) };
             _FPAC1_Reserved_15_01 as u64
         });
         __bindgen_bitfield_unit.set_const::<31usize, 1u8>({
-            let PUMPPWR: u32 = unsafe { ::std::mem::transmute(PUMPPWR) };
+            let PUMPPWR: u32 = unsafe { ::core::mem::transmute(PUMPPWR) };
             PUMPPWR as u64
         });
         __bindgen_bitfield_unit
@@ -5184,12 +5184,12 @@ impl FMC_REGISTERS_FPAC1__bindgen_ty_1 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of FMC_REGISTERS_FPAC1"][::std::mem::size_of::<FMC_REGISTERS_FPAC1>() - 4usize];
-    ["Alignment of FMC_REGISTERS_FPAC1"][::std::mem::align_of::<FMC_REGISTERS_FPAC1>() - 4usize];
+    ["Size of FMC_REGISTERS_FPAC1"][::core::mem::size_of::<FMC_REGISTERS_FPAC1>() - 4usize];
+    ["Alignment of FMC_REGISTERS_FPAC1"][::core::mem::align_of::<FMC_REGISTERS_FPAC1>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FPAC1::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FPAC1, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FPAC1, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_FPAC1::FPAC1_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FPAC1, FPAC1_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FPAC1, FPAC1_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the Pump Access Control Register 2 - 0x4C"]
 #[repr(C)]
@@ -5207,21 +5207,21 @@ pub struct FMC_REGISTERS_FPAC2__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FPAC2__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FPAC2__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FPAC2__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FPAC2__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FPAC2__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FPAC2__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_FPAC2__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FPAC2_Reserved_31_16(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 16u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 16u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FPAC2_Reserved_31_16(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 16u8>(val as u64)
         }
     }
@@ -5229,20 +5229,20 @@ impl FMC_REGISTERS_FPAC2__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FPAC2_Reserved_31_16_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 16u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                0usize,
+                16u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FPAC2_Reserved_31_16_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 16u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5250,13 +5250,13 @@ impl FMC_REGISTERS_FPAC2__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn PAGP(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<16usize, 16u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<16usize, 16u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_PAGP(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<16usize, 16u8>(val as u64)
         }
     }
@@ -5264,10 +5264,10 @@ impl FMC_REGISTERS_FPAC2__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn PAGP_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
                 16usize,
                 16u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -5275,9 +5275,9 @@ impl FMC_REGISTERS_FPAC2__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_PAGP_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<16usize, 16u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5291,11 +5291,11 @@ impl FMC_REGISTERS_FPAC2__bindgen_ty_1 {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 16u8>({
             let _FPAC2_Reserved_31_16: u32 =
-                unsafe { ::std::mem::transmute(_FPAC2_Reserved_31_16) };
+                unsafe { ::core::mem::transmute(_FPAC2_Reserved_31_16) };
             _FPAC2_Reserved_31_16 as u64
         });
         __bindgen_bitfield_unit.set_const::<16usize, 16u8>({
-            let PAGP: u32 = unsafe { ::std::mem::transmute(PAGP) };
+            let PAGP: u32 = unsafe { ::core::mem::transmute(PAGP) };
             PAGP as u64
         });
         __bindgen_bitfield_unit
@@ -5303,12 +5303,12 @@ impl FMC_REGISTERS_FPAC2__bindgen_ty_1 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of FMC_REGISTERS_FPAC2"][::std::mem::size_of::<FMC_REGISTERS_FPAC2>() - 4usize];
-    ["Alignment of FMC_REGISTERS_FPAC2"][::std::mem::align_of::<FMC_REGISTERS_FPAC2>() - 4usize];
+    ["Size of FMC_REGISTERS_FPAC2"][::core::mem::size_of::<FMC_REGISTERS_FPAC2>() - 4usize];
+    ["Alignment of FMC_REGISTERS_FPAC2"][::core::mem::align_of::<FMC_REGISTERS_FPAC2>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FPAC2::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FPAC2, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FPAC2, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_FPAC2::FPAC2_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FPAC2, FPAC2_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FPAC2, FPAC2_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the Module Access Control Register - 0x50"]
 #[repr(C)]
@@ -5326,21 +5326,21 @@ pub struct FMC_REGISTERS_FMAC__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FMAC__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FMAC__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FMAC__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FMAC__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FMAC__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FMAC__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_FMAC__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FMAC_Reserved_31_03(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 29u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 29u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FMAC_Reserved_31_03(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 29u8>(val as u64)
         }
     }
@@ -5348,20 +5348,20 @@ impl FMC_REGISTERS_FMAC__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FMAC_Reserved_31_03_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 29u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                0usize,
+                29u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FMAC_Reserved_31_03_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 29u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5369,13 +5369,13 @@ impl FMC_REGISTERS_FMAC__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn BANK(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<29usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<29usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_BANK(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<29usize, 3u8>(val as u64)
         }
     }
@@ -5383,20 +5383,20 @@ impl FMC_REGISTERS_FMAC__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn BANK_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<29usize, 3u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                29usize,
+                3u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_BANK_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<29usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5409,11 +5409,11 @@ impl FMC_REGISTERS_FMAC__bindgen_ty_1 {
     ) -> __BindgenBitfieldUnit<[u8; 4usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 29u8>({
-            let _FMAC_Reserved_31_03: u32 = unsafe { ::std::mem::transmute(_FMAC_Reserved_31_03) };
+            let _FMAC_Reserved_31_03: u32 = unsafe { ::core::mem::transmute(_FMAC_Reserved_31_03) };
             _FMAC_Reserved_31_03 as u64
         });
         __bindgen_bitfield_unit.set_const::<29usize, 3u8>({
-            let BANK: u32 = unsafe { ::std::mem::transmute(BANK) };
+            let BANK: u32 = unsafe { ::core::mem::transmute(BANK) };
             BANK as u64
         });
         __bindgen_bitfield_unit
@@ -5421,12 +5421,12 @@ impl FMC_REGISTERS_FMAC__bindgen_ty_1 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of FMC_REGISTERS_FMAC"][::std::mem::size_of::<FMC_REGISTERS_FMAC>() - 4usize];
-    ["Alignment of FMC_REGISTERS_FMAC"][::std::mem::align_of::<FMC_REGISTERS_FMAC>() - 4usize];
+    ["Size of FMC_REGISTERS_FMAC"][::core::mem::size_of::<FMC_REGISTERS_FMAC>() - 4usize];
+    ["Alignment of FMC_REGISTERS_FMAC"][::core::mem::align_of::<FMC_REGISTERS_FMAC>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FMAC::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FMAC, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FMAC, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_FMAC::FMAC_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FMAC, FMAC_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FMAC, FMAC_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the Module Status Register - 0x54"]
 #[repr(C)]
@@ -5444,21 +5444,21 @@ pub struct FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FMSTAT__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FMSTAT__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FMSTAT__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FMSTAT__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FMSTAT__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FMSTAT__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FMSTAT_Reserved_31_18(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 14u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 14u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FMSTAT_Reserved_31_18(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 14u8>(val as u64)
         }
     }
@@ -5466,20 +5466,20 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FMSTAT_Reserved_31_18_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 14u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                0usize,
+                14u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FMSTAT_Reserved_31_18_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 14u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5487,13 +5487,13 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn RVSUSP(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<14usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<14usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_RVSUSP(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<14usize, 1u8>(val as u64)
         }
     }
@@ -5501,20 +5501,20 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn RVSUSP_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<14usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                14usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_RVSUSP_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<14usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5522,13 +5522,13 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn RDVER(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<15usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<15usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_RDVER(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<15usize, 1u8>(val as u64)
         }
     }
@@ -5536,20 +5536,20 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn RDVER_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<15usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                15usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_RDVER_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<15usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5557,13 +5557,13 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn RVF(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<16usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<16usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_RVF(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<16usize, 1u8>(val as u64)
         }
     }
@@ -5571,20 +5571,20 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn RVF_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<16usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                16usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_RVF_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<16usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5592,13 +5592,13 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn ILA(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<17usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<17usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_ILA(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<17usize, 1u8>(val as u64)
         }
     }
@@ -5606,20 +5606,20 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn ILA_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<17usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                17usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_ILA_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<17usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5627,13 +5627,13 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn DBT(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<18usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<18usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_DBT(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<18usize, 1u8>(val as u64)
         }
     }
@@ -5641,20 +5641,20 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn DBT_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<18usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                18usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_DBT_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<18usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5662,13 +5662,13 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn PGV(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<19usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<19usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_PGV(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<19usize, 1u8>(val as u64)
         }
     }
@@ -5676,20 +5676,20 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn PGV_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<19usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                19usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_PGV_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<19usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5697,13 +5697,13 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn PCV(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<20usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<20usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_PCV(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<20usize, 1u8>(val as u64)
         }
     }
@@ -5711,20 +5711,20 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn PCV_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<20usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                20usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_PCV_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<20usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5732,13 +5732,13 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn EV(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<21usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<21usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_EV(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<21usize, 1u8>(val as u64)
         }
     }
@@ -5746,20 +5746,20 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn EV_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<21usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                21usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_EV_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<21usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5767,13 +5767,13 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn CV(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_CV(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -5781,20 +5781,20 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn CV_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<22usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                22usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_CV_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5802,13 +5802,13 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn BUSY(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<23usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<23usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_BUSY(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<23usize, 1u8>(val as u64)
         }
     }
@@ -5816,20 +5816,20 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn BUSY_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<23usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                23usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_BUSY_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<23usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5837,13 +5837,13 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn ERS(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<24usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<24usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_ERS(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<24usize, 1u8>(val as u64)
         }
     }
@@ -5851,20 +5851,20 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn ERS_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<24usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                24usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_ERS_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<24usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5872,13 +5872,13 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn PGM(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<25usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<25usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_PGM(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<25usize, 1u8>(val as u64)
         }
     }
@@ -5886,20 +5886,20 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn PGM_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<25usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                25usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_PGM_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<25usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5907,13 +5907,13 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn INVDAT(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<26usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<26usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_INVDAT(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<26usize, 1u8>(val as u64)
         }
     }
@@ -5921,20 +5921,20 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn INVDAT_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<26usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                26usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_INVDAT_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<26usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5942,13 +5942,13 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn CSTAT(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<27usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<27usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_CSTAT(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<27usize, 1u8>(val as u64)
         }
     }
@@ -5956,20 +5956,20 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn CSTAT_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<27usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                27usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_CSTAT_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<27usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5977,13 +5977,13 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn VOLSTAT(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<28usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<28usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_VOLSTAT(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<28usize, 1u8>(val as u64)
         }
     }
@@ -5991,20 +5991,20 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn VOLSTAT_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<28usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                28usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_VOLSTAT_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<28usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6012,13 +6012,13 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn ESUSP(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<29usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<29usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_ESUSP(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<29usize, 1u8>(val as u64)
         }
     }
@@ -6026,20 +6026,20 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn ESUSP_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<29usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                29usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_ESUSP_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<29usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6047,13 +6047,13 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn PSUSP(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<30usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<30usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_PSUSP(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<30usize, 1u8>(val as u64)
         }
     }
@@ -6061,20 +6061,20 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn PSUSP_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<30usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                30usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_PSUSP_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<30usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6082,13 +6082,13 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn SLOCK(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<31usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<31usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_SLOCK(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<31usize, 1u8>(val as u64)
         }
     }
@@ -6096,20 +6096,20 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn SLOCK_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<31usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                31usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_SLOCK_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<31usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6140,79 +6140,79 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 14u8>({
             let _FMSTAT_Reserved_31_18: u32 =
-                unsafe { ::std::mem::transmute(_FMSTAT_Reserved_31_18) };
+                unsafe { ::core::mem::transmute(_FMSTAT_Reserved_31_18) };
             _FMSTAT_Reserved_31_18 as u64
         });
         __bindgen_bitfield_unit.set_const::<14usize, 1u8>({
-            let RVSUSP: u32 = unsafe { ::std::mem::transmute(RVSUSP) };
+            let RVSUSP: u32 = unsafe { ::core::mem::transmute(RVSUSP) };
             RVSUSP as u64
         });
         __bindgen_bitfield_unit.set_const::<15usize, 1u8>({
-            let RDVER: u32 = unsafe { ::std::mem::transmute(RDVER) };
+            let RDVER: u32 = unsafe { ::core::mem::transmute(RDVER) };
             RDVER as u64
         });
         __bindgen_bitfield_unit.set_const::<16usize, 1u8>({
-            let RVF: u32 = unsafe { ::std::mem::transmute(RVF) };
+            let RVF: u32 = unsafe { ::core::mem::transmute(RVF) };
             RVF as u64
         });
         __bindgen_bitfield_unit.set_const::<17usize, 1u8>({
-            let ILA: u32 = unsafe { ::std::mem::transmute(ILA) };
+            let ILA: u32 = unsafe { ::core::mem::transmute(ILA) };
             ILA as u64
         });
         __bindgen_bitfield_unit.set_const::<18usize, 1u8>({
-            let DBT: u32 = unsafe { ::std::mem::transmute(DBT) };
+            let DBT: u32 = unsafe { ::core::mem::transmute(DBT) };
             DBT as u64
         });
         __bindgen_bitfield_unit.set_const::<19usize, 1u8>({
-            let PGV: u32 = unsafe { ::std::mem::transmute(PGV) };
+            let PGV: u32 = unsafe { ::core::mem::transmute(PGV) };
             PGV as u64
         });
         __bindgen_bitfield_unit.set_const::<20usize, 1u8>({
-            let PCV: u32 = unsafe { ::std::mem::transmute(PCV) };
+            let PCV: u32 = unsafe { ::core::mem::transmute(PCV) };
             PCV as u64
         });
         __bindgen_bitfield_unit.set_const::<21usize, 1u8>({
-            let EV: u32 = unsafe { ::std::mem::transmute(EV) };
+            let EV: u32 = unsafe { ::core::mem::transmute(EV) };
             EV as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let CV: u32 = unsafe { ::std::mem::transmute(CV) };
+            let CV: u32 = unsafe { ::core::mem::transmute(CV) };
             CV as u64
         });
         __bindgen_bitfield_unit.set_const::<23usize, 1u8>({
-            let BUSY: u32 = unsafe { ::std::mem::transmute(BUSY) };
+            let BUSY: u32 = unsafe { ::core::mem::transmute(BUSY) };
             BUSY as u64
         });
         __bindgen_bitfield_unit.set_const::<24usize, 1u8>({
-            let ERS: u32 = unsafe { ::std::mem::transmute(ERS) };
+            let ERS: u32 = unsafe { ::core::mem::transmute(ERS) };
             ERS as u64
         });
         __bindgen_bitfield_unit.set_const::<25usize, 1u8>({
-            let PGM: u32 = unsafe { ::std::mem::transmute(PGM) };
+            let PGM: u32 = unsafe { ::core::mem::transmute(PGM) };
             PGM as u64
         });
         __bindgen_bitfield_unit.set_const::<26usize, 1u8>({
-            let INVDAT: u32 = unsafe { ::std::mem::transmute(INVDAT) };
+            let INVDAT: u32 = unsafe { ::core::mem::transmute(INVDAT) };
             INVDAT as u64
         });
         __bindgen_bitfield_unit.set_const::<27usize, 1u8>({
-            let CSTAT: u32 = unsafe { ::std::mem::transmute(CSTAT) };
+            let CSTAT: u32 = unsafe { ::core::mem::transmute(CSTAT) };
             CSTAT as u64
         });
         __bindgen_bitfield_unit.set_const::<28usize, 1u8>({
-            let VOLSTAT: u32 = unsafe { ::std::mem::transmute(VOLSTAT) };
+            let VOLSTAT: u32 = unsafe { ::core::mem::transmute(VOLSTAT) };
             VOLSTAT as u64
         });
         __bindgen_bitfield_unit.set_const::<29usize, 1u8>({
-            let ESUSP: u32 = unsafe { ::std::mem::transmute(ESUSP) };
+            let ESUSP: u32 = unsafe { ::core::mem::transmute(ESUSP) };
             ESUSP as u64
         });
         __bindgen_bitfield_unit.set_const::<30usize, 1u8>({
-            let PSUSP: u32 = unsafe { ::std::mem::transmute(PSUSP) };
+            let PSUSP: u32 = unsafe { ::core::mem::transmute(PSUSP) };
             PSUSP as u64
         });
         __bindgen_bitfield_unit.set_const::<31usize, 1u8>({
-            let SLOCK: u32 = unsafe { ::std::mem::transmute(SLOCK) };
+            let SLOCK: u32 = unsafe { ::core::mem::transmute(SLOCK) };
             SLOCK as u64
         });
         __bindgen_bitfield_unit
@@ -6220,12 +6220,12 @@ impl FMC_REGISTERS_FMSTAT__bindgen_ty_1 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of FMC_REGISTERS_FMSTAT"][::std::mem::size_of::<FMC_REGISTERS_FMSTAT>() - 4usize];
-    ["Alignment of FMC_REGISTERS_FMSTAT"][::std::mem::align_of::<FMC_REGISTERS_FMSTAT>() - 4usize];
+    ["Size of FMC_REGISTERS_FMSTAT"][::core::mem::size_of::<FMC_REGISTERS_FMSTAT>() - 4usize];
+    ["Alignment of FMC_REGISTERS_FMSTAT"][::core::mem::align_of::<FMC_REGISTERS_FMSTAT>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FMSTAT::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FMSTAT, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FMSTAT, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_FMSTAT::FMSTAT_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FMSTAT, FMSTAT_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FMSTAT, FMSTAT_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the EEPROM Emulation Data MSW Register - 0x58"]
 #[repr(C)]
@@ -6235,11 +6235,11 @@ pub union FMC_REGISTERS_FEMU_DMSW {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of FMC_REGISTERS_FEMU_DMSW"][::std::mem::size_of::<FMC_REGISTERS_FEMU_DMSW>() - 4usize];
+    ["Size of FMC_REGISTERS_FEMU_DMSW"][::core::mem::size_of::<FMC_REGISTERS_FEMU_DMSW>() - 4usize];
     ["Alignment of FMC_REGISTERS_FEMU_DMSW"]
-        [::std::mem::align_of::<FMC_REGISTERS_FEMU_DMSW>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FEMU_DMSW>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FEMU_DMSW::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FEMU_DMSW, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FEMU_DMSW, u32Register) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the EEPROM Emulation Data LSW Register - 0x5C"]
 #[repr(C)]
@@ -6249,11 +6249,11 @@ pub union FMC_REGISTERS_FEMU_DLSW {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of FMC_REGISTERS_FEMU_DLSW"][::std::mem::size_of::<FMC_REGISTERS_FEMU_DLSW>() - 4usize];
+    ["Size of FMC_REGISTERS_FEMU_DLSW"][::core::mem::size_of::<FMC_REGISTERS_FEMU_DLSW>() - 4usize];
     ["Alignment of FMC_REGISTERS_FEMU_DLSW"]
-        [::std::mem::align_of::<FMC_REGISTERS_FEMU_DLSW>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FEMU_DLSW>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FEMU_DLSW::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FEMU_DLSW, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FEMU_DLSW, u32Register) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the EEPROM Emulation ECC Register - 0x60"]
 #[repr(C)]
@@ -6271,21 +6271,21 @@ pub struct FMC_REGISTERS_FEMU_ECC__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FEMU_ECC__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FEMU_ECC__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FEMU_ECC__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FEMU_ECC__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FEMU_ECC__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FEMU_ECC__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_FEMU_ECC__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FEMU_ECC_Reserved_31_08(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 24u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 24u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FEMU_ECC_Reserved_31_08(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 24u8>(val as u64)
         }
     }
@@ -6293,20 +6293,20 @@ impl FMC_REGISTERS_FEMU_ECC__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FEMU_ECC_Reserved_31_08_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 24u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                0usize,
+                24u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FEMU_ECC_Reserved_31_08_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 24u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6314,13 +6314,13 @@ impl FMC_REGISTERS_FEMU_ECC__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn EMU_ECC(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<24usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<24usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_EMU_ECC(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<24usize, 8u8>(val as u64)
         }
     }
@@ -6328,20 +6328,20 @@ impl FMC_REGISTERS_FEMU_ECC__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn EMU_ECC_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<24usize, 8u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                24usize,
+                8u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_EMU_ECC_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<24usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6355,11 +6355,11 @@ impl FMC_REGISTERS_FEMU_ECC__bindgen_ty_1 {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 24u8>({
             let _FEMU_ECC_Reserved_31_08: u32 =
-                unsafe { ::std::mem::transmute(_FEMU_ECC_Reserved_31_08) };
+                unsafe { ::core::mem::transmute(_FEMU_ECC_Reserved_31_08) };
             _FEMU_ECC_Reserved_31_08 as u64
         });
         __bindgen_bitfield_unit.set_const::<24usize, 8u8>({
-            let EMU_ECC: u32 = unsafe { ::std::mem::transmute(EMU_ECC) };
+            let EMU_ECC: u32 = unsafe { ::core::mem::transmute(EMU_ECC) };
             EMU_ECC as u64
         });
         __bindgen_bitfield_unit
@@ -6367,13 +6367,13 @@ impl FMC_REGISTERS_FEMU_ECC__bindgen_ty_1 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of FMC_REGISTERS_FEMU_ECC"][::std::mem::size_of::<FMC_REGISTERS_FEMU_ECC>() - 4usize];
+    ["Size of FMC_REGISTERS_FEMU_ECC"][::core::mem::size_of::<FMC_REGISTERS_FEMU_ECC>() - 4usize];
     ["Alignment of FMC_REGISTERS_FEMU_ECC"]
-        [::std::mem::align_of::<FMC_REGISTERS_FEMU_ECC>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FEMU_ECC>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FEMU_ECC::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FEMU_ECC, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FEMU_ECC, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_FEMU_ECC::FEMU_ECC_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FEMU_ECC, FEMU_ECC_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FEMU_ECC, FEMU_ECC_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the EEPROM Emulation Address Register - 0x68"]
 #[repr(C)]
@@ -6391,21 +6391,21 @@ pub struct FMC_REGISTERS_FEMU_ADDR__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FEMU_ADDR__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FEMU_ADDR__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FEMU_ADDR__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FEMU_ADDR__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FEMU_ADDR__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FEMU_ADDR__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_FEMU_ADDR__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FEMU_ADDR_Reserved_31_22(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 10u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 10u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FEMU_ADDR_Reserved_31_22(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 10u8>(val as u64)
         }
     }
@@ -6413,20 +6413,20 @@ impl FMC_REGISTERS_FEMU_ADDR__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FEMU_ADDR_Reserved_31_22_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 10u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                0usize,
+                10u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FEMU_ADDR_Reserved_31_22_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 10u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6434,13 +6434,13 @@ impl FMC_REGISTERS_FEMU_ADDR__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn EMU_ADDR(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<10usize, 22u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<10usize, 22u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_EMU_ADDR(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<10usize, 22u8>(val as u64)
         }
     }
@@ -6448,10 +6448,10 @@ impl FMC_REGISTERS_FEMU_ADDR__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn EMU_ADDR_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
                 10usize,
                 22u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -6459,9 +6459,9 @@ impl FMC_REGISTERS_FEMU_ADDR__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_EMU_ADDR_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<10usize, 22u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6475,11 +6475,11 @@ impl FMC_REGISTERS_FEMU_ADDR__bindgen_ty_1 {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 10u8>({
             let _FEMU_ADDR_Reserved_31_22: u32 =
-                unsafe { ::std::mem::transmute(_FEMU_ADDR_Reserved_31_22) };
+                unsafe { ::core::mem::transmute(_FEMU_ADDR_Reserved_31_22) };
             _FEMU_ADDR_Reserved_31_22 as u64
         });
         __bindgen_bitfield_unit.set_const::<10usize, 22u8>({
-            let EMU_ADDR: u32 = unsafe { ::std::mem::transmute(EMU_ADDR) };
+            let EMU_ADDR: u32 = unsafe { ::core::mem::transmute(EMU_ADDR) };
             EMU_ADDR as u64
         });
         __bindgen_bitfield_unit
@@ -6487,13 +6487,13 @@ impl FMC_REGISTERS_FEMU_ADDR__bindgen_ty_1 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of FMC_REGISTERS_FEMU_ADDR"][::std::mem::size_of::<FMC_REGISTERS_FEMU_ADDR>() - 4usize];
+    ["Size of FMC_REGISTERS_FEMU_ADDR"][::core::mem::size_of::<FMC_REGISTERS_FEMU_ADDR>() - 4usize];
     ["Alignment of FMC_REGISTERS_FEMU_ADDR"]
-        [::std::mem::align_of::<FMC_REGISTERS_FEMU_ADDR>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FEMU_ADDR>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FEMU_ADDR::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FEMU_ADDR, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FEMU_ADDR, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_FEMU_ADDR::FEMU_ADDR_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FEMU_ADDR, FEMU_ADDR_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FEMU_ADDR, FEMU_ADDR_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the Diagnostic Control Register - 0x6C"]
 #[repr(C)]
@@ -6511,21 +6511,21 @@ pub struct FMC_REGISTERS_FDIAGCTRL__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FDIAGCTRL__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FDIAGCTRL__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FDIAGCTRL__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FDIAGCTRL__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FDIAGCTRL__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FDIAGCTRL__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_FDIAGCTRL__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FDIAGCTRL_Reserved_31_25(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 7u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 7u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FDIAGCTRL_Reserved_31_25(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 7u8>(val as u64)
         }
     }
@@ -6533,9 +6533,9 @@ impl FMC_REGISTERS_FDIAGCTRL__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FDIAGCTRL_Reserved_31_25_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
+            ::core::mem::transmute(
                 <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 7u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
+                    ::core::ptr::addr_of!((*this)._bitfield_1),
                 ) as u32,
             )
         }
@@ -6544,9 +6544,9 @@ impl FMC_REGISTERS_FDIAGCTRL__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FDIAGCTRL_Reserved_31_25_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 7u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6554,13 +6554,13 @@ impl FMC_REGISTERS_FDIAGCTRL__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn DIAG_TRIG(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<7usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<7usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_DIAG_TRIG(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<7usize, 1u8>(val as u64)
         }
     }
@@ -6568,9 +6568,9 @@ impl FMC_REGISTERS_FDIAGCTRL__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn DIAG_TRIG_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
+            ::core::mem::transmute(
                 <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<7usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
+                    ::core::ptr::addr_of!((*this)._bitfield_1),
                 ) as u32,
             )
         }
@@ -6579,9 +6579,9 @@ impl FMC_REGISTERS_FDIAGCTRL__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_DIAG_TRIG_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<7usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6589,13 +6589,13 @@ impl FMC_REGISTERS_FDIAGCTRL__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FDIAGCTRL_Reserved_23_20(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<8usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<8usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FDIAGCTRL_Reserved_23_20(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<8usize, 4u8>(val as u64)
         }
     }
@@ -6603,9 +6603,9 @@ impl FMC_REGISTERS_FDIAGCTRL__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FDIAGCTRL_Reserved_23_20_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
+            ::core::mem::transmute(
                 <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<8usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
+                    ::core::ptr::addr_of!((*this)._bitfield_1),
                 ) as u32,
             )
         }
@@ -6614,9 +6614,9 @@ impl FMC_REGISTERS_FDIAGCTRL__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FDIAGCTRL_Reserved_23_20_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<8usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6624,13 +6624,13 @@ impl FMC_REGISTERS_FDIAGCTRL__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn DIAG_EN_KEY(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<12usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<12usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_DIAG_EN_KEY(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<12usize, 4u8>(val as u64)
         }
     }
@@ -6638,20 +6638,20 @@ impl FMC_REGISTERS_FDIAGCTRL__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn DIAG_EN_KEY_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<12usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                12usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_DIAG_EN_KEY_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<12usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6659,13 +6659,13 @@ impl FMC_REGISTERS_FDIAGCTRL__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FDIAGCTRL_Reserved_15(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<16usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<16usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FDIAGCTRL_Reserved_15(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<16usize, 1u8>(val as u64)
         }
     }
@@ -6673,20 +6673,20 @@ impl FMC_REGISTERS_FDIAGCTRL__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FDIAGCTRL_Reserved_15_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<16usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                16usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FDIAGCTRL_Reserved_15_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<16usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6694,13 +6694,13 @@ impl FMC_REGISTERS_FDIAGCTRL__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn DIAG_ECC_SEL(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<17usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<17usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_DIAG_ECC_SEL(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<17usize, 3u8>(val as u64)
         }
     }
@@ -6708,20 +6708,20 @@ impl FMC_REGISTERS_FDIAGCTRL__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn DIAG_ECC_SEL_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<17usize, 3u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                17usize,
+                3u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_DIAG_ECC_SEL_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<17usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6729,13 +6729,13 @@ impl FMC_REGISTERS_FDIAGCTRL__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FDIAGCTRL_Reserved_11_10(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<20usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<20usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FDIAGCTRL_Reserved_11_10(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<20usize, 2u8>(val as u64)
         }
     }
@@ -6743,20 +6743,20 @@ impl FMC_REGISTERS_FDIAGCTRL__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FDIAGCTRL_Reserved_11_10_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<20usize, 2u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                20usize,
+                2u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FDIAGCTRL_Reserved_11_10_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<20usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6764,13 +6764,13 @@ impl FMC_REGISTERS_FDIAGCTRL__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn DIAG_BUF_SEL(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_DIAG_BUF_SEL(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 2u8>(val as u64)
         }
     }
@@ -6778,20 +6778,20 @@ impl FMC_REGISTERS_FDIAGCTRL__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn DIAG_BUF_SEL_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<22usize, 2u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                22usize,
+                2u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_DIAG_BUF_SEL_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<22usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6799,13 +6799,13 @@ impl FMC_REGISTERS_FDIAGCTRL__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FDIAGCTRL_Reserved_07_03(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<24usize, 5u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<24usize, 5u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FDIAGCTRL_Reserved_07_03(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<24usize, 5u8>(val as u64)
         }
     }
@@ -6813,20 +6813,20 @@ impl FMC_REGISTERS_FDIAGCTRL__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FDIAGCTRL_Reserved_07_03_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<24usize, 5u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                24usize,
+                5u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FDIAGCTRL_Reserved_07_03_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<24usize, 5u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6834,13 +6834,13 @@ impl FMC_REGISTERS_FDIAGCTRL__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn DIAGMODE(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<29usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<29usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_DIAGMODE(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<29usize, 3u8>(val as u64)
         }
     }
@@ -6848,20 +6848,20 @@ impl FMC_REGISTERS_FDIAGCTRL__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn DIAGMODE_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<29usize, 3u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                29usize,
+                3u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_DIAGMODE_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<29usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6883,47 +6883,47 @@ impl FMC_REGISTERS_FDIAGCTRL__bindgen_ty_1 {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 7u8>({
             let _FDIAGCTRL_Reserved_31_25: u32 =
-                unsafe { ::std::mem::transmute(_FDIAGCTRL_Reserved_31_25) };
+                unsafe { ::core::mem::transmute(_FDIAGCTRL_Reserved_31_25) };
             _FDIAGCTRL_Reserved_31_25 as u64
         });
         __bindgen_bitfield_unit.set_const::<7usize, 1u8>({
-            let DIAG_TRIG: u32 = unsafe { ::std::mem::transmute(DIAG_TRIG) };
+            let DIAG_TRIG: u32 = unsafe { ::core::mem::transmute(DIAG_TRIG) };
             DIAG_TRIG as u64
         });
         __bindgen_bitfield_unit.set_const::<8usize, 4u8>({
             let _FDIAGCTRL_Reserved_23_20: u32 =
-                unsafe { ::std::mem::transmute(_FDIAGCTRL_Reserved_23_20) };
+                unsafe { ::core::mem::transmute(_FDIAGCTRL_Reserved_23_20) };
             _FDIAGCTRL_Reserved_23_20 as u64
         });
         __bindgen_bitfield_unit.set_const::<12usize, 4u8>({
-            let DIAG_EN_KEY: u32 = unsafe { ::std::mem::transmute(DIAG_EN_KEY) };
+            let DIAG_EN_KEY: u32 = unsafe { ::core::mem::transmute(DIAG_EN_KEY) };
             DIAG_EN_KEY as u64
         });
         __bindgen_bitfield_unit.set_const::<16usize, 1u8>({
             let _FDIAGCTRL_Reserved_15: u32 =
-                unsafe { ::std::mem::transmute(_FDIAGCTRL_Reserved_15) };
+                unsafe { ::core::mem::transmute(_FDIAGCTRL_Reserved_15) };
             _FDIAGCTRL_Reserved_15 as u64
         });
         __bindgen_bitfield_unit.set_const::<17usize, 3u8>({
-            let DIAG_ECC_SEL: u32 = unsafe { ::std::mem::transmute(DIAG_ECC_SEL) };
+            let DIAG_ECC_SEL: u32 = unsafe { ::core::mem::transmute(DIAG_ECC_SEL) };
             DIAG_ECC_SEL as u64
         });
         __bindgen_bitfield_unit.set_const::<20usize, 2u8>({
             let _FDIAGCTRL_Reserved_11_10: u32 =
-                unsafe { ::std::mem::transmute(_FDIAGCTRL_Reserved_11_10) };
+                unsafe { ::core::mem::transmute(_FDIAGCTRL_Reserved_11_10) };
             _FDIAGCTRL_Reserved_11_10 as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 2u8>({
-            let DIAG_BUF_SEL: u32 = unsafe { ::std::mem::transmute(DIAG_BUF_SEL) };
+            let DIAG_BUF_SEL: u32 = unsafe { ::core::mem::transmute(DIAG_BUF_SEL) };
             DIAG_BUF_SEL as u64
         });
         __bindgen_bitfield_unit.set_const::<24usize, 5u8>({
             let _FDIAGCTRL_Reserved_07_03: u32 =
-                unsafe { ::std::mem::transmute(_FDIAGCTRL_Reserved_07_03) };
+                unsafe { ::core::mem::transmute(_FDIAGCTRL_Reserved_07_03) };
             _FDIAGCTRL_Reserved_07_03 as u64
         });
         __bindgen_bitfield_unit.set_const::<29usize, 3u8>({
-            let DIAGMODE: u32 = unsafe { ::std::mem::transmute(DIAGMODE) };
+            let DIAGMODE: u32 = unsafe { ::core::mem::transmute(DIAGMODE) };
             DIAGMODE as u64
         });
         __bindgen_bitfield_unit
@@ -6931,13 +6931,13 @@ impl FMC_REGISTERS_FDIAGCTRL__bindgen_ty_1 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of FMC_REGISTERS_FDIAGCTRL"][::std::mem::size_of::<FMC_REGISTERS_FDIAGCTRL>() - 4usize];
+    ["Size of FMC_REGISTERS_FDIAGCTRL"][::core::mem::size_of::<FMC_REGISTERS_FDIAGCTRL>() - 4usize];
     ["Alignment of FMC_REGISTERS_FDIAGCTRL"]
-        [::std::mem::align_of::<FMC_REGISTERS_FDIAGCTRL>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FDIAGCTRL>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FDIAGCTRL::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FDIAGCTRL, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FDIAGCTRL, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_FDIAGCTRL::FDIAGCTRL_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FDIAGCTRL, FDIAGCTRL_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FDIAGCTRL, FDIAGCTRL_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the Uncorrected Raw Data High Register - 0x70"]
 #[repr(C)]
@@ -6948,11 +6948,11 @@ pub union FMC_REGISTERS_FRAW_DATAH {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FRAW_DATAH"]
-        [::std::mem::size_of::<FMC_REGISTERS_FRAW_DATAH>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FRAW_DATAH>() - 4usize];
     ["Alignment of FMC_REGISTERS_FRAW_DATAH"]
-        [::std::mem::align_of::<FMC_REGISTERS_FRAW_DATAH>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FRAW_DATAH>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FRAW_DATAH::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FRAW_DATAH, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FRAW_DATAH, u32Register) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the Uncorrected Raw Data Low Register - 0x74"]
 #[repr(C)]
@@ -6963,11 +6963,11 @@ pub union FMC_REGISTERS_FRAW_DATAL {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FRAW_DATAL"]
-        [::std::mem::size_of::<FMC_REGISTERS_FRAW_DATAL>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FRAW_DATAL>() - 4usize];
     ["Alignment of FMC_REGISTERS_FRAW_DATAL"]
-        [::std::mem::align_of::<FMC_REGISTERS_FRAW_DATAL>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FRAW_DATAL>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FRAW_DATAL::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FRAW_DATAL, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FRAW_DATAL, u32Register) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the Uncorrected Raw ECC Register - 0x78"]
 #[repr(C)]
@@ -6985,21 +6985,21 @@ pub struct FMC_REGISTERS_FRAW_ECC__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FRAW_ECC__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FRAW_ECC__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FRAW_ECC__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FRAW_ECC__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FRAW_ECC__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FRAW_ECC__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_FRAW_ECC__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FRAW_ECC_Reserved_31_08(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 24u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 24u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FRAW_ECC_Reserved_31_08(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 24u8>(val as u64)
         }
     }
@@ -7007,20 +7007,20 @@ impl FMC_REGISTERS_FRAW_ECC__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FRAW_ECC_Reserved_31_08_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 24u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                0usize,
+                24u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FRAW_ECC_Reserved_31_08_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 24u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7028,13 +7028,13 @@ impl FMC_REGISTERS_FRAW_ECC__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn RAW_ECC(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<24usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<24usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_RAW_ECC(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<24usize, 8u8>(val as u64)
         }
     }
@@ -7042,20 +7042,20 @@ impl FMC_REGISTERS_FRAW_ECC__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn RAW_ECC_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<24usize, 8u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                24usize,
+                8u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_RAW_ECC_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<24usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7069,11 +7069,11 @@ impl FMC_REGISTERS_FRAW_ECC__bindgen_ty_1 {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 24u8>({
             let _FRAW_ECC_Reserved_31_08: u32 =
-                unsafe { ::std::mem::transmute(_FRAW_ECC_Reserved_31_08) };
+                unsafe { ::core::mem::transmute(_FRAW_ECC_Reserved_31_08) };
             _FRAW_ECC_Reserved_31_08 as u64
         });
         __bindgen_bitfield_unit.set_const::<24usize, 8u8>({
-            let RAW_ECC: u32 = unsafe { ::std::mem::transmute(RAW_ECC) };
+            let RAW_ECC: u32 = unsafe { ::core::mem::transmute(RAW_ECC) };
             RAW_ECC as u64
         });
         __bindgen_bitfield_unit
@@ -7081,13 +7081,13 @@ impl FMC_REGISTERS_FRAW_ECC__bindgen_ty_1 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of FMC_REGISTERS_FRAW_ECC"][::std::mem::size_of::<FMC_REGISTERS_FRAW_ECC>() - 4usize];
+    ["Size of FMC_REGISTERS_FRAW_ECC"][::core::mem::size_of::<FMC_REGISTERS_FRAW_ECC>() - 4usize];
     ["Alignment of FMC_REGISTERS_FRAW_ECC"]
-        [::std::mem::align_of::<FMC_REGISTERS_FRAW_ECC>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FRAW_ECC>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FRAW_ECC::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FRAW_ECC, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FRAW_ECC, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_FRAW_ECC::FRAW_ECC_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FRAW_ECC, FRAW_ECC_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FRAW_ECC, FRAW_ECC_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the Parity Override Register - 0x7C"]
 #[repr(C)]
@@ -7105,21 +7105,21 @@ pub struct FMC_REGISTERS_FPAR_OVR__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FPAR_OVR__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FPAR_OVR__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FPAR_OVR__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FPAR_OVR__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FPAR_OVR__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FPAR_OVR__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_FPAR_OVR__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FPAR_OVR_Reserved_31_17(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 15u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 15u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FPAR_OVR_Reserved_31_17(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 15u8>(val as u64)
         }
     }
@@ -7127,20 +7127,20 @@ impl FMC_REGISTERS_FPAR_OVR__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FPAR_OVR_Reserved_31_17_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 15u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                0usize,
+                15u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FPAR_OVR_Reserved_31_17_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 15u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7148,13 +7148,13 @@ impl FMC_REGISTERS_FPAR_OVR__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn BNK_INV_PAR(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<15usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<15usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_BNK_INV_PAR(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<15usize, 1u8>(val as u64)
         }
     }
@@ -7162,20 +7162,20 @@ impl FMC_REGISTERS_FPAR_OVR__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn BNK_INV_PAR_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<15usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                15usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_BNK_INV_PAR_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<15usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7183,13 +7183,13 @@ impl FMC_REGISTERS_FPAR_OVR__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn BUS_PAR_DIS(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<16usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<16usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_BUS_PAR_DIS(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<16usize, 4u8>(val as u64)
         }
     }
@@ -7197,20 +7197,20 @@ impl FMC_REGISTERS_FPAR_OVR__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn BUS_PAR_DIS_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<16usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                16usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_BUS_PAR_DIS_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<16usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7218,13 +7218,13 @@ impl FMC_REGISTERS_FPAR_OVR__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn PAR_OVR_KEY(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<20usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<20usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_PAR_OVR_KEY(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<20usize, 3u8>(val as u64)
         }
     }
@@ -7232,20 +7232,20 @@ impl FMC_REGISTERS_FPAR_OVR__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn PAR_OVR_KEY_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<20usize, 3u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                20usize,
+                3u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_PAR_OVR_KEY_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<20usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7253,13 +7253,13 @@ impl FMC_REGISTERS_FPAR_OVR__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn ADD_INV_PAR(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<23usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<23usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_ADD_INV_PAR(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<23usize, 1u8>(val as u64)
         }
     }
@@ -7267,20 +7267,20 @@ impl FMC_REGISTERS_FPAR_OVR__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn ADD_INV_PAR_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<23usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                23usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_ADD_INV_PAR_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<23usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7288,13 +7288,13 @@ impl FMC_REGISTERS_FPAR_OVR__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn DAT_INV_PAR(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<24usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<24usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_DAT_INV_PAR(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<24usize, 8u8>(val as u64)
         }
     }
@@ -7302,20 +7302,20 @@ impl FMC_REGISTERS_FPAR_OVR__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn DAT_INV_PAR_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<24usize, 8u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                24usize,
+                8u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_DAT_INV_PAR_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<24usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7333,27 +7333,27 @@ impl FMC_REGISTERS_FPAR_OVR__bindgen_ty_1 {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 15u8>({
             let _FPAR_OVR_Reserved_31_17: u32 =
-                unsafe { ::std::mem::transmute(_FPAR_OVR_Reserved_31_17) };
+                unsafe { ::core::mem::transmute(_FPAR_OVR_Reserved_31_17) };
             _FPAR_OVR_Reserved_31_17 as u64
         });
         __bindgen_bitfield_unit.set_const::<15usize, 1u8>({
-            let BNK_INV_PAR: u32 = unsafe { ::std::mem::transmute(BNK_INV_PAR) };
+            let BNK_INV_PAR: u32 = unsafe { ::core::mem::transmute(BNK_INV_PAR) };
             BNK_INV_PAR as u64
         });
         __bindgen_bitfield_unit.set_const::<16usize, 4u8>({
-            let BUS_PAR_DIS: u32 = unsafe { ::std::mem::transmute(BUS_PAR_DIS) };
+            let BUS_PAR_DIS: u32 = unsafe { ::core::mem::transmute(BUS_PAR_DIS) };
             BUS_PAR_DIS as u64
         });
         __bindgen_bitfield_unit.set_const::<20usize, 3u8>({
-            let PAR_OVR_KEY: u32 = unsafe { ::std::mem::transmute(PAR_OVR_KEY) };
+            let PAR_OVR_KEY: u32 = unsafe { ::core::mem::transmute(PAR_OVR_KEY) };
             PAR_OVR_KEY as u64
         });
         __bindgen_bitfield_unit.set_const::<23usize, 1u8>({
-            let ADD_INV_PAR: u32 = unsafe { ::std::mem::transmute(ADD_INV_PAR) };
+            let ADD_INV_PAR: u32 = unsafe { ::core::mem::transmute(ADD_INV_PAR) };
             ADD_INV_PAR as u64
         });
         __bindgen_bitfield_unit.set_const::<24usize, 8u8>({
-            let DAT_INV_PAR: u32 = unsafe { ::std::mem::transmute(DAT_INV_PAR) };
+            let DAT_INV_PAR: u32 = unsafe { ::core::mem::transmute(DAT_INV_PAR) };
             DAT_INV_PAR as u64
         });
         __bindgen_bitfield_unit
@@ -7361,13 +7361,13 @@ impl FMC_REGISTERS_FPAR_OVR__bindgen_ty_1 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of FMC_REGISTERS_FPAR_OVR"][::std::mem::size_of::<FMC_REGISTERS_FPAR_OVR>() - 4usize];
+    ["Size of FMC_REGISTERS_FPAR_OVR"][::core::mem::size_of::<FMC_REGISTERS_FPAR_OVR>() - 4usize];
     ["Alignment of FMC_REGISTERS_FPAR_OVR"]
-        [::std::mem::align_of::<FMC_REGISTERS_FPAR_OVR>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FPAR_OVR>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FPAR_OVR::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FPAR_OVR, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FPAR_OVR, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_FPAR_OVR::FPAR_OVR_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FPAR_OVR, FPAR_OVR_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FPAR_OVR, FPAR_OVR_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the Error Detection Sector Disable2 Register - 0xC0"]
 #[repr(C)]
@@ -7385,21 +7385,21 @@ pub struct FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn BankID3_inverse(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_BankID3_inverse(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 3u8>(val as u64)
         }
     }
@@ -7407,9 +7407,9 @@ impl FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn BankID3_inverse_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
+            ::core::mem::transmute(
                 <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 3u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
+                    ::core::ptr::addr_of!((*this)._bitfield_1),
                 ) as u32,
             )
         }
@@ -7418,9 +7418,9 @@ impl FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_BankID3_inverse_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7428,13 +7428,13 @@ impl FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FEDACSDIS2_Reserved_28(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<3usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<3usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FEDACSDIS2_Reserved_28(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<3usize, 1u8>(val as u64)
         }
     }
@@ -7442,9 +7442,9 @@ impl FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FEDACSDIS2_Reserved_28_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
+            ::core::mem::transmute(
                 <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<3usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
+                    ::core::ptr::addr_of!((*this)._bitfield_1),
                 ) as u32,
             )
         }
@@ -7453,9 +7453,9 @@ impl FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FEDACSDIS2_Reserved_28_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<3usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7463,13 +7463,13 @@ impl FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn SectorID3_inverse(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<4usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<4usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_SectorID3_inverse(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<4usize, 4u8>(val as u64)
         }
     }
@@ -7477,9 +7477,9 @@ impl FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn SectorID3_inverse_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
+            ::core::mem::transmute(
                 <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<4usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
+                    ::core::ptr::addr_of!((*this)._bitfield_1),
                 ) as u32,
             )
         }
@@ -7488,9 +7488,9 @@ impl FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_SectorID3_inverse_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<4usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7498,13 +7498,13 @@ impl FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn BankID3(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<8usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<8usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_BankID3(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<8usize, 3u8>(val as u64)
         }
     }
@@ -7512,9 +7512,9 @@ impl FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn BankID3_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
+            ::core::mem::transmute(
                 <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<8usize, 3u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
+                    ::core::ptr::addr_of!((*this)._bitfield_1),
                 ) as u32,
             )
         }
@@ -7523,9 +7523,9 @@ impl FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_BankID3_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<8usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7533,13 +7533,13 @@ impl FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FEDACSDIS2_Reserved_20(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<11usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<11usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FEDACSDIS2_Reserved_20(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<11usize, 1u8>(val as u64)
         }
     }
@@ -7547,20 +7547,20 @@ impl FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FEDACSDIS2_Reserved_20_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<11usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                11usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FEDACSDIS2_Reserved_20_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<11usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7568,13 +7568,13 @@ impl FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn SectorID3(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<12usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<12usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_SectorID3(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<12usize, 4u8>(val as u64)
         }
     }
@@ -7582,20 +7582,20 @@ impl FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn SectorID3_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<12usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                12usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_SectorID3_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<12usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7603,13 +7603,13 @@ impl FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn BankID2_inverse(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<16usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<16usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_BankID2_inverse(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<16usize, 3u8>(val as u64)
         }
     }
@@ -7617,20 +7617,20 @@ impl FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn BankID2_inverse_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<16usize, 3u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                16usize,
+                3u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_BankID2_inverse_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<16usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7638,13 +7638,13 @@ impl FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FEDACSDIS2_Reserved_12(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<19usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<19usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FEDACSDIS2_Reserved_12(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<19usize, 1u8>(val as u64)
         }
     }
@@ -7652,20 +7652,20 @@ impl FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FEDACSDIS2_Reserved_12_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<19usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                19usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FEDACSDIS2_Reserved_12_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<19usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7673,13 +7673,13 @@ impl FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn SectorID2_inverse(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<20usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<20usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_SectorID2_inverse(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<20usize, 4u8>(val as u64)
         }
     }
@@ -7687,20 +7687,20 @@ impl FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn SectorID2_inverse_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<20usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                20usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_SectorID2_inverse_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<20usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7708,13 +7708,13 @@ impl FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn BankID2(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<24usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<24usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_BankID2(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<24usize, 3u8>(val as u64)
         }
     }
@@ -7722,20 +7722,20 @@ impl FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn BankID2_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<24usize, 3u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                24usize,
+                3u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_BankID2_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<24usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7743,13 +7743,13 @@ impl FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FEDACSDIS2_Reserved_4(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<27usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<27usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FEDACSDIS2_Reserved_4(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<27usize, 1u8>(val as u64)
         }
     }
@@ -7757,20 +7757,20 @@ impl FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FEDACSDIS2_Reserved_4_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<27usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                27usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FEDACSDIS2_Reserved_4_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<27usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7778,13 +7778,13 @@ impl FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn SectorID2(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<28usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<28usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_SectorID2(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<28usize, 4u8>(val as u64)
         }
     }
@@ -7792,20 +7792,20 @@ impl FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn SectorID2_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<28usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                28usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_SectorID2_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<28usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7828,55 +7828,55 @@ impl FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1 {
     ) -> __BindgenBitfieldUnit<[u8; 4usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 3u8>({
-            let BankID3_inverse: u32 = unsafe { ::std::mem::transmute(BankID3_inverse) };
+            let BankID3_inverse: u32 = unsafe { ::core::mem::transmute(BankID3_inverse) };
             BankID3_inverse as u64
         });
         __bindgen_bitfield_unit.set_const::<3usize, 1u8>({
             let _FEDACSDIS2_Reserved_28: u32 =
-                unsafe { ::std::mem::transmute(_FEDACSDIS2_Reserved_28) };
+                unsafe { ::core::mem::transmute(_FEDACSDIS2_Reserved_28) };
             _FEDACSDIS2_Reserved_28 as u64
         });
         __bindgen_bitfield_unit.set_const::<4usize, 4u8>({
-            let SectorID3_inverse: u32 = unsafe { ::std::mem::transmute(SectorID3_inverse) };
+            let SectorID3_inverse: u32 = unsafe { ::core::mem::transmute(SectorID3_inverse) };
             SectorID3_inverse as u64
         });
         __bindgen_bitfield_unit.set_const::<8usize, 3u8>({
-            let BankID3: u32 = unsafe { ::std::mem::transmute(BankID3) };
+            let BankID3: u32 = unsafe { ::core::mem::transmute(BankID3) };
             BankID3 as u64
         });
         __bindgen_bitfield_unit.set_const::<11usize, 1u8>({
             let _FEDACSDIS2_Reserved_20: u32 =
-                unsafe { ::std::mem::transmute(_FEDACSDIS2_Reserved_20) };
+                unsafe { ::core::mem::transmute(_FEDACSDIS2_Reserved_20) };
             _FEDACSDIS2_Reserved_20 as u64
         });
         __bindgen_bitfield_unit.set_const::<12usize, 4u8>({
-            let SectorID3: u32 = unsafe { ::std::mem::transmute(SectorID3) };
+            let SectorID3: u32 = unsafe { ::core::mem::transmute(SectorID3) };
             SectorID3 as u64
         });
         __bindgen_bitfield_unit.set_const::<16usize, 3u8>({
-            let BankID2_inverse: u32 = unsafe { ::std::mem::transmute(BankID2_inverse) };
+            let BankID2_inverse: u32 = unsafe { ::core::mem::transmute(BankID2_inverse) };
             BankID2_inverse as u64
         });
         __bindgen_bitfield_unit.set_const::<19usize, 1u8>({
             let _FEDACSDIS2_Reserved_12: u32 =
-                unsafe { ::std::mem::transmute(_FEDACSDIS2_Reserved_12) };
+                unsafe { ::core::mem::transmute(_FEDACSDIS2_Reserved_12) };
             _FEDACSDIS2_Reserved_12 as u64
         });
         __bindgen_bitfield_unit.set_const::<20usize, 4u8>({
-            let SectorID2_inverse: u32 = unsafe { ::std::mem::transmute(SectorID2_inverse) };
+            let SectorID2_inverse: u32 = unsafe { ::core::mem::transmute(SectorID2_inverse) };
             SectorID2_inverse as u64
         });
         __bindgen_bitfield_unit.set_const::<24usize, 3u8>({
-            let BankID2: u32 = unsafe { ::std::mem::transmute(BankID2) };
+            let BankID2: u32 = unsafe { ::core::mem::transmute(BankID2) };
             BankID2 as u64
         });
         __bindgen_bitfield_unit.set_const::<27usize, 1u8>({
             let _FEDACSDIS2_Reserved_4: u32 =
-                unsafe { ::std::mem::transmute(_FEDACSDIS2_Reserved_4) };
+                unsafe { ::core::mem::transmute(_FEDACSDIS2_Reserved_4) };
             _FEDACSDIS2_Reserved_4 as u64
         });
         __bindgen_bitfield_unit.set_const::<28usize, 4u8>({
-            let SectorID2: u32 = unsafe { ::std::mem::transmute(SectorID2) };
+            let SectorID2: u32 = unsafe { ::core::mem::transmute(SectorID2) };
             SectorID2 as u64
         });
         __bindgen_bitfield_unit
@@ -7885,13 +7885,13 @@ impl FMC_REGISTERS_FEDACSDIS2__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FEDACSDIS2"]
-        [::std::mem::size_of::<FMC_REGISTERS_FEDACSDIS2>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FEDACSDIS2>() - 4usize];
     ["Alignment of FMC_REGISTERS_FEDACSDIS2"]
-        [::std::mem::align_of::<FMC_REGISTERS_FEDACSDIS2>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FEDACSDIS2>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FEDACSDIS2::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FEDACSDIS2, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FEDACSDIS2, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_FEDACSDIS2::FEDACSDIS2_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FEDACSDIS2, FEDACSDIS2_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FEDACSDIS2, FEDACSDIS2_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the Bank Addr Register - 0x110"]
 #[repr(C)]
@@ -7901,10 +7901,10 @@ pub union FMC_REGISTERS_FADDR {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of FMC_REGISTERS_FADDR"][::std::mem::size_of::<FMC_REGISTERS_FADDR>() - 4usize];
-    ["Alignment of FMC_REGISTERS_FADDR"][::std::mem::align_of::<FMC_REGISTERS_FADDR>() - 4usize];
+    ["Size of FMC_REGISTERS_FADDR"][::core::mem::size_of::<FMC_REGISTERS_FADDR>() - 4usize];
+    ["Alignment of FMC_REGISTERS_FADDR"][::core::mem::align_of::<FMC_REGISTERS_FADDR>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FADDR::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FADDR, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FADDR, u32Register) - 0usize];
 };
 #[repr(C)]
 #[derive(Copy, Clone)]
@@ -7921,21 +7921,21 @@ pub struct FMC_REGISTERS_FTCTRL__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FTCTRL__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FTCTRL__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FTCTRL__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FTCTRL__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FTCTRL__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FTCTRL__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_FTCTRL__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn Reserved_31_25(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 7u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 7u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_Reserved_31_25(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 7u8>(val as u64)
         }
     }
@@ -7943,9 +7943,9 @@ impl FMC_REGISTERS_FTCTRL__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn Reserved_31_25_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
+            ::core::mem::transmute(
                 <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 7u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
+                    ::core::ptr::addr_of!((*this)._bitfield_1),
                 ) as u32,
             )
         }
@@ -7954,9 +7954,9 @@ impl FMC_REGISTERS_FTCTRL__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_Reserved_31_25_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 7u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7964,13 +7964,13 @@ impl FMC_REGISTERS_FTCTRL__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn AutoCalc_EN(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<7usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<7usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_AutoCalc_EN(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<7usize, 1u8>(val as u64)
         }
     }
@@ -7978,9 +7978,9 @@ impl FMC_REGISTERS_FTCTRL__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn AutoCalc_EN_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
+            ::core::mem::transmute(
                 <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<7usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
+                    ::core::ptr::addr_of!((*this)._bitfield_1),
                 ) as u32,
             )
         }
@@ -7989,9 +7989,9 @@ impl FMC_REGISTERS_FTCTRL__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_AutoCalc_EN_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<7usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7999,13 +7999,13 @@ impl FMC_REGISTERS_FTCTRL__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn Reserved_23_17(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<8usize, 7u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<8usize, 7u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_Reserved_23_17(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<8usize, 7u8>(val as u64)
         }
     }
@@ -8013,9 +8013,9 @@ impl FMC_REGISTERS_FTCTRL__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn Reserved_23_17_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
+            ::core::mem::transmute(
                 <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<8usize, 7u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
+                    ::core::ptr::addr_of!((*this)._bitfield_1),
                 ) as u32,
             )
         }
@@ -8024,9 +8024,9 @@ impl FMC_REGISTERS_FTCTRL__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_Reserved_23_17_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<8usize, 7u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8034,13 +8034,13 @@ impl FMC_REGISTERS_FTCTRL__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn WKData_Blk_Clr(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<15usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<15usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_WKData_Blk_Clr(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<15usize, 1u8>(val as u64)
         }
     }
@@ -8048,20 +8048,20 @@ impl FMC_REGISTERS_FTCTRL__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn WKData_Blk_Clr_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<15usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                15usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_WKData_Blk_Clr_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<15usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8069,13 +8069,13 @@ impl FMC_REGISTERS_FTCTRL__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn Reserved_23_02(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<16usize, 14u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<16usize, 14u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_Reserved_23_02(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<16usize, 14u8>(val as u64)
         }
     }
@@ -8083,10 +8083,10 @@ impl FMC_REGISTERS_FTCTRL__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn Reserved_23_02_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
                 16usize,
                 14u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -8094,9 +8094,9 @@ impl FMC_REGISTERS_FTCTRL__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_Reserved_23_02_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<16usize, 14u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8104,13 +8104,13 @@ impl FMC_REGISTERS_FTCTRL__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn Test_EN(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<30usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<30usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_Test_EN(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<30usize, 1u8>(val as u64)
         }
     }
@@ -8118,20 +8118,20 @@ impl FMC_REGISTERS_FTCTRL__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn Test_EN_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<30usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                30usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_Test_EN_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<30usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8139,13 +8139,13 @@ impl FMC_REGISTERS_FTCTRL__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn Reserved_00(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<31usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<31usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_Reserved_00(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<31usize, 1u8>(val as u64)
         }
     }
@@ -8153,20 +8153,20 @@ impl FMC_REGISTERS_FTCTRL__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn Reserved_00_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<31usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                31usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_Reserved_00_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<31usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8184,31 +8184,31 @@ impl FMC_REGISTERS_FTCTRL__bindgen_ty_1 {
     ) -> __BindgenBitfieldUnit<[u8; 4usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 7u8>({
-            let Reserved_31_25: u32 = unsafe { ::std::mem::transmute(Reserved_31_25) };
+            let Reserved_31_25: u32 = unsafe { ::core::mem::transmute(Reserved_31_25) };
             Reserved_31_25 as u64
         });
         __bindgen_bitfield_unit.set_const::<7usize, 1u8>({
-            let AutoCalc_EN: u32 = unsafe { ::std::mem::transmute(AutoCalc_EN) };
+            let AutoCalc_EN: u32 = unsafe { ::core::mem::transmute(AutoCalc_EN) };
             AutoCalc_EN as u64
         });
         __bindgen_bitfield_unit.set_const::<8usize, 7u8>({
-            let Reserved_23_17: u32 = unsafe { ::std::mem::transmute(Reserved_23_17) };
+            let Reserved_23_17: u32 = unsafe { ::core::mem::transmute(Reserved_23_17) };
             Reserved_23_17 as u64
         });
         __bindgen_bitfield_unit.set_const::<15usize, 1u8>({
-            let WKData_Blk_Clr: u32 = unsafe { ::std::mem::transmute(WKData_Blk_Clr) };
+            let WKData_Blk_Clr: u32 = unsafe { ::core::mem::transmute(WKData_Blk_Clr) };
             WKData_Blk_Clr as u64
         });
         __bindgen_bitfield_unit.set_const::<16usize, 14u8>({
-            let Reserved_23_02: u32 = unsafe { ::std::mem::transmute(Reserved_23_02) };
+            let Reserved_23_02: u32 = unsafe { ::core::mem::transmute(Reserved_23_02) };
             Reserved_23_02 as u64
         });
         __bindgen_bitfield_unit.set_const::<30usize, 1u8>({
-            let Test_EN: u32 = unsafe { ::std::mem::transmute(Test_EN) };
+            let Test_EN: u32 = unsafe { ::core::mem::transmute(Test_EN) };
             Test_EN as u64
         });
         __bindgen_bitfield_unit.set_const::<31usize, 1u8>({
-            let Reserved_00: u32 = unsafe { ::std::mem::transmute(Reserved_00) };
+            let Reserved_00: u32 = unsafe { ::core::mem::transmute(Reserved_00) };
             Reserved_00 as u64
         });
         __bindgen_bitfield_unit
@@ -8216,12 +8216,12 @@ impl FMC_REGISTERS_FTCTRL__bindgen_ty_1 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of FMC_REGISTERS_FTCTRL"][::std::mem::size_of::<FMC_REGISTERS_FTCTRL>() - 4usize];
-    ["Alignment of FMC_REGISTERS_FTCTRL"][::std::mem::align_of::<FMC_REGISTERS_FTCTRL>() - 4usize];
+    ["Size of FMC_REGISTERS_FTCTRL"][::core::mem::size_of::<FMC_REGISTERS_FTCTRL>() - 4usize];
+    ["Alignment of FMC_REGISTERS_FTCTRL"][::core::mem::align_of::<FMC_REGISTERS_FTCTRL>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FTCTRL::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FTCTRL, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FTCTRL, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_FTCTRL::FTCTRL_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FTCTRL, FTCTRL_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FTCTRL, FTCTRL_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the FWPWRITE0 Register - 0x120"]
 #[repr(C)]
@@ -8231,11 +8231,11 @@ pub union FMC_REGISTERS_FWPWRITE0 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of FMC_REGISTERS_FWPWRITE0"][::std::mem::size_of::<FMC_REGISTERS_FWPWRITE0>() - 4usize];
+    ["Size of FMC_REGISTERS_FWPWRITE0"][::core::mem::size_of::<FMC_REGISTERS_FWPWRITE0>() - 4usize];
     ["Alignment of FMC_REGISTERS_FWPWRITE0"]
-        [::std::mem::align_of::<FMC_REGISTERS_FWPWRITE0>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FWPWRITE0>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FWPWRITE0::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FWPWRITE0, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FWPWRITE0, u32Register) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the FWPWRITE1 Register - 0x124"]
 #[repr(C)]
@@ -8245,11 +8245,11 @@ pub union FMC_REGISTERS_FWPWRITE1 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of FMC_REGISTERS_FWPWRITE1"][::std::mem::size_of::<FMC_REGISTERS_FWPWRITE1>() - 4usize];
+    ["Size of FMC_REGISTERS_FWPWRITE1"][::core::mem::size_of::<FMC_REGISTERS_FWPWRITE1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FWPWRITE1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FWPWRITE1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FWPWRITE1>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FWPWRITE1::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FWPWRITE1, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FWPWRITE1, u32Register) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the FWPWRITE2 Register - 0x128"]
 #[repr(C)]
@@ -8259,11 +8259,11 @@ pub union FMC_REGISTERS_FWPWRITE2 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of FMC_REGISTERS_FWPWRITE2"][::std::mem::size_of::<FMC_REGISTERS_FWPWRITE2>() - 4usize];
+    ["Size of FMC_REGISTERS_FWPWRITE2"][::core::mem::size_of::<FMC_REGISTERS_FWPWRITE2>() - 4usize];
     ["Alignment of FMC_REGISTERS_FWPWRITE2"]
-        [::std::mem::align_of::<FMC_REGISTERS_FWPWRITE2>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FWPWRITE2>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FWPWRITE2::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FWPWRITE2, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FWPWRITE2, u32Register) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the FWPWRITE3 Register - 0x12C"]
 #[repr(C)]
@@ -8273,11 +8273,11 @@ pub union FMC_REGISTERS_FWPWRITE3 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of FMC_REGISTERS_FWPWRITE3"][::std::mem::size_of::<FMC_REGISTERS_FWPWRITE3>() - 4usize];
+    ["Size of FMC_REGISTERS_FWPWRITE3"][::core::mem::size_of::<FMC_REGISTERS_FWPWRITE3>() - 4usize];
     ["Alignment of FMC_REGISTERS_FWPWRITE3"]
-        [::std::mem::align_of::<FMC_REGISTERS_FWPWRITE3>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FWPWRITE3>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FWPWRITE3::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FWPWRITE3, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FWPWRITE3, u32Register) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the FWPWRITE4 Register - 0x130"]
 #[repr(C)]
@@ -8287,11 +8287,11 @@ pub union FMC_REGISTERS_FWPWRITE4 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of FMC_REGISTERS_FWPWRITE4"][::std::mem::size_of::<FMC_REGISTERS_FWPWRITE4>() - 4usize];
+    ["Size of FMC_REGISTERS_FWPWRITE4"][::core::mem::size_of::<FMC_REGISTERS_FWPWRITE4>() - 4usize];
     ["Alignment of FMC_REGISTERS_FWPWRITE4"]
-        [::std::mem::align_of::<FMC_REGISTERS_FWPWRITE4>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FWPWRITE4>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FWPWRITE4::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FWPWRITE4, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FWPWRITE4, u32Register) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the FWPWRITE5 Register - 0x134"]
 #[repr(C)]
@@ -8301,11 +8301,11 @@ pub union FMC_REGISTERS_FWPWRITE5 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of FMC_REGISTERS_FWPWRITE5"][::std::mem::size_of::<FMC_REGISTERS_FWPWRITE5>() - 4usize];
+    ["Size of FMC_REGISTERS_FWPWRITE5"][::core::mem::size_of::<FMC_REGISTERS_FWPWRITE5>() - 4usize];
     ["Alignment of FMC_REGISTERS_FWPWRITE5"]
-        [::std::mem::align_of::<FMC_REGISTERS_FWPWRITE5>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FWPWRITE5>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FWPWRITE5::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FWPWRITE5, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FWPWRITE5, u32Register) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the FWPWRITE6 Register - 0x138"]
 #[repr(C)]
@@ -8315,11 +8315,11 @@ pub union FMC_REGISTERS_FWPWRITE6 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of FMC_REGISTERS_FWPWRITE6"][::std::mem::size_of::<FMC_REGISTERS_FWPWRITE6>() - 4usize];
+    ["Size of FMC_REGISTERS_FWPWRITE6"][::core::mem::size_of::<FMC_REGISTERS_FWPWRITE6>() - 4usize];
     ["Alignment of FMC_REGISTERS_FWPWRITE6"]
-        [::std::mem::align_of::<FMC_REGISTERS_FWPWRITE6>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FWPWRITE6>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FWPWRITE6::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FWPWRITE6, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FWPWRITE6, u32Register) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the FWPWRITE7 Register - 0x13C"]
 #[repr(C)]
@@ -8329,11 +8329,11 @@ pub union FMC_REGISTERS_FWPWRITE7 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of FMC_REGISTERS_FWPWRITE7"][::std::mem::size_of::<FMC_REGISTERS_FWPWRITE7>() - 4usize];
+    ["Size of FMC_REGISTERS_FWPWRITE7"][::core::mem::size_of::<FMC_REGISTERS_FWPWRITE7>() - 4usize];
     ["Alignment of FMC_REGISTERS_FWPWRITE7"]
-        [::std::mem::align_of::<FMC_REGISTERS_FWPWRITE7>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FWPWRITE7>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FWPWRITE7::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FWPWRITE7, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FWPWRITE7, u32Register) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the FWPWRITE_ECC Register - 0x140"]
 #[repr(C)]
@@ -8352,11 +8352,13 @@ pub struct FMC_REGISTERS_FWPWRITE_ECC__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FWPWRITE_ECC__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FWPWRITE_ECC__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FWPWRITE_ECC__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FWPWRITE_ECC__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FWPWRITE_ECC__bindgen_ty_1>() - 4usize];
-    ["Offset of field: FMC_REGISTERS_FWPWRITE_ECC__bindgen_ty_1::WPDATA_287_256"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FWPWRITE_ECC__bindgen_ty_1, WPDATA_287_256) - 0usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FWPWRITE_ECC__bindgen_ty_1>() - 4usize];
+    ["Offset of field: FMC_REGISTERS_FWPWRITE_ECC__bindgen_ty_1::WPDATA_287_256"][::core::mem::offset_of!(
+        FMC_REGISTERS_FWPWRITE_ECC__bindgen_ty_1,
+        WPDATA_287_256
+    ) - 0usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -8367,21 +8369,21 @@ pub struct FMC_REGISTERS_FWPWRITE_ECC__bindgen_ty_2 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FWPWRITE_ECC__bindgen_ty_2"]
-        [::std::mem::size_of::<FMC_REGISTERS_FWPWRITE_ECC__bindgen_ty_2>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FWPWRITE_ECC__bindgen_ty_2>() - 4usize];
     ["Alignment of FMC_REGISTERS_FWPWRITE_ECC__bindgen_ty_2"]
-        [::std::mem::align_of::<FMC_REGISTERS_FWPWRITE_ECC__bindgen_ty_2>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FWPWRITE_ECC__bindgen_ty_2>() - 4usize];
 };
 impl FMC_REGISTERS_FWPWRITE_ECC__bindgen_ty_2 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn u8Bytes07_00(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_u8Bytes07_00(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 8u8>(val as u64)
         }
     }
@@ -8389,9 +8391,9 @@ impl FMC_REGISTERS_FWPWRITE_ECC__bindgen_ty_2 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn u8Bytes07_00_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
+            ::core::mem::transmute(
                 <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 8u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
+                    ::core::ptr::addr_of!((*this)._bitfield_1),
                 ) as u32,
             )
         }
@@ -8400,9 +8402,9 @@ impl FMC_REGISTERS_FWPWRITE_ECC__bindgen_ty_2 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_u8Bytes07_00_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8410,13 +8412,13 @@ impl FMC_REGISTERS_FWPWRITE_ECC__bindgen_ty_2 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn u8Bytes15_08(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<8usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<8usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_u8Bytes15_08(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<8usize, 8u8>(val as u64)
         }
     }
@@ -8424,9 +8426,9 @@ impl FMC_REGISTERS_FWPWRITE_ECC__bindgen_ty_2 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn u8Bytes15_08_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
+            ::core::mem::transmute(
                 <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<8usize, 8u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
+                    ::core::ptr::addr_of!((*this)._bitfield_1),
                 ) as u32,
             )
         }
@@ -8435,9 +8437,9 @@ impl FMC_REGISTERS_FWPWRITE_ECC__bindgen_ty_2 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_u8Bytes15_08_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<8usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8445,13 +8447,13 @@ impl FMC_REGISTERS_FWPWRITE_ECC__bindgen_ty_2 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn u8Bytes23_16(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<16usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<16usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_u8Bytes23_16(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<16usize, 8u8>(val as u64)
         }
     }
@@ -8459,20 +8461,20 @@ impl FMC_REGISTERS_FWPWRITE_ECC__bindgen_ty_2 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn u8Bytes23_16_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<16usize, 8u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                16usize,
+                8u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_u8Bytes23_16_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<16usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8480,13 +8482,13 @@ impl FMC_REGISTERS_FWPWRITE_ECC__bindgen_ty_2 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn u8Bytes31_24(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<24usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<24usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_u8Bytes31_24(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<24usize, 8u8>(val as u64)
         }
     }
@@ -8494,20 +8496,20 @@ impl FMC_REGISTERS_FWPWRITE_ECC__bindgen_ty_2 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn u8Bytes31_24_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<24usize, 8u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                24usize,
+                8u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_u8Bytes31_24_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<24usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8522,19 +8524,19 @@ impl FMC_REGISTERS_FWPWRITE_ECC__bindgen_ty_2 {
     ) -> __BindgenBitfieldUnit<[u8; 4usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 8u8>({
-            let u8Bytes07_00: u32 = unsafe { ::std::mem::transmute(u8Bytes07_00) };
+            let u8Bytes07_00: u32 = unsafe { ::core::mem::transmute(u8Bytes07_00) };
             u8Bytes07_00 as u64
         });
         __bindgen_bitfield_unit.set_const::<8usize, 8u8>({
-            let u8Bytes15_08: u32 = unsafe { ::std::mem::transmute(u8Bytes15_08) };
+            let u8Bytes15_08: u32 = unsafe { ::core::mem::transmute(u8Bytes15_08) };
             u8Bytes15_08 as u64
         });
         __bindgen_bitfield_unit.set_const::<16usize, 8u8>({
-            let u8Bytes23_16: u32 = unsafe { ::std::mem::transmute(u8Bytes23_16) };
+            let u8Bytes23_16: u32 = unsafe { ::core::mem::transmute(u8Bytes23_16) };
             u8Bytes23_16 as u64
         });
         __bindgen_bitfield_unit.set_const::<24usize, 8u8>({
-            let u8Bytes31_24: u32 = unsafe { ::std::mem::transmute(u8Bytes31_24) };
+            let u8Bytes31_24: u32 = unsafe { ::core::mem::transmute(u8Bytes31_24) };
             u8Bytes31_24 as u64
         });
         __bindgen_bitfield_unit
@@ -8543,15 +8545,15 @@ impl FMC_REGISTERS_FWPWRITE_ECC__bindgen_ty_2 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FWPWRITE_ECC"]
-        [::std::mem::size_of::<FMC_REGISTERS_FWPWRITE_ECC>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FWPWRITE_ECC>() - 4usize];
     ["Alignment of FMC_REGISTERS_FWPWRITE_ECC"]
-        [::std::mem::align_of::<FMC_REGISTERS_FWPWRITE_ECC>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FWPWRITE_ECC>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FWPWRITE_ECC::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FWPWRITE_ECC, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FWPWRITE_ECC, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_FWPWRITE_ECC::FWPWRITE_ECC_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FWPWRITE_ECC, FWPWRITE_ECC_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FWPWRITE_ECC, FWPWRITE_ECC_BITS) - 0usize];
     ["Offset of field: FMC_REGISTERS_FWPWRITE_ECC::FWPWRITE_ECC_BYTES"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FWPWRITE_ECC, FWPWRITE_ECC_BYTES) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FWPWRITE_ECC, FWPWRITE_ECC_BYTES) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the FSM Command Register - 0x20C"]
 #[repr(C)]
@@ -8569,21 +8571,21 @@ pub struct FMC_REGISTERS_FSM_COMMAND__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FSM_COMMAND__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FSM_COMMAND__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FSM_COMMAND__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FSM_COMMAND__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FSM_COMMAND__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FSM_COMMAND__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_FSM_COMMAND__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FSM_COMMAND_Reserved_31_06(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 26u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 26u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FSM_COMMAND_Reserved_31_06(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 26u8>(val as u64)
         }
     }
@@ -8591,20 +8593,20 @@ impl FMC_REGISTERS_FSM_COMMAND__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FSM_COMMAND_Reserved_31_06_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 26u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                0usize,
+                26u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FSM_COMMAND_Reserved_31_06_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 26u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8612,13 +8614,13 @@ impl FMC_REGISTERS_FSM_COMMAND__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn FSMCMD(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<26usize, 6u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<26usize, 6u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_FSMCMD(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<26usize, 6u8>(val as u64)
         }
     }
@@ -8626,20 +8628,20 @@ impl FMC_REGISTERS_FSM_COMMAND__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn FSMCMD_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<26usize, 6u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                26usize,
+                6u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_FSMCMD_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<26usize, 6u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8653,11 +8655,11 @@ impl FMC_REGISTERS_FSM_COMMAND__bindgen_ty_1 {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 26u8>({
             let _FSM_COMMAND_Reserved_31_06: u32 =
-                unsafe { ::std::mem::transmute(_FSM_COMMAND_Reserved_31_06) };
+                unsafe { ::core::mem::transmute(_FSM_COMMAND_Reserved_31_06) };
             _FSM_COMMAND_Reserved_31_06 as u64
         });
         __bindgen_bitfield_unit.set_const::<26usize, 6u8>({
-            let FSMCMD: u32 = unsafe { ::std::mem::transmute(FSMCMD) };
+            let FSMCMD: u32 = unsafe { ::core::mem::transmute(FSMCMD) };
             FSMCMD as u64
         });
         __bindgen_bitfield_unit
@@ -8666,13 +8668,13 @@ impl FMC_REGISTERS_FSM_COMMAND__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FSM_COMMAND"]
-        [::std::mem::size_of::<FMC_REGISTERS_FSM_COMMAND>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FSM_COMMAND>() - 4usize];
     ["Alignment of FMC_REGISTERS_FSM_COMMAND"]
-        [::std::mem::align_of::<FMC_REGISTERS_FSM_COMMAND>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FSM_COMMAND>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FSM_COMMAND::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FSM_COMMAND, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FSM_COMMAND, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_FSM_COMMAND::FSM_COMMAND_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FSM_COMMAND, FSM_COMMAND_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FSM_COMMAND, FSM_COMMAND_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the FSM Register Write Enable- 0x288"]
 #[repr(C)]
@@ -8690,21 +8692,21 @@ pub struct FMC_REGISTERS_FSM_WR_ENA__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FSM_WR_ENA__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FSM_WR_ENA__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FSM_WR_ENA__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FSM_WR_ENA__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FSM_WR_ENA__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FSM_WR_ENA__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_FSM_WR_ENA__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FSM_WR_ENA_Reserved_31_03(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 29u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 29u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FSM_WR_ENA_Reserved_31_03(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 29u8>(val as u64)
         }
     }
@@ -8712,20 +8714,20 @@ impl FMC_REGISTERS_FSM_WR_ENA__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FSM_WR_ENA_Reserved_31_03_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 29u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                0usize,
+                29u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FSM_WR_ENA_Reserved_31_03_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 29u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8733,13 +8735,13 @@ impl FMC_REGISTERS_FSM_WR_ENA__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn WR_ENA(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<29usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<29usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_WR_ENA(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<29usize, 3u8>(val as u64)
         }
     }
@@ -8747,20 +8749,20 @@ impl FMC_REGISTERS_FSM_WR_ENA__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn WR_ENA_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<29usize, 3u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                29usize,
+                3u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_WR_ENA_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<29usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8774,11 +8776,11 @@ impl FMC_REGISTERS_FSM_WR_ENA__bindgen_ty_1 {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 29u8>({
             let _FSM_WR_ENA_Reserved_31_03: u32 =
-                unsafe { ::std::mem::transmute(_FSM_WR_ENA_Reserved_31_03) };
+                unsafe { ::core::mem::transmute(_FSM_WR_ENA_Reserved_31_03) };
             _FSM_WR_ENA_Reserved_31_03 as u64
         });
         __bindgen_bitfield_unit.set_const::<29usize, 3u8>({
-            let WR_ENA: u32 = unsafe { ::std::mem::transmute(WR_ENA) };
+            let WR_ENA: u32 = unsafe { ::core::mem::transmute(WR_ENA) };
             WR_ENA as u64
         });
         __bindgen_bitfield_unit
@@ -8787,13 +8789,13 @@ impl FMC_REGISTERS_FSM_WR_ENA__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FSM_WR_ENA"]
-        [::std::mem::size_of::<FMC_REGISTERS_FSM_WR_ENA>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FSM_WR_ENA>() - 4usize];
     ["Alignment of FMC_REGISTERS_FSM_WR_ENA"]
-        [::std::mem::align_of::<FMC_REGISTERS_FSM_WR_ENA>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FSM_WR_ENA>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FSM_WR_ENA::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FSM_WR_ENA, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FSM_WR_ENA, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_FSM_WR_ENA::FSM_WR_ENA_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FSM_WR_ENA, FSM_WR_ENA_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FSM_WR_ENA, FSM_WR_ENA_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the FSM Sector Register - 0x2A4"]
 #[repr(C)]
@@ -8811,21 +8813,21 @@ pub struct FMC_REGISTERS_FSM_SECTOR__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FSM_SECTOR__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FSM_SECTOR__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FSM_SECTOR__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FSM_SECTOR__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FSM_SECTOR__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FSM_SECTOR__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_FSM_SECTOR__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn SECT_ERASED(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 16u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 16u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_SECT_ERASED(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 16u8>(val as u64)
         }
     }
@@ -8833,20 +8835,20 @@ impl FMC_REGISTERS_FSM_SECTOR__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn SECT_ERASED_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 16u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                0usize,
+                16u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_SECT_ERASED_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 16u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8854,13 +8856,13 @@ impl FMC_REGISTERS_FSM_SECTOR__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FSM_SECTOR_Reserved_15_0(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<16usize, 16u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<16usize, 16u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FSM_SECTOR_Reserved_15_0(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<16usize, 16u8>(val as u64)
         }
     }
@@ -8868,10 +8870,10 @@ impl FMC_REGISTERS_FSM_SECTOR__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FSM_SECTOR_Reserved_15_0_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
                 16usize,
                 16u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -8879,9 +8881,9 @@ impl FMC_REGISTERS_FSM_SECTOR__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FSM_SECTOR_Reserved_15_0_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<16usize, 16u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8894,12 +8896,12 @@ impl FMC_REGISTERS_FSM_SECTOR__bindgen_ty_1 {
     ) -> __BindgenBitfieldUnit<[u8; 4usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 16u8>({
-            let SECT_ERASED: u32 = unsafe { ::std::mem::transmute(SECT_ERASED) };
+            let SECT_ERASED: u32 = unsafe { ::core::mem::transmute(SECT_ERASED) };
             SECT_ERASED as u64
         });
         __bindgen_bitfield_unit.set_const::<16usize, 16u8>({
             let _FSM_SECTOR_Reserved_15_0: u32 =
-                unsafe { ::std::mem::transmute(_FSM_SECTOR_Reserved_15_0) };
+                unsafe { ::core::mem::transmute(_FSM_SECTOR_Reserved_15_0) };
             _FSM_SECTOR_Reserved_15_0 as u64
         });
         __bindgen_bitfield_unit
@@ -8908,13 +8910,13 @@ impl FMC_REGISTERS_FSM_SECTOR__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FSM_SECTOR"]
-        [::std::mem::size_of::<FMC_REGISTERS_FSM_SECTOR>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FSM_SECTOR>() - 4usize];
     ["Alignment of FMC_REGISTERS_FSM_SECTOR"]
-        [::std::mem::align_of::<FMC_REGISTERS_FSM_SECTOR>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FSM_SECTOR>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FSM_SECTOR::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FSM_SECTOR, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FSM_SECTOR, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_FSM_SECTOR::FSM_SECTOR_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FSM_SECTOR, FSM_SECTOR_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FSM_SECTOR, FSM_SECTOR_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the FSM Command Execute Register - 0x2B4"]
 #[repr(C)]
@@ -8932,21 +8934,21 @@ pub struct FMC_REGISTERS_FSM_EXECUTE__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FSM_EXECUTE__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FSM_EXECUTE__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FSM_EXECUTE__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FSM_EXECUTE__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FSM_EXECUTE__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FSM_EXECUTE__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_FSM_EXECUTE__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FSM_EXECUTE_Reserved_31_20(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 12u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 12u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FSM_EXECUTE_Reserved_31_20(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 12u8>(val as u64)
         }
     }
@@ -8954,20 +8956,20 @@ impl FMC_REGISTERS_FSM_EXECUTE__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FSM_EXECUTE_Reserved_31_20_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 12u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                0usize,
+                12u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FSM_EXECUTE_Reserved_31_20_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 12u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8975,13 +8977,13 @@ impl FMC_REGISTERS_FSM_EXECUTE__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn SUSPEND_NOW(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<12usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<12usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_SUSPEND_NOW(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<12usize, 4u8>(val as u64)
         }
     }
@@ -8989,20 +8991,20 @@ impl FMC_REGISTERS_FSM_EXECUTE__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn SUSPEND_NOW_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<12usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                12usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_SUSPEND_NOW_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<12usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9010,13 +9012,13 @@ impl FMC_REGISTERS_FSM_EXECUTE__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FSM_EXECUTE_Reserved_15_05(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<16usize, 11u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<16usize, 11u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FSM_EXECUTE_Reserved_15_05(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<16usize, 11u8>(val as u64)
         }
     }
@@ -9024,10 +9026,10 @@ impl FMC_REGISTERS_FSM_EXECUTE__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FSM_EXECUTE_Reserved_15_05_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
                 16usize,
                 11u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -9035,9 +9037,9 @@ impl FMC_REGISTERS_FSM_EXECUTE__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FSM_EXECUTE_Reserved_15_05_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<16usize, 11u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9045,13 +9047,13 @@ impl FMC_REGISTERS_FSM_EXECUTE__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn FSMEXECUTE(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<27usize, 5u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<27usize, 5u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_FSMEXECUTE(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<27usize, 5u8>(val as u64)
         }
     }
@@ -9059,20 +9061,20 @@ impl FMC_REGISTERS_FSM_EXECUTE__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn FSMEXECUTE_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<27usize, 5u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                27usize,
+                5u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_FSMEXECUTE_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<27usize, 5u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9088,20 +9090,20 @@ impl FMC_REGISTERS_FSM_EXECUTE__bindgen_ty_1 {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 12u8>({
             let _FSM_EXECUTE_Reserved_31_20: u32 =
-                unsafe { ::std::mem::transmute(_FSM_EXECUTE_Reserved_31_20) };
+                unsafe { ::core::mem::transmute(_FSM_EXECUTE_Reserved_31_20) };
             _FSM_EXECUTE_Reserved_31_20 as u64
         });
         __bindgen_bitfield_unit.set_const::<12usize, 4u8>({
-            let SUSPEND_NOW: u32 = unsafe { ::std::mem::transmute(SUSPEND_NOW) };
+            let SUSPEND_NOW: u32 = unsafe { ::core::mem::transmute(SUSPEND_NOW) };
             SUSPEND_NOW as u64
         });
         __bindgen_bitfield_unit.set_const::<16usize, 11u8>({
             let _FSM_EXECUTE_Reserved_15_05: u32 =
-                unsafe { ::std::mem::transmute(_FSM_EXECUTE_Reserved_15_05) };
+                unsafe { ::core::mem::transmute(_FSM_EXECUTE_Reserved_15_05) };
             _FSM_EXECUTE_Reserved_15_05 as u64
         });
         __bindgen_bitfield_unit.set_const::<27usize, 5u8>({
-            let FSMEXECUTE: u32 = unsafe { ::std::mem::transmute(FSMEXECUTE) };
+            let FSMEXECUTE: u32 = unsafe { ::core::mem::transmute(FSMEXECUTE) };
             FSMEXECUTE as u64
         });
         __bindgen_bitfield_unit
@@ -9110,13 +9112,13 @@ impl FMC_REGISTERS_FSM_EXECUTE__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FSM_EXECUTE"]
-        [::std::mem::size_of::<FMC_REGISTERS_FSM_EXECUTE>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FSM_EXECUTE>() - 4usize];
     ["Alignment of FMC_REGISTERS_FSM_EXECUTE"]
-        [::std::mem::align_of::<FMC_REGISTERS_FSM_EXECUTE>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FSM_EXECUTE>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FSM_EXECUTE::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FSM_EXECUTE, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FSM_EXECUTE, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_FSM_EXECUTE::FSM_EXECUTE_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FSM_EXECUTE, FSM_EXECUTE_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FSM_EXECUTE, FSM_EXECUTE_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the EEPROM Emulation configuration Register - 0x2B8"]
 #[repr(C)]
@@ -9134,21 +9136,21 @@ pub struct FMC_REGISTERS_EEPROM_CONFIG__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_EEPROM_CONFIG__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_EEPROM_CONFIG__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_EEPROM_CONFIG__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_EEPROM_CONFIG__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_EEPROM_CONFIG__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_EEPROM_CONFIG__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_EEPROM_CONFIG__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _EEPROM_CONFIG_Reserved_31_20(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 12u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 12u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__EEPROM_CONFIG_Reserved_31_20(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 12u8>(val as u64)
         }
     }
@@ -9156,20 +9158,20 @@ impl FMC_REGISTERS_EEPROM_CONFIG__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _EEPROM_CONFIG_Reserved_31_20_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 12u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                0usize,
+                12u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__EEPROM_CONFIG_Reserved_31_20_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 12u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9177,13 +9179,13 @@ impl FMC_REGISTERS_EEPROM_CONFIG__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn EWAIT(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<12usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<12usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_EWAIT(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<12usize, 4u8>(val as u64)
         }
     }
@@ -9191,20 +9193,20 @@ impl FMC_REGISTERS_EEPROM_CONFIG__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn EWAIT_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<12usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                12usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_EWAIT_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<12usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9212,13 +9214,13 @@ impl FMC_REGISTERS_EEPROM_CONFIG__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _EEPROM_CONFIG_Reserved_15_09(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<16usize, 7u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<16usize, 7u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__EEPROM_CONFIG_Reserved_15_09(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<16usize, 7u8>(val as u64)
         }
     }
@@ -9226,20 +9228,20 @@ impl FMC_REGISTERS_EEPROM_CONFIG__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _EEPROM_CONFIG_Reserved_15_09_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<16usize, 7u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                16usize,
+                7u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__EEPROM_CONFIG_Reserved_15_09_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<16usize, 7u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9247,13 +9249,13 @@ impl FMC_REGISTERS_EEPROM_CONFIG__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn AUTOSUSP_EN(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<23usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<23usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_AUTOSUSP_EN(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<23usize, 1u8>(val as u64)
         }
     }
@@ -9261,20 +9263,20 @@ impl FMC_REGISTERS_EEPROM_CONFIG__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn AUTOSUSP_EN_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<23usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                23usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_AUTOSUSP_EN_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<23usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9282,13 +9284,13 @@ impl FMC_REGISTERS_EEPROM_CONFIG__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn AUTOSTART_GRACE(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<24usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<24usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_AUTOSTART_GRACE(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<24usize, 8u8>(val as u64)
         }
     }
@@ -9296,20 +9298,20 @@ impl FMC_REGISTERS_EEPROM_CONFIG__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn AUTOSTART_GRACE_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<24usize, 8u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                24usize,
+                8u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_AUTOSTART_GRACE_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<24usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9326,24 +9328,24 @@ impl FMC_REGISTERS_EEPROM_CONFIG__bindgen_ty_1 {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 12u8>({
             let _EEPROM_CONFIG_Reserved_31_20: u32 =
-                unsafe { ::std::mem::transmute(_EEPROM_CONFIG_Reserved_31_20) };
+                unsafe { ::core::mem::transmute(_EEPROM_CONFIG_Reserved_31_20) };
             _EEPROM_CONFIG_Reserved_31_20 as u64
         });
         __bindgen_bitfield_unit.set_const::<12usize, 4u8>({
-            let EWAIT: u32 = unsafe { ::std::mem::transmute(EWAIT) };
+            let EWAIT: u32 = unsafe { ::core::mem::transmute(EWAIT) };
             EWAIT as u64
         });
         __bindgen_bitfield_unit.set_const::<16usize, 7u8>({
             let _EEPROM_CONFIG_Reserved_15_09: u32 =
-                unsafe { ::std::mem::transmute(_EEPROM_CONFIG_Reserved_15_09) };
+                unsafe { ::core::mem::transmute(_EEPROM_CONFIG_Reserved_15_09) };
             _EEPROM_CONFIG_Reserved_15_09 as u64
         });
         __bindgen_bitfield_unit.set_const::<23usize, 1u8>({
-            let AUTOSUSP_EN: u32 = unsafe { ::std::mem::transmute(AUTOSUSP_EN) };
+            let AUTOSUSP_EN: u32 = unsafe { ::core::mem::transmute(AUTOSUSP_EN) };
             AUTOSUSP_EN as u64
         });
         __bindgen_bitfield_unit.set_const::<24usize, 8u8>({
-            let AUTOSTART_GRACE: u32 = unsafe { ::std::mem::transmute(AUTOSTART_GRACE) };
+            let AUTOSTART_GRACE: u32 = unsafe { ::core::mem::transmute(AUTOSTART_GRACE) };
             AUTOSTART_GRACE as u64
         });
         __bindgen_bitfield_unit
@@ -9352,13 +9354,13 @@ impl FMC_REGISTERS_EEPROM_CONFIG__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_EEPROM_CONFIG"]
-        [::std::mem::size_of::<FMC_REGISTERS_EEPROM_CONFIG>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_EEPROM_CONFIG>() - 4usize];
     ["Alignment of FMC_REGISTERS_EEPROM_CONFIG"]
-        [::std::mem::align_of::<FMC_REGISTERS_EEPROM_CONFIG>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_EEPROM_CONFIG>() - 4usize];
     ["Offset of field: FMC_REGISTERS_EEPROM_CONFIG::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_EEPROM_CONFIG, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_EEPROM_CONFIG, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_EEPROM_CONFIG::EEPROM_CONFIG_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_EEPROM_CONFIG, EEPROM_CONFIG_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_EEPROM_CONFIG, EEPROM_CONFIG_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the FSM Sector1 Register - 0x2C0"]
 #[repr(C)]
@@ -9369,11 +9371,11 @@ pub union FMC_REGISTERS_FSM_SECTOR_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FSM_SECTOR_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FSM_SECTOR_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FSM_SECTOR_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FSM_SECTOR_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FSM_SECTOR_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FSM_SECTOR_1>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FSM_SECTOR_1::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FSM_SECTOR_1, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FSM_SECTOR_1, u32Register) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the FSM Sector2 Register - 0x2C4"]
 #[repr(C)]
@@ -9384,11 +9386,11 @@ pub union FMC_REGISTERS_FSM_SECTOR_2 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FSM_SECTOR_2"]
-        [::std::mem::size_of::<FMC_REGISTERS_FSM_SECTOR_2>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FSM_SECTOR_2>() - 4usize];
     ["Alignment of FMC_REGISTERS_FSM_SECTOR_2"]
-        [::std::mem::align_of::<FMC_REGISTERS_FSM_SECTOR_2>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FSM_SECTOR_2>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FSM_SECTOR_2::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FSM_SECTOR_2, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FSM_SECTOR_2, u32Register) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the EEPROM Error Correction Control Register1 - 0x308"]
 #[repr(C)]
@@ -9406,21 +9408,21 @@ pub struct FMC_REGISTERS_EE_CTRL1__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_EE_CTRL1__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_EE_CTRL1__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_EE_CTRL1__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_EE_CTRL1__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_EE_CTRL1__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_EE_CTRL1__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_EE_CTRL1__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _EE_CTRL1_Reserved_31_20(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 12u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 12u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__EE_CTRL1_Reserved_31_20(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 12u8>(val as u64)
         }
     }
@@ -9428,20 +9430,20 @@ impl FMC_REGISTERS_EE_CTRL1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _EE_CTRL1_Reserved_31_20_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 12u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                0usize,
+                12u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__EE_CTRL1_Reserved_31_20_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 12u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9449,13 +9451,13 @@ impl FMC_REGISTERS_EE_CTRL1__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn EE_EDACMODE(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<12usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<12usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_EE_EDACMODE(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<12usize, 4u8>(val as u64)
         }
     }
@@ -9463,20 +9465,20 @@ impl FMC_REGISTERS_EE_CTRL1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn EE_EDACMODE_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<12usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                12usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_EE_EDACMODE_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<12usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9484,13 +9486,13 @@ impl FMC_REGISTERS_EE_CTRL1__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _EE_CTRL1_Reserved_15_11(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<16usize, 5u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<16usize, 5u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__EE_CTRL1_Reserved_15_11(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<16usize, 5u8>(val as u64)
         }
     }
@@ -9498,20 +9500,20 @@ impl FMC_REGISTERS_EE_CTRL1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _EE_CTRL1_Reserved_15_11_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<16usize, 5u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                16usize,
+                5u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__EE_CTRL1_Reserved_15_11_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<16usize, 5u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9519,13 +9521,13 @@ impl FMC_REGISTERS_EE_CTRL1__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn EE_EOFEN(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<21usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<21usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_EE_EOFEN(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<21usize, 1u8>(val as u64)
         }
     }
@@ -9533,20 +9535,20 @@ impl FMC_REGISTERS_EE_CTRL1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn EE_EOFEN_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<21usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                21usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_EE_EOFEN_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<21usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9554,13 +9556,13 @@ impl FMC_REGISTERS_EE_CTRL1__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn EE_EZFEN(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_EE_EZFEN(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -9568,20 +9570,20 @@ impl FMC_REGISTERS_EE_CTRL1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn EE_EZFEN_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<22usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                22usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_EE_EZFEN_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9589,13 +9591,13 @@ impl FMC_REGISTERS_EE_CTRL1__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn EE_PEN(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<23usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<23usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_EE_PEN(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<23usize, 1u8>(val as u64)
         }
     }
@@ -9603,20 +9605,20 @@ impl FMC_REGISTERS_EE_CTRL1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn EE_PEN_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<23usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                23usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_EE_PEN_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<23usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9624,13 +9626,13 @@ impl FMC_REGISTERS_EE_CTRL1__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _EE_CTRL1_Reserved_07_06(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<24usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<24usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__EE_CTRL1_Reserved_07_06(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<24usize, 2u8>(val as u64)
         }
     }
@@ -9638,20 +9640,20 @@ impl FMC_REGISTERS_EE_CTRL1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _EE_CTRL1_Reserved_07_06_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<24usize, 2u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                24usize,
+                2u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__EE_CTRL1_Reserved_07_06_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<24usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9659,13 +9661,13 @@ impl FMC_REGISTERS_EE_CTRL1__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn EE_ALL1_OK(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<26usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<26usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_EE_ALL1_OK(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<26usize, 1u8>(val as u64)
         }
     }
@@ -9673,20 +9675,20 @@ impl FMC_REGISTERS_EE_CTRL1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn EE_ALL1_OK_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<26usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                26usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_EE_ALL1_OK_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<26usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9694,13 +9696,13 @@ impl FMC_REGISTERS_EE_CTRL1__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn EE_ALL0_OK(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<27usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<27usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_EE_ALL0_OK(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<27usize, 1u8>(val as u64)
         }
     }
@@ -9708,20 +9710,20 @@ impl FMC_REGISTERS_EE_CTRL1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn EE_ALL0_OK_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<27usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                27usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_EE_ALL0_OK_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<27usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9729,13 +9731,13 @@ impl FMC_REGISTERS_EE_CTRL1__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn EE_EDACEN(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<28usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<28usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_EE_EDACEN(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<28usize, 4u8>(val as u64)
         }
     }
@@ -9743,20 +9745,20 @@ impl FMC_REGISTERS_EE_CTRL1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn EE_EDACEN_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<28usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                28usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_EE_EDACEN_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<28usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9778,45 +9780,45 @@ impl FMC_REGISTERS_EE_CTRL1__bindgen_ty_1 {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 12u8>({
             let _EE_CTRL1_Reserved_31_20: u32 =
-                unsafe { ::std::mem::transmute(_EE_CTRL1_Reserved_31_20) };
+                unsafe { ::core::mem::transmute(_EE_CTRL1_Reserved_31_20) };
             _EE_CTRL1_Reserved_31_20 as u64
         });
         __bindgen_bitfield_unit.set_const::<12usize, 4u8>({
-            let EE_EDACMODE: u32 = unsafe { ::std::mem::transmute(EE_EDACMODE) };
+            let EE_EDACMODE: u32 = unsafe { ::core::mem::transmute(EE_EDACMODE) };
             EE_EDACMODE as u64
         });
         __bindgen_bitfield_unit.set_const::<16usize, 5u8>({
             let _EE_CTRL1_Reserved_15_11: u32 =
-                unsafe { ::std::mem::transmute(_EE_CTRL1_Reserved_15_11) };
+                unsafe { ::core::mem::transmute(_EE_CTRL1_Reserved_15_11) };
             _EE_CTRL1_Reserved_15_11 as u64
         });
         __bindgen_bitfield_unit.set_const::<21usize, 1u8>({
-            let EE_EOFEN: u32 = unsafe { ::std::mem::transmute(EE_EOFEN) };
+            let EE_EOFEN: u32 = unsafe { ::core::mem::transmute(EE_EOFEN) };
             EE_EOFEN as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let EE_EZFEN: u32 = unsafe { ::std::mem::transmute(EE_EZFEN) };
+            let EE_EZFEN: u32 = unsafe { ::core::mem::transmute(EE_EZFEN) };
             EE_EZFEN as u64
         });
         __bindgen_bitfield_unit.set_const::<23usize, 1u8>({
-            let EE_PEN: u32 = unsafe { ::std::mem::transmute(EE_PEN) };
+            let EE_PEN: u32 = unsafe { ::core::mem::transmute(EE_PEN) };
             EE_PEN as u64
         });
         __bindgen_bitfield_unit.set_const::<24usize, 2u8>({
             let _EE_CTRL1_Reserved_07_06: u32 =
-                unsafe { ::std::mem::transmute(_EE_CTRL1_Reserved_07_06) };
+                unsafe { ::core::mem::transmute(_EE_CTRL1_Reserved_07_06) };
             _EE_CTRL1_Reserved_07_06 as u64
         });
         __bindgen_bitfield_unit.set_const::<26usize, 1u8>({
-            let EE_ALL1_OK: u32 = unsafe { ::std::mem::transmute(EE_ALL1_OK) };
+            let EE_ALL1_OK: u32 = unsafe { ::core::mem::transmute(EE_ALL1_OK) };
             EE_ALL1_OK as u64
         });
         __bindgen_bitfield_unit.set_const::<27usize, 1u8>({
-            let EE_ALL0_OK: u32 = unsafe { ::std::mem::transmute(EE_ALL0_OK) };
+            let EE_ALL0_OK: u32 = unsafe { ::core::mem::transmute(EE_ALL0_OK) };
             EE_ALL0_OK as u64
         });
         __bindgen_bitfield_unit.set_const::<28usize, 4u8>({
-            let EE_EDACEN: u32 = unsafe { ::std::mem::transmute(EE_EDACEN) };
+            let EE_EDACEN: u32 = unsafe { ::core::mem::transmute(EE_EDACEN) };
             EE_EDACEN as u64
         });
         __bindgen_bitfield_unit
@@ -9824,13 +9826,13 @@ impl FMC_REGISTERS_EE_CTRL1__bindgen_ty_1 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of FMC_REGISTERS_EE_CTRL1"][::std::mem::size_of::<FMC_REGISTERS_EE_CTRL1>() - 4usize];
+    ["Size of FMC_REGISTERS_EE_CTRL1"][::core::mem::size_of::<FMC_REGISTERS_EE_CTRL1>() - 4usize];
     ["Alignment of FMC_REGISTERS_EE_CTRL1"]
-        [::std::mem::align_of::<FMC_REGISTERS_EE_CTRL1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_EE_CTRL1>() - 4usize];
     ["Offset of field: FMC_REGISTERS_EE_CTRL1::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_EE_CTRL1, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_EE_CTRL1, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_EE_CTRL1::EE_CTRL1_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_EE_CTRL1, EE_CTRL1_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_EE_CTRL1, EE_CTRL1_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the EEPROM Error Correction Control Register2 - 0x30C"]
 #[repr(C)]
@@ -9848,21 +9850,21 @@ pub struct FMC_REGISTERS_EE_CTRL2__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_EE_CTRL2__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_EE_CTRL2__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_EE_CTRL2__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_EE_CTRL2__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_EE_CTRL2__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_EE_CTRL2__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_EE_CTRL2__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _EE_CTRL2_Reserved_31_16(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 16u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 16u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__EE_CTRL2_Reserved_31_16(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 16u8>(val as u64)
         }
     }
@@ -9870,20 +9872,20 @@ impl FMC_REGISTERS_EE_CTRL2__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _EE_CTRL2_Reserved_31_16_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 16u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                0usize,
+                16u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__EE_CTRL2_Reserved_31_16_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 16u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9891,13 +9893,13 @@ impl FMC_REGISTERS_EE_CTRL2__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn EE_SEC_THRESHOLD(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<16usize, 16u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<16usize, 16u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_EE_SEC_THRESHOLD(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<16usize, 16u8>(val as u64)
         }
     }
@@ -9905,10 +9907,10 @@ impl FMC_REGISTERS_EE_CTRL2__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn EE_SEC_THRESHOLD_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
                 16usize,
                 16u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -9916,9 +9918,9 @@ impl FMC_REGISTERS_EE_CTRL2__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_EE_SEC_THRESHOLD_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<16usize, 16u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9932,11 +9934,11 @@ impl FMC_REGISTERS_EE_CTRL2__bindgen_ty_1 {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 16u8>({
             let _EE_CTRL2_Reserved_31_16: u32 =
-                unsafe { ::std::mem::transmute(_EE_CTRL2_Reserved_31_16) };
+                unsafe { ::core::mem::transmute(_EE_CTRL2_Reserved_31_16) };
             _EE_CTRL2_Reserved_31_16 as u64
         });
         __bindgen_bitfield_unit.set_const::<16usize, 16u8>({
-            let EE_SEC_THRESHOLD: u32 = unsafe { ::std::mem::transmute(EE_SEC_THRESHOLD) };
+            let EE_SEC_THRESHOLD: u32 = unsafe { ::core::mem::transmute(EE_SEC_THRESHOLD) };
             EE_SEC_THRESHOLD as u64
         });
         __bindgen_bitfield_unit
@@ -9944,13 +9946,13 @@ impl FMC_REGISTERS_EE_CTRL2__bindgen_ty_1 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of FMC_REGISTERS_EE_CTRL2"][::std::mem::size_of::<FMC_REGISTERS_EE_CTRL2>() - 4usize];
+    ["Size of FMC_REGISTERS_EE_CTRL2"][::core::mem::size_of::<FMC_REGISTERS_EE_CTRL2>() - 4usize];
     ["Alignment of FMC_REGISTERS_EE_CTRL2"]
-        [::std::mem::align_of::<FMC_REGISTERS_EE_CTRL2>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_EE_CTRL2>() - 4usize];
     ["Offset of field: FMC_REGISTERS_EE_CTRL2::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_EE_CTRL2, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_EE_CTRL2, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_EE_CTRL2::EE_CTRL2_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_EE_CTRL2, EE_CTRL2_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_EE_CTRL2, EE_CTRL2_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the EEPROM Error Correction Counter Register - 0x310"]
 #[repr(C)]
@@ -9968,21 +9970,21 @@ pub struct FMC_REGISTERS_EE_COR_ERR_CNT__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_EE_COR_ERR_CNT__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_EE_COR_ERR_CNT__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_EE_COR_ERR_CNT__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_EE_COR_ERR_CNT__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_EE_COR_ERR_CNT__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_EE_COR_ERR_CNT__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_EE_COR_ERR_CNT__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _EE_COR_ERR_CNT_Reserved_31_16(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 16u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 16u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__EE_COR_ERR_CNT_Reserved_31_16(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 16u8>(val as u64)
         }
     }
@@ -9990,20 +9992,20 @@ impl FMC_REGISTERS_EE_COR_ERR_CNT__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _EE_COR_ERR_CNT_Reserved_31_16_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 16u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                0usize,
+                16u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__EE_COR_ERR_CNT_Reserved_31_16_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 16u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10011,13 +10013,13 @@ impl FMC_REGISTERS_EE_COR_ERR_CNT__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn EE_ERRCNT(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<16usize, 16u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<16usize, 16u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_EE_ERRCNT(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<16usize, 16u8>(val as u64)
         }
     }
@@ -10025,10 +10027,10 @@ impl FMC_REGISTERS_EE_COR_ERR_CNT__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn EE_ERRCNT_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
                 16usize,
                 16u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -10036,9 +10038,9 @@ impl FMC_REGISTERS_EE_COR_ERR_CNT__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_EE_ERRCNT_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<16usize, 16u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10052,11 +10054,11 @@ impl FMC_REGISTERS_EE_COR_ERR_CNT__bindgen_ty_1 {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 16u8>({
             let _EE_COR_ERR_CNT_Reserved_31_16: u32 =
-                unsafe { ::std::mem::transmute(_EE_COR_ERR_CNT_Reserved_31_16) };
+                unsafe { ::core::mem::transmute(_EE_COR_ERR_CNT_Reserved_31_16) };
             _EE_COR_ERR_CNT_Reserved_31_16 as u64
         });
         __bindgen_bitfield_unit.set_const::<16usize, 16u8>({
-            let EE_ERRCNT: u32 = unsafe { ::std::mem::transmute(EE_ERRCNT) };
+            let EE_ERRCNT: u32 = unsafe { ::core::mem::transmute(EE_ERRCNT) };
             EE_ERRCNT as u64
         });
         __bindgen_bitfield_unit
@@ -10065,13 +10067,13 @@ impl FMC_REGISTERS_EE_COR_ERR_CNT__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_EE_COR_ERR_CNT"]
-        [::std::mem::size_of::<FMC_REGISTERS_EE_COR_ERR_CNT>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_EE_COR_ERR_CNT>() - 4usize];
     ["Alignment of FMC_REGISTERS_EE_COR_ERR_CNT"]
-        [::std::mem::align_of::<FMC_REGISTERS_EE_COR_ERR_CNT>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_EE_COR_ERR_CNT>() - 4usize];
     ["Offset of field: FMC_REGISTERS_EE_COR_ERR_CNT::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_EE_COR_ERR_CNT, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_EE_COR_ERR_CNT, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_EE_COR_ERR_CNT::EE_COR_ERR_CNT_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_EE_COR_ERR_CNT, EE_COR_ERR_CNT_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_EE_COR_ERR_CNT, EE_COR_ERR_CNT_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the EEPROM Correctable Error Address Register - 0x314"]
 #[repr(C)]
@@ -10089,21 +10091,21 @@ pub struct FMC_REGISTERS_EE_COR_ERR_ADD__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_EE_COR_ERR_ADD__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_EE_COR_ERR_ADD__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_EE_COR_ERR_ADD__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_EE_COR_ERR_ADD__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_EE_COR_ERR_ADD__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_EE_COR_ERR_ADD__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_EE_COR_ERR_ADD__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn COR_ERR_ADD(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 29u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 29u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_COR_ERR_ADD(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 29u8>(val as u64)
         }
     }
@@ -10111,20 +10113,20 @@ impl FMC_REGISTERS_EE_COR_ERR_ADD__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn COR_ERR_ADD_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 29u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                0usize,
+                29u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_COR_ERR_ADD_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 29u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10132,13 +10134,13 @@ impl FMC_REGISTERS_EE_COR_ERR_ADD__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn B_OFF(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<29usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<29usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_B_OFF(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<29usize, 3u8>(val as u64)
         }
     }
@@ -10146,20 +10148,20 @@ impl FMC_REGISTERS_EE_COR_ERR_ADD__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn B_OFF_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<29usize, 3u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                29usize,
+                3u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_B_OFF_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<29usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10169,11 +10171,11 @@ impl FMC_REGISTERS_EE_COR_ERR_ADD__bindgen_ty_1 {
     pub fn new_bitfield_1(COR_ERR_ADD: u32, B_OFF: u32) -> __BindgenBitfieldUnit<[u8; 4usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 29u8>({
-            let COR_ERR_ADD: u32 = unsafe { ::std::mem::transmute(COR_ERR_ADD) };
+            let COR_ERR_ADD: u32 = unsafe { ::core::mem::transmute(COR_ERR_ADD) };
             COR_ERR_ADD as u64
         });
         __bindgen_bitfield_unit.set_const::<29usize, 3u8>({
-            let B_OFF: u32 = unsafe { ::std::mem::transmute(B_OFF) };
+            let B_OFF: u32 = unsafe { ::core::mem::transmute(B_OFF) };
             B_OFF as u64
         });
         __bindgen_bitfield_unit
@@ -10182,13 +10184,13 @@ impl FMC_REGISTERS_EE_COR_ERR_ADD__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_EE_COR_ERR_ADD"]
-        [::std::mem::size_of::<FMC_REGISTERS_EE_COR_ERR_ADD>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_EE_COR_ERR_ADD>() - 4usize];
     ["Alignment of FMC_REGISTERS_EE_COR_ERR_ADD"]
-        [::std::mem::align_of::<FMC_REGISTERS_EE_COR_ERR_ADD>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_EE_COR_ERR_ADD>() - 4usize];
     ["Offset of field: FMC_REGISTERS_EE_COR_ERR_ADD::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_EE_COR_ERR_ADD, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_EE_COR_ERR_ADD, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_EE_COR_ERR_ADD::EE_COR_ERR_ADD_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_EE_COR_ERR_ADD, EE_COR_ERR_ADD_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_EE_COR_ERR_ADD, EE_COR_ERR_ADD_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the EEPROM Correctable Error Position Register - 0x318"]
 #[repr(C)]
@@ -10206,21 +10208,21 @@ pub struct FMC_REGISTERS_EE_COR_ERR_POS__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_EE_COR_ERR_POS__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_EE_COR_ERR_POS__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_EE_COR_ERR_POS__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_EE_COR_ERR_POS__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_EE_COR_ERR_POS__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_EE_COR_ERR_POS__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_EE_COR_ERR_POS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _EE_COR_ERR_POS_Reserved_31_9(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 22u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 22u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__EE_COR_ERR_POS_Reserved_31_9(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 22u8>(val as u64)
         }
     }
@@ -10228,20 +10230,20 @@ impl FMC_REGISTERS_EE_COR_ERR_POS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _EE_COR_ERR_POS_Reserved_31_9_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 22u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                0usize,
+                22u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__EE_COR_ERR_POS_Reserved_31_9_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 22u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10249,13 +10251,13 @@ impl FMC_REGISTERS_EE_COR_ERR_POS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn TYPE(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_TYPE(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -10263,20 +10265,20 @@ impl FMC_REGISTERS_EE_COR_ERR_POS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn TYPE_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<22usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                22usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_TYPE_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10284,13 +10286,13 @@ impl FMC_REGISTERS_EE_COR_ERR_POS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn EE_ERR_POS(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<23usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<23usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_EE_ERR_POS(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<23usize, 8u8>(val as u64)
         }
     }
@@ -10298,20 +10300,20 @@ impl FMC_REGISTERS_EE_COR_ERR_POS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn EE_ERR_POS_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<23usize, 8u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                23usize,
+                8u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_EE_ERR_POS_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<23usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10326,15 +10328,15 @@ impl FMC_REGISTERS_EE_COR_ERR_POS__bindgen_ty_1 {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 22u8>({
             let _EE_COR_ERR_POS_Reserved_31_9: u32 =
-                unsafe { ::std::mem::transmute(_EE_COR_ERR_POS_Reserved_31_9) };
+                unsafe { ::core::mem::transmute(_EE_COR_ERR_POS_Reserved_31_9) };
             _EE_COR_ERR_POS_Reserved_31_9 as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let TYPE: u32 = unsafe { ::std::mem::transmute(TYPE) };
+            let TYPE: u32 = unsafe { ::core::mem::transmute(TYPE) };
             TYPE as u64
         });
         __bindgen_bitfield_unit.set_const::<23usize, 8u8>({
-            let EE_ERR_POS: u32 = unsafe { ::std::mem::transmute(EE_ERR_POS) };
+            let EE_ERR_POS: u32 = unsafe { ::core::mem::transmute(EE_ERR_POS) };
             EE_ERR_POS as u64
         });
         __bindgen_bitfield_unit
@@ -10343,13 +10345,13 @@ impl FMC_REGISTERS_EE_COR_ERR_POS__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_EE_COR_ERR_POS"]
-        [::std::mem::size_of::<FMC_REGISTERS_EE_COR_ERR_POS>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_EE_COR_ERR_POS>() - 4usize];
     ["Alignment of FMC_REGISTERS_EE_COR_ERR_POS"]
-        [::std::mem::align_of::<FMC_REGISTERS_EE_COR_ERR_POS>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_EE_COR_ERR_POS>() - 4usize];
     ["Offset of field: FMC_REGISTERS_EE_COR_ERR_POS::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_EE_COR_ERR_POS, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_EE_COR_ERR_POS, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_EE_COR_ERR_POS::EE_COR_ERR_POS_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_EE_COR_ERR_POS, EE_COR_ERR_POS_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_EE_COR_ERR_POS, EE_COR_ERR_POS_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the EEPROM Error Status Register - 0x31C"]
 #[repr(C)]
@@ -10367,21 +10369,21 @@ pub struct FMC_REGISTERS_EE_STATUS__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_EE_STATUS__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_EE_STATUS__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_EE_STATUS__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_EE_STATUS__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_EE_STATUS__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_EE_STATUS__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_EE_STATUS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _EE_STATUS_Reserved_31_13(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 19u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 19u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__EE_STATUS_Reserved_31_13(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 19u8>(val as u64)
         }
     }
@@ -10389,20 +10391,20 @@ impl FMC_REGISTERS_EE_STATUS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _EE_STATUS_Reserved_31_13_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 19u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                0usize,
+                19u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__EE_STATUS_Reserved_31_13_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 19u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10410,13 +10412,13 @@ impl FMC_REGISTERS_EE_STATUS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn EE_D_UNC_ERR(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<19usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<19usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_EE_D_UNC_ERR(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<19usize, 1u8>(val as u64)
         }
     }
@@ -10424,20 +10426,20 @@ impl FMC_REGISTERS_EE_STATUS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn EE_D_UNC_ERR_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<19usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                19usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_EE_D_UNC_ERR_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<19usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10445,13 +10447,13 @@ impl FMC_REGISTERS_EE_STATUS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _EE_STATUS_Reserved_11_9(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<20usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<20usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__EE_STATUS_Reserved_11_9(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<20usize, 3u8>(val as u64)
         }
     }
@@ -10459,20 +10461,20 @@ impl FMC_REGISTERS_EE_STATUS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _EE_STATUS_Reserved_11_9_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<20usize, 3u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                20usize,
+                3u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__EE_STATUS_Reserved_11_9_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<20usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10480,13 +10482,13 @@ impl FMC_REGISTERS_EE_STATUS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn EE_UNC_ERR(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<23usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<23usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_EE_UNC_ERR(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<23usize, 1u8>(val as u64)
         }
     }
@@ -10494,20 +10496,20 @@ impl FMC_REGISTERS_EE_STATUS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn EE_UNC_ERR_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<23usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                23usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_EE_UNC_ERR_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<23usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10515,13 +10517,13 @@ impl FMC_REGISTERS_EE_STATUS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _EE_STATUS_Reserved_7(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<24usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<24usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__EE_STATUS_Reserved_7(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<24usize, 1u8>(val as u64)
         }
     }
@@ -10529,20 +10531,20 @@ impl FMC_REGISTERS_EE_STATUS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _EE_STATUS_Reserved_7_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<24usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                24usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__EE_STATUS_Reserved_7_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<24usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10550,13 +10552,13 @@ impl FMC_REGISTERS_EE_STATUS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn EE_CMG(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<25usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<25usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_EE_CMG(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<25usize, 1u8>(val as u64)
         }
     }
@@ -10564,20 +10566,20 @@ impl FMC_REGISTERS_EE_STATUS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn EE_CMG_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<25usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                25usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_EE_CMG_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<25usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10585,13 +10587,13 @@ impl FMC_REGISTERS_EE_STATUS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _EE_STATUS_Reserved_5(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<26usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<26usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__EE_STATUS_Reserved_5(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<26usize, 1u8>(val as u64)
         }
     }
@@ -10599,20 +10601,20 @@ impl FMC_REGISTERS_EE_STATUS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _EE_STATUS_Reserved_5_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<26usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                26usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__EE_STATUS_Reserved_5_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<26usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10620,13 +10622,13 @@ impl FMC_REGISTERS_EE_STATUS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn EE_CME(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<27usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<27usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_EE_CME(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<27usize, 1u8>(val as u64)
         }
     }
@@ -10634,20 +10636,20 @@ impl FMC_REGISTERS_EE_STATUS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn EE_CME_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<27usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                27usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_EE_CME_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<27usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10655,13 +10657,13 @@ impl FMC_REGISTERS_EE_STATUS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn EE_D_COR_ERR(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<28usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<28usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_EE_D_COR_ERR(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<28usize, 1u8>(val as u64)
         }
     }
@@ -10669,20 +10671,20 @@ impl FMC_REGISTERS_EE_STATUS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn EE_D_COR_ERR_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<28usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                28usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_EE_D_COR_ERR_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<28usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10690,13 +10692,13 @@ impl FMC_REGISTERS_EE_STATUS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn EE_ERR_ONE_FLG(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<29usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<29usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_EE_ERR_ONE_FLG(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<29usize, 1u8>(val as u64)
         }
     }
@@ -10704,20 +10706,20 @@ impl FMC_REGISTERS_EE_STATUS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn EE_ERR_ONE_FLG_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<29usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                29usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_EE_ERR_ONE_FLG_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<29usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10725,13 +10727,13 @@ impl FMC_REGISTERS_EE_STATUS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn EE_ERR_ZERO_FLG(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<30usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<30usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_EE_ERR_ZERO_FLG(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<30usize, 1u8>(val as u64)
         }
     }
@@ -10739,20 +10741,20 @@ impl FMC_REGISTERS_EE_STATUS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn EE_ERR_ZERO_FLG_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<30usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                30usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_EE_ERR_ZERO_FLG_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<30usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10760,13 +10762,13 @@ impl FMC_REGISTERS_EE_STATUS__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn EE_ERR_PRF_FLG(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<31usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<31usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_EE_ERR_PRF_FLG(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<31usize, 1u8>(val as u64)
         }
     }
@@ -10774,20 +10776,20 @@ impl FMC_REGISTERS_EE_STATUS__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn EE_ERR_PRF_FLG_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<31usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                31usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_EE_ERR_PRF_FLG_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<31usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10811,54 +10813,54 @@ impl FMC_REGISTERS_EE_STATUS__bindgen_ty_1 {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 19u8>({
             let _EE_STATUS_Reserved_31_13: u32 =
-                unsafe { ::std::mem::transmute(_EE_STATUS_Reserved_31_13) };
+                unsafe { ::core::mem::transmute(_EE_STATUS_Reserved_31_13) };
             _EE_STATUS_Reserved_31_13 as u64
         });
         __bindgen_bitfield_unit.set_const::<19usize, 1u8>({
-            let EE_D_UNC_ERR: u32 = unsafe { ::std::mem::transmute(EE_D_UNC_ERR) };
+            let EE_D_UNC_ERR: u32 = unsafe { ::core::mem::transmute(EE_D_UNC_ERR) };
             EE_D_UNC_ERR as u64
         });
         __bindgen_bitfield_unit.set_const::<20usize, 3u8>({
             let _EE_STATUS_Reserved_11_9: u32 =
-                unsafe { ::std::mem::transmute(_EE_STATUS_Reserved_11_9) };
+                unsafe { ::core::mem::transmute(_EE_STATUS_Reserved_11_9) };
             _EE_STATUS_Reserved_11_9 as u64
         });
         __bindgen_bitfield_unit.set_const::<23usize, 1u8>({
-            let EE_UNC_ERR: u32 = unsafe { ::std::mem::transmute(EE_UNC_ERR) };
+            let EE_UNC_ERR: u32 = unsafe { ::core::mem::transmute(EE_UNC_ERR) };
             EE_UNC_ERR as u64
         });
         __bindgen_bitfield_unit.set_const::<24usize, 1u8>({
             let _EE_STATUS_Reserved_7: u32 =
-                unsafe { ::std::mem::transmute(_EE_STATUS_Reserved_7) };
+                unsafe { ::core::mem::transmute(_EE_STATUS_Reserved_7) };
             _EE_STATUS_Reserved_7 as u64
         });
         __bindgen_bitfield_unit.set_const::<25usize, 1u8>({
-            let EE_CMG: u32 = unsafe { ::std::mem::transmute(EE_CMG) };
+            let EE_CMG: u32 = unsafe { ::core::mem::transmute(EE_CMG) };
             EE_CMG as u64
         });
         __bindgen_bitfield_unit.set_const::<26usize, 1u8>({
             let _EE_STATUS_Reserved_5: u32 =
-                unsafe { ::std::mem::transmute(_EE_STATUS_Reserved_5) };
+                unsafe { ::core::mem::transmute(_EE_STATUS_Reserved_5) };
             _EE_STATUS_Reserved_5 as u64
         });
         __bindgen_bitfield_unit.set_const::<27usize, 1u8>({
-            let EE_CME: u32 = unsafe { ::std::mem::transmute(EE_CME) };
+            let EE_CME: u32 = unsafe { ::core::mem::transmute(EE_CME) };
             EE_CME as u64
         });
         __bindgen_bitfield_unit.set_const::<28usize, 1u8>({
-            let EE_D_COR_ERR: u32 = unsafe { ::std::mem::transmute(EE_D_COR_ERR) };
+            let EE_D_COR_ERR: u32 = unsafe { ::core::mem::transmute(EE_D_COR_ERR) };
             EE_D_COR_ERR as u64
         });
         __bindgen_bitfield_unit.set_const::<29usize, 1u8>({
-            let EE_ERR_ONE_FLG: u32 = unsafe { ::std::mem::transmute(EE_ERR_ONE_FLG) };
+            let EE_ERR_ONE_FLG: u32 = unsafe { ::core::mem::transmute(EE_ERR_ONE_FLG) };
             EE_ERR_ONE_FLG as u64
         });
         __bindgen_bitfield_unit.set_const::<30usize, 1u8>({
-            let EE_ERR_ZERO_FLG: u32 = unsafe { ::std::mem::transmute(EE_ERR_ZERO_FLG) };
+            let EE_ERR_ZERO_FLG: u32 = unsafe { ::core::mem::transmute(EE_ERR_ZERO_FLG) };
             EE_ERR_ZERO_FLG as u64
         });
         __bindgen_bitfield_unit.set_const::<31usize, 1u8>({
-            let EE_ERR_PRF_FLG: u32 = unsafe { ::std::mem::transmute(EE_ERR_PRF_FLG) };
+            let EE_ERR_PRF_FLG: u32 = unsafe { ::core::mem::transmute(EE_ERR_PRF_FLG) };
             EE_ERR_PRF_FLG as u64
         });
         __bindgen_bitfield_unit
@@ -10866,13 +10868,13 @@ impl FMC_REGISTERS_EE_STATUS__bindgen_ty_1 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of FMC_REGISTERS_EE_STATUS"][::std::mem::size_of::<FMC_REGISTERS_EE_STATUS>() - 4usize];
+    ["Size of FMC_REGISTERS_EE_STATUS"][::core::mem::size_of::<FMC_REGISTERS_EE_STATUS>() - 4usize];
     ["Alignment of FMC_REGISTERS_EE_STATUS"]
-        [::std::mem::align_of::<FMC_REGISTERS_EE_STATUS>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_EE_STATUS>() - 4usize];
     ["Offset of field: FMC_REGISTERS_EE_STATUS::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_EE_STATUS, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_EE_STATUS, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_EE_STATUS::EE_STATUS_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_EE_STATUS, EE_STATUS_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_EE_STATUS, EE_STATUS_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the Un-correctable Error Address Register - 0x320"]
 #[repr(C)]
@@ -10890,21 +10892,21 @@ pub struct FMC_REGISTERS_EE_UNC_ERR_ADD__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_EE_UNC_ERR_ADD__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_EE_UNC_ERR_ADD__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_EE_UNC_ERR_ADD__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_EE_UNC_ERR_ADD__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_EE_UNC_ERR_ADD__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_EE_UNC_ERR_ADD__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_EE_UNC_ERR_ADD__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn UNC_ERR_ADD(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 29u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 29u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_UNC_ERR_ADD(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 29u8>(val as u64)
         }
     }
@@ -10912,20 +10914,20 @@ impl FMC_REGISTERS_EE_UNC_ERR_ADD__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn UNC_ERR_ADD_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 29u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                0usize,
+                29u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_UNC_ERR_ADD_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 29u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10933,13 +10935,13 @@ impl FMC_REGISTERS_EE_UNC_ERR_ADD__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn B_OFF(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<29usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<29usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_B_OFF(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<29usize, 3u8>(val as u64)
         }
     }
@@ -10947,20 +10949,20 @@ impl FMC_REGISTERS_EE_UNC_ERR_ADD__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn B_OFF_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<29usize, 3u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                29usize,
+                3u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_B_OFF_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<29usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10970,11 +10972,11 @@ impl FMC_REGISTERS_EE_UNC_ERR_ADD__bindgen_ty_1 {
     pub fn new_bitfield_1(UNC_ERR_ADD: u32, B_OFF: u32) -> __BindgenBitfieldUnit<[u8; 4usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 29u8>({
-            let UNC_ERR_ADD: u32 = unsafe { ::std::mem::transmute(UNC_ERR_ADD) };
+            let UNC_ERR_ADD: u32 = unsafe { ::core::mem::transmute(UNC_ERR_ADD) };
             UNC_ERR_ADD as u64
         });
         __bindgen_bitfield_unit.set_const::<29usize, 3u8>({
-            let B_OFF: u32 = unsafe { ::std::mem::transmute(B_OFF) };
+            let B_OFF: u32 = unsafe { ::core::mem::transmute(B_OFF) };
             B_OFF as u64
         });
         __bindgen_bitfield_unit
@@ -10983,13 +10985,13 @@ impl FMC_REGISTERS_EE_UNC_ERR_ADD__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_EE_UNC_ERR_ADD"]
-        [::std::mem::size_of::<FMC_REGISTERS_EE_UNC_ERR_ADD>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_EE_UNC_ERR_ADD>() - 4usize];
     ["Alignment of FMC_REGISTERS_EE_UNC_ERR_ADD"]
-        [::std::mem::align_of::<FMC_REGISTERS_EE_UNC_ERR_ADD>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_EE_UNC_ERR_ADD>() - 4usize];
     ["Offset of field: FMC_REGISTERS_EE_UNC_ERR_ADD::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_EE_UNC_ERR_ADD, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_EE_UNC_ERR_ADD, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_EE_UNC_ERR_ADD::EE_UNC_ERR_ADD_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_EE_UNC_ERR_ADD, EE_UNC_ERR_ADD_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_EE_UNC_ERR_ADD, EE_UNC_ERR_ADD_BITS) - 0usize];
 };
 #[doc = "Defines whole and bit level accesses to the FCFG BANK Register - 0x400"]
 #[repr(C)]
@@ -11007,21 +11009,21 @@ pub struct FMC_REGISTERS_FCFG_BANK_1__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FCFG_BANK_1__bindgen_ty_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FCFG_BANK_1__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FCFG_BANK_1__bindgen_ty_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FCFG_BANK_1__bindgen_ty_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FCFG_BANK_1__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FCFG_BANK_1__bindgen_ty_1>() - 4usize];
 };
 impl FMC_REGISTERS_FCFG_BANK_1__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn EE_BANK_WIDTH(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 12u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 12u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_EE_BANK_WIDTH(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 12u8>(val as u64)
         }
     }
@@ -11029,20 +11031,20 @@ impl FMC_REGISTERS_FCFG_BANK_1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn EE_BANK_WIDTH_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 12u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                0usize,
+                12u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_EE_BANK_WIDTH_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 12u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -11050,13 +11052,13 @@ impl FMC_REGISTERS_FCFG_BANK_1__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FCFG_BANK_Reserved_19_16(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<12usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<12usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FCFG_BANK_Reserved_19_16(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<12usize, 4u8>(val as u64)
         }
     }
@@ -11064,20 +11066,20 @@ impl FMC_REGISTERS_FCFG_BANK_1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FCFG_BANK_Reserved_19_16_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<12usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                12usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FCFG_BANK_Reserved_19_16_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<12usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -11085,13 +11087,13 @@ impl FMC_REGISTERS_FCFG_BANK_1__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn MAIN_BANK_WIDTH(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<16usize, 12u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<16usize, 12u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_MAIN_BANK_WIDTH(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<16usize, 12u8>(val as u64)
         }
     }
@@ -11099,10 +11101,10 @@ impl FMC_REGISTERS_FCFG_BANK_1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn MAIN_BANK_WIDTH_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
                 16usize,
                 12u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -11110,9 +11112,9 @@ impl FMC_REGISTERS_FCFG_BANK_1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_MAIN_BANK_WIDTH_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<16usize, 12u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -11120,13 +11122,13 @@ impl FMC_REGISTERS_FCFG_BANK_1__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn _FCFG_BANK_Reserved_3_0(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<28usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<28usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set__FCFG_BANK_Reserved_3_0(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<28usize, 4u8>(val as u64)
         }
     }
@@ -11134,20 +11136,20 @@ impl FMC_REGISTERS_FCFG_BANK_1__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn _FCFG_BANK_Reserved_3_0_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<28usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                28usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set__FCFG_BANK_Reserved_3_0_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<28usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -11162,21 +11164,21 @@ impl FMC_REGISTERS_FCFG_BANK_1__bindgen_ty_1 {
     ) -> __BindgenBitfieldUnit<[u8; 4usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 12u8>({
-            let EE_BANK_WIDTH: u32 = unsafe { ::std::mem::transmute(EE_BANK_WIDTH) };
+            let EE_BANK_WIDTH: u32 = unsafe { ::core::mem::transmute(EE_BANK_WIDTH) };
             EE_BANK_WIDTH as u64
         });
         __bindgen_bitfield_unit.set_const::<12usize, 4u8>({
             let _FCFG_BANK_Reserved_19_16: u32 =
-                unsafe { ::std::mem::transmute(_FCFG_BANK_Reserved_19_16) };
+                unsafe { ::core::mem::transmute(_FCFG_BANK_Reserved_19_16) };
             _FCFG_BANK_Reserved_19_16 as u64
         });
         __bindgen_bitfield_unit.set_const::<16usize, 12u8>({
-            let MAIN_BANK_WIDTH: u32 = unsafe { ::std::mem::transmute(MAIN_BANK_WIDTH) };
+            let MAIN_BANK_WIDTH: u32 = unsafe { ::core::mem::transmute(MAIN_BANK_WIDTH) };
             MAIN_BANK_WIDTH as u64
         });
         __bindgen_bitfield_unit.set_const::<28usize, 4u8>({
             let _FCFG_BANK_Reserved_3_0: u32 =
-                unsafe { ::std::mem::transmute(_FCFG_BANK_Reserved_3_0) };
+                unsafe { ::core::mem::transmute(_FCFG_BANK_Reserved_3_0) };
             _FCFG_BANK_Reserved_3_0 as u64
         });
         __bindgen_bitfield_unit
@@ -11185,153 +11187,156 @@ impl FMC_REGISTERS_FCFG_BANK_1__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of FMC_REGISTERS_FCFG_BANK_1"]
-        [::std::mem::size_of::<FMC_REGISTERS_FCFG_BANK_1>() - 4usize];
+        [::core::mem::size_of::<FMC_REGISTERS_FCFG_BANK_1>() - 4usize];
     ["Alignment of FMC_REGISTERS_FCFG_BANK_1"]
-        [::std::mem::align_of::<FMC_REGISTERS_FCFG_BANK_1>() - 4usize];
+        [::core::mem::align_of::<FMC_REGISTERS_FCFG_BANK_1>() - 4usize];
     ["Offset of field: FMC_REGISTERS_FCFG_BANK_1::u32Register"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FCFG_BANK_1, u32Register) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FCFG_BANK_1, u32Register) - 0usize];
     ["Offset of field: FMC_REGISTERS_FCFG_BANK_1::FCFG_BANK_BITS"]
-        [::std::mem::offset_of!(FMC_REGISTERS_FCFG_BANK_1, FCFG_BANK_BITS) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS_FCFG_BANK_1, FCFG_BANK_BITS) - 0usize];
 };
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of FMC_REGISTERS"][::std::mem::size_of::<FMC_REGISTERS>() - 1028usize];
-    ["Alignment of FMC_REGISTERS"][::std::mem::align_of::<FMC_REGISTERS>() - 4usize];
+    ["Size of FMC_REGISTERS"][::core::mem::size_of::<FMC_REGISTERS>() - 1028usize];
+    ["Alignment of FMC_REGISTERS"][::core::mem::align_of::<FMC_REGISTERS>() - 4usize];
     ["Offset of field: FMC_REGISTERS::FrdCntl"]
-        [::std::mem::offset_of!(FMC_REGISTERS, FrdCntl) - 0usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, FrdCntl) - 0usize];
     ["Offset of field: FMC_REGISTERS::_Reserved_04"]
-        [::std::mem::offset_of!(FMC_REGISTERS, _Reserved_04) - 4usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, _Reserved_04) - 4usize];
     ["Offset of field: FMC_REGISTERS::FedAcCtrl1"]
-        [::std::mem::offset_of!(FMC_REGISTERS, FedAcCtrl1) - 8usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, FedAcCtrl1) - 8usize];
     ["Offset of field: FMC_REGISTERS::FedAcCtrl2"]
-        [::std::mem::offset_of!(FMC_REGISTERS, FedAcCtrl2) - 12usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, FedAcCtrl2) - 12usize];
     ["Offset of field: FMC_REGISTERS::FcorErrCnt"]
-        [::std::mem::offset_of!(FMC_REGISTERS, FcorErrCnt) - 16usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, FcorErrCnt) - 16usize];
     ["Offset of field: FMC_REGISTERS::FcorErrAdd"]
-        [::std::mem::offset_of!(FMC_REGISTERS, FcorErrAdd) - 20usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, FcorErrAdd) - 20usize];
     ["Offset of field: FMC_REGISTERS::FcorErrPos"]
-        [::std::mem::offset_of!(FMC_REGISTERS, FcorErrPos) - 24usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, FcorErrPos) - 24usize];
     ["Offset of field: FMC_REGISTERS::FedAcStatus"]
-        [::std::mem::offset_of!(FMC_REGISTERS, FedAcStatus) - 28usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, FedAcStatus) - 28usize];
     ["Offset of field: FMC_REGISTERS::FuncErrAdd"]
-        [::std::mem::offset_of!(FMC_REGISTERS, FuncErrAdd) - 32usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, FuncErrAdd) - 32usize];
     ["Offset of field: FMC_REGISTERS::FedAcsDis"]
-        [::std::mem::offset_of!(FMC_REGISTERS, FedAcsDis) - 36usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, FedAcsDis) - 36usize];
     ["Offset of field: FMC_REGISTERS::FprimAddTag"]
-        [::std::mem::offset_of!(FMC_REGISTERS, FprimAddTag) - 40usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, FprimAddTag) - 40usize];
     ["Offset of field: FMC_REGISTERS::FdupAddTag"]
-        [::std::mem::offset_of!(FMC_REGISTERS, FdupAddTag) - 44usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, FdupAddTag) - 44usize];
     ["Offset of field: FMC_REGISTERS::Fbprot"]
-        [::std::mem::offset_of!(FMC_REGISTERS, Fbprot) - 48usize];
-    ["Offset of field: FMC_REGISTERS::Fbse"][::std::mem::offset_of!(FMC_REGISTERS, Fbse) - 52usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, Fbprot) - 48usize];
+    ["Offset of field: FMC_REGISTERS::Fbse"]
+        [::core::mem::offset_of!(FMC_REGISTERS, Fbse) - 52usize];
     ["Offset of field: FMC_REGISTERS::Fbbusy"]
-        [::std::mem::offset_of!(FMC_REGISTERS, Fbbusy) - 56usize];
-    ["Offset of field: FMC_REGISTERS::Fbac"][::std::mem::offset_of!(FMC_REGISTERS, Fbac) - 60usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, Fbbusy) - 56usize];
+    ["Offset of field: FMC_REGISTERS::Fbac"]
+        [::core::mem::offset_of!(FMC_REGISTERS, Fbac) - 60usize];
     ["Offset of field: FMC_REGISTERS::Fbfallback"]
-        [::std::mem::offset_of!(FMC_REGISTERS, Fbfallback) - 64usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, Fbfallback) - 64usize];
     ["Offset of field: FMC_REGISTERS::Fbprdy"]
-        [::std::mem::offset_of!(FMC_REGISTERS, Fbprdy) - 68usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, Fbprdy) - 68usize];
     ["Offset of field: FMC_REGISTERS::Fpac1"]
-        [::std::mem::offset_of!(FMC_REGISTERS, Fpac1) - 72usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, Fpac1) - 72usize];
     ["Offset of field: FMC_REGISTERS::Fpac2"]
-        [::std::mem::offset_of!(FMC_REGISTERS, Fpac2) - 76usize];
-    ["Offset of field: FMC_REGISTERS::Fmac"][::std::mem::offset_of!(FMC_REGISTERS, Fmac) - 80usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, Fpac2) - 76usize];
+    ["Offset of field: FMC_REGISTERS::Fmac"]
+        [::core::mem::offset_of!(FMC_REGISTERS, Fmac) - 80usize];
     ["Offset of field: FMC_REGISTERS::FmStat"]
-        [::std::mem::offset_of!(FMC_REGISTERS, FmStat) - 84usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, FmStat) - 84usize];
     ["Offset of field: FMC_REGISTERS::FemuDmsw"]
-        [::std::mem::offset_of!(FMC_REGISTERS, FemuDmsw) - 88usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, FemuDmsw) - 88usize];
     ["Offset of field: FMC_REGISTERS::FemuDlsw"]
-        [::std::mem::offset_of!(FMC_REGISTERS, FemuDlsw) - 92usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, FemuDlsw) - 92usize];
     ["Offset of field: FMC_REGISTERS::FemuEcc"]
-        [::std::mem::offset_of!(FMC_REGISTERS, FemuEcc) - 96usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, FemuEcc) - 96usize];
     ["Offset of field: FMC_REGISTERS::_Reserved_64"]
-        [::std::mem::offset_of!(FMC_REGISTERS, _Reserved_64) - 100usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, _Reserved_64) - 100usize];
     ["Offset of field: FMC_REGISTERS::FemuAddr"]
-        [::std::mem::offset_of!(FMC_REGISTERS, FemuAddr) - 104usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, FemuAddr) - 104usize];
     ["Offset of field: FMC_REGISTERS::FdiagCtrl"]
-        [::std::mem::offset_of!(FMC_REGISTERS, FdiagCtrl) - 108usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, FdiagCtrl) - 108usize];
     ["Offset of field: FMC_REGISTERS::FrawDatah"]
-        [::std::mem::offset_of!(FMC_REGISTERS, FrawDatah) - 112usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, FrawDatah) - 112usize];
     ["Offset of field: FMC_REGISTERS::FrawDatal"]
-        [::std::mem::offset_of!(FMC_REGISTERS, FrawDatal) - 116usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, FrawDatal) - 116usize];
     ["Offset of field: FMC_REGISTERS::FrawEcc"]
-        [::std::mem::offset_of!(FMC_REGISTERS, FrawEcc) - 120usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, FrawEcc) - 120usize];
     ["Offset of field: FMC_REGISTERS::FparOvr"]
-        [::std::mem::offset_of!(FMC_REGISTERS, FparOvr) - 124usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, FparOvr) - 124usize];
     ["Offset of field: FMC_REGISTERS::_Reserved_80_BC"]
-        [::std::mem::offset_of!(FMC_REGISTERS, _Reserved_80_BC) - 128usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, _Reserved_80_BC) - 128usize];
     ["Offset of field: FMC_REGISTERS::FedAcsDis2"]
-        [::std::mem::offset_of!(FMC_REGISTERS, FedAcsDis2) - 192usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, FedAcsDis2) - 192usize];
     ["Offset of field: FMC_REGISTERS::_Reserved_C4_10C"]
-        [::std::mem::offset_of!(FMC_REGISTERS, _Reserved_C4_10C) - 196usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, _Reserved_C4_10C) - 196usize];
     ["Offset of field: FMC_REGISTERS::Faddr"]
-        [::std::mem::offset_of!(FMC_REGISTERS, Faddr) - 272usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, Faddr) - 272usize];
     ["Offset of field: FMC_REGISTERS::_Reserved_114_118"]
-        [::std::mem::offset_of!(FMC_REGISTERS, _Reserved_114_118) - 276usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, _Reserved_114_118) - 276usize];
     ["Offset of field: FMC_REGISTERS::Ftctrl"]
-        [::std::mem::offset_of!(FMC_REGISTERS, Ftctrl) - 284usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, Ftctrl) - 284usize];
     ["Offset of field: FMC_REGISTERS::Fwpwrite0"]
-        [::std::mem::offset_of!(FMC_REGISTERS, Fwpwrite0) - 288usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, Fwpwrite0) - 288usize];
     ["Offset of field: FMC_REGISTERS::Fwpwrite1"]
-        [::std::mem::offset_of!(FMC_REGISTERS, Fwpwrite1) - 292usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, Fwpwrite1) - 292usize];
     ["Offset of field: FMC_REGISTERS::Fwpwrite2"]
-        [::std::mem::offset_of!(FMC_REGISTERS, Fwpwrite2) - 296usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, Fwpwrite2) - 296usize];
     ["Offset of field: FMC_REGISTERS::Fwpwrite3"]
-        [::std::mem::offset_of!(FMC_REGISTERS, Fwpwrite3) - 300usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, Fwpwrite3) - 300usize];
     ["Offset of field: FMC_REGISTERS::Fwpwrite4"]
-        [::std::mem::offset_of!(FMC_REGISTERS, Fwpwrite4) - 304usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, Fwpwrite4) - 304usize];
     ["Offset of field: FMC_REGISTERS::Fwpwrite5"]
-        [::std::mem::offset_of!(FMC_REGISTERS, Fwpwrite5) - 308usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, Fwpwrite5) - 308usize];
     ["Offset of field: FMC_REGISTERS::Fwpwrite6"]
-        [::std::mem::offset_of!(FMC_REGISTERS, Fwpwrite6) - 312usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, Fwpwrite6) - 312usize];
     ["Offset of field: FMC_REGISTERS::Fwpwrite7"]
-        [::std::mem::offset_of!(FMC_REGISTERS, Fwpwrite7) - 316usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, Fwpwrite7) - 316usize];
     ["Offset of field: FMC_REGISTERS::FwpwriteEcc"]
-        [::std::mem::offset_of!(FMC_REGISTERS, FwpwriteEcc) - 320usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, FwpwriteEcc) - 320usize];
     ["Offset of field: FMC_REGISTERS::_Reserved_144_208"]
-        [::std::mem::offset_of!(FMC_REGISTERS, _Reserved_144_208) - 324usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, _Reserved_144_208) - 324usize];
     ["Offset of field: FMC_REGISTERS::FsmCommand"]
-        [::std::mem::offset_of!(FMC_REGISTERS, FsmCommand) - 524usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, FsmCommand) - 524usize];
     ["Offset of field: FMC_REGISTERS::_Reserved_210_284"]
-        [::std::mem::offset_of!(FMC_REGISTERS, _Reserved_210_284) - 528usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, _Reserved_210_284) - 528usize];
     ["Offset of field: FMC_REGISTERS::FsmWrEna"]
-        [::std::mem::offset_of!(FMC_REGISTERS, FsmWrEna) - 648usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, FsmWrEna) - 648usize];
     ["Offset of field: FMC_REGISTERS::_Reserved_28C_2A0"]
-        [::std::mem::offset_of!(FMC_REGISTERS, _Reserved_28C_2A0) - 652usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, _Reserved_28C_2A0) - 652usize];
     ["Offset of field: FMC_REGISTERS::FsmSector"]
-        [::std::mem::offset_of!(FMC_REGISTERS, FsmSector) - 676usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, FsmSector) - 676usize];
     ["Offset of field: FMC_REGISTERS::_Reserved_2A8_2B0"]
-        [::std::mem::offset_of!(FMC_REGISTERS, _Reserved_2A8_2B0) - 680usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, _Reserved_2A8_2B0) - 680usize];
     ["Offset of field: FMC_REGISTERS::FsmExecute"]
-        [::std::mem::offset_of!(FMC_REGISTERS, FsmExecute) - 692usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, FsmExecute) - 692usize];
     ["Offset of field: FMC_REGISTERS::EepromConfig"]
-        [::std::mem::offset_of!(FMC_REGISTERS, EepromConfig) - 696usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, EepromConfig) - 696usize];
     ["Offset of field: FMC_REGISTERS::_Reserved_2BC"]
-        [::std::mem::offset_of!(FMC_REGISTERS, _Reserved_2BC) - 700usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, _Reserved_2BC) - 700usize];
     ["Offset of field: FMC_REGISTERS::FsmSector1"]
-        [::std::mem::offset_of!(FMC_REGISTERS, FsmSector1) - 704usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, FsmSector1) - 704usize];
     ["Offset of field: FMC_REGISTERS::FsmSector2"]
-        [::std::mem::offset_of!(FMC_REGISTERS, FsmSector2) - 708usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, FsmSector2) - 708usize];
     ["Offset of field: FMC_REGISTERS::_Reserved_2C8_304"]
-        [::std::mem::offset_of!(FMC_REGISTERS, _Reserved_2C8_304) - 712usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, _Reserved_2C8_304) - 712usize];
     ["Offset of field: FMC_REGISTERS::EeCtrl1"]
-        [::std::mem::offset_of!(FMC_REGISTERS, EeCtrl1) - 776usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, EeCtrl1) - 776usize];
     ["Offset of field: FMC_REGISTERS::EeCtrl2"]
-        [::std::mem::offset_of!(FMC_REGISTERS, EeCtrl2) - 780usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, EeCtrl2) - 780usize];
     ["Offset of field: FMC_REGISTERS::EeCorErrCnt"]
-        [::std::mem::offset_of!(FMC_REGISTERS, EeCorErrCnt) - 784usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, EeCorErrCnt) - 784usize];
     ["Offset of field: FMC_REGISTERS::EeCorErrAdd"]
-        [::std::mem::offset_of!(FMC_REGISTERS, EeCorErrAdd) - 788usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, EeCorErrAdd) - 788usize];
     ["Offset of field: FMC_REGISTERS::EeCorErrPos"]
-        [::std::mem::offset_of!(FMC_REGISTERS, EeCorErrPos) - 792usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, EeCorErrPos) - 792usize];
     ["Offset of field: FMC_REGISTERS::EeStatus"]
-        [::std::mem::offset_of!(FMC_REGISTERS, EeStatus) - 796usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, EeStatus) - 796usize];
     ["Offset of field: FMC_REGISTERS::EeUncErrAdd"]
-        [::std::mem::offset_of!(FMC_REGISTERS, EeUncErrAdd) - 800usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, EeUncErrAdd) - 800usize];
     ["Offset of field: FMC_REGISTERS::_Reserved_324_3FC"]
-        [::std::mem::offset_of!(FMC_REGISTERS, _Reserved_324_3FC) - 804usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, _Reserved_324_3FC) - 804usize];
     ["Offset of field: FMC_REGISTERS::FcfgBank"]
-        [::std::mem::offset_of!(FMC_REGISTERS, FcfgBank) - 1024usize];
+        [::core::mem::offset_of!(FMC_REGISTERS, FcfgBank) - 1024usize];
 };
 pub type Fapi_FmcRegistersType = FMC_REGISTERS;
 pub type pFapi_FmcRegistersType = *mut Fapi_FmcRegistersType;

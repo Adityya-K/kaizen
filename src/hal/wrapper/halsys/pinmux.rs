@@ -135,38 +135,38 @@ pub const PINMUX_TZ1_SHIFT: u32 = 16;
 pub const PINMUX_TZ2_SHIFT: u32 = 24;
 pub const PINMUX_TZ3_SHIFT: u32 = 0;
 pub const PINMUX_EPWM1SYNCI_SHIFT: u32 = 8;
-pub type __int8_t = ::std::os::raw::c_schar;
-pub type __uint8_t = ::std::os::raw::c_uchar;
-pub type __int16_t = ::std::os::raw::c_short;
-pub type __uint16_t = ::std::os::raw::c_ushort;
-pub type __int32_t = ::std::os::raw::c_int;
-pub type __uint32_t = ::std::os::raw::c_uint;
-pub type __int64_t = ::std::os::raw::c_longlong;
-pub type __uint64_t = ::std::os::raw::c_ulonglong;
-pub type __int_least8_t = ::std::os::raw::c_schar;
-pub type __uint_least8_t = ::std::os::raw::c_uchar;
-pub type __int_least16_t = ::std::os::raw::c_short;
-pub type __uint_least16_t = ::std::os::raw::c_ushort;
-pub type __int_least32_t = ::std::os::raw::c_int;
-pub type __uint_least32_t = ::std::os::raw::c_uint;
-pub type __int_least64_t = ::std::os::raw::c_longlong;
-pub type __uint_least64_t = ::std::os::raw::c_ulonglong;
-pub type __int_fast8_t = ::std::os::raw::c_schar;
-pub type __uint_fast8_t = ::std::os::raw::c_uchar;
-pub type __int_fast16_t = ::std::os::raw::c_short;
-pub type __uint_fast16_t = ::std::os::raw::c_ushort;
-pub type __int_fast32_t = ::std::os::raw::c_int;
-pub type __uint_fast32_t = ::std::os::raw::c_uint;
-pub type __int_fast64_t = ::std::os::raw::c_longlong;
-pub type __uint_fast64_t = ::std::os::raw::c_ulonglong;
-pub type __intmax_t = ::std::os::raw::c_longlong;
-pub type __uintmax_t = ::std::os::raw::c_ulonglong;
-pub type __intptr_t = ::std::os::raw::c_int;
-pub type __uintptr_t = ::std::os::raw::c_uint;
-pub type __ptrdiff_t = ::std::os::raw::c_int;
-pub type __wchar_t = ::std::os::raw::c_uint;
-pub type __char16_t = ::std::os::raw::c_ushort;
-pub type __char32_t = ::std::os::raw::c_uint;
+pub type __int8_t = ::core::ffi::c_schar;
+pub type __uint8_t = ::core::ffi::c_uchar;
+pub type __int16_t = ::core::ffi::c_short;
+pub type __uint16_t = ::core::ffi::c_ushort;
+pub type __int32_t = ::core::ffi::c_int;
+pub type __uint32_t = ::core::ffi::c_uint;
+pub type __int64_t = ::core::ffi::c_longlong;
+pub type __uint64_t = ::core::ffi::c_ulonglong;
+pub type __int_least8_t = ::core::ffi::c_schar;
+pub type __uint_least8_t = ::core::ffi::c_uchar;
+pub type __int_least16_t = ::core::ffi::c_short;
+pub type __uint_least16_t = ::core::ffi::c_ushort;
+pub type __int_least32_t = ::core::ffi::c_int;
+pub type __uint_least32_t = ::core::ffi::c_uint;
+pub type __int_least64_t = ::core::ffi::c_longlong;
+pub type __uint_least64_t = ::core::ffi::c_ulonglong;
+pub type __int_fast8_t = ::core::ffi::c_schar;
+pub type __uint_fast8_t = ::core::ffi::c_uchar;
+pub type __int_fast16_t = ::core::ffi::c_short;
+pub type __uint_fast16_t = ::core::ffi::c_ushort;
+pub type __int_fast32_t = ::core::ffi::c_int;
+pub type __uint_fast32_t = ::core::ffi::c_uint;
+pub type __int_fast64_t = ::core::ffi::c_longlong;
+pub type __uint_fast64_t = ::core::ffi::c_ulonglong;
+pub type __intmax_t = ::core::ffi::c_longlong;
+pub type __uintmax_t = ::core::ffi::c_ulonglong;
+pub type __intptr_t = ::core::ffi::c_int;
+pub type __uintptr_t = ::core::ffi::c_uint;
+pub type __ptrdiff_t = ::core::ffi::c_int;
+pub type __wchar_t = ::core::ffi::c_uint;
+pub type __char16_t = ::core::ffi::c_ushort;
+pub type __char32_t = ::core::ffi::c_uint;
 pub type intmax_t = __intmax_t;
 pub type uintmax_t = __uintmax_t;
 pub type int_least8_t = __int_least8_t;
@@ -209,33 +209,33 @@ pub struct Std_VersionInfoType {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of Std_VersionInfoType"][::std::mem::size_of::<Std_VersionInfoType>() - 8usize];
-    ["Alignment of Std_VersionInfoType"][::std::mem::align_of::<Std_VersionInfoType>() - 2usize];
+    ["Size of Std_VersionInfoType"][::core::mem::size_of::<Std_VersionInfoType>() - 8usize];
+    ["Alignment of Std_VersionInfoType"][::core::mem::align_of::<Std_VersionInfoType>() - 2usize];
     ["Offset of field: Std_VersionInfoType::vendorID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
     ["Offset of field: Std_VersionInfoType::moduleID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
     ["Offset of field: Std_VersionInfoType::instanceID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
     ["Offset of field: Std_VersionInfoType::sw_major_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
     ["Offset of field: Std_VersionInfoType::sw_minor_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
     ["Offset of field: Std_VersionInfoType::sw_patch_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
 };
-pub type StatusType = ::std::os::raw::c_uchar;
+pub type StatusType = ::core::ffi::c_uchar;
 pub type tBoolean = boolean;
 pub const loopBackType_Digital_Lbk: loopBackType = 0;
 pub const loopBackType_Analog_Lbk: loopBackType = 1;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
-pub type loopBackType = ::std::os::raw::c_uint;
+pub type loopBackType = ::core::ffi::c_uint;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
 pub use self::loopBackType as loopBackType_t;
 pub const config_value_type_InitialValue: config_value_type = 0;
 pub const config_value_type_CurrentValue: config_value_type = 1;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
-pub type config_value_type = ::std::os::raw::c_uint;
+pub type config_value_type = ::core::ffi::c_uint;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
 pub use self::config_value_type as config_value_type_t;
 #[doc = " @struct iommErrFault\n   @brief IOMM Error and Fault Register Definition\n\n   This structure is used to access the IOMM Error and Fault registers."]
@@ -253,23 +253,23 @@ pub struct iommErrFault {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of iommErrFault"][::std::mem::size_of::<iommErrFault>() - 32usize];
-    ["Alignment of iommErrFault"][::std::mem::align_of::<iommErrFault>() - 4usize];
+    ["Size of iommErrFault"][::core::mem::size_of::<iommErrFault>() - 32usize];
+    ["Alignment of iommErrFault"][::core::mem::align_of::<iommErrFault>() - 4usize];
     ["Offset of field: iommErrFault::ERR_RAW_STATUS_REG"]
-        [::std::mem::offset_of!(iommErrFault, ERR_RAW_STATUS_REG) - 0usize];
+        [::core::mem::offset_of!(iommErrFault, ERR_RAW_STATUS_REG) - 0usize];
     ["Offset of field: iommErrFault::ERR_ENABLED_STATUS_REG"]
-        [::std::mem::offset_of!(iommErrFault, ERR_ENABLED_STATUS_REG) - 4usize];
+        [::core::mem::offset_of!(iommErrFault, ERR_ENABLED_STATUS_REG) - 4usize];
     ["Offset of field: iommErrFault::ERR_ENABLE_REG"]
-        [::std::mem::offset_of!(iommErrFault, ERR_ENABLE_REG) - 8usize];
+        [::core::mem::offset_of!(iommErrFault, ERR_ENABLE_REG) - 8usize];
     ["Offset of field: iommErrFault::ERR_ENABLE_CLR_REG"]
-        [::std::mem::offset_of!(iommErrFault, ERR_ENABLE_CLR_REG) - 12usize];
-    ["Offset of field: iommErrFault::rsvd"][::std::mem::offset_of!(iommErrFault, rsvd) - 16usize];
+        [::core::mem::offset_of!(iommErrFault, ERR_ENABLE_CLR_REG) - 12usize];
+    ["Offset of field: iommErrFault::rsvd"][::core::mem::offset_of!(iommErrFault, rsvd) - 16usize];
     ["Offset of field: iommErrFault::FAULT_ADDRESS_REG"]
-        [::std::mem::offset_of!(iommErrFault, FAULT_ADDRESS_REG) - 20usize];
+        [::core::mem::offset_of!(iommErrFault, FAULT_ADDRESS_REG) - 20usize];
     ["Offset of field: iommErrFault::FAULT_STATUS_REG"]
-        [::std::mem::offset_of!(iommErrFault, FAULT_STATUS_REG) - 24usize];
+        [::core::mem::offset_of!(iommErrFault, FAULT_STATUS_REG) - 24usize];
     ["Offset of field: iommErrFault::FAULT_CLEAR_REG"]
-        [::std::mem::offset_of!(iommErrFault, FAULT_CLEAR_REG) - 28usize];
+        [::core::mem::offset_of!(iommErrFault, FAULT_CLEAR_REG) - 28usize];
 };
 #[doc = " @struct iommErrFault\n   @brief IOMM Error and Fault Register Definition\n\n   This structure is used to access the IOMM Error and Fault registers."]
 pub type iommErrFault_t = iommErrFault;
@@ -282,12 +282,12 @@ pub struct pinMuxKicker {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of pinMuxKicker"][::std::mem::size_of::<pinMuxKicker>() - 8usize];
-    ["Alignment of pinMuxKicker"][::std::mem::align_of::<pinMuxKicker>() - 4usize];
+    ["Size of pinMuxKicker"][::core::mem::size_of::<pinMuxKicker>() - 8usize];
+    ["Alignment of pinMuxKicker"][::core::mem::align_of::<pinMuxKicker>() - 4usize];
     ["Offset of field: pinMuxKicker::KICKER0"]
-        [::std::mem::offset_of!(pinMuxKicker, KICKER0) - 0usize];
+        [::core::mem::offset_of!(pinMuxKicker, KICKER0) - 0usize];
     ["Offset of field: pinMuxKicker::KICKER1"]
-        [::std::mem::offset_of!(pinMuxKicker, KICKER1) - 4usize];
+        [::core::mem::offset_of!(pinMuxKicker, KICKER1) - 4usize];
 };
 #[doc = " @struct pinMuxKicker\n   @brief Pin Muxing Kicker Register Definition\n\n   This structure is used to access the Pin Muxing Kicker registers."]
 pub type pinMuxKICKER_t = pinMuxKicker;
@@ -394,94 +394,101 @@ pub struct pinMuxBase {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of pinMuxBase"][::std::mem::size_of::<pinMuxBase>() - 192usize];
-    ["Alignment of pinMuxBase"][::std::mem::align_of::<pinMuxBase>() - 4usize];
-    ["Offset of field: pinMuxBase::PINMMR0"][::std::mem::offset_of!(pinMuxBase, PINMMR0) - 0usize];
-    ["Offset of field: pinMuxBase::PINMMR1"][::std::mem::offset_of!(pinMuxBase, PINMMR1) - 4usize];
-    ["Offset of field: pinMuxBase::PINMMR2"][::std::mem::offset_of!(pinMuxBase, PINMMR2) - 8usize];
-    ["Offset of field: pinMuxBase::PINMMR3"][::std::mem::offset_of!(pinMuxBase, PINMMR3) - 12usize];
-    ["Offset of field: pinMuxBase::PINMMR4"][::std::mem::offset_of!(pinMuxBase, PINMMR4) - 16usize];
-    ["Offset of field: pinMuxBase::PINMMR5"][::std::mem::offset_of!(pinMuxBase, PINMMR5) - 20usize];
-    ["Offset of field: pinMuxBase::PINMMR6"][::std::mem::offset_of!(pinMuxBase, PINMMR6) - 24usize];
-    ["Offset of field: pinMuxBase::PINMMR7"][::std::mem::offset_of!(pinMuxBase, PINMMR7) - 28usize];
-    ["Offset of field: pinMuxBase::PINMMR8"][::std::mem::offset_of!(pinMuxBase, PINMMR8) - 32usize];
-    ["Offset of field: pinMuxBase::PINMMR9"][::std::mem::offset_of!(pinMuxBase, PINMMR9) - 36usize];
+    ["Size of pinMuxBase"][::core::mem::size_of::<pinMuxBase>() - 192usize];
+    ["Alignment of pinMuxBase"][::core::mem::align_of::<pinMuxBase>() - 4usize];
+    ["Offset of field: pinMuxBase::PINMMR0"][::core::mem::offset_of!(pinMuxBase, PINMMR0) - 0usize];
+    ["Offset of field: pinMuxBase::PINMMR1"][::core::mem::offset_of!(pinMuxBase, PINMMR1) - 4usize];
+    ["Offset of field: pinMuxBase::PINMMR2"][::core::mem::offset_of!(pinMuxBase, PINMMR2) - 8usize];
+    ["Offset of field: pinMuxBase::PINMMR3"]
+        [::core::mem::offset_of!(pinMuxBase, PINMMR3) - 12usize];
+    ["Offset of field: pinMuxBase::PINMMR4"]
+        [::core::mem::offset_of!(pinMuxBase, PINMMR4) - 16usize];
+    ["Offset of field: pinMuxBase::PINMMR5"]
+        [::core::mem::offset_of!(pinMuxBase, PINMMR5) - 20usize];
+    ["Offset of field: pinMuxBase::PINMMR6"]
+        [::core::mem::offset_of!(pinMuxBase, PINMMR6) - 24usize];
+    ["Offset of field: pinMuxBase::PINMMR7"]
+        [::core::mem::offset_of!(pinMuxBase, PINMMR7) - 28usize];
+    ["Offset of field: pinMuxBase::PINMMR8"]
+        [::core::mem::offset_of!(pinMuxBase, PINMMR8) - 32usize];
+    ["Offset of field: pinMuxBase::PINMMR9"]
+        [::core::mem::offset_of!(pinMuxBase, PINMMR9) - 36usize];
     ["Offset of field: pinMuxBase::PINMMR10"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR10) - 40usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR10) - 40usize];
     ["Offset of field: pinMuxBase::PINMMR11"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR11) - 44usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR11) - 44usize];
     ["Offset of field: pinMuxBase::PINMMR12"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR12) - 48usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR12) - 48usize];
     ["Offset of field: pinMuxBase::PINMMR13"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR13) - 52usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR13) - 52usize];
     ["Offset of field: pinMuxBase::PINMMR14"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR14) - 56usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR14) - 56usize];
     ["Offset of field: pinMuxBase::PINMMR15"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR15) - 60usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR15) - 60usize];
     ["Offset of field: pinMuxBase::PINMMR16"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR16) - 64usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR16) - 64usize];
     ["Offset of field: pinMuxBase::PINMMR17"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR17) - 68usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR17) - 68usize];
     ["Offset of field: pinMuxBase::PINMMR18"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR18) - 72usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR18) - 72usize];
     ["Offset of field: pinMuxBase::PINMMR19"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR19) - 76usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR19) - 76usize];
     ["Offset of field: pinMuxBase::PINMMR20"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR20) - 80usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR20) - 80usize];
     ["Offset of field: pinMuxBase::PINMMR21"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR21) - 84usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR21) - 84usize];
     ["Offset of field: pinMuxBase::PINMMR22"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR22) - 88usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR22) - 88usize];
     ["Offset of field: pinMuxBase::PINMMR23"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR23) - 92usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR23) - 92usize];
     ["Offset of field: pinMuxBase::PINMMR24"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR24) - 96usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR24) - 96usize];
     ["Offset of field: pinMuxBase::PINMMR25"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR25) - 100usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR25) - 100usize];
     ["Offset of field: pinMuxBase::PINMMR26"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR26) - 104usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR26) - 104usize];
     ["Offset of field: pinMuxBase::PINMMR27"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR27) - 108usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR27) - 108usize];
     ["Offset of field: pinMuxBase::PINMMR28"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR28) - 112usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR28) - 112usize];
     ["Offset of field: pinMuxBase::PINMMR29"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR29) - 116usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR29) - 116usize];
     ["Offset of field: pinMuxBase::PINMMR30"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR30) - 120usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR30) - 120usize];
     ["Offset of field: pinMuxBase::PINMMR31"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR31) - 124usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR31) - 124usize];
     ["Offset of field: pinMuxBase::PINMMR32"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR32) - 128usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR32) - 128usize];
     ["Offset of field: pinMuxBase::PINMMR33"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR33) - 132usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR33) - 132usize];
     ["Offset of field: pinMuxBase::PINMMR34"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR34) - 136usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR34) - 136usize];
     ["Offset of field: pinMuxBase::PINMMR35"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR35) - 140usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR35) - 140usize];
     ["Offset of field: pinMuxBase::PINMMR36"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR36) - 144usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR36) - 144usize];
     ["Offset of field: pinMuxBase::PINMMR37"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR37) - 148usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR37) - 148usize];
     ["Offset of field: pinMuxBase::PINMMR38"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR38) - 152usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR38) - 152usize];
     ["Offset of field: pinMuxBase::PINMMR39"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR39) - 156usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR39) - 156usize];
     ["Offset of field: pinMuxBase::PINMMR40"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR40) - 160usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR40) - 160usize];
     ["Offset of field: pinMuxBase::PINMMR41"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR41) - 164usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR41) - 164usize];
     ["Offset of field: pinMuxBase::PINMMR42"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR42) - 168usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR42) - 168usize];
     ["Offset of field: pinMuxBase::PINMMR43"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR43) - 172usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR43) - 172usize];
     ["Offset of field: pinMuxBase::PINMMR44"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR44) - 176usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR44) - 176usize];
     ["Offset of field: pinMuxBase::PINMMR45"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR45) - 180usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR45) - 180usize];
     ["Offset of field: pinMuxBase::PINMMR46"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR46) - 184usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR46) - 184usize];
     ["Offset of field: pinMuxBase::PINMMR47"]
-        [::std::mem::offset_of!(pinMuxBase, PINMMR47) - 188usize];
+        [::core::mem::offset_of!(pinMuxBase, PINMMR47) - 188usize];
 };
 #[doc = " @struct pinMuxBase\n   @brief PINMUX Register Definition\n\n   This structure is used to access the PINMUX module egisters.\n/\n/** @typedef pinMuxBASE_t\n   @brief PINMUX Register Frame Type Definition\n\n   This type is used to access the PINMUX Registers."]
 pub type pinMuxBASE_t = pinMuxBase;
@@ -539,104 +546,104 @@ pub struct pinmux_config_reg {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of pinmux_config_reg"][::std::mem::size_of::<pinmux_config_reg>() - 192usize];
-    ["Alignment of pinmux_config_reg"][::std::mem::align_of::<pinmux_config_reg>() - 4usize];
+    ["Size of pinmux_config_reg"][::core::mem::size_of::<pinmux_config_reg>() - 192usize];
+    ["Alignment of pinmux_config_reg"][::core::mem::align_of::<pinmux_config_reg>() - 4usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR0"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR0) - 0usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR0) - 0usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR1"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR1) - 4usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR1) - 4usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR2"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR2) - 8usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR2) - 8usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR3"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR3) - 12usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR3) - 12usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR4"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR4) - 16usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR4) - 16usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR5"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR5) - 20usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR5) - 20usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR6"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR6) - 24usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR6) - 24usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR7"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR7) - 28usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR7) - 28usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR8"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR8) - 32usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR8) - 32usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR9"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR9) - 36usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR9) - 36usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR10"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR10) - 40usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR10) - 40usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR11"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR11) - 44usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR11) - 44usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR12"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR12) - 48usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR12) - 48usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR13"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR13) - 52usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR13) - 52usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR14"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR14) - 56usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR14) - 56usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR15"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR15) - 60usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR15) - 60usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR16"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR16) - 64usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR16) - 64usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR17"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR17) - 68usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR17) - 68usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR18"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR18) - 72usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR18) - 72usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR19"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR19) - 76usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR19) - 76usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR20"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR20) - 80usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR20) - 80usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR21"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR21) - 84usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR21) - 84usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR22"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR22) - 88usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR22) - 88usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR23"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR23) - 92usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR23) - 92usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR24"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR24) - 96usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR24) - 96usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR25"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR25) - 100usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR25) - 100usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR26"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR26) - 104usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR26) - 104usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR27"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR27) - 108usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR27) - 108usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR28"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR28) - 112usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR28) - 112usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR29"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR29) - 116usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR29) - 116usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR30"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR30) - 120usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR30) - 120usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR31"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR31) - 124usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR31) - 124usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR32"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR32) - 128usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR32) - 128usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR33"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR33) - 132usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR33) - 132usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR34"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR34) - 136usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR34) - 136usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR35"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR35) - 140usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR35) - 140usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR36"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR36) - 144usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR36) - 144usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR37"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR37) - 148usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR37) - 148usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR38"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR38) - 152usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR38) - 152usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR39"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR39) - 156usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR39) - 156usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR40"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR40) - 160usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR40) - 160usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR41"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR41) - 164usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR41) - 164usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR42"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR42) - 168usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR42) - 168usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR43"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR43) - 172usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR43) - 172usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR44"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR44) - 176usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR44) - 176usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR45"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR45) - 180usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR45) - 180usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR46"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR46) - 184usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR46) - 184usize];
     ["Offset of field: pinmux_config_reg::CONFIG_PINMMR47"]
-        [::std::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR47) - 188usize];
+        [::core::mem::offset_of!(pinmux_config_reg, CONFIG_PINMMR47) - 188usize];
 };
 pub type pinmux_config_reg_t = pinmux_config_reg;
 unsafe extern "C" {

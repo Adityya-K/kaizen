@@ -165,38 +165,38 @@ pub const POM_POMREGSIZE30_CONFIGVALUE: u32 = 0;
 pub const POM_POMPROGSTART31_CONFIGVALUE: u32 = 0;
 pub const POM_POMOVLSTART31_CONFIGVALUE: u32 = 0;
 pub const POM_POMREGSIZE31_CONFIGVALUE: u32 = 0;
-pub type __int8_t = ::std::os::raw::c_schar;
-pub type __uint8_t = ::std::os::raw::c_uchar;
-pub type __int16_t = ::std::os::raw::c_short;
-pub type __uint16_t = ::std::os::raw::c_ushort;
-pub type __int32_t = ::std::os::raw::c_int;
-pub type __uint32_t = ::std::os::raw::c_uint;
-pub type __int64_t = ::std::os::raw::c_longlong;
-pub type __uint64_t = ::std::os::raw::c_ulonglong;
-pub type __int_least8_t = ::std::os::raw::c_schar;
-pub type __uint_least8_t = ::std::os::raw::c_uchar;
-pub type __int_least16_t = ::std::os::raw::c_short;
-pub type __uint_least16_t = ::std::os::raw::c_ushort;
-pub type __int_least32_t = ::std::os::raw::c_int;
-pub type __uint_least32_t = ::std::os::raw::c_uint;
-pub type __int_least64_t = ::std::os::raw::c_longlong;
-pub type __uint_least64_t = ::std::os::raw::c_ulonglong;
-pub type __int_fast8_t = ::std::os::raw::c_schar;
-pub type __uint_fast8_t = ::std::os::raw::c_uchar;
-pub type __int_fast16_t = ::std::os::raw::c_short;
-pub type __uint_fast16_t = ::std::os::raw::c_ushort;
-pub type __int_fast32_t = ::std::os::raw::c_int;
-pub type __uint_fast32_t = ::std::os::raw::c_uint;
-pub type __int_fast64_t = ::std::os::raw::c_longlong;
-pub type __uint_fast64_t = ::std::os::raw::c_ulonglong;
-pub type __intmax_t = ::std::os::raw::c_longlong;
-pub type __uintmax_t = ::std::os::raw::c_ulonglong;
-pub type __intptr_t = ::std::os::raw::c_int;
-pub type __uintptr_t = ::std::os::raw::c_uint;
-pub type __ptrdiff_t = ::std::os::raw::c_int;
-pub type __wchar_t = ::std::os::raw::c_uint;
-pub type __char16_t = ::std::os::raw::c_ushort;
-pub type __char32_t = ::std::os::raw::c_uint;
+pub type __int8_t = ::core::ffi::c_schar;
+pub type __uint8_t = ::core::ffi::c_uchar;
+pub type __int16_t = ::core::ffi::c_short;
+pub type __uint16_t = ::core::ffi::c_ushort;
+pub type __int32_t = ::core::ffi::c_int;
+pub type __uint32_t = ::core::ffi::c_uint;
+pub type __int64_t = ::core::ffi::c_longlong;
+pub type __uint64_t = ::core::ffi::c_ulonglong;
+pub type __int_least8_t = ::core::ffi::c_schar;
+pub type __uint_least8_t = ::core::ffi::c_uchar;
+pub type __int_least16_t = ::core::ffi::c_short;
+pub type __uint_least16_t = ::core::ffi::c_ushort;
+pub type __int_least32_t = ::core::ffi::c_int;
+pub type __uint_least32_t = ::core::ffi::c_uint;
+pub type __int_least64_t = ::core::ffi::c_longlong;
+pub type __uint_least64_t = ::core::ffi::c_ulonglong;
+pub type __int_fast8_t = ::core::ffi::c_schar;
+pub type __uint_fast8_t = ::core::ffi::c_uchar;
+pub type __int_fast16_t = ::core::ffi::c_short;
+pub type __uint_fast16_t = ::core::ffi::c_ushort;
+pub type __int_fast32_t = ::core::ffi::c_int;
+pub type __uint_fast32_t = ::core::ffi::c_uint;
+pub type __int_fast64_t = ::core::ffi::c_longlong;
+pub type __uint_fast64_t = ::core::ffi::c_ulonglong;
+pub type __intmax_t = ::core::ffi::c_longlong;
+pub type __uintmax_t = ::core::ffi::c_ulonglong;
+pub type __intptr_t = ::core::ffi::c_int;
+pub type __uintptr_t = ::core::ffi::c_uint;
+pub type __ptrdiff_t = ::core::ffi::c_int;
+pub type __wchar_t = ::core::ffi::c_uint;
+pub type __char16_t = ::core::ffi::c_ushort;
+pub type __char32_t = ::core::ffi::c_uint;
 pub type intmax_t = __intmax_t;
 pub type uintmax_t = __uintmax_t;
 pub type int_least8_t = __int_least8_t;
@@ -239,33 +239,33 @@ pub struct Std_VersionInfoType {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of Std_VersionInfoType"][::std::mem::size_of::<Std_VersionInfoType>() - 8usize];
-    ["Alignment of Std_VersionInfoType"][::std::mem::align_of::<Std_VersionInfoType>() - 2usize];
+    ["Size of Std_VersionInfoType"][::core::mem::size_of::<Std_VersionInfoType>() - 8usize];
+    ["Alignment of Std_VersionInfoType"][::core::mem::align_of::<Std_VersionInfoType>() - 2usize];
     ["Offset of field: Std_VersionInfoType::vendorID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
     ["Offset of field: Std_VersionInfoType::moduleID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
     ["Offset of field: Std_VersionInfoType::instanceID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
     ["Offset of field: Std_VersionInfoType::sw_major_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
     ["Offset of field: Std_VersionInfoType::sw_minor_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
     ["Offset of field: Std_VersionInfoType::sw_patch_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
 };
-pub type StatusType = ::std::os::raw::c_uchar;
+pub type StatusType = ::core::ffi::c_uchar;
 pub type tBoolean = boolean;
 pub const loopBackType_Digital_Lbk: loopBackType = 0;
 pub const loopBackType_Analog_Lbk: loopBackType = 1;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
-pub type loopBackType = ::std::os::raw::c_uint;
+pub type loopBackType = ::core::ffi::c_uint;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
 pub use self::loopBackType as loopBackType_t;
 pub const config_value_type_InitialValue: config_value_type = 0;
 pub const config_value_type_CurrentValue: config_value_type = 1;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
-pub type config_value_type = ::std::os::raw::c_uint;
+pub type config_value_type = ::core::ffi::c_uint;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
 pub use self::config_value_type as config_value_type_t;
 #[doc = " @struct POMBase\n   @brief POM Register Frame Definition\n\n   This structure is used to access the POM module registers(POM Register Map)."]
@@ -286,11 +286,11 @@ pub struct pomBASE_t__bindgen_ty_1 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of pomBASE_t__bindgen_ty_1"][::std::mem::size_of::<pomBASE_t__bindgen_ty_1>() - 4usize];
+    ["Size of pomBASE_t__bindgen_ty_1"][::core::mem::size_of::<pomBASE_t__bindgen_ty_1>() - 4usize];
     ["Alignment of pomBASE_t__bindgen_ty_1"]
-        [::std::mem::align_of::<pomBASE_t__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<pomBASE_t__bindgen_ty_1>() - 4usize];
     ["Offset of field: pomBASE_t__bindgen_ty_1::rsdv1"]
-        [::std::mem::offset_of!(pomBASE_t__bindgen_ty_1, rsdv1) - 0usize];
+        [::core::mem::offset_of!(pomBASE_t__bindgen_ty_1, rsdv1) - 0usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -302,32 +302,33 @@ pub struct pomBASE_t__bindgen_ty_2 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of pomBASE_t__bindgen_ty_2"][::std::mem::size_of::<pomBASE_t__bindgen_ty_2>() - 16usize];
+    ["Size of pomBASE_t__bindgen_ty_2"]
+        [::core::mem::size_of::<pomBASE_t__bindgen_ty_2>() - 16usize];
     ["Alignment of pomBASE_t__bindgen_ty_2"]
-        [::std::mem::align_of::<pomBASE_t__bindgen_ty_2>() - 4usize];
+        [::core::mem::align_of::<pomBASE_t__bindgen_ty_2>() - 4usize];
     ["Offset of field: pomBASE_t__bindgen_ty_2::POMPROGSTART"]
-        [::std::mem::offset_of!(pomBASE_t__bindgen_ty_2, POMPROGSTART) - 0usize];
+        [::core::mem::offset_of!(pomBASE_t__bindgen_ty_2, POMPROGSTART) - 0usize];
     ["Offset of field: pomBASE_t__bindgen_ty_2::POMOVLSTART"]
-        [::std::mem::offset_of!(pomBASE_t__bindgen_ty_2, POMOVLSTART) - 4usize];
+        [::core::mem::offset_of!(pomBASE_t__bindgen_ty_2, POMOVLSTART) - 4usize];
     ["Offset of field: pomBASE_t__bindgen_ty_2::POMREGSIZE"]
-        [::std::mem::offset_of!(pomBASE_t__bindgen_ty_2, POMREGSIZE) - 8usize];
+        [::core::mem::offset_of!(pomBASE_t__bindgen_ty_2, POMREGSIZE) - 8usize];
     ["Offset of field: pomBASE_t__bindgen_ty_2::rsdv2"]
-        [::std::mem::offset_of!(pomBASE_t__bindgen_ty_2, rsdv2) - 12usize];
+        [::core::mem::offset_of!(pomBASE_t__bindgen_ty_2, rsdv2) - 12usize];
 };
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of pomBASE_t"][::std::mem::size_of::<pomBASE_t>() - 1024usize];
-    ["Alignment of pomBASE_t"][::std::mem::align_of::<pomBASE_t>() - 4usize];
+    ["Size of pomBASE_t"][::core::mem::size_of::<pomBASE_t>() - 1024usize];
+    ["Alignment of pomBASE_t"][::core::mem::align_of::<pomBASE_t>() - 4usize];
     ["Offset of field: pomBASE_t::POMGLBCTRL"]
-        [::std::mem::offset_of!(pomBASE_t, POMGLBCTRL) - 0usize];
-    ["Offset of field: pomBASE_t::POMREV"][::std::mem::offset_of!(pomBASE_t, POMREV) - 4usize];
+        [::core::mem::offset_of!(pomBASE_t, POMGLBCTRL) - 0usize];
+    ["Offset of field: pomBASE_t::POMREV"][::core::mem::offset_of!(pomBASE_t, POMREV) - 4usize];
     ["Offset of field: pomBASE_t::POMCLKCTRL"]
-        [::std::mem::offset_of!(pomBASE_t, POMCLKCTRL) - 8usize];
-    ["Offset of field: pomBASE_t::POMFLG"][::std::mem::offset_of!(pomBASE_t, POMFLG) - 12usize];
+        [::core::mem::offset_of!(pomBASE_t, POMCLKCTRL) - 8usize];
+    ["Offset of field: pomBASE_t::POMFLG"][::core::mem::offset_of!(pomBASE_t, POMFLG) - 12usize];
     ["Offset of field: pomBASE_t::RESERVED_REG"]
-        [::std::mem::offset_of!(pomBASE_t, RESERVED_REG) - 16usize];
+        [::core::mem::offset_of!(pomBASE_t, RESERVED_REG) - 16usize];
     ["Offset of field: pomBASE_t::POMRGNCONF_ST"]
-        [::std::mem::offset_of!(pomBASE_t, POMRGNCONF_ST) - 512usize];
+        [::core::mem::offset_of!(pomBASE_t, POMRGNCONF_ST) - 512usize];
 };
 #[doc = " @struct POM_CORESIGHT_ST\n   @brief POM_CORESIGHT_ST Register Definition\n\n   This structure is used to access the POM module registers(POM CoreSight Registers )."]
 #[repr(C)]
@@ -365,62 +366,62 @@ pub struct POM_CORESIGHT_ST__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of POM_CORESIGHT_ST__bindgen_ty_1"]
-        [::std::mem::size_of::<POM_CORESIGHT_ST__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<POM_CORESIGHT_ST__bindgen_ty_1>() - 4usize];
     ["Alignment of POM_CORESIGHT_ST__bindgen_ty_1"]
-        [::std::mem::align_of::<POM_CORESIGHT_ST__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<POM_CORESIGHT_ST__bindgen_ty_1>() - 4usize];
     ["Offset of field: POM_CORESIGHT_ST__bindgen_ty_1::Reserved_Reg"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST__bindgen_ty_1, Reserved_Reg) - 0usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST__bindgen_ty_1, Reserved_Reg) - 0usize];
 };
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of POM_CORESIGHT_ST"][::std::mem::size_of::<POM_CORESIGHT_ST>() - 256usize];
-    ["Alignment of POM_CORESIGHT_ST"][::std::mem::align_of::<POM_CORESIGHT_ST>() - 4usize];
+    ["Size of POM_CORESIGHT_ST"][::core::mem::size_of::<POM_CORESIGHT_ST>() - 256usize];
+    ["Alignment of POM_CORESIGHT_ST"][::core::mem::align_of::<POM_CORESIGHT_ST>() - 4usize];
     ["Offset of field: POM_CORESIGHT_ST::POMITCTRL"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMITCTRL) - 0usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMITCTRL) - 0usize];
     ["Offset of field: POM_CORESIGHT_ST::Reserved1_ST"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, Reserved1_ST) - 4usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, Reserved1_ST) - 4usize];
     ["Offset of field: POM_CORESIGHT_ST::POMCLAIMSET"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMCLAIMSET) - 160usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMCLAIMSET) - 160usize];
     ["Offset of field: POM_CORESIGHT_ST::POMCLAIMCLR"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMCLAIMCLR) - 164usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMCLAIMCLR) - 164usize];
     ["Offset of field: POM_CORESIGHT_ST::rsvd1"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, rsvd1) - 168usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, rsvd1) - 168usize];
     ["Offset of field: POM_CORESIGHT_ST::POMLOCKACCESS"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMLOCKACCESS) - 176usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMLOCKACCESS) - 176usize];
     ["Offset of field: POM_CORESIGHT_ST::POMLOCKSTATUS"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMLOCKSTATUS) - 180usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMLOCKSTATUS) - 180usize];
     ["Offset of field: POM_CORESIGHT_ST::POMAUTHSTATUS"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMAUTHSTATUS) - 184usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMAUTHSTATUS) - 184usize];
     ["Offset of field: POM_CORESIGHT_ST::rsvd2"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, rsvd2) - 188usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, rsvd2) - 188usize];
     ["Offset of field: POM_CORESIGHT_ST::POMDEVID"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMDEVID) - 200usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMDEVID) - 200usize];
     ["Offset of field: POM_CORESIGHT_ST::POMDEVTYPE"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMDEVTYPE) - 204usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMDEVTYPE) - 204usize];
     ["Offset of field: POM_CORESIGHT_ST::POMPERIPHERALID4"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMPERIPHERALID4) - 208usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMPERIPHERALID4) - 208usize];
     ["Offset of field: POM_CORESIGHT_ST::POMPERIPHERALID5"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMPERIPHERALID5) - 212usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMPERIPHERALID5) - 212usize];
     ["Offset of field: POM_CORESIGHT_ST::POMPERIPHERALID6"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMPERIPHERALID6) - 216usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMPERIPHERALID6) - 216usize];
     ["Offset of field: POM_CORESIGHT_ST::POMPERIPHERALID7"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMPERIPHERALID7) - 220usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMPERIPHERALID7) - 220usize];
     ["Offset of field: POM_CORESIGHT_ST::POMPERIPHERALID0"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMPERIPHERALID0) - 224usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMPERIPHERALID0) - 224usize];
     ["Offset of field: POM_CORESIGHT_ST::POMPERIPHERALID1"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMPERIPHERALID1) - 228usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMPERIPHERALID1) - 228usize];
     ["Offset of field: POM_CORESIGHT_ST::POMPERIPHERALID2"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMPERIPHERALID2) - 232usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMPERIPHERALID2) - 232usize];
     ["Offset of field: POM_CORESIGHT_ST::POMPERIPHERALID3"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMPERIPHERALID3) - 236usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMPERIPHERALID3) - 236usize];
     ["Offset of field: POM_CORESIGHT_ST::POMCOMPONENTID0"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMCOMPONENTID0) - 240usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMCOMPONENTID0) - 240usize];
     ["Offset of field: POM_CORESIGHT_ST::POMCOMPONENTID1"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMCOMPONENTID1) - 244usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMCOMPONENTID1) - 244usize];
     ["Offset of field: POM_CORESIGHT_ST::POMCOMPONENTID2"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMCOMPONENTID2) - 248usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMCOMPONENTID2) - 248usize];
     ["Offset of field: POM_CORESIGHT_ST::POMCOMPONENTID3"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMCOMPONENTID3) - 252usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMCOMPONENTID3) - 252usize];
 };
 pub const pom_region_size_SIZE_32BYTES: pom_region_size = 0;
 pub const pom_region_size_SIZE_64BYTES: pom_region_size = 1;
@@ -437,7 +438,7 @@ pub const pom_region_size_SIZE_64KB: pom_region_size = 11;
 pub const pom_region_size_SIZE_128KB: pom_region_size = 12;
 pub const pom_region_size_SIZE_256KB: pom_region_size = 13;
 #[doc = " @enum pom_region_size\n   @brief Alias names for pom region size\n   This enumeration is used to provide alias names for POM region size:"]
-pub type pom_region_size = ::std::os::raw::c_uint;
+pub type pom_region_size = ::core::ffi::c_uint;
 pub type REGION_t = uint32;
 #[doc = " @struct REGION_CONFIG_ST\n   @brief POM region configuration"]
 #[repr(C)]
@@ -449,14 +450,14 @@ pub struct REGION_CONFIG_t {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of REGION_CONFIG_t"][::std::mem::size_of::<REGION_CONFIG_t>() - 12usize];
-    ["Alignment of REGION_CONFIG_t"][::std::mem::align_of::<REGION_CONFIG_t>() - 4usize];
+    ["Size of REGION_CONFIG_t"][::core::mem::size_of::<REGION_CONFIG_t>() - 12usize];
+    ["Alignment of REGION_CONFIG_t"][::core::mem::align_of::<REGION_CONFIG_t>() - 4usize];
     ["Offset of field: REGION_CONFIG_t::Prog_Reg_Sta_Addr"]
-        [::std::mem::offset_of!(REGION_CONFIG_t, Prog_Reg_Sta_Addr) - 0usize];
+        [::core::mem::offset_of!(REGION_CONFIG_t, Prog_Reg_Sta_Addr) - 0usize];
     ["Offset of field: REGION_CONFIG_t::Ovly_Reg_Sta_Addr"]
-        [::std::mem::offset_of!(REGION_CONFIG_t, Ovly_Reg_Sta_Addr) - 4usize];
+        [::core::mem::offset_of!(REGION_CONFIG_t, Ovly_Reg_Sta_Addr) - 4usize];
     ["Offset of field: REGION_CONFIG_t::Reg_Size"]
-        [::std::mem::offset_of!(REGION_CONFIG_t, Reg_Size) - 8usize];
+        [::core::mem::offset_of!(REGION_CONFIG_t, Reg_Size) - 8usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -561,202 +562,202 @@ pub struct pom_config_reg {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of pom_config_reg"][::std::mem::size_of::<pom_config_reg>() - 388usize];
-    ["Alignment of pom_config_reg"][::std::mem::align_of::<pom_config_reg>() - 4usize];
+    ["Size of pom_config_reg"][::core::mem::size_of::<pom_config_reg>() - 388usize];
+    ["Alignment of pom_config_reg"][::core::mem::align_of::<pom_config_reg>() - 4usize];
     ["Offset of field: pom_config_reg::CONFIG_POMGLBCTRL"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMGLBCTRL) - 0usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMGLBCTRL) - 0usize];
     ["Offset of field: pom_config_reg::CONFIG_POMPROGSTART0"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART0) - 4usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART0) - 4usize];
     ["Offset of field: pom_config_reg::CONFIG_POMOVLSTART0"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART0) - 8usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART0) - 8usize];
     ["Offset of field: pom_config_reg::CONFIG_POMREGSIZE0"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE0) - 12usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE0) - 12usize];
     ["Offset of field: pom_config_reg::CONFIG_POMPROGSTART1"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART1) - 16usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART1) - 16usize];
     ["Offset of field: pom_config_reg::CONFIG_POMOVLSTART1"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART1) - 20usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART1) - 20usize];
     ["Offset of field: pom_config_reg::CONFIG_POMREGSIZE1"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE1) - 24usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE1) - 24usize];
     ["Offset of field: pom_config_reg::CONFIG_POMPROGSTART2"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART2) - 28usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART2) - 28usize];
     ["Offset of field: pom_config_reg::CONFIG_POMOVLSTART2"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART2) - 32usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART2) - 32usize];
     ["Offset of field: pom_config_reg::CONFIG_POMREGSIZE2"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE2) - 36usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE2) - 36usize];
     ["Offset of field: pom_config_reg::CONFIG_POMPROGSTART3"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART3) - 40usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART3) - 40usize];
     ["Offset of field: pom_config_reg::CONFIG_POMOVLSTART3"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART3) - 44usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART3) - 44usize];
     ["Offset of field: pom_config_reg::CONFIG_POMREGSIZE3"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE3) - 48usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE3) - 48usize];
     ["Offset of field: pom_config_reg::CONFIG_POMPROGSTART4"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART4) - 52usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART4) - 52usize];
     ["Offset of field: pom_config_reg::CONFIG_POMOVLSTART4"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART4) - 56usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART4) - 56usize];
     ["Offset of field: pom_config_reg::CONFIG_POMREGSIZE4"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE4) - 60usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE4) - 60usize];
     ["Offset of field: pom_config_reg::CONFIG_POMPROGSTART5"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART5) - 64usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART5) - 64usize];
     ["Offset of field: pom_config_reg::CONFIG_POMOVLSTART5"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART5) - 68usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART5) - 68usize];
     ["Offset of field: pom_config_reg::CONFIG_POMREGSIZE5"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE5) - 72usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE5) - 72usize];
     ["Offset of field: pom_config_reg::CONFIG_POMPROGSTART6"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART6) - 76usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART6) - 76usize];
     ["Offset of field: pom_config_reg::CONFIG_POMOVLSTART6"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART6) - 80usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART6) - 80usize];
     ["Offset of field: pom_config_reg::CONFIG_POMREGSIZE6"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE6) - 84usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE6) - 84usize];
     ["Offset of field: pom_config_reg::CONFIG_POMPROGSTART7"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART7) - 88usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART7) - 88usize];
     ["Offset of field: pom_config_reg::CONFIG_POMOVLSTART7"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART7) - 92usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART7) - 92usize];
     ["Offset of field: pom_config_reg::CONFIG_POMREGSIZE7"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE7) - 96usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE7) - 96usize];
     ["Offset of field: pom_config_reg::CONFIG_POMPROGSTART8"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART8) - 100usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART8) - 100usize];
     ["Offset of field: pom_config_reg::CONFIG_POMOVLSTART8"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART8) - 104usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART8) - 104usize];
     ["Offset of field: pom_config_reg::CONFIG_POMREGSIZE8"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE8) - 108usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE8) - 108usize];
     ["Offset of field: pom_config_reg::CONFIG_POMPROGSTART9"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART9) - 112usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART9) - 112usize];
     ["Offset of field: pom_config_reg::CONFIG_POMOVLSTART9"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART9) - 116usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART9) - 116usize];
     ["Offset of field: pom_config_reg::CONFIG_POMREGSIZE9"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE9) - 120usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE9) - 120usize];
     ["Offset of field: pom_config_reg::CONFIG_POMPROGSTART10"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART10) - 124usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART10) - 124usize];
     ["Offset of field: pom_config_reg::CONFIG_POMOVLSTART10"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART10) - 128usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART10) - 128usize];
     ["Offset of field: pom_config_reg::CONFIG_POMREGSIZE10"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE10) - 132usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE10) - 132usize];
     ["Offset of field: pom_config_reg::CONFIG_POMPROGSTART11"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART11) - 136usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART11) - 136usize];
     ["Offset of field: pom_config_reg::CONFIG_POMOVLSTART11"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART11) - 140usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART11) - 140usize];
     ["Offset of field: pom_config_reg::CONFIG_POMREGSIZE11"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE11) - 144usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE11) - 144usize];
     ["Offset of field: pom_config_reg::CONFIG_POMPROGSTART12"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART12) - 148usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART12) - 148usize];
     ["Offset of field: pom_config_reg::CONFIG_POMOVLSTART12"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART12) - 152usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART12) - 152usize];
     ["Offset of field: pom_config_reg::CONFIG_POMREGSIZE12"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE12) - 156usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE12) - 156usize];
     ["Offset of field: pom_config_reg::CONFIG_POMPROGSTART13"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART13) - 160usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART13) - 160usize];
     ["Offset of field: pom_config_reg::CONFIG_POMOVLSTART13"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART13) - 164usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART13) - 164usize];
     ["Offset of field: pom_config_reg::CONFIG_POMREGSIZE13"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE13) - 168usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE13) - 168usize];
     ["Offset of field: pom_config_reg::CONFIG_POMPROGSTART14"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART14) - 172usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART14) - 172usize];
     ["Offset of field: pom_config_reg::CONFIG_POMOVLSTART14"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART14) - 176usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART14) - 176usize];
     ["Offset of field: pom_config_reg::CONFIG_POMREGSIZE14"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE14) - 180usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE14) - 180usize];
     ["Offset of field: pom_config_reg::CONFIG_POMPROGSTART15"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART15) - 184usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART15) - 184usize];
     ["Offset of field: pom_config_reg::CONFIG_POMOVLSTART15"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART15) - 188usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART15) - 188usize];
     ["Offset of field: pom_config_reg::CONFIG_POMREGSIZE15"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE15) - 192usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE15) - 192usize];
     ["Offset of field: pom_config_reg::CONFIG_POMPROGSTART16"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART16) - 196usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART16) - 196usize];
     ["Offset of field: pom_config_reg::CONFIG_POMOVLSTART16"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART16) - 200usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART16) - 200usize];
     ["Offset of field: pom_config_reg::CONFIG_POMREGSIZE16"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE16) - 204usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE16) - 204usize];
     ["Offset of field: pom_config_reg::CONFIG_POMPROGSTART17"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART17) - 208usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART17) - 208usize];
     ["Offset of field: pom_config_reg::CONFIG_POMOVLSTART17"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART17) - 212usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART17) - 212usize];
     ["Offset of field: pom_config_reg::CONFIG_POMREGSIZE17"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE17) - 216usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE17) - 216usize];
     ["Offset of field: pom_config_reg::CONFIG_POMPROGSTART18"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART18) - 220usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART18) - 220usize];
     ["Offset of field: pom_config_reg::CONFIG_POMOVLSTART18"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART18) - 224usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART18) - 224usize];
     ["Offset of field: pom_config_reg::CONFIG_POMREGSIZE18"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE18) - 228usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE18) - 228usize];
     ["Offset of field: pom_config_reg::CONFIG_POMPROGSTART19"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART19) - 232usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART19) - 232usize];
     ["Offset of field: pom_config_reg::CONFIG_POMOVLSTART19"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART19) - 236usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART19) - 236usize];
     ["Offset of field: pom_config_reg::CONFIG_POMREGSIZE19"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE19) - 240usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE19) - 240usize];
     ["Offset of field: pom_config_reg::CONFIG_POMPROGSTART20"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART20) - 244usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART20) - 244usize];
     ["Offset of field: pom_config_reg::CONFIG_POMOVLSTART20"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART20) - 248usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART20) - 248usize];
     ["Offset of field: pom_config_reg::CONFIG_POMREGSIZE20"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE20) - 252usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE20) - 252usize];
     ["Offset of field: pom_config_reg::CONFIG_POMPROGSTART21"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART21) - 256usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART21) - 256usize];
     ["Offset of field: pom_config_reg::CONFIG_POMOVLSTART21"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART21) - 260usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART21) - 260usize];
     ["Offset of field: pom_config_reg::CONFIG_POMREGSIZE21"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE21) - 264usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE21) - 264usize];
     ["Offset of field: pom_config_reg::CONFIG_POMPROGSTART22"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART22) - 268usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART22) - 268usize];
     ["Offset of field: pom_config_reg::CONFIG_POMOVLSTART22"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART22) - 272usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART22) - 272usize];
     ["Offset of field: pom_config_reg::CONFIG_POMREGSIZE22"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE22) - 276usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE22) - 276usize];
     ["Offset of field: pom_config_reg::CONFIG_POMPROGSTART23"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART23) - 280usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART23) - 280usize];
     ["Offset of field: pom_config_reg::CONFIG_POMOVLSTART23"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART23) - 284usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART23) - 284usize];
     ["Offset of field: pom_config_reg::CONFIG_POMREGSIZE23"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE23) - 288usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE23) - 288usize];
     ["Offset of field: pom_config_reg::CONFIG_POMPROGSTART24"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART24) - 292usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART24) - 292usize];
     ["Offset of field: pom_config_reg::CONFIG_POMOVLSTART24"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART24) - 296usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART24) - 296usize];
     ["Offset of field: pom_config_reg::CONFIG_POMREGSIZE24"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE24) - 300usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE24) - 300usize];
     ["Offset of field: pom_config_reg::CONFIG_POMPROGSTART25"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART25) - 304usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART25) - 304usize];
     ["Offset of field: pom_config_reg::CONFIG_POMOVLSTART25"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART25) - 308usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART25) - 308usize];
     ["Offset of field: pom_config_reg::CONFIG_POMREGSIZE25"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE25) - 312usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE25) - 312usize];
     ["Offset of field: pom_config_reg::CONFIG_POMPROGSTART26"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART26) - 316usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART26) - 316usize];
     ["Offset of field: pom_config_reg::CONFIG_POMOVLSTART26"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART26) - 320usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART26) - 320usize];
     ["Offset of field: pom_config_reg::CONFIG_POMREGSIZE26"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE26) - 324usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE26) - 324usize];
     ["Offset of field: pom_config_reg::CONFIG_POMPROGSTART27"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART27) - 328usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART27) - 328usize];
     ["Offset of field: pom_config_reg::CONFIG_POMOVLSTART27"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART27) - 332usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART27) - 332usize];
     ["Offset of field: pom_config_reg::CONFIG_POMREGSIZE27"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE27) - 336usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE27) - 336usize];
     ["Offset of field: pom_config_reg::CONFIG_POMPROGSTART28"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART28) - 340usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART28) - 340usize];
     ["Offset of field: pom_config_reg::CONFIG_POMOVLSTART28"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART28) - 344usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART28) - 344usize];
     ["Offset of field: pom_config_reg::CONFIG_POMREGSIZE28"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE28) - 348usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE28) - 348usize];
     ["Offset of field: pom_config_reg::CONFIG_POMPROGSTART29"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART29) - 352usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART29) - 352usize];
     ["Offset of field: pom_config_reg::CONFIG_POMOVLSTART29"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART29) - 356usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART29) - 356usize];
     ["Offset of field: pom_config_reg::CONFIG_POMREGSIZE29"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE29) - 360usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE29) - 360usize];
     ["Offset of field: pom_config_reg::CONFIG_POMPROGSTART30"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART30) - 364usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART30) - 364usize];
     ["Offset of field: pom_config_reg::CONFIG_POMOVLSTART30"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART30) - 368usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART30) - 368usize];
     ["Offset of field: pom_config_reg::CONFIG_POMREGSIZE30"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE30) - 372usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE30) - 372usize];
     ["Offset of field: pom_config_reg::CONFIG_POMPROGSTART31"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART31) - 376usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMPROGSTART31) - 376usize];
     ["Offset of field: pom_config_reg::CONFIG_POMOVLSTART31"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART31) - 380usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMOVLSTART31) - 380usize];
     ["Offset of field: pom_config_reg::CONFIG_POMREGSIZE31"]
-        [::std::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE31) - 384usize];
+        [::core::mem::offset_of!(pom_config_reg, CONFIG_POMREGSIZE31) - 384usize];
 };
 pub type pom_config_reg_t = pom_config_reg;
 unsafe extern "C" {

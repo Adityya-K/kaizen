@@ -89,38 +89,38 @@ pub const mpuSUBREGION4_DISABLE: u32 = 4096;
 pub const mpuSUBREGION5_DISABLE: u32 = 8192;
 pub const mpuSUBREGION6_DISABLE: u32 = 16384;
 pub const mpuSUBREGION7_DISABLE: u32 = 32768;
-pub type __int8_t = ::std::os::raw::c_schar;
-pub type __uint8_t = ::std::os::raw::c_uchar;
-pub type __int16_t = ::std::os::raw::c_short;
-pub type __uint16_t = ::std::os::raw::c_ushort;
-pub type __int32_t = ::std::os::raw::c_int;
-pub type __uint32_t = ::std::os::raw::c_uint;
-pub type __int64_t = ::std::os::raw::c_longlong;
-pub type __uint64_t = ::std::os::raw::c_ulonglong;
-pub type __int_least8_t = ::std::os::raw::c_schar;
-pub type __uint_least8_t = ::std::os::raw::c_uchar;
-pub type __int_least16_t = ::std::os::raw::c_short;
-pub type __uint_least16_t = ::std::os::raw::c_ushort;
-pub type __int_least32_t = ::std::os::raw::c_int;
-pub type __uint_least32_t = ::std::os::raw::c_uint;
-pub type __int_least64_t = ::std::os::raw::c_longlong;
-pub type __uint_least64_t = ::std::os::raw::c_ulonglong;
-pub type __int_fast8_t = ::std::os::raw::c_schar;
-pub type __uint_fast8_t = ::std::os::raw::c_uchar;
-pub type __int_fast16_t = ::std::os::raw::c_short;
-pub type __uint_fast16_t = ::std::os::raw::c_ushort;
-pub type __int_fast32_t = ::std::os::raw::c_int;
-pub type __uint_fast32_t = ::std::os::raw::c_uint;
-pub type __int_fast64_t = ::std::os::raw::c_longlong;
-pub type __uint_fast64_t = ::std::os::raw::c_ulonglong;
-pub type __intmax_t = ::std::os::raw::c_longlong;
-pub type __uintmax_t = ::std::os::raw::c_ulonglong;
-pub type __intptr_t = ::std::os::raw::c_int;
-pub type __uintptr_t = ::std::os::raw::c_uint;
-pub type __ptrdiff_t = ::std::os::raw::c_int;
-pub type __wchar_t = ::std::os::raw::c_uint;
-pub type __char16_t = ::std::os::raw::c_ushort;
-pub type __char32_t = ::std::os::raw::c_uint;
+pub type __int8_t = ::core::ffi::c_schar;
+pub type __uint8_t = ::core::ffi::c_uchar;
+pub type __int16_t = ::core::ffi::c_short;
+pub type __uint16_t = ::core::ffi::c_ushort;
+pub type __int32_t = ::core::ffi::c_int;
+pub type __uint32_t = ::core::ffi::c_uint;
+pub type __int64_t = ::core::ffi::c_longlong;
+pub type __uint64_t = ::core::ffi::c_ulonglong;
+pub type __int_least8_t = ::core::ffi::c_schar;
+pub type __uint_least8_t = ::core::ffi::c_uchar;
+pub type __int_least16_t = ::core::ffi::c_short;
+pub type __uint_least16_t = ::core::ffi::c_ushort;
+pub type __int_least32_t = ::core::ffi::c_int;
+pub type __uint_least32_t = ::core::ffi::c_uint;
+pub type __int_least64_t = ::core::ffi::c_longlong;
+pub type __uint_least64_t = ::core::ffi::c_ulonglong;
+pub type __int_fast8_t = ::core::ffi::c_schar;
+pub type __uint_fast8_t = ::core::ffi::c_uchar;
+pub type __int_fast16_t = ::core::ffi::c_short;
+pub type __uint_fast16_t = ::core::ffi::c_ushort;
+pub type __int_fast32_t = ::core::ffi::c_int;
+pub type __uint_fast32_t = ::core::ffi::c_uint;
+pub type __int_fast64_t = ::core::ffi::c_longlong;
+pub type __uint_fast64_t = ::core::ffi::c_ulonglong;
+pub type __intmax_t = ::core::ffi::c_longlong;
+pub type __uintmax_t = ::core::ffi::c_ulonglong;
+pub type __intptr_t = ::core::ffi::c_int;
+pub type __uintptr_t = ::core::ffi::c_uint;
+pub type __ptrdiff_t = ::core::ffi::c_int;
+pub type __wchar_t = ::core::ffi::c_uint;
+pub type __char16_t = ::core::ffi::c_ushort;
+pub type __char32_t = ::core::ffi::c_uint;
 pub type intmax_t = __intmax_t;
 pub type uintmax_t = __uintmax_t;
 pub type int_least8_t = __int_least8_t;
@@ -163,33 +163,33 @@ pub struct Std_VersionInfoType {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of Std_VersionInfoType"][::std::mem::size_of::<Std_VersionInfoType>() - 8usize];
-    ["Alignment of Std_VersionInfoType"][::std::mem::align_of::<Std_VersionInfoType>() - 2usize];
+    ["Size of Std_VersionInfoType"][::core::mem::size_of::<Std_VersionInfoType>() - 8usize];
+    ["Alignment of Std_VersionInfoType"][::core::mem::align_of::<Std_VersionInfoType>() - 2usize];
     ["Offset of field: Std_VersionInfoType::vendorID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
     ["Offset of field: Std_VersionInfoType::moduleID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
     ["Offset of field: Std_VersionInfoType::instanceID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
     ["Offset of field: Std_VersionInfoType::sw_major_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
     ["Offset of field: Std_VersionInfoType::sw_minor_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
     ["Offset of field: Std_VersionInfoType::sw_patch_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
 };
-pub type StatusType = ::std::os::raw::c_uchar;
+pub type StatusType = ::core::ffi::c_uchar;
 pub type tBoolean = boolean;
 pub const loopBackType_Digital_Lbk: loopBackType = 0;
 pub const loopBackType_Analog_Lbk: loopBackType = 1;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
-pub type loopBackType = ::std::os::raw::c_uint;
+pub type loopBackType = ::core::ffi::c_uint;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
 pub use self::loopBackType as loopBackType_t;
 pub const config_value_type_InitialValue: config_value_type = 0;
 pub const config_value_type_CurrentValue: config_value_type = 1;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
-pub type config_value_type = ::std::os::raw::c_uint;
+pub type config_value_type = ::core::ffi::c_uint;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
 pub use self::config_value_type as config_value_type_t;
 #[doc = "< Alias no access in privileged mode, no access in user mode and execute"]
@@ -217,7 +217,7 @@ pub const mpuRegionAccessPermission_MPU_PRIV_RO_USER_NA_NOEXEC: mpuRegionAccessP
 #[doc = "< Alias no read only in privileged mode, read only in user mode and no execution"]
 pub const mpuRegionAccessPermission_MPU_PRIV_RO_USER_RO_NOEXEC: mpuRegionAccessPermission = 5632;
 #[doc = " @enum mpuRegionAccessPermission\n   @brief Alias names for mpu region access permissions\n\n   This enumeration is used to provide alias names for the mpu region access permission:\n     - MPU_PRIV_NA_USER_NA_EXEC no access in privileged mode, no access in user mode and execute\n     - MPU_PRIV_RW_USER_NA_EXEC read/write in privileged mode, no access in user mode and execute\n     - MPU_PRIV_RW_USER_RO_EXEC read/write in privileged mode, read only in user mode and execute\n     - MPU_PRIV_RW_USER_RW_EXEC read/write in privileged mode, read/write in user mode and execute\n     - MPU_PRIV_RO_USER_NA_EXEC read only in privileged mode, no access in user mode and execute\n     - MPU_PRIV_RO_USER_RO_EXEC read only in privileged mode, read only in user mode and execute\n     - MPU_PRIV_NA_USER_NA_NOEXEC no access in privileged mode, no access in user mode and no execution\n     - MPU_PRIV_RW_USER_NA_NOEXEC read/write in privileged mode, no access in user mode and no execution\n     - MPU_PRIV_RW_USER_RO_NOEXEC read/write in privileged mode, read only in user mode and no execution\n     - MPU_PRIV_RW_USER_RW_NOEXEC read/write in privileged mode, read/write in user mode and no execution\n     - MPU_PRIV_RO_USER_NA_NOEXEC read only in privileged mode, no access in user mode and no execution\n     - MPU_PRIV_RO_USER_RO_NOEXEC read only in privileged mode, read only in user mode and no execution"]
-pub type mpuRegionAccessPermission = ::std::os::raw::c_uint;
+pub type mpuRegionAccessPermission = ::core::ffi::c_uint;
 #[doc = "< Memory type strongly ordered and sharable"]
 pub const mpuRegionType_MPU_STRONGLYORDERED_SHAREABLE: mpuRegionType = 0;
 #[doc = "< Memory type device and sharable"]
@@ -241,7 +241,7 @@ pub const mpuRegionType_MPU_NORMAL_OIWBWA_SHARED: mpuRegionType = 15;
 #[doc = "< Memory type device and non sharable"]
 pub const mpuRegionType_MPU_DEVICE_NONSHAREABLE: mpuRegionType = 16;
 #[doc = " @enum mpuRegionType\n   @brief Alias names for mpu region type\n\n   This enumeration is used to provide alias names for the mpu region type:\n     - MPU_STRONGLYORDERED_SHAREABLE Memory type strongly ordered and sharable\n     - MPU_DEVICE_SHAREABLE          Memory type device and sharable\n     - MPU_NORMAL_OIWTNOWA_NONSHARED Memory type normal outer and inner write-through, no write allocate and non shared\n     - MPU_NORMAL_OIWTNOWA_SHARED    Memory type normal outer and inner write-through, no write allocate and shared\n     - MPU_NORMAL_OIWBNOWA_NONSHARED Memory type normal outer and inner write-back, no write allocate and non shared\n     - MPU_NORMAL_OIWBNOWA_SHARED    Memory type normal outer and inner write-back, no write allocate and shared\n     - MPU_NORMAL_OINC_NONSHARED     Memory type normal outer and inner non-cachable and non shared\n     - MPU_NORMAL_OINC_SHARED        Memory type normal outer and inner non-cachable and shared\n     - MPU_NORMAL_OIWBWA_NONSHARED   Memory type normal outer and inner write-back, write allocate and non shared\n     - MPU_NORMAL_OIWBWA_SHARED      Memory type normal outer and inner write-back, write allocate and shared\n     - MPU_DEVICE_NONSHAREABLE       Memory type device and non sharable"]
-pub type mpuRegionType = ::std::os::raw::c_uint;
+pub type mpuRegionType = ::core::ffi::c_uint;
 #[doc = "< Memory size in bytes"]
 pub const mpuRegionSize_MPU_32_BYTES: mpuRegionSize = 8;
 #[doc = "< Memory size in bytes"]
@@ -299,7 +299,7 @@ pub const mpuRegionSize_MPU_2_GB: mpuRegionSize = 60;
 #[doc = "< Memory size in GB"]
 pub const mpuRegionSize_MPU_4_GB: mpuRegionSize = 62;
 #[doc = " @enum mpuRegionSize\n   @brief Alias names for mpu region type\n\n   This enumeration is used to provide alias names for the mpu region type:\n     - MPU_STRONGLYORDERED_SHAREABLE Memory type strongly ordered and sharable\n     - MPU_32_BYTES Memory size in bytes\n     - MPU_64_BYTES Memory size in bytes\n     - MPU_128_BYTES Memory size in bytes\n     - MPU_256_BYTES Memory size in bytes\n     - MPU_512_BYTES Memory size in bytes\n     - MPU_1_KB Memory size in kB\n     - MPU_2_KB Memory size in kB\n     - MPU_4_KB Memory size in kB\n     - MPU_8_KB Memory size in kB\n     - MPU_16_KB Memory size in kB\n     - MPU_32_KB Memory size in kB\n     - MPU_64_KB Memory size in kB\n     - MPU_128_KB Memory size in kB\n     - MPU_256_KB  Memory size in kB\n     - MPU_512_KB Memory size in kB\n     - MPU_1_MB Memory size in MB\n     - MPU_2_MB Memory size in MB\n     - MPU_4_MB Memory size in MB\n     - MPU_8_MBv Memory size in MB\n     - MPU_16_MB Memory size in MB\n     - MPU_32_MB Memory size in MB\n     - MPU_64_MB Memory size in MB\n     - MPU_128_MB Memory size in MB\n     - MPU_256_MB Memory size in MB\n     - MPU_512_MB Memory size in MB\n     - MPU_1_GB Memory size in GB\n     - MPU_2_GB Memory size in GB\n     - MPU_4_GB Memory size in GB"]
-pub type mpuRegionSize = ::std::os::raw::c_uint;
+pub type mpuRegionSize = ::core::ffi::c_uint;
 unsafe extern "C" {
     #[doc = " @fn void _mpuInit_(void)\n   @brief Initialize Mpu\n\n   This function initializes memory protection unit."]
     pub fn _mpuInit_();

@@ -553,38 +553,38 @@ pub const LOW_BYTE_FIRST: u32 = 1;
 pub const CPU_BYTE_ORDER: u32 = 1;
 pub const false_: u32 = 0;
 pub const true_: u32 = 1;
-pub type __int8_t = ::std::os::raw::c_schar;
-pub type __uint8_t = ::std::os::raw::c_uchar;
-pub type __int16_t = ::std::os::raw::c_short;
-pub type __uint16_t = ::std::os::raw::c_ushort;
-pub type __int32_t = ::std::os::raw::c_int;
-pub type __uint32_t = ::std::os::raw::c_uint;
-pub type __int64_t = ::std::os::raw::c_longlong;
-pub type __uint64_t = ::std::os::raw::c_ulonglong;
-pub type __int_least8_t = ::std::os::raw::c_schar;
-pub type __uint_least8_t = ::std::os::raw::c_uchar;
-pub type __int_least16_t = ::std::os::raw::c_short;
-pub type __uint_least16_t = ::std::os::raw::c_ushort;
-pub type __int_least32_t = ::std::os::raw::c_int;
-pub type __uint_least32_t = ::std::os::raw::c_uint;
-pub type __int_least64_t = ::std::os::raw::c_longlong;
-pub type __uint_least64_t = ::std::os::raw::c_ulonglong;
-pub type __int_fast8_t = ::std::os::raw::c_schar;
-pub type __uint_fast8_t = ::std::os::raw::c_uchar;
-pub type __int_fast16_t = ::std::os::raw::c_short;
-pub type __uint_fast16_t = ::std::os::raw::c_ushort;
-pub type __int_fast32_t = ::std::os::raw::c_int;
-pub type __uint_fast32_t = ::std::os::raw::c_uint;
-pub type __int_fast64_t = ::std::os::raw::c_longlong;
-pub type __uint_fast64_t = ::std::os::raw::c_ulonglong;
-pub type __intmax_t = ::std::os::raw::c_longlong;
-pub type __uintmax_t = ::std::os::raw::c_ulonglong;
-pub type __intptr_t = ::std::os::raw::c_int;
-pub type __uintptr_t = ::std::os::raw::c_uint;
-pub type __ptrdiff_t = ::std::os::raw::c_int;
-pub type __wchar_t = ::std::os::raw::c_uint;
-pub type __char16_t = ::std::os::raw::c_ushort;
-pub type __char32_t = ::std::os::raw::c_uint;
+pub type __int8_t = ::core::ffi::c_schar;
+pub type __uint8_t = ::core::ffi::c_uchar;
+pub type __int16_t = ::core::ffi::c_short;
+pub type __uint16_t = ::core::ffi::c_ushort;
+pub type __int32_t = ::core::ffi::c_int;
+pub type __uint32_t = ::core::ffi::c_uint;
+pub type __int64_t = ::core::ffi::c_longlong;
+pub type __uint64_t = ::core::ffi::c_ulonglong;
+pub type __int_least8_t = ::core::ffi::c_schar;
+pub type __uint_least8_t = ::core::ffi::c_uchar;
+pub type __int_least16_t = ::core::ffi::c_short;
+pub type __uint_least16_t = ::core::ffi::c_ushort;
+pub type __int_least32_t = ::core::ffi::c_int;
+pub type __uint_least32_t = ::core::ffi::c_uint;
+pub type __int_least64_t = ::core::ffi::c_longlong;
+pub type __uint_least64_t = ::core::ffi::c_ulonglong;
+pub type __int_fast8_t = ::core::ffi::c_schar;
+pub type __uint_fast8_t = ::core::ffi::c_uchar;
+pub type __int_fast16_t = ::core::ffi::c_short;
+pub type __uint_fast16_t = ::core::ffi::c_ushort;
+pub type __int_fast32_t = ::core::ffi::c_int;
+pub type __uint_fast32_t = ::core::ffi::c_uint;
+pub type __int_fast64_t = ::core::ffi::c_longlong;
+pub type __uint_fast64_t = ::core::ffi::c_ulonglong;
+pub type __intmax_t = ::core::ffi::c_longlong;
+pub type __uintmax_t = ::core::ffi::c_ulonglong;
+pub type __intptr_t = ::core::ffi::c_int;
+pub type __uintptr_t = ::core::ffi::c_uint;
+pub type __ptrdiff_t = ::core::ffi::c_int;
+pub type __wchar_t = ::core::ffi::c_uint;
+pub type __char16_t = ::core::ffi::c_ushort;
+pub type __char32_t = ::core::ffi::c_uint;
 pub type intmax_t = __intmax_t;
 pub type uintmax_t = __uintmax_t;
 pub type int_least8_t = __int_least8_t;
@@ -603,27 +603,27 @@ pub type int_fast32_t = __int_fast32_t;
 pub type uint_fast32_t = __uint_fast32_t;
 pub type int_fast64_t = __int_fast64_t;
 pub type uint_fast64_t = __uint_fast64_t;
-pub type wchar_t = ::std::os::raw::c_uint;
+pub type wchar_t = ::core::ffi::c_uint;
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
 pub struct max_align_t {
-    pub __clang_max_align_nonce1: ::std::os::raw::c_longlong,
+    pub __clang_max_align_nonce1: ::core::ffi::c_longlong,
     pub __clang_max_align_nonce2: f64,
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of max_align_t"][::std::mem::size_of::<max_align_t>() - 16usize];
-    ["Alignment of max_align_t"][::std::mem::align_of::<max_align_t>() - 8usize];
+    ["Size of max_align_t"][::core::mem::size_of::<max_align_t>() - 16usize];
+    ["Alignment of max_align_t"][::core::mem::align_of::<max_align_t>() - 8usize];
     ["Offset of field: max_align_t::__clang_max_align_nonce1"]
-        [::std::mem::offset_of!(max_align_t, __clang_max_align_nonce1) - 0usize];
+        [::core::mem::offset_of!(max_align_t, __clang_max_align_nonce1) - 0usize];
     ["Offset of field: max_align_t::__clang_max_align_nonce2"]
-        [::std::mem::offset_of!(max_align_t, __clang_max_align_nonce2) - 8usize];
+        [::core::mem::offset_of!(max_align_t, __clang_max_align_nonce2) - 8usize];
 };
-pub type boolean_t = ::std::os::raw::c_uchar;
+pub type boolean_t = ::core::ffi::c_uchar;
 pub const Fapi_CpuSelectorType_Fapi_MasterCpu: Fapi_CpuSelectorType = 0;
 pub const Fapi_CpuSelectorType_Fapi_SlaveCpu0: Fapi_CpuSelectorType = 1;
 #[doc = "\\brief This is used to indicate which Cpu is being used."]
-pub type Fapi_CpuSelectorType = ::std::os::raw::c_uchar;
+pub type Fapi_CpuSelectorType = ::core::ffi::c_uchar;
 pub const Fapi_CpuType_ARM7: Fapi_CpuType = 0;
 pub const Fapi_CpuType_M3: Fapi_CpuType = 1;
 pub const Fapi_CpuType_R4: Fapi_CpuType = 2;
@@ -633,21 +633,21 @@ pub const Fapi_CpuType_Undefined1: Fapi_CpuType = 5;
 pub const Fapi_CpuType_Undefined2: Fapi_CpuType = 6;
 pub const Fapi_CpuType_Undefined3: Fapi_CpuType = 7;
 #[doc = "\\brief This is used to indicate what type of Cpu is being used."]
-pub type Fapi_CpuType = ::std::os::raw::c_uchar;
+pub type Fapi_CpuType = ::core::ffi::c_uchar;
 pub const Fapi_FamilyType_Family_FMC: Fapi_FamilyType = 0;
 pub const Fapi_FamilyType_Family_L2FMC: Fapi_FamilyType = 16;
 pub const Fapi_FamilyType_Family_Sonata: Fapi_FamilyType = 32;
 pub const Fapi_FamilyType_Family_Stellaris: Fapi_FamilyType = 48;
 pub const Fapi_FamilyType_Family_Future: Fapi_FamilyType = 64;
 #[doc = "\\brief This is used to indicate what type of Family is being used."]
-pub type Fapi_FamilyType = ::std::os::raw::c_uchar;
+pub type Fapi_FamilyType = ::core::ffi::c_uchar;
 pub const Fapi_AddressMemoryType_Fapi_Flash: Fapi_AddressMemoryType = 0;
 pub const Fapi_AddressMemoryType_Fapi_FlashEcc: Fapi_AddressMemoryType = 1;
 pub const Fapi_AddressMemoryType_Fapi_Otp: Fapi_AddressMemoryType = 2;
 pub const Fapi_AddressMemoryType_Fapi_OtpEcc: Fapi_AddressMemoryType = 3;
 pub const Fapi_AddressMemoryType_Fapi_Undefined: Fapi_AddressMemoryType = 4;
 #[doc = "\\brief This is used to indicate what type of Address is being used."]
-pub type Fapi_AddressMemoryType = ::std::os::raw::c_uchar;
+pub type Fapi_AddressMemoryType = ::core::ffi::c_uchar;
 #[doc = "\\brief This is used to return the information from the engineering row in the TI OTP."]
 #[repr(C, packed)]
 #[derive(Debug, Copy, Clone)]
@@ -662,23 +662,24 @@ pub struct Fapi_EngineeringRowType {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of Fapi_EngineeringRowType"][::std::mem::size_of::<Fapi_EngineeringRowType>() - 17usize];
+    ["Size of Fapi_EngineeringRowType"]
+        [::core::mem::size_of::<Fapi_EngineeringRowType>() - 17usize];
     ["Alignment of Fapi_EngineeringRowType"]
-        [::std::mem::align_of::<Fapi_EngineeringRowType>() - 1usize];
+        [::core::mem::align_of::<Fapi_EngineeringRowType>() - 1usize];
     ["Offset of field: Fapi_EngineeringRowType::u32AsicId"]
-        [::std::mem::offset_of!(Fapi_EngineeringRowType, u32AsicId) - 0usize];
+        [::core::mem::offset_of!(Fapi_EngineeringRowType, u32AsicId) - 0usize];
     ["Offset of field: Fapi_EngineeringRowType::u8Revision"]
-        [::std::mem::offset_of!(Fapi_EngineeringRowType, u8Revision) - 4usize];
+        [::core::mem::offset_of!(Fapi_EngineeringRowType, u8Revision) - 4usize];
     ["Offset of field: Fapi_EngineeringRowType::u32LotNumber"]
-        [::std::mem::offset_of!(Fapi_EngineeringRowType, u32LotNumber) - 5usize];
+        [::core::mem::offset_of!(Fapi_EngineeringRowType, u32LotNumber) - 5usize];
     ["Offset of field: Fapi_EngineeringRowType::u16FlowCheck"]
-        [::std::mem::offset_of!(Fapi_EngineeringRowType, u16FlowCheck) - 9usize];
+        [::core::mem::offset_of!(Fapi_EngineeringRowType, u16FlowCheck) - 9usize];
     ["Offset of field: Fapi_EngineeringRowType::u16WaferNumber"]
-        [::std::mem::offset_of!(Fapi_EngineeringRowType, u16WaferNumber) - 11usize];
+        [::core::mem::offset_of!(Fapi_EngineeringRowType, u16WaferNumber) - 11usize];
     ["Offset of field: Fapi_EngineeringRowType::u16XCoordinate"]
-        [::std::mem::offset_of!(Fapi_EngineeringRowType, u16XCoordinate) - 13usize];
+        [::core::mem::offset_of!(Fapi_EngineeringRowType, u16XCoordinate) - 13usize];
     ["Offset of field: Fapi_EngineeringRowType::u16YCoordinate"]
-        [::std::mem::offset_of!(Fapi_EngineeringRowType, u16YCoordinate) - 15usize];
+        [::core::mem::offset_of!(Fapi_EngineeringRowType, u16YCoordinate) - 15usize];
 };
 #[repr(C, packed)]
 #[derive(Debug, Copy, Clone)]
@@ -688,11 +689,11 @@ pub struct Fapi_FlashStatusWordType {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of Fapi_FlashStatusWordType"]
-        [::std::mem::size_of::<Fapi_FlashStatusWordType>() - 16usize];
+        [::core::mem::size_of::<Fapi_FlashStatusWordType>() - 16usize];
     ["Alignment of Fapi_FlashStatusWordType"]
-        [::std::mem::align_of::<Fapi_FlashStatusWordType>() - 1usize];
+        [::core::mem::align_of::<Fapi_FlashStatusWordType>() - 1usize];
     ["Offset of field: Fapi_FlashStatusWordType::au32StatusWord"]
-        [::std::mem::offset_of!(Fapi_FlashStatusWordType, au32StatusWord) - 0usize];
+        [::core::mem::offset_of!(Fapi_FlashStatusWordType, au32StatusWord) - 0usize];
 };
 pub const Fapi_FlashProgrammingCommandsType_Fapi_AutoEccGeneration:
     Fapi_FlashProgrammingCommandsType = 0;
@@ -700,7 +701,7 @@ pub const Fapi_FlashProgrammingCommandsType_Fapi_DataOnly: Fapi_FlashProgramming
 pub const Fapi_FlashProgrammingCommandsType_Fapi_EccOnly: Fapi_FlashProgrammingCommandsType = 2;
 pub const Fapi_FlashProgrammingCommandsType_Fapi_DataAndEcc: Fapi_FlashProgrammingCommandsType = 3;
 #[doc = "\\brief This contains all the possible modes used in the Fapi_IssueAsyncProgrammingCommand()."]
-pub type Fapi_FlashProgrammingCommandsType = ::std::os::raw::c_uchar;
+pub type Fapi_FlashProgrammingCommandsType = ::core::ffi::c_uchar;
 pub const Fapi_FlashBankType_Fapi_FlashBank0: Fapi_FlashBankType = 0;
 pub const Fapi_FlashBankType_Fapi_FlashBank1: Fapi_FlashBankType = 1;
 pub const Fapi_FlashBankType_Fapi_FlashBank2: Fapi_FlashBankType = 2;
@@ -710,13 +711,13 @@ pub const Fapi_FlashBankType_Fapi_FlashBank5: Fapi_FlashBankType = 5;
 pub const Fapi_FlashBankType_Fapi_FlashBank6: Fapi_FlashBankType = 6;
 pub const Fapi_FlashBankType_Fapi_FlashBank7: Fapi_FlashBankType = 7;
 #[doc = "\\brief This is used to indicate which Flash bank is being used."]
-pub type Fapi_FlashBankType = ::std::os::raw::c_uchar;
+pub type Fapi_FlashBankType = ::core::ffi::c_uchar;
 pub const Fapi_FlashBankTechType_Fapi_FLEP: Fapi_FlashBankTechType = 0;
 pub const Fapi_FlashBankTechType_Fapi_FLEE: Fapi_FlashBankTechType = 1;
 pub const Fapi_FlashBankTechType_Fapi_FLES: Fapi_FlashBankTechType = 2;
 pub const Fapi_FlashBankTechType_Fapi_FLHV: Fapi_FlashBankTechType = 3;
 #[doc = "\\brief This is used to indicate what F021 Bank Technology the bank is"]
-pub type Fapi_FlashBankTechType = ::std::os::raw::c_uchar;
+pub type Fapi_FlashBankTechType = ::core::ffi::c_uchar;
 pub const Fapi_FlashSectorType_Fapi_FlashSector0: Fapi_FlashSectorType = 0;
 pub const Fapi_FlashSectorType_Fapi_FlashSector1: Fapi_FlashSectorType = 1;
 pub const Fapi_FlashSectorType_Fapi_FlashSector2: Fapi_FlashSectorType = 2;
@@ -782,7 +783,7 @@ pub const Fapi_FlashSectorType_Fapi_FlashSector61: Fapi_FlashSectorType = 61;
 pub const Fapi_FlashSectorType_Fapi_FlashSector62: Fapi_FlashSectorType = 62;
 pub const Fapi_FlashSectorType_Fapi_FlashSector63: Fapi_FlashSectorType = 63;
 #[doc = "\\brief This is used to indicate which Flash sector is being used."]
-pub type Fapi_FlashSectorType = ::std::os::raw::c_uchar;
+pub type Fapi_FlashSectorType = ::core::ffi::c_uchar;
 pub const Fapi_FlashStateCommandsType_Fapi_ProgramData: Fapi_FlashStateCommandsType = 2;
 pub const Fapi_FlashStateCommandsType_Fapi_EraseSector: Fapi_FlashStateCommandsType = 6;
 pub const Fapi_FlashStateCommandsType_Fapi_EraseBank: Fapi_FlashStateCommandsType = 8;
@@ -792,13 +793,13 @@ pub const Fapi_FlashStateCommandsType_Fapi_ProgramResume: Fapi_FlashStateCommand
 pub const Fapi_FlashStateCommandsType_Fapi_EraseResume: Fapi_FlashStateCommandsType = 22;
 pub const Fapi_FlashStateCommandsType_Fapi_ClearMore: Fapi_FlashStateCommandsType = 24;
 #[doc = "\\brief This contains all the possible Flash State Machine commands."]
-pub type Fapi_FlashStateCommandsType = ::std::os::raw::c_uchar;
+pub type Fapi_FlashStateCommandsType = ::core::ffi::c_uchar;
 pub type Fapi_FlashStatusType = u32;
 pub const Fapi_FlashReadMarginModeType_Fapi_NormalRead: Fapi_FlashReadMarginModeType = 0;
 pub const Fapi_FlashReadMarginModeType_Fapi_RM0: Fapi_FlashReadMarginModeType = 1;
 pub const Fapi_FlashReadMarginModeType_Fapi_RM1: Fapi_FlashReadMarginModeType = 2;
 #[doc = "\\brief This contains all the possible Flash State Machine commands."]
-pub type Fapi_FlashReadMarginModeType = ::std::os::raw::c_uchar;
+pub type Fapi_FlashReadMarginModeType = ::core::ffi::c_uchar;
 pub const Fapi_StatusType_Fapi_Status_Success: Fapi_StatusType = 0;
 pub const Fapi_StatusType_Fapi_Status_FsmBusy: Fapi_StatusType = 1;
 pub const Fapi_StatusType_Fapi_Status_FsmReady: Fapi_StatusType = 2;
@@ -816,7 +817,7 @@ pub const Fapi_StatusType_Fapi_Error_AsyncIncorrectEccBufferLength: Fapi_StatusT
 pub const Fapi_StatusType_Fapi_Error_AsyncDataEccBufferLengthMismatch: Fapi_StatusType = 14;
 pub const Fapi_StatusType_Fapi_Error_FeatureNotAvailable: Fapi_StatusType = 15;
 #[doc = "\\brief This is the master type containing all possible returned status codes."]
-pub type Fapi_StatusType = ::std::os::raw::c_uint;
+pub type Fapi_StatusType = ::core::ffi::c_uint;
 #[repr(C)]
 #[derive(Copy, Clone)]
 pub union Fapi_TiOtpBytesType {
@@ -839,27 +840,27 @@ pub struct Fapi_TiOtpBytesType__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of Fapi_TiOtpBytesType__bindgen_ty_1"]
-        [::std::mem::size_of::<Fapi_TiOtpBytesType__bindgen_ty_1>() - 96usize];
+        [::core::mem::size_of::<Fapi_TiOtpBytesType__bindgen_ty_1>() - 96usize];
     ["Alignment of Fapi_TiOtpBytesType__bindgen_ty_1"]
-        [::std::mem::align_of::<Fapi_TiOtpBytesType__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<Fapi_TiOtpBytesType__bindgen_ty_1>() - 4usize];
     ["Offset of field: Fapi_TiOtpBytesType__bindgen_ty_1::OtpChecksum"]
-        [::std::mem::offset_of!(Fapi_TiOtpBytesType__bindgen_ty_1, OtpChecksum) - 4usize];
+        [::core::mem::offset_of!(Fapi_TiOtpBytesType__bindgen_ty_1, OtpChecksum) - 4usize];
     ["Offset of field: Fapi_TiOtpBytesType__bindgen_ty_1::LotNumber"]
-        [::std::mem::offset_of!(Fapi_TiOtpBytesType__bindgen_ty_1, LotNumber) - 20usize];
+        [::core::mem::offset_of!(Fapi_TiOtpBytesType__bindgen_ty_1, LotNumber) - 20usize];
     ["Offset of field: Fapi_TiOtpBytesType__bindgen_ty_1::ERA_PW"]
-        [::std::mem::offset_of!(Fapi_TiOtpBytesType__bindgen_ty_1, ERA_PW) - 60usize];
+        [::core::mem::offset_of!(Fapi_TiOtpBytesType__bindgen_ty_1, ERA_PW) - 60usize];
 };
 impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn ChecksumLength(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 16u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 16u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_ChecksumLength(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 16u8>(val as u64)
         }
     }
@@ -867,20 +868,20 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn ChecksumLength_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<0usize, 16u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+                0usize,
+                16u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_ChecksumLength_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<0usize, 16u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -888,13 +889,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn OtpVersion(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<16usize, 16u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<16usize, 16u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_OtpVersion(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<16usize, 16u8>(val as u64)
         }
     }
@@ -902,10 +903,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn OtpVersion_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 4usize]>>::raw_get_const::<
                 16usize,
                 16u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -913,9 +914,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_OtpVersion_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 4usize]>>::raw_set_const::<16usize, 16u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -928,11 +929,11 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     ) -> __BindgenBitfieldUnit<[u8; 4usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 4usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 16u8>({
-            let ChecksumLength: u32 = unsafe { ::std::mem::transmute(ChecksumLength) };
+            let ChecksumLength: u32 = unsafe { ::core::mem::transmute(ChecksumLength) };
             ChecksumLength as u64
         });
         __bindgen_bitfield_unit.set_const::<16usize, 16u8>({
-            let OtpVersion: u32 = unsafe { ::std::mem::transmute(OtpVersion) };
+            let OtpVersion: u32 = unsafe { ::core::mem::transmute(OtpVersion) };
             OtpVersion as u64
         });
         __bindgen_bitfield_unit
@@ -940,13 +941,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn NumberOfBanks(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_2.get_const::<0usize, 16u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_2.get_const::<0usize, 16u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_NumberOfBanks(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_2.set_const::<0usize, 16u8>(val as u64)
         }
     }
@@ -954,10 +955,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn NumberOfBanks_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 0usize,
                 16u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_2))
+            >(::core::ptr::addr_of!((*this)._bitfield_2))
                 as u32)
         }
     }
@@ -965,9 +966,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_NumberOfBanks_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<0usize, 16u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_2),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_2),
                 val as u64,
             )
         }
@@ -975,13 +976,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn NumberOfSectors(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_2.get_const::<16usize, 16u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_2.get_const::<16usize, 16u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_NumberOfSectors(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_2.set_const::<16usize, 16u8>(val as u64)
         }
     }
@@ -989,10 +990,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn NumberOfSectors_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 16usize,
                 16u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_2))
+            >(::core::ptr::addr_of!((*this)._bitfield_2))
                 as u32)
         }
     }
@@ -1000,9 +1001,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_NumberOfSectors_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<16usize, 16u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_2),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_2),
                 val as u64,
             )
         }
@@ -1010,13 +1011,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn MemorySize(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_2.get_const::<32usize, 16u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_2.get_const::<32usize, 16u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_MemorySize(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_2.set_const::<32usize, 16u8>(val as u64)
         }
     }
@@ -1024,10 +1025,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn MemorySize_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 32usize,
                 16u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_2))
+            >(::core::ptr::addr_of!((*this)._bitfield_2))
                 as u32)
         }
     }
@@ -1035,9 +1036,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_MemorySize_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<32usize, 16u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_2),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_2),
                 val as u64,
             )
         }
@@ -1045,13 +1046,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn Package(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_2.get_const::<48usize, 16u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_2.get_const::<48usize, 16u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_Package(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_2.set_const::<48usize, 16u8>(val as u64)
         }
     }
@@ -1059,10 +1060,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn Package_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 48usize,
                 16u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_2))
+            >(::core::ptr::addr_of!((*this)._bitfield_2))
                 as u32)
         }
     }
@@ -1070,9 +1071,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_Package_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<48usize, 16u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_2),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_2),
                 val as u64,
             )
         }
@@ -1080,13 +1081,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn SiliconRevision(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_2.get_const::<64usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_2.get_const::<64usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_SiliconRevision(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_2.set_const::<64usize, 8u8>(val as u64)
         }
     }
@@ -1094,10 +1095,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn SiliconRevision_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 64usize,
                 8u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_2))
+            >(::core::ptr::addr_of!((*this)._bitfield_2))
                 as u32)
         }
     }
@@ -1105,9 +1106,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_SiliconRevision_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<64usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_2),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_2),
                 val as u64,
             )
         }
@@ -1115,13 +1116,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn AsicNumber(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_2.get_const::<72usize, 24u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_2.get_const::<72usize, 24u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_AsicNumber(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_2.set_const::<72usize, 24u8>(val as u64)
         }
     }
@@ -1129,10 +1130,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn AsicNumber_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 72usize,
                 24u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_2))
+            >(::core::ptr::addr_of!((*this)._bitfield_2))
                 as u32)
         }
     }
@@ -1140,9 +1141,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_AsicNumber_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<72usize, 24u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_2),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_2),
                 val as u64,
             )
         }
@@ -1159,27 +1160,27 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     ) -> __BindgenBitfieldUnit<[u8; 12usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 12usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 16u8>({
-            let NumberOfBanks: u32 = unsafe { ::std::mem::transmute(NumberOfBanks) };
+            let NumberOfBanks: u32 = unsafe { ::core::mem::transmute(NumberOfBanks) };
             NumberOfBanks as u64
         });
         __bindgen_bitfield_unit.set_const::<16usize, 16u8>({
-            let NumberOfSectors: u32 = unsafe { ::std::mem::transmute(NumberOfSectors) };
+            let NumberOfSectors: u32 = unsafe { ::core::mem::transmute(NumberOfSectors) };
             NumberOfSectors as u64
         });
         __bindgen_bitfield_unit.set_const::<32usize, 16u8>({
-            let MemorySize: u32 = unsafe { ::std::mem::transmute(MemorySize) };
+            let MemorySize: u32 = unsafe { ::core::mem::transmute(MemorySize) };
             MemorySize as u64
         });
         __bindgen_bitfield_unit.set_const::<48usize, 16u8>({
-            let Package: u32 = unsafe { ::std::mem::transmute(Package) };
+            let Package: u32 = unsafe { ::core::mem::transmute(Package) };
             Package as u64
         });
         __bindgen_bitfield_unit.set_const::<64usize, 8u8>({
-            let SiliconRevision: u32 = unsafe { ::std::mem::transmute(SiliconRevision) };
+            let SiliconRevision: u32 = unsafe { ::core::mem::transmute(SiliconRevision) };
             SiliconRevision as u64
         });
         __bindgen_bitfield_unit.set_const::<72usize, 24u8>({
-            let AsicNumber: u32 = unsafe { ::std::mem::transmute(AsicNumber) };
+            let AsicNumber: u32 = unsafe { ::core::mem::transmute(AsicNumber) };
             AsicNumber as u64
         });
         __bindgen_bitfield_unit
@@ -1187,13 +1188,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn WaferNumber(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_3.get_const::<0usize, 16u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_3.get_const::<0usize, 16u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_WaferNumber(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_3.set_const::<0usize, 16u8>(val as u64)
         }
     }
@@ -1201,10 +1202,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn WaferNumber_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
                 0usize,
                 16u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_3))
+            >(::core::ptr::addr_of!((*this)._bitfield_3))
                 as u32)
         }
     }
@@ -1212,9 +1213,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_WaferNumber_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 36usize]>>::raw_set_const::<0usize, 16u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_3),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_3),
                 val as u64,
             )
         }
@@ -1222,13 +1223,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn Flowbits(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_3.get_const::<16usize, 16u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_3.get_const::<16usize, 16u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_Flowbits(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_3.set_const::<16usize, 16u8>(val as u64)
         }
     }
@@ -1236,10 +1237,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn Flowbits_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
                 16usize,
                 16u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_3))
+            >(::core::ptr::addr_of!((*this)._bitfield_3))
                 as u32)
         }
     }
@@ -1247,9 +1248,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_Flowbits_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 36usize]>>::raw_set_const::<16usize, 16u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_3),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_3),
                 val as u64,
             )
         }
@@ -1257,13 +1258,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn YCoordinate(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_3.get_const::<32usize, 16u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_3.get_const::<32usize, 16u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_YCoordinate(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_3.set_const::<32usize, 16u8>(val as u64)
         }
     }
@@ -1271,10 +1272,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn YCoordinate_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
                 32usize,
                 16u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_3))
+            >(::core::ptr::addr_of!((*this)._bitfield_3))
                 as u32)
         }
     }
@@ -1282,9 +1283,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_YCoordinate_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 36usize]>>::raw_set_const::<32usize, 16u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_3),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_3),
                 val as u64,
             )
         }
@@ -1292,13 +1293,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn XCoordinate(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_3.get_const::<48usize, 16u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_3.get_const::<48usize, 16u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_XCoordinate(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_3.set_const::<48usize, 16u8>(val as u64)
         }
     }
@@ -1306,10 +1307,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn XCoordinate_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
                 48usize,
                 16u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_3))
+            >(::core::ptr::addr_of!((*this)._bitfield_3))
                 as u32)
         }
     }
@@ -1317,9 +1318,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_XCoordinate_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 36usize]>>::raw_set_const::<48usize, 16u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_3),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_3),
                 val as u64,
             )
         }
@@ -1327,13 +1328,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn EVSU(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_3.get_const::<64usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_3.get_const::<64usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_EVSU(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_3.set_const::<64usize, 8u8>(val as u64)
         }
     }
@@ -1341,10 +1342,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn EVSU_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
                 64usize,
                 8u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_3))
+            >(::core::ptr::addr_of!((*this)._bitfield_3))
                 as u32)
         }
     }
@@ -1352,9 +1353,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_EVSU_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 36usize]>>::raw_set_const::<64usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_3),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_3),
                 val as u64,
             )
         }
@@ -1362,13 +1363,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn PVSU(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_3.get_const::<72usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_3.get_const::<72usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_PVSU(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_3.set_const::<72usize, 8u8>(val as u64)
         }
     }
@@ -1376,10 +1377,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn PVSU_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
                 72usize,
                 8u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_3))
+            >(::core::ptr::addr_of!((*this)._bitfield_3))
                 as u32)
         }
     }
@@ -1387,9 +1388,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_PVSU_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 36usize]>>::raw_set_const::<72usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_3),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_3),
                 val as u64,
             )
         }
@@ -1397,13 +1398,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn ESU(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_3.get_const::<80usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_3.get_const::<80usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_ESU(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_3.set_const::<80usize, 8u8>(val as u64)
         }
     }
@@ -1411,10 +1412,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn ESU_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
                 80usize,
                 8u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_3))
+            >(::core::ptr::addr_of!((*this)._bitfield_3))
                 as u32)
         }
     }
@@ -1422,9 +1423,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_ESU_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 36usize]>>::raw_set_const::<80usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_3),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_3),
                 val as u64,
             )
         }
@@ -1432,13 +1433,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn PSU(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_3.get_const::<88usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_3.get_const::<88usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_PSU(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_3.set_const::<88usize, 8u8>(val as u64)
         }
     }
@@ -1446,10 +1447,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn PSU_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
                 88usize,
                 8u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_3))
+            >(::core::ptr::addr_of!((*this)._bitfield_3))
                 as u32)
         }
     }
@@ -1457,9 +1458,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_PSU_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 36usize]>>::raw_set_const::<88usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_3),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_3),
                 val as u64,
             )
         }
@@ -1467,13 +1468,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn CVSU(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_3.get_const::<96usize, 12u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_3.get_const::<96usize, 12u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_CVSU(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_3.set_const::<96usize, 12u8>(val as u64)
         }
     }
@@ -1481,10 +1482,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn CVSU_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
                 96usize,
                 12u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_3))
+            >(::core::ptr::addr_of!((*this)._bitfield_3))
                 as u32)
         }
     }
@@ -1492,9 +1493,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_CVSU_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 36usize]>>::raw_set_const::<96usize, 12u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_3),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_3),
                 val as u64,
             )
         }
@@ -1502,13 +1503,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn Add_EXEZSU(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_3.get_const::<108usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_3.get_const::<108usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_Add_EXEZSU(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_3.set_const::<108usize, 4u8>(val as u64)
         }
     }
@@ -1516,10 +1517,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn Add_EXEZSU_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
                 108usize,
                 4u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_3))
+            >(::core::ptr::addr_of!((*this)._bitfield_3))
                 as u32)
         }
     }
@@ -1527,9 +1528,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_Add_EXEZSU_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 36usize]>>::raw_set_const::<108usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_3),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_3),
                 val as u64,
             )
         }
@@ -1537,13 +1538,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn PVAcc(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_3.get_const::<112usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_3.get_const::<112usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_PVAcc(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_3.set_const::<112usize, 8u8>(val as u64)
         }
     }
@@ -1551,10 +1552,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn PVAcc_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
                 112usize,
                 8u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_3))
+            >(::core::ptr::addr_of!((*this)._bitfield_3))
                 as u32)
         }
     }
@@ -1562,9 +1563,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_PVAcc_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 36usize]>>::raw_set_const::<112usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_3),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_3),
                 val as u64,
             )
         }
@@ -1572,13 +1573,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn RVSU(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_3.get_const::<120usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_3.get_const::<120usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_RVSU(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_3.set_const::<120usize, 8u8>(val as u64)
         }
     }
@@ -1586,10 +1587,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn RVSU_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
                 120usize,
                 8u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_3))
+            >(::core::ptr::addr_of!((*this)._bitfield_3))
                 as u32)
         }
     }
@@ -1597,9 +1598,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_RVSU_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 36usize]>>::raw_set_const::<120usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_3),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_3),
                 val as u64,
             )
         }
@@ -1607,13 +1608,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn PVH2(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_3.get_const::<128usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_3.get_const::<128usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_PVH2(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_3.set_const::<128usize, 8u8>(val as u64)
         }
     }
@@ -1621,10 +1622,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn PVH2_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
                 128usize,
                 8u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_3))
+            >(::core::ptr::addr_of!((*this)._bitfield_3))
                 as u32)
         }
     }
@@ -1632,9 +1633,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_PVH2_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 36usize]>>::raw_set_const::<128usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_3),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_3),
                 val as u64,
             )
         }
@@ -1642,13 +1643,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn PVH(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_3.get_const::<136usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_3.get_const::<136usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_PVH(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_3.set_const::<136usize, 8u8>(val as u64)
         }
     }
@@ -1656,10 +1657,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn PVH_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
                 136usize,
                 8u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_3))
+            >(::core::ptr::addr_of!((*this)._bitfield_3))
                 as u32)
         }
     }
@@ -1667,9 +1668,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_PVH_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 36usize]>>::raw_set_const::<136usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_3),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_3),
                 val as u64,
             )
         }
@@ -1677,13 +1678,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn RH(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_3.get_const::<144usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_3.get_const::<144usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_RH(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_3.set_const::<144usize, 8u8>(val as u64)
         }
     }
@@ -1691,10 +1692,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn RH_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
                 144usize,
                 8u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_3))
+            >(::core::ptr::addr_of!((*this)._bitfield_3))
                 as u32)
         }
     }
@@ -1702,9 +1703,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_RH_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 36usize]>>::raw_set_const::<144usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_3),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_3),
                 val as u64,
             )
         }
@@ -1712,13 +1713,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn PH(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_3.get_const::<152usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_3.get_const::<152usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_PH(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_3.set_const::<152usize, 8u8>(val as u64)
         }
     }
@@ -1726,10 +1727,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn PH_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
                 152usize,
                 8u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_3))
+            >(::core::ptr::addr_of!((*this)._bitfield_3))
                 as u32)
         }
     }
@@ -1737,9 +1738,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_PH_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 36usize]>>::raw_set_const::<152usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_3),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_3),
                 val as u64,
             )
         }
@@ -1747,13 +1748,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn SmFrequency(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_3.get_const::<160usize, 12u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_3.get_const::<160usize, 12u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_SmFrequency(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_3.set_const::<160usize, 12u8>(val as u64)
         }
     }
@@ -1761,10 +1762,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn SmFrequency_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
                 160usize,
                 12u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_3))
+            >(::core::ptr::addr_of!((*this)._bitfield_3))
                 as u32)
         }
     }
@@ -1772,9 +1773,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_SmFrequency_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 36usize]>>::raw_set_const::<160usize, 12u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_3),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_3),
                 val as u64,
             )
         }
@@ -1782,13 +1783,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn VSTAT(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_3.get_const::<172usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_3.get_const::<172usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_VSTAT(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_3.set_const::<172usize, 4u8>(val as u64)
         }
     }
@@ -1796,10 +1797,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn VSTAT_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
                 172usize,
                 4u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_3))
+            >(::core::ptr::addr_of!((*this)._bitfield_3))
                 as u32)
         }
     }
@@ -1807,9 +1808,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_VSTAT_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 36usize]>>::raw_set_const::<172usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_3),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_3),
                 val as u64,
             )
         }
@@ -1817,13 +1818,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn Sequence(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_3.get_const::<176usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_3.get_const::<176usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_Sequence(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_3.set_const::<176usize, 8u8>(val as u64)
         }
     }
@@ -1831,10 +1832,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn Sequence_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
                 176usize,
                 8u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_3))
+            >(::core::ptr::addr_of!((*this)._bitfield_3))
                 as u32)
         }
     }
@@ -1842,9 +1843,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_Sequence_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 36usize]>>::raw_set_const::<176usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_3),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_3),
                 val as u64,
             )
         }
@@ -1852,13 +1853,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn EH(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_3.get_const::<184usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_3.get_const::<184usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_EH(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_3.set_const::<184usize, 8u8>(val as u64)
         }
     }
@@ -1866,10 +1867,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn EH_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
                 184usize,
                 8u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_3))
+            >(::core::ptr::addr_of!((*this)._bitfield_3))
                 as u32)
         }
     }
@@ -1877,9 +1878,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_EH_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 36usize]>>::raw_set_const::<184usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_3),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_3),
                 val as u64,
             )
         }
@@ -1887,13 +1888,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn VHV_EStep(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_3.get_const::<192usize, 16u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_3.get_const::<192usize, 16u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_VHV_EStep(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_3.set_const::<192usize, 16u8>(val as u64)
         }
     }
@@ -1901,10 +1902,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn VHV_EStep_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
                 192usize,
                 16u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_3))
+            >(::core::ptr::addr_of!((*this)._bitfield_3))
                 as u32)
         }
     }
@@ -1912,9 +1913,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_VHV_EStep_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 36usize]>>::raw_set_const::<192usize, 16u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_3),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_3),
                 val as u64,
             )
         }
@@ -1922,13 +1923,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn VHV_EStart(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_3.get_const::<208usize, 16u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_3.get_const::<208usize, 16u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_VHV_EStart(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_3.set_const::<208usize, 16u8>(val as u64)
         }
     }
@@ -1936,10 +1937,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn VHV_EStart_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
                 208usize,
                 16u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_3))
+            >(::core::ptr::addr_of!((*this)._bitfield_3))
                 as u32)
         }
     }
@@ -1947,9 +1948,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_VHV_EStart_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 36usize]>>::raw_set_const::<208usize, 16u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_3),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_3),
                 val as u64,
             )
         }
@@ -1957,13 +1958,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn MAX_PP(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_3.get_const::<224usize, 16u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_3.get_const::<224usize, 16u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_MAX_PP(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_3.set_const::<224usize, 16u8>(val as u64)
         }
     }
@@ -1971,10 +1972,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn MAX_PP_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
                 224usize,
                 16u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_3))
+            >(::core::ptr::addr_of!((*this)._bitfield_3))
                 as u32)
         }
     }
@@ -1982,9 +1983,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_MAX_PP_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 36usize]>>::raw_set_const::<224usize, 16u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_3),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_3),
                 val as u64,
             )
         }
@@ -1992,13 +1993,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn OtpReserved1(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_3.get_const::<240usize, 16u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_3.get_const::<240usize, 16u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_OtpReserved1(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_3.set_const::<240usize, 16u8>(val as u64)
         }
     }
@@ -2006,10 +2007,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn OtpReserved1_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
                 240usize,
                 16u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_3))
+            >(::core::ptr::addr_of!((*this)._bitfield_3))
                 as u32)
         }
     }
@@ -2017,9 +2018,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_OtpReserved1_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 36usize]>>::raw_set_const::<240usize, 16u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_3),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_3),
                 val as u64,
             )
         }
@@ -2027,13 +2028,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn PROG_PW(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_3.get_const::<256usize, 16u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_3.get_const::<256usize, 16u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_PROG_PW(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_3.set_const::<256usize, 16u8>(val as u64)
         }
     }
@@ -2041,10 +2042,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn PROG_PW_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
                 256usize,
                 16u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_3))
+            >(::core::ptr::addr_of!((*this)._bitfield_3))
                 as u32)
         }
     }
@@ -2052,9 +2053,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_PROG_PW_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 36usize]>>::raw_set_const::<256usize, 16u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_3),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_3),
                 val as u64,
             )
         }
@@ -2062,13 +2063,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn MAX_EP(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_3.get_const::<272usize, 16u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_3.get_const::<272usize, 16u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_MAX_EP(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_3.set_const::<272usize, 16u8>(val as u64)
         }
     }
@@ -2076,10 +2077,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn MAX_EP_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 36usize]>>::raw_get_const::<
                 272usize,
                 16u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_3))
+            >(::core::ptr::addr_of!((*this)._bitfield_3))
                 as u32)
         }
     }
@@ -2087,9 +2088,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_MAX_EP_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 36usize]>>::raw_set_const::<272usize, 16u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_3),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_3),
                 val as u64,
             )
         }
@@ -2097,13 +2098,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn VHV_E(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_4.get_const::<0usize, 16u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_4.get_const::<0usize, 16u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_VHV_E(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_4.set_const::<0usize, 16u8>(val as u64)
         }
     }
@@ -2111,10 +2112,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn VHV_E_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 32usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 32usize]>>::raw_get_const::<
                 0usize,
                 16u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_4))
+            >(::core::ptr::addr_of!((*this)._bitfield_4))
                 as u32)
         }
     }
@@ -2122,9 +2123,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_VHV_E_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 32usize]>>::raw_set_const::<0usize, 16u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_4),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_4),
                 val as u64,
             )
         }
@@ -2132,13 +2133,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn VHV_P(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_4.get_const::<16usize, 16u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_4.get_const::<16usize, 16u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_VHV_P(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_4.set_const::<16usize, 16u8>(val as u64)
         }
     }
@@ -2146,10 +2147,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn VHV_P_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 32usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 32usize]>>::raw_get_const::<
                 16usize,
                 16u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_4))
+            >(::core::ptr::addr_of!((*this)._bitfield_4))
                 as u32)
         }
     }
@@ -2157,9 +2158,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_VHV_P_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 32usize]>>::raw_set_const::<16usize, 16u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_4),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_4),
                 val as u64,
             )
         }
@@ -2167,13 +2168,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn VINH(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_4.get_const::<32usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_4.get_const::<32usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_VINH(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_4.set_const::<32usize, 8u8>(val as u64)
         }
     }
@@ -2181,10 +2182,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn VINH_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 32usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 32usize]>>::raw_get_const::<
                 32usize,
                 8u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_4))
+            >(::core::ptr::addr_of!((*this)._bitfield_4))
                 as u32)
         }
     }
@@ -2192,9 +2193,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_VINH_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 32usize]>>::raw_set_const::<32usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_4),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_4),
                 val as u64,
             )
         }
@@ -2202,13 +2203,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn VCG(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_4.get_const::<40usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_4.get_const::<40usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_VCG(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_4.set_const::<40usize, 8u8>(val as u64)
         }
     }
@@ -2216,10 +2217,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn VCG_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 32usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 32usize]>>::raw_get_const::<
                 40usize,
                 8u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_4))
+            >(::core::ptr::addr_of!((*this)._bitfield_4))
                 as u32)
         }
     }
@@ -2227,9 +2228,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_VCG_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 32usize]>>::raw_set_const::<40usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_4),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_4),
                 val as u64,
             )
         }
@@ -2237,13 +2238,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn VHV_PV(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_4.get_const::<48usize, 16u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_4.get_const::<48usize, 16u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_VHV_PV(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_4.set_const::<48usize, 16u8>(val as u64)
         }
     }
@@ -2251,10 +2252,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn VHV_PV_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 32usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 32usize]>>::raw_get_const::<
                 48usize,
                 16u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_4))
+            >(::core::ptr::addr_of!((*this)._bitfield_4))
                 as u32)
         }
     }
@@ -2262,9 +2263,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_VHV_PV_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 32usize]>>::raw_set_const::<48usize, 16u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_4),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_4),
                 val as u64,
             )
         }
@@ -2272,13 +2273,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn OtpReserved2(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_4.get_const::<64usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_4.get_const::<64usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_OtpReserved2(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_4.set_const::<64usize, 8u8>(val as u64)
         }
     }
@@ -2286,10 +2287,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn OtpReserved2_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 32usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 32usize]>>::raw_get_const::<
                 64usize,
                 8u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_4))
+            >(::core::ptr::addr_of!((*this)._bitfield_4))
                 as u32)
         }
     }
@@ -2297,9 +2298,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_OtpReserved2_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 32usize]>>::raw_set_const::<64usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_4),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_4),
                 val as u64,
             )
         }
@@ -2307,13 +2308,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn VRead(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_4.get_const::<72usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_4.get_const::<72usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_VRead(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_4.set_const::<72usize, 8u8>(val as u64)
         }
     }
@@ -2321,10 +2322,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn VRead_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 32usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 32usize]>>::raw_get_const::<
                 72usize,
                 8u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_4))
+            >(::core::ptr::addr_of!((*this)._bitfield_4))
                 as u32)
         }
     }
@@ -2332,9 +2333,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_VRead_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 32usize]>>::raw_set_const::<72usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_4),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_4),
                 val as u64,
             )
         }
@@ -2342,13 +2343,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn VWL_P(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_4.get_const::<80usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_4.get_const::<80usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_VWL_P(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_4.set_const::<80usize, 8u8>(val as u64)
         }
     }
@@ -2356,10 +2357,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn VWL_P_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 32usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 32usize]>>::raw_get_const::<
                 80usize,
                 8u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_4))
+            >(::core::ptr::addr_of!((*this)._bitfield_4))
                 as u32)
         }
     }
@@ -2367,9 +2368,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_VWL_P_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 32usize]>>::raw_set_const::<80usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_4),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_4),
                 val as u64,
             )
         }
@@ -2377,13 +2378,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn VSL_P(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_4.get_const::<88usize, 8u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_4.get_const::<88usize, 8u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_VSL_P(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_4.set_const::<88usize, 8u8>(val as u64)
         }
     }
@@ -2391,10 +2392,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn VSL_P_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 32usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 32usize]>>::raw_get_const::<
                 88usize,
                 8u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_4))
+            >(::core::ptr::addr_of!((*this)._bitfield_4))
                 as u32)
         }
     }
@@ -2402,9 +2403,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_VSL_P_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 32usize]>>::raw_set_const::<88usize, 8u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_4),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_4),
                 val as u64,
             )
         }
@@ -2412,13 +2413,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn ApiChecksum(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_4.get_const::<96usize, 32u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_4.get_const::<96usize, 32u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_ApiChecksum(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_4.set_const::<96usize, 32u8>(val as u64)
         }
     }
@@ -2426,10 +2427,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn ApiChecksum_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 32usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 32usize]>>::raw_get_const::<
                 96usize,
                 32u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_4))
+            >(::core::ptr::addr_of!((*this)._bitfield_4))
                 as u32)
         }
     }
@@ -2437,9 +2438,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_ApiChecksum_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 32usize]>>::raw_set_const::<96usize, 32u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_4),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_4),
                 val as u64,
             )
         }
@@ -2447,13 +2448,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn OtpReserved3(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_4.get_const::<128usize, 32u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_4.get_const::<128usize, 32u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_OtpReserved3(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_4.set_const::<128usize, 32u8>(val as u64)
         }
     }
@@ -2461,10 +2462,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn OtpReserved3_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 32usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 32usize]>>::raw_get_const::<
                 128usize,
                 32u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_4))
+            >(::core::ptr::addr_of!((*this)._bitfield_4))
                 as u32)
         }
     }
@@ -2472,9 +2473,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_OtpReserved3_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 32usize]>>::raw_set_const::<128usize, 32u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_4),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_4),
                 val as u64,
             )
         }
@@ -2482,13 +2483,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn OtpReserved4(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_4.get_const::<160usize, 32u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_4.get_const::<160usize, 32u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_OtpReserved4(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_4.set_const::<160usize, 32u8>(val as u64)
         }
     }
@@ -2496,10 +2497,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn OtpReserved4_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 32usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 32usize]>>::raw_get_const::<
                 160usize,
                 32u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_4))
+            >(::core::ptr::addr_of!((*this)._bitfield_4))
                 as u32)
         }
     }
@@ -2507,9 +2508,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_OtpReserved4_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 32usize]>>::raw_set_const::<160usize, 32u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_4),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_4),
                 val as u64,
             )
         }
@@ -2517,13 +2518,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn OtpReserved5(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_4.get_const::<192usize, 32u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_4.get_const::<192usize, 32u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_OtpReserved5(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_4.set_const::<192usize, 32u8>(val as u64)
         }
     }
@@ -2531,10 +2532,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn OtpReserved5_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 32usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 32usize]>>::raw_get_const::<
                 192usize,
                 32u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_4))
+            >(::core::ptr::addr_of!((*this)._bitfield_4))
                 as u32)
         }
     }
@@ -2542,9 +2543,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_OtpReserved5_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 32usize]>>::raw_set_const::<192usize, 32u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_4),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_4),
                 val as u64,
             )
         }
@@ -2552,13 +2553,13 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn OtpReserved6(&self) -> u32 {
-        unsafe { ::std::mem::transmute(self._bitfield_4.get_const::<224usize, 32u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_4.get_const::<224usize, 32u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_OtpReserved6(&mut self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_4.set_const::<224usize, 32u8>(val as u64)
         }
     }
@@ -2566,10 +2567,10 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn OtpReserved6_raw(this: *const Self) -> u32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 32usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 32usize]>>::raw_get_const::<
                 224usize,
                 32u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_4))
+            >(::core::ptr::addr_of!((*this)._bitfield_4))
                 as u32)
         }
     }
@@ -2577,9 +2578,9 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_OtpReserved6_raw(this: *mut Self, val: u32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 32usize]>>::raw_set_const::<224usize, 32u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_4),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_4),
                 val as u64,
             )
         }
@@ -2604,59 +2605,59 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
     ) -> __BindgenBitfieldUnit<[u8; 32usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 32usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 16u8>({
-            let VHV_E: u32 = unsafe { ::std::mem::transmute(VHV_E) };
+            let VHV_E: u32 = unsafe { ::core::mem::transmute(VHV_E) };
             VHV_E as u64
         });
         __bindgen_bitfield_unit.set_const::<16usize, 16u8>({
-            let VHV_P: u32 = unsafe { ::std::mem::transmute(VHV_P) };
+            let VHV_P: u32 = unsafe { ::core::mem::transmute(VHV_P) };
             VHV_P as u64
         });
         __bindgen_bitfield_unit.set_const::<32usize, 8u8>({
-            let VINH: u32 = unsafe { ::std::mem::transmute(VINH) };
+            let VINH: u32 = unsafe { ::core::mem::transmute(VINH) };
             VINH as u64
         });
         __bindgen_bitfield_unit.set_const::<40usize, 8u8>({
-            let VCG: u32 = unsafe { ::std::mem::transmute(VCG) };
+            let VCG: u32 = unsafe { ::core::mem::transmute(VCG) };
             VCG as u64
         });
         __bindgen_bitfield_unit.set_const::<48usize, 16u8>({
-            let VHV_PV: u32 = unsafe { ::std::mem::transmute(VHV_PV) };
+            let VHV_PV: u32 = unsafe { ::core::mem::transmute(VHV_PV) };
             VHV_PV as u64
         });
         __bindgen_bitfield_unit.set_const::<64usize, 8u8>({
-            let OtpReserved2: u32 = unsafe { ::std::mem::transmute(OtpReserved2) };
+            let OtpReserved2: u32 = unsafe { ::core::mem::transmute(OtpReserved2) };
             OtpReserved2 as u64
         });
         __bindgen_bitfield_unit.set_const::<72usize, 8u8>({
-            let VRead: u32 = unsafe { ::std::mem::transmute(VRead) };
+            let VRead: u32 = unsafe { ::core::mem::transmute(VRead) };
             VRead as u64
         });
         __bindgen_bitfield_unit.set_const::<80usize, 8u8>({
-            let VWL_P: u32 = unsafe { ::std::mem::transmute(VWL_P) };
+            let VWL_P: u32 = unsafe { ::core::mem::transmute(VWL_P) };
             VWL_P as u64
         });
         __bindgen_bitfield_unit.set_const::<88usize, 8u8>({
-            let VSL_P: u32 = unsafe { ::std::mem::transmute(VSL_P) };
+            let VSL_P: u32 = unsafe { ::core::mem::transmute(VSL_P) };
             VSL_P as u64
         });
         __bindgen_bitfield_unit.set_const::<96usize, 32u8>({
-            let ApiChecksum: u32 = unsafe { ::std::mem::transmute(ApiChecksum) };
+            let ApiChecksum: u32 = unsafe { ::core::mem::transmute(ApiChecksum) };
             ApiChecksum as u64
         });
         __bindgen_bitfield_unit.set_const::<128usize, 32u8>({
-            let OtpReserved3: u32 = unsafe { ::std::mem::transmute(OtpReserved3) };
+            let OtpReserved3: u32 = unsafe { ::core::mem::transmute(OtpReserved3) };
             OtpReserved3 as u64
         });
         __bindgen_bitfield_unit.set_const::<160usize, 32u8>({
-            let OtpReserved4: u32 = unsafe { ::std::mem::transmute(OtpReserved4) };
+            let OtpReserved4: u32 = unsafe { ::core::mem::transmute(OtpReserved4) };
             OtpReserved4 as u64
         });
         __bindgen_bitfield_unit.set_const::<192usize, 32u8>({
-            let OtpReserved5: u32 = unsafe { ::std::mem::transmute(OtpReserved5) };
+            let OtpReserved5: u32 = unsafe { ::core::mem::transmute(OtpReserved5) };
             OtpReserved5 as u64
         });
         __bindgen_bitfield_unit.set_const::<224usize, 32u8>({
-            let OtpReserved6: u32 = unsafe { ::std::mem::transmute(OtpReserved6) };
+            let OtpReserved6: u32 = unsafe { ::core::mem::transmute(OtpReserved6) };
             OtpReserved6 as u64
         });
         __bindgen_bitfield_unit
@@ -2664,16 +2665,16 @@ impl Fapi_TiOtpBytesType__bindgen_ty_1 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of Fapi_TiOtpBytesType"][::std::mem::size_of::<Fapi_TiOtpBytesType>() - 96usize];
-    ["Alignment of Fapi_TiOtpBytesType"][::std::mem::align_of::<Fapi_TiOtpBytesType>() - 4usize];
+    ["Size of Fapi_TiOtpBytesType"][::core::mem::size_of::<Fapi_TiOtpBytesType>() - 96usize];
+    ["Alignment of Fapi_TiOtpBytesType"][::core::mem::align_of::<Fapi_TiOtpBytesType>() - 4usize];
     ["Offset of field: Fapi_TiOtpBytesType::OTP_VALUE"]
-        [::std::mem::offset_of!(Fapi_TiOtpBytesType, OTP_VALUE) - 0usize];
+        [::core::mem::offset_of!(Fapi_TiOtpBytesType, OTP_VALUE) - 0usize];
     ["Offset of field: Fapi_TiOtpBytesType::au8OtpWord"]
-        [::std::mem::offset_of!(Fapi_TiOtpBytesType, au8OtpWord) - 0usize];
+        [::core::mem::offset_of!(Fapi_TiOtpBytesType, au8OtpWord) - 0usize];
     ["Offset of field: Fapi_TiOtpBytesType::au16OtpWord"]
-        [::std::mem::offset_of!(Fapi_TiOtpBytesType, au16OtpWord) - 0usize];
+        [::core::mem::offset_of!(Fapi_TiOtpBytesType, au16OtpWord) - 0usize];
     ["Offset of field: Fapi_TiOtpBytesType::au32OtpWord"]
-        [::std::mem::offset_of!(Fapi_TiOtpBytesType, au32OtpWord) - 0usize];
+        [::core::mem::offset_of!(Fapi_TiOtpBytesType, au32OtpWord) - 0usize];
 };
 #[repr(C)]
 #[derive(Copy, Clone)]
@@ -2682,10 +2683,10 @@ pub struct TI_OTP_TYPE {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of TI_OTP_TYPE"][::std::mem::size_of::<TI_OTP_TYPE>() - 768usize];
-    ["Alignment of TI_OTP_TYPE"][::std::mem::align_of::<TI_OTP_TYPE>() - 4usize];
+    ["Size of TI_OTP_TYPE"][::core::mem::size_of::<TI_OTP_TYPE>() - 768usize];
+    ["Alignment of TI_OTP_TYPE"][::core::mem::align_of::<TI_OTP_TYPE>() - 4usize];
     ["Offset of field: TI_OTP_TYPE::aOtpBank"]
-        [::std::mem::offset_of!(TI_OTP_TYPE, aOtpBank) - 0usize];
+        [::core::mem::offset_of!(TI_OTP_TYPE, aOtpBank) - 0usize];
 };
 pub type Fapi_TiOtpType = TI_OTP_TYPE;
 pub const Fapi_ApiProductionStatusType_Alpha_Internal: Fapi_ApiProductionStatusType = 0;
@@ -2694,7 +2695,7 @@ pub const Fapi_ApiProductionStatusType_Beta_Internal: Fapi_ApiProductionStatusTy
 pub const Fapi_ApiProductionStatusType_Beta: Fapi_ApiProductionStatusType = 3;
 pub const Fapi_ApiProductionStatusType_Production: Fapi_ApiProductionStatusType = 4;
 #[doc = "\\brief"]
-pub type Fapi_ApiProductionStatusType = ::std::os::raw::c_uchar;
+pub type Fapi_ApiProductionStatusType = ::core::ffi::c_uchar;
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
 pub struct Fapi_LibraryInfoType {
@@ -2710,26 +2711,26 @@ pub struct Fapi_LibraryInfoType {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of Fapi_LibraryInfoType"][::std::mem::size_of::<Fapi_LibraryInfoType>() - 16usize];
-    ["Alignment of Fapi_LibraryInfoType"][::std::mem::align_of::<Fapi_LibraryInfoType>() - 4usize];
+    ["Size of Fapi_LibraryInfoType"][::core::mem::size_of::<Fapi_LibraryInfoType>() - 16usize];
+    ["Alignment of Fapi_LibraryInfoType"][::core::mem::align_of::<Fapi_LibraryInfoType>() - 4usize];
     ["Offset of field: Fapi_LibraryInfoType::u8ApiMajorVersion"]
-        [::std::mem::offset_of!(Fapi_LibraryInfoType, u8ApiMajorVersion) - 0usize];
+        [::core::mem::offset_of!(Fapi_LibraryInfoType, u8ApiMajorVersion) - 0usize];
     ["Offset of field: Fapi_LibraryInfoType::u8ApiMinorVersion"]
-        [::std::mem::offset_of!(Fapi_LibraryInfoType, u8ApiMinorVersion) - 1usize];
+        [::core::mem::offset_of!(Fapi_LibraryInfoType, u8ApiMinorVersion) - 1usize];
     ["Offset of field: Fapi_LibraryInfoType::u8ApiRevision"]
-        [::std::mem::offset_of!(Fapi_LibraryInfoType, u8ApiRevision) - 2usize];
+        [::core::mem::offset_of!(Fapi_LibraryInfoType, u8ApiRevision) - 2usize];
     ["Offset of field: Fapi_LibraryInfoType::oApiProductionStatus"]
-        [::std::mem::offset_of!(Fapi_LibraryInfoType, oApiProductionStatus) - 3usize];
+        [::core::mem::offset_of!(Fapi_LibraryInfoType, oApiProductionStatus) - 3usize];
     ["Offset of field: Fapi_LibraryInfoType::u32ApiBuildNumber"]
-        [::std::mem::offset_of!(Fapi_LibraryInfoType, u32ApiBuildNumber) - 4usize];
+        [::core::mem::offset_of!(Fapi_LibraryInfoType, u32ApiBuildNumber) - 4usize];
     ["Offset of field: Fapi_LibraryInfoType::u8ApiTechnologyType"]
-        [::std::mem::offset_of!(Fapi_LibraryInfoType, u8ApiTechnologyType) - 8usize];
+        [::core::mem::offset_of!(Fapi_LibraryInfoType, u8ApiTechnologyType) - 8usize];
     ["Offset of field: Fapi_LibraryInfoType::u8ApiTechnologyRevision"]
-        [::std::mem::offset_of!(Fapi_LibraryInfoType, u8ApiTechnologyRevision) - 9usize];
+        [::core::mem::offset_of!(Fapi_LibraryInfoType, u8ApiTechnologyRevision) - 9usize];
     ["Offset of field: Fapi_LibraryInfoType::u8ApiEndianness"]
-        [::std::mem::offset_of!(Fapi_LibraryInfoType, u8ApiEndianness) - 10usize];
+        [::core::mem::offset_of!(Fapi_LibraryInfoType, u8ApiEndianness) - 10usize];
     ["Offset of field: Fapi_LibraryInfoType::u32ApiCompilerVersion"]
-        [::std::mem::offset_of!(Fapi_LibraryInfoType, u32ApiCompilerVersion) - 12usize];
+        [::core::mem::offset_of!(Fapi_LibraryInfoType, u32ApiCompilerVersion) - 12usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -2747,28 +2748,28 @@ pub struct Fapi_DeviceInfoType {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of Fapi_DeviceInfoType"][::std::mem::size_of::<Fapi_DeviceInfoType>() - 24usize];
-    ["Alignment of Fapi_DeviceInfoType"][::std::mem::align_of::<Fapi_DeviceInfoType>() - 4usize];
+    ["Size of Fapi_DeviceInfoType"][::core::mem::size_of::<Fapi_DeviceInfoType>() - 24usize];
+    ["Alignment of Fapi_DeviceInfoType"][::core::mem::align_of::<Fapi_DeviceInfoType>() - 4usize];
     ["Offset of field: Fapi_DeviceInfoType::u16NumberOfBanks"]
-        [::std::mem::offset_of!(Fapi_DeviceInfoType, u16NumberOfBanks) - 0usize];
+        [::core::mem::offset_of!(Fapi_DeviceInfoType, u16NumberOfBanks) - 0usize];
     ["Offset of field: Fapi_DeviceInfoType::u16Reserved"]
-        [::std::mem::offset_of!(Fapi_DeviceInfoType, u16Reserved) - 2usize];
+        [::core::mem::offset_of!(Fapi_DeviceInfoType, u16Reserved) - 2usize];
     ["Offset of field: Fapi_DeviceInfoType::u16DeviceMemorySize"]
-        [::std::mem::offset_of!(Fapi_DeviceInfoType, u16DeviceMemorySize) - 4usize];
+        [::core::mem::offset_of!(Fapi_DeviceInfoType, u16DeviceMemorySize) - 4usize];
     ["Offset of field: Fapi_DeviceInfoType::u16DevicePackage"]
-        [::std::mem::offset_of!(Fapi_DeviceInfoType, u16DevicePackage) - 6usize];
+        [::core::mem::offset_of!(Fapi_DeviceInfoType, u16DevicePackage) - 6usize];
     ["Offset of field: Fapi_DeviceInfoType::u32AsicId"]
-        [::std::mem::offset_of!(Fapi_DeviceInfoType, u32AsicId) - 8usize];
+        [::core::mem::offset_of!(Fapi_DeviceInfoType, u32AsicId) - 8usize];
     ["Offset of field: Fapi_DeviceInfoType::u32LotNumber"]
-        [::std::mem::offset_of!(Fapi_DeviceInfoType, u32LotNumber) - 12usize];
+        [::core::mem::offset_of!(Fapi_DeviceInfoType, u32LotNumber) - 12usize];
     ["Offset of field: Fapi_DeviceInfoType::u16WaferNumber"]
-        [::std::mem::offset_of!(Fapi_DeviceInfoType, u16WaferNumber) - 16usize];
+        [::core::mem::offset_of!(Fapi_DeviceInfoType, u16WaferNumber) - 16usize];
     ["Offset of field: Fapi_DeviceInfoType::u16FlowCheck"]
-        [::std::mem::offset_of!(Fapi_DeviceInfoType, u16FlowCheck) - 18usize];
+        [::core::mem::offset_of!(Fapi_DeviceInfoType, u16FlowCheck) - 18usize];
     ["Offset of field: Fapi_DeviceInfoType::u16WaferYCoordinate"]
-        [::std::mem::offset_of!(Fapi_DeviceInfoType, u16WaferYCoordinate) - 20usize];
+        [::core::mem::offset_of!(Fapi_DeviceInfoType, u16WaferYCoordinate) - 20usize];
     ["Offset of field: Fapi_DeviceInfoType::u16WaferXCoordinate"]
-        [::std::mem::offset_of!(Fapi_DeviceInfoType, u16WaferXCoordinate) - 22usize];
+        [::core::mem::offset_of!(Fapi_DeviceInfoType, u16WaferXCoordinate) - 22usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -2781,17 +2782,17 @@ pub struct Fapi_FlashBankSectorsType {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of Fapi_FlashBankSectorsType"]
-        [::std::mem::size_of::<Fapi_FlashBankSectorsType>() - 44usize];
+        [::core::mem::size_of::<Fapi_FlashBankSectorsType>() - 44usize];
     ["Alignment of Fapi_FlashBankSectorsType"]
-        [::std::mem::align_of::<Fapi_FlashBankSectorsType>() - 4usize];
+        [::core::mem::align_of::<Fapi_FlashBankSectorsType>() - 4usize];
     ["Offset of field: Fapi_FlashBankSectorsType::oFlashBankTech"]
-        [::std::mem::offset_of!(Fapi_FlashBankSectorsType, oFlashBankTech) - 0usize];
+        [::core::mem::offset_of!(Fapi_FlashBankSectorsType, oFlashBankTech) - 0usize];
     ["Offset of field: Fapi_FlashBankSectorsType::u32NumberOfSectors"]
-        [::std::mem::offset_of!(Fapi_FlashBankSectorsType, u32NumberOfSectors) - 4usize];
+        [::core::mem::offset_of!(Fapi_FlashBankSectorsType, u32NumberOfSectors) - 4usize];
     ["Offset of field: Fapi_FlashBankSectorsType::u32BankStartAddress"]
-        [::std::mem::offset_of!(Fapi_FlashBankSectorsType, u32BankStartAddress) - 8usize];
+        [::core::mem::offset_of!(Fapi_FlashBankSectorsType, u32BankStartAddress) - 8usize];
     ["Offset of field: Fapi_FlashBankSectorsType::au16SectorSizes"]
-        [::std::mem::offset_of!(Fapi_FlashBankSectorsType, au16SectorSizes) - 12usize];
+        [::core::mem::offset_of!(Fapi_FlashBankSectorsType, au16SectorSizes) - 12usize];
 };
 unsafe extern "C" {
     pub fn Fapi_enableMainBankSectors(u16SectorsEnables: u16) -> Fapi_StatusType;

@@ -67,38 +67,38 @@ pub const STD_OFF: u32 = 0;
 pub const TRUE: u32 = 1;
 pub const FALSE: u32 = 0;
 pub const __little_endian__: u32 = 1;
-pub type __int8_t = ::std::os::raw::c_schar;
-pub type __uint8_t = ::std::os::raw::c_uchar;
-pub type __int16_t = ::std::os::raw::c_short;
-pub type __uint16_t = ::std::os::raw::c_ushort;
-pub type __int32_t = ::std::os::raw::c_int;
-pub type __uint32_t = ::std::os::raw::c_uint;
-pub type __int64_t = ::std::os::raw::c_longlong;
-pub type __uint64_t = ::std::os::raw::c_ulonglong;
-pub type __int_least8_t = ::std::os::raw::c_schar;
-pub type __uint_least8_t = ::std::os::raw::c_uchar;
-pub type __int_least16_t = ::std::os::raw::c_short;
-pub type __uint_least16_t = ::std::os::raw::c_ushort;
-pub type __int_least32_t = ::std::os::raw::c_int;
-pub type __uint_least32_t = ::std::os::raw::c_uint;
-pub type __int_least64_t = ::std::os::raw::c_longlong;
-pub type __uint_least64_t = ::std::os::raw::c_ulonglong;
-pub type __int_fast8_t = ::std::os::raw::c_schar;
-pub type __uint_fast8_t = ::std::os::raw::c_uchar;
-pub type __int_fast16_t = ::std::os::raw::c_short;
-pub type __uint_fast16_t = ::std::os::raw::c_ushort;
-pub type __int_fast32_t = ::std::os::raw::c_int;
-pub type __uint_fast32_t = ::std::os::raw::c_uint;
-pub type __int_fast64_t = ::std::os::raw::c_longlong;
-pub type __uint_fast64_t = ::std::os::raw::c_ulonglong;
-pub type __intmax_t = ::std::os::raw::c_longlong;
-pub type __uintmax_t = ::std::os::raw::c_ulonglong;
-pub type __intptr_t = ::std::os::raw::c_int;
-pub type __uintptr_t = ::std::os::raw::c_uint;
-pub type __ptrdiff_t = ::std::os::raw::c_int;
-pub type __wchar_t = ::std::os::raw::c_uint;
-pub type __char16_t = ::std::os::raw::c_ushort;
-pub type __char32_t = ::std::os::raw::c_uint;
+pub type __int8_t = ::core::ffi::c_schar;
+pub type __uint8_t = ::core::ffi::c_uchar;
+pub type __int16_t = ::core::ffi::c_short;
+pub type __uint16_t = ::core::ffi::c_ushort;
+pub type __int32_t = ::core::ffi::c_int;
+pub type __uint32_t = ::core::ffi::c_uint;
+pub type __int64_t = ::core::ffi::c_longlong;
+pub type __uint64_t = ::core::ffi::c_ulonglong;
+pub type __int_least8_t = ::core::ffi::c_schar;
+pub type __uint_least8_t = ::core::ffi::c_uchar;
+pub type __int_least16_t = ::core::ffi::c_short;
+pub type __uint_least16_t = ::core::ffi::c_ushort;
+pub type __int_least32_t = ::core::ffi::c_int;
+pub type __uint_least32_t = ::core::ffi::c_uint;
+pub type __int_least64_t = ::core::ffi::c_longlong;
+pub type __uint_least64_t = ::core::ffi::c_ulonglong;
+pub type __int_fast8_t = ::core::ffi::c_schar;
+pub type __uint_fast8_t = ::core::ffi::c_uchar;
+pub type __int_fast16_t = ::core::ffi::c_short;
+pub type __uint_fast16_t = ::core::ffi::c_ushort;
+pub type __int_fast32_t = ::core::ffi::c_int;
+pub type __uint_fast32_t = ::core::ffi::c_uint;
+pub type __int_fast64_t = ::core::ffi::c_longlong;
+pub type __uint_fast64_t = ::core::ffi::c_ulonglong;
+pub type __intmax_t = ::core::ffi::c_longlong;
+pub type __uintmax_t = ::core::ffi::c_ulonglong;
+pub type __intptr_t = ::core::ffi::c_int;
+pub type __uintptr_t = ::core::ffi::c_uint;
+pub type __ptrdiff_t = ::core::ffi::c_int;
+pub type __wchar_t = ::core::ffi::c_uint;
+pub type __char16_t = ::core::ffi::c_ushort;
+pub type __char32_t = ::core::ffi::c_uint;
 pub type intmax_t = __intmax_t;
 pub type uintmax_t = __uintmax_t;
 pub type int_least8_t = __int_least8_t;
@@ -141,33 +141,33 @@ pub struct Std_VersionInfoType {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of Std_VersionInfoType"][::std::mem::size_of::<Std_VersionInfoType>() - 8usize];
-    ["Alignment of Std_VersionInfoType"][::std::mem::align_of::<Std_VersionInfoType>() - 2usize];
+    ["Size of Std_VersionInfoType"][::core::mem::size_of::<Std_VersionInfoType>() - 8usize];
+    ["Alignment of Std_VersionInfoType"][::core::mem::align_of::<Std_VersionInfoType>() - 2usize];
     ["Offset of field: Std_VersionInfoType::vendorID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
     ["Offset of field: Std_VersionInfoType::moduleID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
     ["Offset of field: Std_VersionInfoType::instanceID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
     ["Offset of field: Std_VersionInfoType::sw_major_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
     ["Offset of field: Std_VersionInfoType::sw_minor_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
     ["Offset of field: Std_VersionInfoType::sw_patch_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
 };
-pub type StatusType = ::std::os::raw::c_uchar;
+pub type StatusType = ::core::ffi::c_uchar;
 pub type tBoolean = boolean;
 pub const loopBackType_Digital_Lbk: loopBackType = 0;
 pub const loopBackType_Analog_Lbk: loopBackType = 1;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
-pub type loopBackType = ::std::os::raw::c_uint;
+pub type loopBackType = ::core::ffi::c_uint;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
 pub use self::loopBackType as loopBackType_t;
 pub const config_value_type_InitialValue: config_value_type = 0;
 pub const config_value_type_CurrentValue: config_value_type = 1;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
-pub type config_value_type = ::std::os::raw::c_uint;
+pub type config_value_type = ::core::ffi::c_uint;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
 pub use self::config_value_type as config_value_type_t;
 #[doc = " @struct vimBase\n   @brief Vim Register Frame Definition\n\n   This type is used to access the Vim Registers.\n/\n/** @typedef vimBASE_t\n   @brief VIM Register Frame Type Definition\n\n   This type is used to access the VIM Registers."]
@@ -210,57 +210,57 @@ pub struct vimBase {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of vimBase"][::std::mem::size_of::<vimBase>() - 256usize];
-    ["Alignment of vimBase"][::std::mem::align_of::<vimBase>() - 4usize];
-    ["Offset of field: vimBase::IRQINDEX"][::std::mem::offset_of!(vimBase, IRQINDEX) - 0usize];
-    ["Offset of field: vimBase::FIQINDEX"][::std::mem::offset_of!(vimBase, FIQINDEX) - 4usize];
-    ["Offset of field: vimBase::rsvd1"][::std::mem::offset_of!(vimBase, rsvd1) - 8usize];
-    ["Offset of field: vimBase::rsvd2"][::std::mem::offset_of!(vimBase, rsvd2) - 12usize];
-    ["Offset of field: vimBase::FIRQPR0"][::std::mem::offset_of!(vimBase, FIRQPR0) - 16usize];
-    ["Offset of field: vimBase::FIRQPR1"][::std::mem::offset_of!(vimBase, FIRQPR1) - 20usize];
-    ["Offset of field: vimBase::FIRQPR2"][::std::mem::offset_of!(vimBase, FIRQPR2) - 24usize];
-    ["Offset of field: vimBase::FIRQPR3"][::std::mem::offset_of!(vimBase, FIRQPR3) - 28usize];
-    ["Offset of field: vimBase::INTREQ0"][::std::mem::offset_of!(vimBase, INTREQ0) - 32usize];
-    ["Offset of field: vimBase::INTREQ1"][::std::mem::offset_of!(vimBase, INTREQ1) - 36usize];
-    ["Offset of field: vimBase::INTREQ2"][::std::mem::offset_of!(vimBase, INTREQ2) - 40usize];
-    ["Offset of field: vimBase::INTREQ3"][::std::mem::offset_of!(vimBase, INTREQ3) - 44usize];
+    ["Size of vimBase"][::core::mem::size_of::<vimBase>() - 256usize];
+    ["Alignment of vimBase"][::core::mem::align_of::<vimBase>() - 4usize];
+    ["Offset of field: vimBase::IRQINDEX"][::core::mem::offset_of!(vimBase, IRQINDEX) - 0usize];
+    ["Offset of field: vimBase::FIQINDEX"][::core::mem::offset_of!(vimBase, FIQINDEX) - 4usize];
+    ["Offset of field: vimBase::rsvd1"][::core::mem::offset_of!(vimBase, rsvd1) - 8usize];
+    ["Offset of field: vimBase::rsvd2"][::core::mem::offset_of!(vimBase, rsvd2) - 12usize];
+    ["Offset of field: vimBase::FIRQPR0"][::core::mem::offset_of!(vimBase, FIRQPR0) - 16usize];
+    ["Offset of field: vimBase::FIRQPR1"][::core::mem::offset_of!(vimBase, FIRQPR1) - 20usize];
+    ["Offset of field: vimBase::FIRQPR2"][::core::mem::offset_of!(vimBase, FIRQPR2) - 24usize];
+    ["Offset of field: vimBase::FIRQPR3"][::core::mem::offset_of!(vimBase, FIRQPR3) - 28usize];
+    ["Offset of field: vimBase::INTREQ0"][::core::mem::offset_of!(vimBase, INTREQ0) - 32usize];
+    ["Offset of field: vimBase::INTREQ1"][::core::mem::offset_of!(vimBase, INTREQ1) - 36usize];
+    ["Offset of field: vimBase::INTREQ2"][::core::mem::offset_of!(vimBase, INTREQ2) - 40usize];
+    ["Offset of field: vimBase::INTREQ3"][::core::mem::offset_of!(vimBase, INTREQ3) - 44usize];
     ["Offset of field: vimBase::REQMASKSET0"]
-        [::std::mem::offset_of!(vimBase, REQMASKSET0) - 48usize];
+        [::core::mem::offset_of!(vimBase, REQMASKSET0) - 48usize];
     ["Offset of field: vimBase::REQMASKSET1"]
-        [::std::mem::offset_of!(vimBase, REQMASKSET1) - 52usize];
+        [::core::mem::offset_of!(vimBase, REQMASKSET1) - 52usize];
     ["Offset of field: vimBase::REQMASKSET2"]
-        [::std::mem::offset_of!(vimBase, REQMASKSET2) - 56usize];
+        [::core::mem::offset_of!(vimBase, REQMASKSET2) - 56usize];
     ["Offset of field: vimBase::REQMASKSET3"]
-        [::std::mem::offset_of!(vimBase, REQMASKSET3) - 60usize];
+        [::core::mem::offset_of!(vimBase, REQMASKSET3) - 60usize];
     ["Offset of field: vimBase::REQMASKCLR0"]
-        [::std::mem::offset_of!(vimBase, REQMASKCLR0) - 64usize];
+        [::core::mem::offset_of!(vimBase, REQMASKCLR0) - 64usize];
     ["Offset of field: vimBase::REQMASKCLR1"]
-        [::std::mem::offset_of!(vimBase, REQMASKCLR1) - 68usize];
+        [::core::mem::offset_of!(vimBase, REQMASKCLR1) - 68usize];
     ["Offset of field: vimBase::REQMASKCLR2"]
-        [::std::mem::offset_of!(vimBase, REQMASKCLR2) - 72usize];
+        [::core::mem::offset_of!(vimBase, REQMASKCLR2) - 72usize];
     ["Offset of field: vimBase::REQMASKCLR3"]
-        [::std::mem::offset_of!(vimBase, REQMASKCLR3) - 76usize];
+        [::core::mem::offset_of!(vimBase, REQMASKCLR3) - 76usize];
     ["Offset of field: vimBase::WAKEMASKSET0"]
-        [::std::mem::offset_of!(vimBase, WAKEMASKSET0) - 80usize];
+        [::core::mem::offset_of!(vimBase, WAKEMASKSET0) - 80usize];
     ["Offset of field: vimBase::WAKEMASKSET1"]
-        [::std::mem::offset_of!(vimBase, WAKEMASKSET1) - 84usize];
+        [::core::mem::offset_of!(vimBase, WAKEMASKSET1) - 84usize];
     ["Offset of field: vimBase::WAKEMASKSET2"]
-        [::std::mem::offset_of!(vimBase, WAKEMASKSET2) - 88usize];
+        [::core::mem::offset_of!(vimBase, WAKEMASKSET2) - 88usize];
     ["Offset of field: vimBase::WAKEMASKSET3"]
-        [::std::mem::offset_of!(vimBase, WAKEMASKSET3) - 92usize];
+        [::core::mem::offset_of!(vimBase, WAKEMASKSET3) - 92usize];
     ["Offset of field: vimBase::WAKEMASKCLR0"]
-        [::std::mem::offset_of!(vimBase, WAKEMASKCLR0) - 96usize];
+        [::core::mem::offset_of!(vimBase, WAKEMASKCLR0) - 96usize];
     ["Offset of field: vimBase::WAKEMASKCLR1"]
-        [::std::mem::offset_of!(vimBase, WAKEMASKCLR1) - 100usize];
+        [::core::mem::offset_of!(vimBase, WAKEMASKCLR1) - 100usize];
     ["Offset of field: vimBase::WAKEMASKCLR2"]
-        [::std::mem::offset_of!(vimBase, WAKEMASKCLR2) - 104usize];
+        [::core::mem::offset_of!(vimBase, WAKEMASKCLR2) - 104usize];
     ["Offset of field: vimBase::WAKEMASKCLR3"]
-        [::std::mem::offset_of!(vimBase, WAKEMASKCLR3) - 108usize];
-    ["Offset of field: vimBase::IRQVECREG"][::std::mem::offset_of!(vimBase, IRQVECREG) - 112usize];
-    ["Offset of field: vimBase::FIQVECREG"][::std::mem::offset_of!(vimBase, FIQVECREG) - 116usize];
-    ["Offset of field: vimBase::CAPEVT"][::std::mem::offset_of!(vimBase, CAPEVT) - 120usize];
-    ["Offset of field: vimBase::rsvd3"][::std::mem::offset_of!(vimBase, rsvd3) - 124usize];
-    ["Offset of field: vimBase::CHANCTRL"][::std::mem::offset_of!(vimBase, CHANCTRL) - 128usize];
+        [::core::mem::offset_of!(vimBase, WAKEMASKCLR3) - 108usize];
+    ["Offset of field: vimBase::IRQVECREG"][::core::mem::offset_of!(vimBase, IRQVECREG) - 112usize];
+    ["Offset of field: vimBase::FIQVECREG"][::core::mem::offset_of!(vimBase, FIQVECREG) - 116usize];
+    ["Offset of field: vimBase::CAPEVT"][::core::mem::offset_of!(vimBase, CAPEVT) - 120usize];
+    ["Offset of field: vimBase::rsvd3"][::core::mem::offset_of!(vimBase, rsvd3) - 124usize];
+    ["Offset of field: vimBase::CHANCTRL"][::core::mem::offset_of!(vimBase, CHANCTRL) - 128usize];
 };
 #[doc = " @struct vimBase\n   @brief Vim Register Frame Definition\n\n   This type is used to access the Vim Registers.\n/\n/** @typedef vimBASE_t\n   @brief VIM Register Frame Type Definition\n\n   This type is used to access the VIM Registers."]
 pub type vimBASE_t = vimBase;

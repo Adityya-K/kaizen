@@ -79,38 +79,38 @@ pub const ECAP5_CTRPHS_CONFIGVALUE: u32 = 0;
 pub const ECAP5_ECEINT_CONFIGVALUE: u32 = 0;
 pub const ECAP6_CTRPHS_CONFIGVALUE: u32 = 0;
 pub const ECAP6_ECEINT_CONFIGVALUE: u32 = 0;
-pub type __int8_t = ::std::os::raw::c_schar;
-pub type __uint8_t = ::std::os::raw::c_uchar;
-pub type __int16_t = ::std::os::raw::c_short;
-pub type __uint16_t = ::std::os::raw::c_ushort;
-pub type __int32_t = ::std::os::raw::c_int;
-pub type __uint32_t = ::std::os::raw::c_uint;
-pub type __int64_t = ::std::os::raw::c_longlong;
-pub type __uint64_t = ::std::os::raw::c_ulonglong;
-pub type __int_least8_t = ::std::os::raw::c_schar;
-pub type __uint_least8_t = ::std::os::raw::c_uchar;
-pub type __int_least16_t = ::std::os::raw::c_short;
-pub type __uint_least16_t = ::std::os::raw::c_ushort;
-pub type __int_least32_t = ::std::os::raw::c_int;
-pub type __uint_least32_t = ::std::os::raw::c_uint;
-pub type __int_least64_t = ::std::os::raw::c_longlong;
-pub type __uint_least64_t = ::std::os::raw::c_ulonglong;
-pub type __int_fast8_t = ::std::os::raw::c_schar;
-pub type __uint_fast8_t = ::std::os::raw::c_uchar;
-pub type __int_fast16_t = ::std::os::raw::c_short;
-pub type __uint_fast16_t = ::std::os::raw::c_ushort;
-pub type __int_fast32_t = ::std::os::raw::c_int;
-pub type __uint_fast32_t = ::std::os::raw::c_uint;
-pub type __int_fast64_t = ::std::os::raw::c_longlong;
-pub type __uint_fast64_t = ::std::os::raw::c_ulonglong;
-pub type __intmax_t = ::std::os::raw::c_longlong;
-pub type __uintmax_t = ::std::os::raw::c_ulonglong;
-pub type __intptr_t = ::std::os::raw::c_int;
-pub type __uintptr_t = ::std::os::raw::c_uint;
-pub type __ptrdiff_t = ::std::os::raw::c_int;
-pub type __wchar_t = ::std::os::raw::c_uint;
-pub type __char16_t = ::std::os::raw::c_ushort;
-pub type __char32_t = ::std::os::raw::c_uint;
+pub type __int8_t = ::core::ffi::c_schar;
+pub type __uint8_t = ::core::ffi::c_uchar;
+pub type __int16_t = ::core::ffi::c_short;
+pub type __uint16_t = ::core::ffi::c_ushort;
+pub type __int32_t = ::core::ffi::c_int;
+pub type __uint32_t = ::core::ffi::c_uint;
+pub type __int64_t = ::core::ffi::c_longlong;
+pub type __uint64_t = ::core::ffi::c_ulonglong;
+pub type __int_least8_t = ::core::ffi::c_schar;
+pub type __uint_least8_t = ::core::ffi::c_uchar;
+pub type __int_least16_t = ::core::ffi::c_short;
+pub type __uint_least16_t = ::core::ffi::c_ushort;
+pub type __int_least32_t = ::core::ffi::c_int;
+pub type __uint_least32_t = ::core::ffi::c_uint;
+pub type __int_least64_t = ::core::ffi::c_longlong;
+pub type __uint_least64_t = ::core::ffi::c_ulonglong;
+pub type __int_fast8_t = ::core::ffi::c_schar;
+pub type __uint_fast8_t = ::core::ffi::c_uchar;
+pub type __int_fast16_t = ::core::ffi::c_short;
+pub type __uint_fast16_t = ::core::ffi::c_ushort;
+pub type __int_fast32_t = ::core::ffi::c_int;
+pub type __uint_fast32_t = ::core::ffi::c_uint;
+pub type __int_fast64_t = ::core::ffi::c_longlong;
+pub type __uint_fast64_t = ::core::ffi::c_ulonglong;
+pub type __intmax_t = ::core::ffi::c_longlong;
+pub type __uintmax_t = ::core::ffi::c_ulonglong;
+pub type __intptr_t = ::core::ffi::c_int;
+pub type __uintptr_t = ::core::ffi::c_uint;
+pub type __ptrdiff_t = ::core::ffi::c_int;
+pub type __wchar_t = ::core::ffi::c_uint;
+pub type __char16_t = ::core::ffi::c_ushort;
+pub type __char32_t = ::core::ffi::c_uint;
 pub type intmax_t = __intmax_t;
 pub type uintmax_t = __uintmax_t;
 pub type int_least8_t = __int_least8_t;
@@ -153,33 +153,33 @@ pub struct Std_VersionInfoType {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of Std_VersionInfoType"][::std::mem::size_of::<Std_VersionInfoType>() - 8usize];
-    ["Alignment of Std_VersionInfoType"][::std::mem::align_of::<Std_VersionInfoType>() - 2usize];
+    ["Size of Std_VersionInfoType"][::core::mem::size_of::<Std_VersionInfoType>() - 8usize];
+    ["Alignment of Std_VersionInfoType"][::core::mem::align_of::<Std_VersionInfoType>() - 2usize];
     ["Offset of field: Std_VersionInfoType::vendorID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
     ["Offset of field: Std_VersionInfoType::moduleID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
     ["Offset of field: Std_VersionInfoType::instanceID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
     ["Offset of field: Std_VersionInfoType::sw_major_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
     ["Offset of field: Std_VersionInfoType::sw_minor_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
     ["Offset of field: Std_VersionInfoType::sw_patch_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
 };
-pub type StatusType = ::std::os::raw::c_uchar;
+pub type StatusType = ::core::ffi::c_uchar;
 pub type tBoolean = boolean;
 pub const loopBackType_Digital_Lbk: loopBackType = 0;
 pub const loopBackType_Analog_Lbk: loopBackType = 1;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
-pub type loopBackType = ::std::os::raw::c_uint;
+pub type loopBackType = ::core::ffi::c_uint;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
 pub use self::loopBackType as loopBackType_t;
 pub const config_value_type_InitialValue: config_value_type = 0;
 pub const config_value_type_CurrentValue: config_value_type = 1;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
-pub type config_value_type = ::std::os::raw::c_uint;
+pub type config_value_type = ::core::ffi::c_uint;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
 pub use self::config_value_type as config_value_type_t;
 #[repr(C)]
@@ -216,22 +216,22 @@ pub struct ecapBASE {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of ecapBASE"][::std::mem::size_of::<ecapBASE>() - 64usize];
-    ["Alignment of ecapBASE"][::std::mem::align_of::<ecapBASE>() - 4usize];
-    ["Offset of field: ecapBASE::TSCTR"][::std::mem::offset_of!(ecapBASE, TSCTR) - 0usize];
-    ["Offset of field: ecapBASE::CTRPHS"][::std::mem::offset_of!(ecapBASE, CTRPHS) - 4usize];
-    ["Offset of field: ecapBASE::CAP1"][::std::mem::offset_of!(ecapBASE, CAP1) - 8usize];
-    ["Offset of field: ecapBASE::CAP2"][::std::mem::offset_of!(ecapBASE, CAP2) - 12usize];
-    ["Offset of field: ecapBASE::CAP3"][::std::mem::offset_of!(ecapBASE, CAP3) - 16usize];
-    ["Offset of field: ecapBASE::CAP4"][::std::mem::offset_of!(ecapBASE, CAP4) - 20usize];
-    ["Offset of field: ecapBASE::rsvd1"][::std::mem::offset_of!(ecapBASE, rsvd1) - 24usize];
-    ["Offset of field: ecapBASE::ECCTL1"][::std::mem::offset_of!(ecapBASE, ECCTL1) - 40usize];
-    ["Offset of field: ecapBASE::ECCTL2"][::std::mem::offset_of!(ecapBASE, ECCTL2) - 42usize];
-    ["Offset of field: ecapBASE::ECEINT"][::std::mem::offset_of!(ecapBASE, ECEINT) - 44usize];
-    ["Offset of field: ecapBASE::ECFLG"][::std::mem::offset_of!(ecapBASE, ECFLG) - 46usize];
-    ["Offset of field: ecapBASE::ECCLR"][::std::mem::offset_of!(ecapBASE, ECCLR) - 48usize];
-    ["Offset of field: ecapBASE::ECFRC"][::std::mem::offset_of!(ecapBASE, ECFRC) - 50usize];
-    ["Offset of field: ecapBASE::rsvd2"][::std::mem::offset_of!(ecapBASE, rsvd2) - 52usize];
+    ["Size of ecapBASE"][::core::mem::size_of::<ecapBASE>() - 64usize];
+    ["Alignment of ecapBASE"][::core::mem::align_of::<ecapBASE>() - 4usize];
+    ["Offset of field: ecapBASE::TSCTR"][::core::mem::offset_of!(ecapBASE, TSCTR) - 0usize];
+    ["Offset of field: ecapBASE::CTRPHS"][::core::mem::offset_of!(ecapBASE, CTRPHS) - 4usize];
+    ["Offset of field: ecapBASE::CAP1"][::core::mem::offset_of!(ecapBASE, CAP1) - 8usize];
+    ["Offset of field: ecapBASE::CAP2"][::core::mem::offset_of!(ecapBASE, CAP2) - 12usize];
+    ["Offset of field: ecapBASE::CAP3"][::core::mem::offset_of!(ecapBASE, CAP3) - 16usize];
+    ["Offset of field: ecapBASE::CAP4"][::core::mem::offset_of!(ecapBASE, CAP4) - 20usize];
+    ["Offset of field: ecapBASE::rsvd1"][::core::mem::offset_of!(ecapBASE, rsvd1) - 24usize];
+    ["Offset of field: ecapBASE::ECCTL1"][::core::mem::offset_of!(ecapBASE, ECCTL1) - 40usize];
+    ["Offset of field: ecapBASE::ECCTL2"][::core::mem::offset_of!(ecapBASE, ECCTL2) - 42usize];
+    ["Offset of field: ecapBASE::ECEINT"][::core::mem::offset_of!(ecapBASE, ECEINT) - 44usize];
+    ["Offset of field: ecapBASE::ECFLG"][::core::mem::offset_of!(ecapBASE, ECFLG) - 46usize];
+    ["Offset of field: ecapBASE::ECCLR"][::core::mem::offset_of!(ecapBASE, ECCLR) - 48usize];
+    ["Offset of field: ecapBASE::ECFRC"][::core::mem::offset_of!(ecapBASE, ECFRC) - 50usize];
+    ["Offset of field: ecapBASE::rsvd2"][::core::mem::offset_of!(ecapBASE, rsvd2) - 52usize];
 };
 pub type ecapBASE_t = ecapBASE;
 pub const ecapInterrupt_t_ecapInt_CTR_CMP: ecapInterrupt_t = 128;
@@ -244,7 +244,7 @@ pub const ecapInterrupt_t_ecapInt_CEVT1: ecapInterrupt_t = 2;
 pub const ecapInterrupt_t_ecapInt_Global: ecapInterrupt_t = 1;
 pub const ecapInterrupt_t_ecapInt_All: ecapInterrupt_t = 255;
 #[doc = " @brief Enumeration to define the capture (CAP) interrupts"]
-pub type ecapInterrupt_t = ::std::os::raw::c_uint;
+pub type ecapInterrupt_t = ::core::ffi::c_uint;
 pub const ecapPrescale_t_ecapPrescale_By_1: ecapPrescale_t = 0;
 pub const ecapPrescale_t_ecapPrescale_By_2: ecapPrescale_t = 512;
 pub const ecapPrescale_t_ecapPrescale_By_4: ecapPrescale_t = 1024;
@@ -278,32 +278,32 @@ pub const ecapPrescale_t_ecapPrescale_By_58: ecapPrescale_t = 14848;
 pub const ecapPrescale_t_ecapPrescale_By_60: ecapPrescale_t = 15360;
 pub const ecapPrescale_t_ecapPrescale_By_62: ecapPrescale_t = 15872;
 #[doc = " @brief Enumeration to define the capture (CAP) prescaler values"]
-pub type ecapPrescale_t = ::std::os::raw::c_uint;
+pub type ecapPrescale_t = ::core::ffi::c_uint;
 pub const ecapSyncOut_t_SyncOut_SyncIn: ecapSyncOut_t = 0;
 pub const ecapSyncOut_t_SyncOut_CTRPRD: ecapSyncOut_t = 64;
 pub const ecapSyncOut_t_SyncOut_None: ecapSyncOut_t = 128;
 #[doc = " @brief Enumeration to define the Sync Out options"]
-pub type ecapSyncOut_t = ::std::os::raw::c_uint;
+pub type ecapSyncOut_t = ::core::ffi::c_uint;
 pub const ecapEdgePolarity_t_RISING_EDGE: ecapEdgePolarity_t = 0;
 pub const ecapEdgePolarity_t_FALLING_EDGE: ecapEdgePolarity_t = 1;
 #[doc = " @brief Enumeration to define the Polarity"]
-pub type ecapEdgePolarity_t = ::std::os::raw::c_uint;
+pub type ecapEdgePolarity_t = ::core::ffi::c_uint;
 pub const ecapAPWMPolarity_t_ACTIVE_HIGH: ecapAPWMPolarity_t = 0;
 pub const ecapAPWMPolarity_t_ACTIVE_LOW: ecapAPWMPolarity_t = 1;
-pub type ecapAPWMPolarity_t = ::std::os::raw::c_uint;
+pub type ecapAPWMPolarity_t = ::core::ffi::c_uint;
 pub const ecapMode_t_CONTINUOUS: ecapMode_t = 0;
 pub const ecapMode_t_ONE_SHOT: ecapMode_t = 1;
 #[doc = " @brief Enumeration to define the Mode of operation"]
-pub type ecapMode_t = ::std::os::raw::c_uint;
+pub type ecapMode_t = ::core::ffi::c_uint;
 pub const ecapEvent_t_CAPTURE_EVENT1: ecapEvent_t = 0;
 pub const ecapEvent_t_CAPTURE_EVENT2: ecapEvent_t = 1;
 pub const ecapEvent_t_CAPTURE_EVENT3: ecapEvent_t = 2;
 pub const ecapEvent_t_CAPTURE_EVENT4: ecapEvent_t = 3;
 #[doc = " @brief Enumeration to define the capture events"]
-pub type ecapEvent_t = ::std::os::raw::c_uint;
+pub type ecapEvent_t = ::core::ffi::c_uint;
 pub const ecapReset_t_RESET_ENABLE: ecapReset_t = 1;
 pub const ecapReset_t_RESET_DISABLE: ecapReset_t = 0;
-pub type ecapReset_t = ::std::os::raw::c_uint;
+pub type ecapReset_t = ::core::ffi::c_uint;
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
 pub struct ecap_config_reg {
@@ -314,16 +314,16 @@ pub struct ecap_config_reg {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of ecap_config_reg"][::std::mem::size_of::<ecap_config_reg>() - 12usize];
-    ["Alignment of ecap_config_reg"][::std::mem::align_of::<ecap_config_reg>() - 4usize];
+    ["Size of ecap_config_reg"][::core::mem::size_of::<ecap_config_reg>() - 12usize];
+    ["Alignment of ecap_config_reg"][::core::mem::align_of::<ecap_config_reg>() - 4usize];
     ["Offset of field: ecap_config_reg::CONFIG_CTRPHS"]
-        [::std::mem::offset_of!(ecap_config_reg, CONFIG_CTRPHS) - 0usize];
+        [::core::mem::offset_of!(ecap_config_reg, CONFIG_CTRPHS) - 0usize];
     ["Offset of field: ecap_config_reg::CONFIG_ECCTL1"]
-        [::std::mem::offset_of!(ecap_config_reg, CONFIG_ECCTL1) - 4usize];
+        [::core::mem::offset_of!(ecap_config_reg, CONFIG_ECCTL1) - 4usize];
     ["Offset of field: ecap_config_reg::CONFIG_ECCTL2"]
-        [::std::mem::offset_of!(ecap_config_reg, CONFIG_ECCTL2) - 6usize];
+        [::core::mem::offset_of!(ecap_config_reg, CONFIG_ECCTL2) - 6usize];
     ["Offset of field: ecap_config_reg::CONFIG_ECEINT"]
-        [::std::mem::offset_of!(ecap_config_reg, CONFIG_ECEINT) - 8usize];
+        [::core::mem::offset_of!(ecap_config_reg, CONFIG_ECEINT) - 8usize];
 };
 pub type ecap_config_reg_t = ecap_config_reg;
 unsafe extern "C" {

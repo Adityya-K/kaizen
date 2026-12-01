@@ -85,38 +85,38 @@ pub const ADC2_G0SAMP_CONFIGVALUE: u32 = 1;
 pub const ADC2_G1SAMP_CONFIGVALUE: u32 = 1;
 pub const ADC2_G2SAMP_CONFIGVALUE: u32 = 1;
 pub const ADC2_PARCR_CONFIGVALUE: u32 = 5;
-pub type __int8_t = ::std::os::raw::c_schar;
-pub type __uint8_t = ::std::os::raw::c_uchar;
-pub type __int16_t = ::std::os::raw::c_short;
-pub type __uint16_t = ::std::os::raw::c_ushort;
-pub type __int32_t = ::std::os::raw::c_int;
-pub type __uint32_t = ::std::os::raw::c_uint;
-pub type __int64_t = ::std::os::raw::c_longlong;
-pub type __uint64_t = ::std::os::raw::c_ulonglong;
-pub type __int_least8_t = ::std::os::raw::c_schar;
-pub type __uint_least8_t = ::std::os::raw::c_uchar;
-pub type __int_least16_t = ::std::os::raw::c_short;
-pub type __uint_least16_t = ::std::os::raw::c_ushort;
-pub type __int_least32_t = ::std::os::raw::c_int;
-pub type __uint_least32_t = ::std::os::raw::c_uint;
-pub type __int_least64_t = ::std::os::raw::c_longlong;
-pub type __uint_least64_t = ::std::os::raw::c_ulonglong;
-pub type __int_fast8_t = ::std::os::raw::c_schar;
-pub type __uint_fast8_t = ::std::os::raw::c_uchar;
-pub type __int_fast16_t = ::std::os::raw::c_short;
-pub type __uint_fast16_t = ::std::os::raw::c_ushort;
-pub type __int_fast32_t = ::std::os::raw::c_int;
-pub type __uint_fast32_t = ::std::os::raw::c_uint;
-pub type __int_fast64_t = ::std::os::raw::c_longlong;
-pub type __uint_fast64_t = ::std::os::raw::c_ulonglong;
-pub type __intmax_t = ::std::os::raw::c_longlong;
-pub type __uintmax_t = ::std::os::raw::c_ulonglong;
-pub type __intptr_t = ::std::os::raw::c_int;
-pub type __uintptr_t = ::std::os::raw::c_uint;
-pub type __ptrdiff_t = ::std::os::raw::c_int;
-pub type __wchar_t = ::std::os::raw::c_uint;
-pub type __char16_t = ::std::os::raw::c_ushort;
-pub type __char32_t = ::std::os::raw::c_uint;
+pub type __int8_t = ::core::ffi::c_schar;
+pub type __uint8_t = ::core::ffi::c_uchar;
+pub type __int16_t = ::core::ffi::c_short;
+pub type __uint16_t = ::core::ffi::c_ushort;
+pub type __int32_t = ::core::ffi::c_int;
+pub type __uint32_t = ::core::ffi::c_uint;
+pub type __int64_t = ::core::ffi::c_longlong;
+pub type __uint64_t = ::core::ffi::c_ulonglong;
+pub type __int_least8_t = ::core::ffi::c_schar;
+pub type __uint_least8_t = ::core::ffi::c_uchar;
+pub type __int_least16_t = ::core::ffi::c_short;
+pub type __uint_least16_t = ::core::ffi::c_ushort;
+pub type __int_least32_t = ::core::ffi::c_int;
+pub type __uint_least32_t = ::core::ffi::c_uint;
+pub type __int_least64_t = ::core::ffi::c_longlong;
+pub type __uint_least64_t = ::core::ffi::c_ulonglong;
+pub type __int_fast8_t = ::core::ffi::c_schar;
+pub type __uint_fast8_t = ::core::ffi::c_uchar;
+pub type __int_fast16_t = ::core::ffi::c_short;
+pub type __uint_fast16_t = ::core::ffi::c_ushort;
+pub type __int_fast32_t = ::core::ffi::c_int;
+pub type __uint_fast32_t = ::core::ffi::c_uint;
+pub type __int_fast64_t = ::core::ffi::c_longlong;
+pub type __uint_fast64_t = ::core::ffi::c_ulonglong;
+pub type __intmax_t = ::core::ffi::c_longlong;
+pub type __uintmax_t = ::core::ffi::c_ulonglong;
+pub type __intptr_t = ::core::ffi::c_int;
+pub type __uintptr_t = ::core::ffi::c_uint;
+pub type __ptrdiff_t = ::core::ffi::c_int;
+pub type __wchar_t = ::core::ffi::c_uint;
+pub type __char16_t = ::core::ffi::c_ushort;
+pub type __char32_t = ::core::ffi::c_uint;
 pub type intmax_t = __intmax_t;
 pub type uintmax_t = __uintmax_t;
 pub type int_least8_t = __int_least8_t;
@@ -159,33 +159,33 @@ pub struct Std_VersionInfoType {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of Std_VersionInfoType"][::std::mem::size_of::<Std_VersionInfoType>() - 8usize];
-    ["Alignment of Std_VersionInfoType"][::std::mem::align_of::<Std_VersionInfoType>() - 2usize];
+    ["Size of Std_VersionInfoType"][::core::mem::size_of::<Std_VersionInfoType>() - 8usize];
+    ["Alignment of Std_VersionInfoType"][::core::mem::align_of::<Std_VersionInfoType>() - 2usize];
     ["Offset of field: Std_VersionInfoType::vendorID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
     ["Offset of field: Std_VersionInfoType::moduleID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
     ["Offset of field: Std_VersionInfoType::instanceID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
     ["Offset of field: Std_VersionInfoType::sw_major_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
     ["Offset of field: Std_VersionInfoType::sw_minor_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
     ["Offset of field: Std_VersionInfoType::sw_patch_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
 };
-pub type StatusType = ::std::os::raw::c_uchar;
+pub type StatusType = ::core::ffi::c_uchar;
 pub type tBoolean = boolean;
 pub const loopBackType_Digital_Lbk: loopBackType = 0;
 pub const loopBackType_Analog_Lbk: loopBackType = 1;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
-pub type loopBackType = ::std::os::raw::c_uint;
+pub type loopBackType = ::core::ffi::c_uint;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
 pub use self::loopBackType as loopBackType_t;
 pub const config_value_type_InitialValue: config_value_type = 0;
 pub const config_value_type_CurrentValue: config_value_type = 1;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
-pub type config_value_type = ::std::os::raw::c_uint;
+pub type config_value_type = ::core::ffi::c_uint;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
 pub use self::config_value_type as config_value_type_t;
 #[doc = " @struct adcBase\n   @brief ADC Register Frame Definition\n\n   This type is used to access the ADC Registers.\n/\n/** @typedef adcBASE_t\n   @brief ADC Register Frame Type Definition\n\n   This type is used to access the ADC Registers."]
@@ -362,128 +362,128 @@ pub struct adcBase__bindgen_ty_1 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of adcBase__bindgen_ty_1"][::std::mem::size_of::<adcBase__bindgen_ty_1>() - 32usize];
+    ["Size of adcBase__bindgen_ty_1"][::core::mem::size_of::<adcBase__bindgen_ty_1>() - 32usize];
     ["Alignment of adcBase__bindgen_ty_1"]
-        [::std::mem::align_of::<adcBase__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<adcBase__bindgen_ty_1>() - 4usize];
     ["Offset of field: adcBase__bindgen_ty_1::BUF0"]
-        [::std::mem::offset_of!(adcBase__bindgen_ty_1, BUF0) - 0usize];
+        [::core::mem::offset_of!(adcBase__bindgen_ty_1, BUF0) - 0usize];
     ["Offset of field: adcBase__bindgen_ty_1::BUF1"]
-        [::std::mem::offset_of!(adcBase__bindgen_ty_1, BUF1) - 4usize];
+        [::core::mem::offset_of!(adcBase__bindgen_ty_1, BUF1) - 4usize];
     ["Offset of field: adcBase__bindgen_ty_1::BUF2"]
-        [::std::mem::offset_of!(adcBase__bindgen_ty_1, BUF2) - 8usize];
+        [::core::mem::offset_of!(adcBase__bindgen_ty_1, BUF2) - 8usize];
     ["Offset of field: adcBase__bindgen_ty_1::BUF3"]
-        [::std::mem::offset_of!(adcBase__bindgen_ty_1, BUF3) - 12usize];
+        [::core::mem::offset_of!(adcBase__bindgen_ty_1, BUF3) - 12usize];
     ["Offset of field: adcBase__bindgen_ty_1::BUF4"]
-        [::std::mem::offset_of!(adcBase__bindgen_ty_1, BUF4) - 16usize];
+        [::core::mem::offset_of!(adcBase__bindgen_ty_1, BUF4) - 16usize];
     ["Offset of field: adcBase__bindgen_ty_1::BUF5"]
-        [::std::mem::offset_of!(adcBase__bindgen_ty_1, BUF5) - 20usize];
+        [::core::mem::offset_of!(adcBase__bindgen_ty_1, BUF5) - 20usize];
     ["Offset of field: adcBase__bindgen_ty_1::BUF6"]
-        [::std::mem::offset_of!(adcBase__bindgen_ty_1, BUF6) - 24usize];
+        [::core::mem::offset_of!(adcBase__bindgen_ty_1, BUF6) - 24usize];
     ["Offset of field: adcBase__bindgen_ty_1::BUF7"]
-        [::std::mem::offset_of!(adcBase__bindgen_ty_1, BUF7) - 28usize];
+        [::core::mem::offset_of!(adcBase__bindgen_ty_1, BUF7) - 28usize];
 };
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of adcBase"][::std::mem::size_of::<adcBase>() - 436usize];
-    ["Alignment of adcBase"][::std::mem::align_of::<adcBase>() - 4usize];
-    ["Offset of field: adcBase::RSTCR"][::std::mem::offset_of!(adcBase, RSTCR) - 0usize];
-    ["Offset of field: adcBase::OPMODECR"][::std::mem::offset_of!(adcBase, OPMODECR) - 4usize];
-    ["Offset of field: adcBase::CLOCKCR"][::std::mem::offset_of!(adcBase, CLOCKCR) - 8usize];
-    ["Offset of field: adcBase::CALCR"][::std::mem::offset_of!(adcBase, CALCR) - 12usize];
-    ["Offset of field: adcBase::GxMODECR"][::std::mem::offset_of!(adcBase, GxMODECR) - 16usize];
-    ["Offset of field: adcBase::EVSRC"][::std::mem::offset_of!(adcBase, EVSRC) - 28usize];
-    ["Offset of field: adcBase::G1SRC"][::std::mem::offset_of!(adcBase, G1SRC) - 32usize];
-    ["Offset of field: adcBase::G2SRC"][::std::mem::offset_of!(adcBase, G2SRC) - 36usize];
-    ["Offset of field: adcBase::GxINTENA"][::std::mem::offset_of!(adcBase, GxINTENA) - 40usize];
-    ["Offset of field: adcBase::GxINTFLG"][::std::mem::offset_of!(adcBase, GxINTFLG) - 52usize];
-    ["Offset of field: adcBase::GxINTCR"][::std::mem::offset_of!(adcBase, GxINTCR) - 64usize];
-    ["Offset of field: adcBase::EVDMACR"][::std::mem::offset_of!(adcBase, EVDMACR) - 76usize];
-    ["Offset of field: adcBase::G1DMACR"][::std::mem::offset_of!(adcBase, G1DMACR) - 80usize];
-    ["Offset of field: adcBase::G2DMACR"][::std::mem::offset_of!(adcBase, G2DMACR) - 84usize];
-    ["Offset of field: adcBase::BNDCR"][::std::mem::offset_of!(adcBase, BNDCR) - 88usize];
-    ["Offset of field: adcBase::BNDEND"][::std::mem::offset_of!(adcBase, BNDEND) - 92usize];
-    ["Offset of field: adcBase::EVSAMP"][::std::mem::offset_of!(adcBase, EVSAMP) - 96usize];
-    ["Offset of field: adcBase::G1SAMP"][::std::mem::offset_of!(adcBase, G1SAMP) - 100usize];
-    ["Offset of field: adcBase::G2SAMP"][::std::mem::offset_of!(adcBase, G2SAMP) - 104usize];
-    ["Offset of field: adcBase::EVSR"][::std::mem::offset_of!(adcBase, EVSR) - 108usize];
-    ["Offset of field: adcBase::G1SR"][::std::mem::offset_of!(adcBase, G1SR) - 112usize];
-    ["Offset of field: adcBase::G2SR"][::std::mem::offset_of!(adcBase, G2SR) - 116usize];
-    ["Offset of field: adcBase::GxSEL"][::std::mem::offset_of!(adcBase, GxSEL) - 120usize];
-    ["Offset of field: adcBase::CALR"][::std::mem::offset_of!(adcBase, CALR) - 132usize];
-    ["Offset of field: adcBase::SMSTATE"][::std::mem::offset_of!(adcBase, SMSTATE) - 136usize];
-    ["Offset of field: adcBase::LASTCONV"][::std::mem::offset_of!(adcBase, LASTCONV) - 140usize];
-    ["Offset of field: adcBase::GxBUF"][::std::mem::offset_of!(adcBase, GxBUF) - 144usize];
+    ["Size of adcBase"][::core::mem::size_of::<adcBase>() - 436usize];
+    ["Alignment of adcBase"][::core::mem::align_of::<adcBase>() - 4usize];
+    ["Offset of field: adcBase::RSTCR"][::core::mem::offset_of!(adcBase, RSTCR) - 0usize];
+    ["Offset of field: adcBase::OPMODECR"][::core::mem::offset_of!(adcBase, OPMODECR) - 4usize];
+    ["Offset of field: adcBase::CLOCKCR"][::core::mem::offset_of!(adcBase, CLOCKCR) - 8usize];
+    ["Offset of field: adcBase::CALCR"][::core::mem::offset_of!(adcBase, CALCR) - 12usize];
+    ["Offset of field: adcBase::GxMODECR"][::core::mem::offset_of!(adcBase, GxMODECR) - 16usize];
+    ["Offset of field: adcBase::EVSRC"][::core::mem::offset_of!(adcBase, EVSRC) - 28usize];
+    ["Offset of field: adcBase::G1SRC"][::core::mem::offset_of!(adcBase, G1SRC) - 32usize];
+    ["Offset of field: adcBase::G2SRC"][::core::mem::offset_of!(adcBase, G2SRC) - 36usize];
+    ["Offset of field: adcBase::GxINTENA"][::core::mem::offset_of!(adcBase, GxINTENA) - 40usize];
+    ["Offset of field: adcBase::GxINTFLG"][::core::mem::offset_of!(adcBase, GxINTFLG) - 52usize];
+    ["Offset of field: adcBase::GxINTCR"][::core::mem::offset_of!(adcBase, GxINTCR) - 64usize];
+    ["Offset of field: adcBase::EVDMACR"][::core::mem::offset_of!(adcBase, EVDMACR) - 76usize];
+    ["Offset of field: adcBase::G1DMACR"][::core::mem::offset_of!(adcBase, G1DMACR) - 80usize];
+    ["Offset of field: adcBase::G2DMACR"][::core::mem::offset_of!(adcBase, G2DMACR) - 84usize];
+    ["Offset of field: adcBase::BNDCR"][::core::mem::offset_of!(adcBase, BNDCR) - 88usize];
+    ["Offset of field: adcBase::BNDEND"][::core::mem::offset_of!(adcBase, BNDEND) - 92usize];
+    ["Offset of field: adcBase::EVSAMP"][::core::mem::offset_of!(adcBase, EVSAMP) - 96usize];
+    ["Offset of field: adcBase::G1SAMP"][::core::mem::offset_of!(adcBase, G1SAMP) - 100usize];
+    ["Offset of field: adcBase::G2SAMP"][::core::mem::offset_of!(adcBase, G2SAMP) - 104usize];
+    ["Offset of field: adcBase::EVSR"][::core::mem::offset_of!(adcBase, EVSR) - 108usize];
+    ["Offset of field: adcBase::G1SR"][::core::mem::offset_of!(adcBase, G1SR) - 112usize];
+    ["Offset of field: adcBase::G2SR"][::core::mem::offset_of!(adcBase, G2SR) - 116usize];
+    ["Offset of field: adcBase::GxSEL"][::core::mem::offset_of!(adcBase, GxSEL) - 120usize];
+    ["Offset of field: adcBase::CALR"][::core::mem::offset_of!(adcBase, CALR) - 132usize];
+    ["Offset of field: adcBase::SMSTATE"][::core::mem::offset_of!(adcBase, SMSTATE) - 136usize];
+    ["Offset of field: adcBase::LASTCONV"][::core::mem::offset_of!(adcBase, LASTCONV) - 140usize];
+    ["Offset of field: adcBase::GxBUF"][::core::mem::offset_of!(adcBase, GxBUF) - 144usize];
     ["Offset of field: adcBase::EVEMUBUFFER"]
-        [::std::mem::offset_of!(adcBase, EVEMUBUFFER) - 240usize];
+        [::core::mem::offset_of!(adcBase, EVEMUBUFFER) - 240usize];
     ["Offset of field: adcBase::G1EMUBUFFER"]
-        [::std::mem::offset_of!(adcBase, G1EMUBUFFER) - 244usize];
+        [::core::mem::offset_of!(adcBase, G1EMUBUFFER) - 244usize];
     ["Offset of field: adcBase::G2EMUBUFFER"]
-        [::std::mem::offset_of!(adcBase, G2EMUBUFFER) - 248usize];
-    ["Offset of field: adcBase::EVTDIR"][::std::mem::offset_of!(adcBase, EVTDIR) - 252usize];
-    ["Offset of field: adcBase::EVTOUT"][::std::mem::offset_of!(adcBase, EVTOUT) - 256usize];
-    ["Offset of field: adcBase::EVTIN"][::std::mem::offset_of!(adcBase, EVTIN) - 260usize];
-    ["Offset of field: adcBase::EVTSET"][::std::mem::offset_of!(adcBase, EVTSET) - 264usize];
-    ["Offset of field: adcBase::EVTCLR"][::std::mem::offset_of!(adcBase, EVTCLR) - 268usize];
-    ["Offset of field: adcBase::EVTPDR"][::std::mem::offset_of!(adcBase, EVTPDR) - 272usize];
-    ["Offset of field: adcBase::EVTDIS"][::std::mem::offset_of!(adcBase, EVTDIS) - 276usize];
-    ["Offset of field: adcBase::EVTPSEL"][::std::mem::offset_of!(adcBase, EVTPSEL) - 280usize];
+        [::core::mem::offset_of!(adcBase, G2EMUBUFFER) - 248usize];
+    ["Offset of field: adcBase::EVTDIR"][::core::mem::offset_of!(adcBase, EVTDIR) - 252usize];
+    ["Offset of field: adcBase::EVTOUT"][::core::mem::offset_of!(adcBase, EVTOUT) - 256usize];
+    ["Offset of field: adcBase::EVTIN"][::core::mem::offset_of!(adcBase, EVTIN) - 260usize];
+    ["Offset of field: adcBase::EVTSET"][::core::mem::offset_of!(adcBase, EVTSET) - 264usize];
+    ["Offset of field: adcBase::EVTCLR"][::core::mem::offset_of!(adcBase, EVTCLR) - 268usize];
+    ["Offset of field: adcBase::EVTPDR"][::core::mem::offset_of!(adcBase, EVTPDR) - 272usize];
+    ["Offset of field: adcBase::EVTDIS"][::core::mem::offset_of!(adcBase, EVTDIS) - 276usize];
+    ["Offset of field: adcBase::EVTPSEL"][::core::mem::offset_of!(adcBase, EVTPSEL) - 280usize];
     ["Offset of field: adcBase::EVSAMPDISEN"]
-        [::std::mem::offset_of!(adcBase, EVSAMPDISEN) - 284usize];
+        [::core::mem::offset_of!(adcBase, EVSAMPDISEN) - 284usize];
     ["Offset of field: adcBase::G1SAMPDISEN"]
-        [::std::mem::offset_of!(adcBase, G1SAMPDISEN) - 288usize];
+        [::core::mem::offset_of!(adcBase, G1SAMPDISEN) - 288usize];
     ["Offset of field: adcBase::G2SAMPDISEN"]
-        [::std::mem::offset_of!(adcBase, G2SAMPDISEN) - 292usize];
-    ["Offset of field: adcBase::MAGINTCR1"][::std::mem::offset_of!(adcBase, MAGINTCR1) - 296usize];
+        [::core::mem::offset_of!(adcBase, G2SAMPDISEN) - 292usize];
+    ["Offset of field: adcBase::MAGINTCR1"][::core::mem::offset_of!(adcBase, MAGINTCR1) - 296usize];
     ["Offset of field: adcBase::MAGINT1MASK"]
-        [::std::mem::offset_of!(adcBase, MAGINT1MASK) - 300usize];
-    ["Offset of field: adcBase::MAGINTCR2"][::std::mem::offset_of!(adcBase, MAGINTCR2) - 304usize];
+        [::core::mem::offset_of!(adcBase, MAGINT1MASK) - 300usize];
+    ["Offset of field: adcBase::MAGINTCR2"][::core::mem::offset_of!(adcBase, MAGINTCR2) - 304usize];
     ["Offset of field: adcBase::MAGINT2MASK"]
-        [::std::mem::offset_of!(adcBase, MAGINT2MASK) - 308usize];
-    ["Offset of field: adcBase::MAGINTCR3"][::std::mem::offset_of!(adcBase, MAGINTCR3) - 312usize];
+        [::core::mem::offset_of!(adcBase, MAGINT2MASK) - 308usize];
+    ["Offset of field: adcBase::MAGINTCR3"][::core::mem::offset_of!(adcBase, MAGINTCR3) - 312usize];
     ["Offset of field: adcBase::MAGINT3MASK"]
-        [::std::mem::offset_of!(adcBase, MAGINT3MASK) - 316usize];
-    ["Offset of field: adcBase::rsvd1"][::std::mem::offset_of!(adcBase, rsvd1) - 320usize];
-    ["Offset of field: adcBase::rsvd2"][::std::mem::offset_of!(adcBase, rsvd2) - 324usize];
-    ["Offset of field: adcBase::rsvd3"][::std::mem::offset_of!(adcBase, rsvd3) - 328usize];
-    ["Offset of field: adcBase::rsvd4"][::std::mem::offset_of!(adcBase, rsvd4) - 332usize];
-    ["Offset of field: adcBase::rsvd5"][::std::mem::offset_of!(adcBase, rsvd5) - 336usize];
-    ["Offset of field: adcBase::rsvd6"][::std::mem::offset_of!(adcBase, rsvd6) - 340usize];
+        [::core::mem::offset_of!(adcBase, MAGINT3MASK) - 316usize];
+    ["Offset of field: adcBase::rsvd1"][::core::mem::offset_of!(adcBase, rsvd1) - 320usize];
+    ["Offset of field: adcBase::rsvd2"][::core::mem::offset_of!(adcBase, rsvd2) - 324usize];
+    ["Offset of field: adcBase::rsvd3"][::core::mem::offset_of!(adcBase, rsvd3) - 328usize];
+    ["Offset of field: adcBase::rsvd4"][::core::mem::offset_of!(adcBase, rsvd4) - 332usize];
+    ["Offset of field: adcBase::rsvd5"][::core::mem::offset_of!(adcBase, rsvd5) - 336usize];
+    ["Offset of field: adcBase::rsvd6"][::core::mem::offset_of!(adcBase, rsvd6) - 340usize];
     ["Offset of field: adcBase::MAGTHRINTENASET"]
-        [::std::mem::offset_of!(adcBase, MAGTHRINTENASET) - 344usize];
+        [::core::mem::offset_of!(adcBase, MAGTHRINTENASET) - 344usize];
     ["Offset of field: adcBase::MAGTHRINTENACLR"]
-        [::std::mem::offset_of!(adcBase, MAGTHRINTENACLR) - 348usize];
+        [::core::mem::offset_of!(adcBase, MAGTHRINTENACLR) - 348usize];
     ["Offset of field: adcBase::MAGTHRINTFLG"]
-        [::std::mem::offset_of!(adcBase, MAGTHRINTFLG) - 352usize];
+        [::core::mem::offset_of!(adcBase, MAGTHRINTFLG) - 352usize];
     ["Offset of field: adcBase::MAGTHRINTOFFSET"]
-        [::std::mem::offset_of!(adcBase, MAGTHRINTOFFSET) - 356usize];
+        [::core::mem::offset_of!(adcBase, MAGTHRINTOFFSET) - 356usize];
     ["Offset of field: adcBase::GxFIFORESETCR"]
-        [::std::mem::offset_of!(adcBase, GxFIFORESETCR) - 360usize];
-    ["Offset of field: adcBase::EVRAMADDR"][::std::mem::offset_of!(adcBase, EVRAMADDR) - 372usize];
-    ["Offset of field: adcBase::G1RAMADDR"][::std::mem::offset_of!(adcBase, G1RAMADDR) - 376usize];
-    ["Offset of field: adcBase::G2RAMADDR"][::std::mem::offset_of!(adcBase, G2RAMADDR) - 380usize];
-    ["Offset of field: adcBase::PARCR"][::std::mem::offset_of!(adcBase, PARCR) - 384usize];
-    ["Offset of field: adcBase::PARADDR"][::std::mem::offset_of!(adcBase, PARADDR) - 388usize];
+        [::core::mem::offset_of!(adcBase, GxFIFORESETCR) - 360usize];
+    ["Offset of field: adcBase::EVRAMADDR"][::core::mem::offset_of!(adcBase, EVRAMADDR) - 372usize];
+    ["Offset of field: adcBase::G1RAMADDR"][::core::mem::offset_of!(adcBase, G1RAMADDR) - 376usize];
+    ["Offset of field: adcBase::G2RAMADDR"][::core::mem::offset_of!(adcBase, G2RAMADDR) - 380usize];
+    ["Offset of field: adcBase::PARCR"][::core::mem::offset_of!(adcBase, PARCR) - 384usize];
+    ["Offset of field: adcBase::PARADDR"][::core::mem::offset_of!(adcBase, PARADDR) - 388usize];
     ["Offset of field: adcBase::PWRUPDLYCTRL"]
-        [::std::mem::offset_of!(adcBase, PWRUPDLYCTRL) - 392usize];
-    ["Offset of field: adcBase::rsvd7"][::std::mem::offset_of!(adcBase, rsvd7) - 396usize];
+        [::core::mem::offset_of!(adcBase, PWRUPDLYCTRL) - 392usize];
+    ["Offset of field: adcBase::rsvd7"][::core::mem::offset_of!(adcBase, rsvd7) - 396usize];
     ["Offset of field: adcBase::ADEVCHNSELMODECTRL"]
-        [::std::mem::offset_of!(adcBase, ADEVCHNSELMODECTRL) - 400usize];
+        [::core::mem::offset_of!(adcBase, ADEVCHNSELMODECTRL) - 400usize];
     ["Offset of field: adcBase::ADG1CHNSELMODECTRL"]
-        [::std::mem::offset_of!(adcBase, ADG1CHNSELMODECTRL) - 404usize];
+        [::core::mem::offset_of!(adcBase, ADG1CHNSELMODECTRL) - 404usize];
     ["Offset of field: adcBase::ADG2CHNSELMODECTRL"]
-        [::std::mem::offset_of!(adcBase, ADG2CHNSELMODECTRL) - 408usize];
+        [::core::mem::offset_of!(adcBase, ADG2CHNSELMODECTRL) - 408usize];
     ["Offset of field: adcBase::ADEVCURRCOUNT"]
-        [::std::mem::offset_of!(adcBase, ADEVCURRCOUNT) - 412usize];
+        [::core::mem::offset_of!(adcBase, ADEVCURRCOUNT) - 412usize];
     ["Offset of field: adcBase::ADEVMAXCOUNT"]
-        [::std::mem::offset_of!(adcBase, ADEVMAXCOUNT) - 416usize];
+        [::core::mem::offset_of!(adcBase, ADEVMAXCOUNT) - 416usize];
     ["Offset of field: adcBase::ADG1CURRCOUNT"]
-        [::std::mem::offset_of!(adcBase, ADG1CURRCOUNT) - 420usize];
+        [::core::mem::offset_of!(adcBase, ADG1CURRCOUNT) - 420usize];
     ["Offset of field: adcBase::ADG1MAXCOUNT"]
-        [::std::mem::offset_of!(adcBase, ADG1MAXCOUNT) - 424usize];
+        [::core::mem::offset_of!(adcBase, ADG1MAXCOUNT) - 424usize];
     ["Offset of field: adcBase::ADG2CURRCOUNT"]
-        [::std::mem::offset_of!(adcBase, ADG2CURRCOUNT) - 428usize];
+        [::core::mem::offset_of!(adcBase, ADG2CURRCOUNT) - 428usize];
     ["Offset of field: adcBase::ADG2MAXCOUNT"]
-        [::std::mem::offset_of!(adcBase, ADG2MAXCOUNT) - 432usize];
+        [::core::mem::offset_of!(adcBase, ADG2MAXCOUNT) - 432usize];
 };
 #[doc = " @struct adcBase\n   @brief ADC Register Frame Definition\n\n   This type is used to access the ADC Registers.\n/\n/** @typedef adcBASE_t\n   @brief ADC Register Frame Type Definition\n\n   This type is used to access the ADC Registers."]
 pub type adcBASE_t = adcBase;
@@ -497,13 +497,13 @@ pub struct adcLUTEntry {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of adcLUTEntry"][::std::mem::size_of::<adcLUTEntry>() - 4usize];
-    ["Alignment of adcLUTEntry"][::std::mem::align_of::<adcLUTEntry>() - 2usize];
+    ["Size of adcLUTEntry"][::core::mem::size_of::<adcLUTEntry>() - 4usize];
+    ["Alignment of adcLUTEntry"][::core::mem::align_of::<adcLUTEntry>() - 2usize];
     ["Offset of field: adcLUTEntry::EV_INT_CHN_MUX_SEL"]
-        [::std::mem::offset_of!(adcLUTEntry, EV_INT_CHN_MUX_SEL) - 0usize];
+        [::core::mem::offset_of!(adcLUTEntry, EV_INT_CHN_MUX_SEL) - 0usize];
     ["Offset of field: adcLUTEntry::EV_EXT_CHN_MUX_SEL"]
-        [::std::mem::offset_of!(adcLUTEntry, EV_EXT_CHN_MUX_SEL) - 1usize];
-    ["Offset of field: adcLUTEntry::rsvd"][::std::mem::offset_of!(adcLUTEntry, rsvd) - 2usize];
+        [::core::mem::offset_of!(adcLUTEntry, EV_EXT_CHN_MUX_SEL) - 1usize];
+    ["Offset of field: adcLUTEntry::rsvd"][::core::mem::offset_of!(adcLUTEntry, rsvd) - 2usize];
 };
 #[doc = " @struct adcLUTEntry\n   @brief ADC Look-Up Table Entry\n\n   This type is used to access ADC Look-Up Table Entry\n/\n/** @typedef adcLUTEntry_t\n   @brief ADC Look-Up Table Entry\n\n   This type is used to access the Look-Up Table Entry."]
 pub type adcLUTEntry_t = adcLUTEntry;
@@ -517,11 +517,11 @@ pub struct adcLUT {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of adcLUT"][::std::mem::size_of::<adcLUT>() - 384usize];
-    ["Alignment of adcLUT"][::std::mem::align_of::<adcLUT>() - 2usize];
-    ["Offset of field: adcLUT::eventGroup"][::std::mem::offset_of!(adcLUT, eventGroup) - 0usize];
-    ["Offset of field: adcLUT::Group1"][::std::mem::offset_of!(adcLUT, Group1) - 128usize];
-    ["Offset of field: adcLUT::Group2"][::std::mem::offset_of!(adcLUT, Group2) - 256usize];
+    ["Size of adcLUT"][::core::mem::size_of::<adcLUT>() - 384usize];
+    ["Alignment of adcLUT"][::core::mem::align_of::<adcLUT>() - 2usize];
+    ["Offset of field: adcLUT::eventGroup"][::core::mem::offset_of!(adcLUT, eventGroup) - 0usize];
+    ["Offset of field: adcLUT::Group1"][::core::mem::offset_of!(adcLUT, Group1) - 128usize];
+    ["Offset of field: adcLUT::Group2"][::core::mem::offset_of!(adcLUT, Group2) - 256usize];
 };
 #[doc = " @struct adcLUT\n   @brief ADC Look-Up Table\n\n   This type is used to access ADC Look-Up Table\n/\n/** @typedef adcLUT_t\n   @brief ADC Look-Up Table\n\n   This type is used to access the ADC Look-Up Table."]
 pub type adcLUT_t = adcLUT;
@@ -532,7 +532,7 @@ pub const adcResolution_ADC_10_BIT: adcResolution = 256;
 #[doc = "< Alias for 8 bit data resolution"]
 pub const adcResolution_ADC_8_BIT: adcResolution = 512;
 #[doc = " @enum adcResolution\n   @brief Alias names for data resolution\n   This enumeration is used to provide alias names for the data resolution:\n     - 12 bit resolution\n     - 10 bit resolution\n     - 8  bit resolution"]
-pub type adcResolution = ::std::os::raw::c_uint;
+pub type adcResolution = ::core::ffi::c_uint;
 #[doc = "< Alias for FiFo is not full"]
 pub const adcFiFoStatus_ADC_FIFO_IS_NOT_FULL: adcFiFoStatus = 0;
 #[doc = "< Alias for FiFo is full"]
@@ -540,13 +540,13 @@ pub const adcFiFoStatus_ADC_FIFO_IS_FULL: adcFiFoStatus = 1;
 #[doc = "< Alias for FiFo overflow occurred"]
 pub const adcFiFoStatus_ADC_FIFO_OVERFLOW: adcFiFoStatus = 3;
 #[doc = " @enum adcFiFoStatus\n   @brief Alias names for FiFo status\n   This enumeration is used to provide alias names for the current FiFo states:\n     - FiFo is not full\n     - FiFo is full\n     - FiFo overflow occurred"]
-pub type adcFiFoStatus = ::std::os::raw::c_uint;
+pub type adcFiFoStatus = ::core::ffi::c_uint;
 #[doc = "< Alias for current conversion is not finished"]
 pub const adcConversionStatus_ADC_CONVERSION_IS_NOT_FINISHED: adcConversionStatus = 0;
 #[doc = "< Alias for current conversion is  finished"]
 pub const adcConversionStatus_ADC_CONVERSION_IS_FINISHED: adcConversionStatus = 8;
 #[doc = " @enum adcConversionStatus\n   @brief Alias names for conversion status\n   This enumeration is used to provide alias names for the current conversion states:\n     - Conversion is not finished\n     - Conversion is finished"]
-pub type adcConversionStatus = ::std::os::raw::c_uint;
+pub type adcConversionStatus = ::core::ffi::c_uint;
 #[doc = "< Alias for event pin"]
 pub const adc1HwTriggerSource_ADC1_EVENT: adc1HwTriggerSource = 0;
 #[doc = "< Alias for HET1 pin 8"]
@@ -586,7 +586,7 @@ pub const adc1HwTriggerSource_ADC1_EPWM_A2: adc1HwTriggerSource = 6;
 #[doc = "< Alias for AB Signal EPWM"]
 pub const adc1HwTriggerSource_ADC1_EPWM_AB: adc1HwTriggerSource = 7;
 #[doc = " @enum adc1HwTriggerSource\n   @brief Alias names for hardware trigger source\n   This enumeration is used to provide alias names for the hardware trigger sources:"]
-pub type adc1HwTriggerSource = ::std::os::raw::c_uint;
+pub type adc1HwTriggerSource = ::core::ffi::c_uint;
 #[doc = "< Alias for event pin"]
 pub const adc2HwTriggerSource_ADC2_EVENT: adc2HwTriggerSource = 0;
 #[doc = "< Alias for HET1 pin 8"]
@@ -626,7 +626,7 @@ pub const adc2HwTriggerSource_ADC2_EPWM_A2: adc2HwTriggerSource = 6;
 #[doc = "< Alias for AB Signal EPWM"]
 pub const adc2HwTriggerSource_ADC2_EPWM_AB: adc2HwTriggerSource = 7;
 #[doc = " @enum adc2HwTriggerSource\n   @brief Alias names for hardware trigger source\n   This enumeration is used to provide alias names for the hardware trigger sources:"]
-pub type adc2HwTriggerSource = ::std::os::raw::c_uint;
+pub type adc2HwTriggerSource = ::core::ffi::c_uint;
 #[doc = " @struct adcData\n   @brief ADC Conversion data structure\n\n   This type is used to pass adc conversion data.\n/\n/** @typedef adcData_t\n   @brief ADC Data Type Definition"]
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -638,10 +638,10 @@ pub struct adcData {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of adcData"][::std::mem::size_of::<adcData>() - 8usize];
-    ["Alignment of adcData"][::std::mem::align_of::<adcData>() - 4usize];
-    ["Offset of field: adcData::id"][::std::mem::offset_of!(adcData, id) - 0usize];
-    ["Offset of field: adcData::value"][::std::mem::offset_of!(adcData, value) - 4usize];
+    ["Size of adcData"][::core::mem::size_of::<adcData>() - 8usize];
+    ["Alignment of adcData"][::core::mem::align_of::<adcData>() - 4usize];
+    ["Offset of field: adcData::id"][::core::mem::offset_of!(adcData, id) - 0usize];
+    ["Offset of field: adcData::value"][::core::mem::offset_of!(adcData, value) - 4usize];
 };
 #[doc = " @struct adcData\n   @brief ADC Conversion data structure\n\n   This type is used to pass adc conversion data.\n/\n/** @typedef adcData_t\n   @brief ADC Data Type Definition"]
 pub type adcData_t = adcData;
@@ -666,38 +666,38 @@ pub struct adc_config_reg {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of adc_config_reg"][::std::mem::size_of::<adc_config_reg>() - 68usize];
-    ["Alignment of adc_config_reg"][::std::mem::align_of::<adc_config_reg>() - 4usize];
+    ["Size of adc_config_reg"][::core::mem::size_of::<adc_config_reg>() - 68usize];
+    ["Alignment of adc_config_reg"][::core::mem::align_of::<adc_config_reg>() - 4usize];
     ["Offset of field: adc_config_reg::CONFIG_OPMODECR"]
-        [::std::mem::offset_of!(adc_config_reg, CONFIG_OPMODECR) - 0usize];
+        [::core::mem::offset_of!(adc_config_reg, CONFIG_OPMODECR) - 0usize];
     ["Offset of field: adc_config_reg::CONFIG_CLOCKCR"]
-        [::std::mem::offset_of!(adc_config_reg, CONFIG_CLOCKCR) - 4usize];
+        [::core::mem::offset_of!(adc_config_reg, CONFIG_CLOCKCR) - 4usize];
     ["Offset of field: adc_config_reg::CONFIG_GxMODECR"]
-        [::std::mem::offset_of!(adc_config_reg, CONFIG_GxMODECR) - 8usize];
+        [::core::mem::offset_of!(adc_config_reg, CONFIG_GxMODECR) - 8usize];
     ["Offset of field: adc_config_reg::CONFIG_G0SRC"]
-        [::std::mem::offset_of!(adc_config_reg, CONFIG_G0SRC) - 20usize];
+        [::core::mem::offset_of!(adc_config_reg, CONFIG_G0SRC) - 20usize];
     ["Offset of field: adc_config_reg::CONFIG_G1SRC"]
-        [::std::mem::offset_of!(adc_config_reg, CONFIG_G1SRC) - 24usize];
+        [::core::mem::offset_of!(adc_config_reg, CONFIG_G1SRC) - 24usize];
     ["Offset of field: adc_config_reg::CONFIG_G2SRC"]
-        [::std::mem::offset_of!(adc_config_reg, CONFIG_G2SRC) - 28usize];
+        [::core::mem::offset_of!(adc_config_reg, CONFIG_G2SRC) - 28usize];
     ["Offset of field: adc_config_reg::CONFIG_BNDCR"]
-        [::std::mem::offset_of!(adc_config_reg, CONFIG_BNDCR) - 32usize];
+        [::core::mem::offset_of!(adc_config_reg, CONFIG_BNDCR) - 32usize];
     ["Offset of field: adc_config_reg::CONFIG_BNDEND"]
-        [::std::mem::offset_of!(adc_config_reg, CONFIG_BNDEND) - 36usize];
+        [::core::mem::offset_of!(adc_config_reg, CONFIG_BNDEND) - 36usize];
     ["Offset of field: adc_config_reg::CONFIG_G0SAMP"]
-        [::std::mem::offset_of!(adc_config_reg, CONFIG_G0SAMP) - 40usize];
+        [::core::mem::offset_of!(adc_config_reg, CONFIG_G0SAMP) - 40usize];
     ["Offset of field: adc_config_reg::CONFIG_G1SAMP"]
-        [::std::mem::offset_of!(adc_config_reg, CONFIG_G1SAMP) - 44usize];
+        [::core::mem::offset_of!(adc_config_reg, CONFIG_G1SAMP) - 44usize];
     ["Offset of field: adc_config_reg::CONFIG_G2SAMP"]
-        [::std::mem::offset_of!(adc_config_reg, CONFIG_G2SAMP) - 48usize];
+        [::core::mem::offset_of!(adc_config_reg, CONFIG_G2SAMP) - 48usize];
     ["Offset of field: adc_config_reg::CONFIG_G0SAMPDISEN"]
-        [::std::mem::offset_of!(adc_config_reg, CONFIG_G0SAMPDISEN) - 52usize];
+        [::core::mem::offset_of!(adc_config_reg, CONFIG_G0SAMPDISEN) - 52usize];
     ["Offset of field: adc_config_reg::CONFIG_G1SAMPDISEN"]
-        [::std::mem::offset_of!(adc_config_reg, CONFIG_G1SAMPDISEN) - 56usize];
+        [::core::mem::offset_of!(adc_config_reg, CONFIG_G1SAMPDISEN) - 56usize];
     ["Offset of field: adc_config_reg::CONFIG_G2SAMPDISEN"]
-        [::std::mem::offset_of!(adc_config_reg, CONFIG_G2SAMPDISEN) - 60usize];
+        [::core::mem::offset_of!(adc_config_reg, CONFIG_G2SAMPDISEN) - 60usize];
     ["Offset of field: adc_config_reg::CONFIG_PARCR"]
-        [::std::mem::offset_of!(adc_config_reg, CONFIG_PARCR) - 64usize];
+        [::core::mem::offset_of!(adc_config_reg, CONFIG_PARCR) - 64usize];
 };
 pub type adc_config_reg_t = adc_config_reg;
 unsafe extern "C" {

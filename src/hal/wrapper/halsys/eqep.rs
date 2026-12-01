@@ -105,38 +105,38 @@ pub const eQEP_QPOSCNT_EQ_0: u32 = 0;
 pub const eQEP_QPOSCNT_EQ_QPSCMP: u32 = 1;
 pub const eQEP_ACTIVE_HIGH: u32 = 0;
 pub const eQEP_ACTIVE_LOW: u32 = 1;
-pub type __int8_t = ::std::os::raw::c_schar;
-pub type __uint8_t = ::std::os::raw::c_uchar;
-pub type __int16_t = ::std::os::raw::c_short;
-pub type __uint16_t = ::std::os::raw::c_ushort;
-pub type __int32_t = ::std::os::raw::c_int;
-pub type __uint32_t = ::std::os::raw::c_uint;
-pub type __int64_t = ::std::os::raw::c_longlong;
-pub type __uint64_t = ::std::os::raw::c_ulonglong;
-pub type __int_least8_t = ::std::os::raw::c_schar;
-pub type __uint_least8_t = ::std::os::raw::c_uchar;
-pub type __int_least16_t = ::std::os::raw::c_short;
-pub type __uint_least16_t = ::std::os::raw::c_ushort;
-pub type __int_least32_t = ::std::os::raw::c_int;
-pub type __uint_least32_t = ::std::os::raw::c_uint;
-pub type __int_least64_t = ::std::os::raw::c_longlong;
-pub type __uint_least64_t = ::std::os::raw::c_ulonglong;
-pub type __int_fast8_t = ::std::os::raw::c_schar;
-pub type __uint_fast8_t = ::std::os::raw::c_uchar;
-pub type __int_fast16_t = ::std::os::raw::c_short;
-pub type __uint_fast16_t = ::std::os::raw::c_ushort;
-pub type __int_fast32_t = ::std::os::raw::c_int;
-pub type __uint_fast32_t = ::std::os::raw::c_uint;
-pub type __int_fast64_t = ::std::os::raw::c_longlong;
-pub type __uint_fast64_t = ::std::os::raw::c_ulonglong;
-pub type __intmax_t = ::std::os::raw::c_longlong;
-pub type __uintmax_t = ::std::os::raw::c_ulonglong;
-pub type __intptr_t = ::std::os::raw::c_int;
-pub type __uintptr_t = ::std::os::raw::c_uint;
-pub type __ptrdiff_t = ::std::os::raw::c_int;
-pub type __wchar_t = ::std::os::raw::c_uint;
-pub type __char16_t = ::std::os::raw::c_ushort;
-pub type __char32_t = ::std::os::raw::c_uint;
+pub type __int8_t = ::core::ffi::c_schar;
+pub type __uint8_t = ::core::ffi::c_uchar;
+pub type __int16_t = ::core::ffi::c_short;
+pub type __uint16_t = ::core::ffi::c_ushort;
+pub type __int32_t = ::core::ffi::c_int;
+pub type __uint32_t = ::core::ffi::c_uint;
+pub type __int64_t = ::core::ffi::c_longlong;
+pub type __uint64_t = ::core::ffi::c_ulonglong;
+pub type __int_least8_t = ::core::ffi::c_schar;
+pub type __uint_least8_t = ::core::ffi::c_uchar;
+pub type __int_least16_t = ::core::ffi::c_short;
+pub type __uint_least16_t = ::core::ffi::c_ushort;
+pub type __int_least32_t = ::core::ffi::c_int;
+pub type __uint_least32_t = ::core::ffi::c_uint;
+pub type __int_least64_t = ::core::ffi::c_longlong;
+pub type __uint_least64_t = ::core::ffi::c_ulonglong;
+pub type __int_fast8_t = ::core::ffi::c_schar;
+pub type __uint_fast8_t = ::core::ffi::c_uchar;
+pub type __int_fast16_t = ::core::ffi::c_short;
+pub type __uint_fast16_t = ::core::ffi::c_ushort;
+pub type __int_fast32_t = ::core::ffi::c_int;
+pub type __uint_fast32_t = ::core::ffi::c_uint;
+pub type __int_fast64_t = ::core::ffi::c_longlong;
+pub type __uint_fast64_t = ::core::ffi::c_ulonglong;
+pub type __intmax_t = ::core::ffi::c_longlong;
+pub type __uintmax_t = ::core::ffi::c_ulonglong;
+pub type __intptr_t = ::core::ffi::c_int;
+pub type __uintptr_t = ::core::ffi::c_uint;
+pub type __ptrdiff_t = ::core::ffi::c_int;
+pub type __wchar_t = ::core::ffi::c_uint;
+pub type __char16_t = ::core::ffi::c_ushort;
+pub type __char32_t = ::core::ffi::c_uint;
 pub type intmax_t = __intmax_t;
 pub type uintmax_t = __uintmax_t;
 pub type int_least8_t = __int_least8_t;
@@ -179,33 +179,33 @@ pub struct Std_VersionInfoType {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of Std_VersionInfoType"][::std::mem::size_of::<Std_VersionInfoType>() - 8usize];
-    ["Alignment of Std_VersionInfoType"][::std::mem::align_of::<Std_VersionInfoType>() - 2usize];
+    ["Size of Std_VersionInfoType"][::core::mem::size_of::<Std_VersionInfoType>() - 8usize];
+    ["Alignment of Std_VersionInfoType"][::core::mem::align_of::<Std_VersionInfoType>() - 2usize];
     ["Offset of field: Std_VersionInfoType::vendorID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
     ["Offset of field: Std_VersionInfoType::moduleID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
     ["Offset of field: Std_VersionInfoType::instanceID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
     ["Offset of field: Std_VersionInfoType::sw_major_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
     ["Offset of field: Std_VersionInfoType::sw_minor_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
     ["Offset of field: Std_VersionInfoType::sw_patch_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
 };
-pub type StatusType = ::std::os::raw::c_uchar;
+pub type StatusType = ::core::ffi::c_uchar;
 pub type tBoolean = boolean;
 pub const loopBackType_Digital_Lbk: loopBackType = 0;
 pub const loopBackType_Analog_Lbk: loopBackType = 1;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
-pub type loopBackType = ::std::os::raw::c_uint;
+pub type loopBackType = ::core::ffi::c_uint;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
 pub use self::loopBackType as loopBackType_t;
 pub const config_value_type_InitialValue: config_value_type = 0;
 pub const config_value_type_CurrentValue: config_value_type = 1;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
-pub type config_value_type = ::std::os::raw::c_uint;
+pub type config_value_type = ::core::ffi::c_uint;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
 pub use self::config_value_type as config_value_type_t;
 #[repr(C)]
@@ -239,33 +239,33 @@ pub struct eqepBASE {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of eqepBASE"][::std::mem::size_of::<eqepBASE>() - 68usize];
-    ["Alignment of eqepBASE"][::std::mem::align_of::<eqepBASE>() - 4usize];
-    ["Offset of field: eqepBASE::QPOSCNT"][::std::mem::offset_of!(eqepBASE, QPOSCNT) - 0usize];
-    ["Offset of field: eqepBASE::QPOSINIT"][::std::mem::offset_of!(eqepBASE, QPOSINIT) - 4usize];
-    ["Offset of field: eqepBASE::QPOSMAX"][::std::mem::offset_of!(eqepBASE, QPOSMAX) - 8usize];
-    ["Offset of field: eqepBASE::QPOSCMP"][::std::mem::offset_of!(eqepBASE, QPOSCMP) - 12usize];
-    ["Offset of field: eqepBASE::QPOSILAT"][::std::mem::offset_of!(eqepBASE, QPOSILAT) - 16usize];
-    ["Offset of field: eqepBASE::QPOSSLAT"][::std::mem::offset_of!(eqepBASE, QPOSSLAT) - 20usize];
-    ["Offset of field: eqepBASE::QPOSLAT"][::std::mem::offset_of!(eqepBASE, QPOSLAT) - 24usize];
-    ["Offset of field: eqepBASE::QUTMR"][::std::mem::offset_of!(eqepBASE, QUTMR) - 28usize];
-    ["Offset of field: eqepBASE::QUPRD"][::std::mem::offset_of!(eqepBASE, QUPRD) - 32usize];
-    ["Offset of field: eqepBASE::QWDTMR"][::std::mem::offset_of!(eqepBASE, QWDTMR) - 36usize];
-    ["Offset of field: eqepBASE::QWDPRD"][::std::mem::offset_of!(eqepBASE, QWDPRD) - 38usize];
-    ["Offset of field: eqepBASE::QDECCTL"][::std::mem::offset_of!(eqepBASE, QDECCTL) - 40usize];
-    ["Offset of field: eqepBASE::QEPCTL"][::std::mem::offset_of!(eqepBASE, QEPCTL) - 42usize];
-    ["Offset of field: eqepBASE::QCAPCTL"][::std::mem::offset_of!(eqepBASE, QCAPCTL) - 44usize];
-    ["Offset of field: eqepBASE::QPOSCTL"][::std::mem::offset_of!(eqepBASE, QPOSCTL) - 46usize];
-    ["Offset of field: eqepBASE::QEINT"][::std::mem::offset_of!(eqepBASE, QEINT) - 48usize];
-    ["Offset of field: eqepBASE::QFLG"][::std::mem::offset_of!(eqepBASE, QFLG) - 50usize];
-    ["Offset of field: eqepBASE::QCLR"][::std::mem::offset_of!(eqepBASE, QCLR) - 52usize];
-    ["Offset of field: eqepBASE::QFRC"][::std::mem::offset_of!(eqepBASE, QFRC) - 54usize];
-    ["Offset of field: eqepBASE::QEPSTS"][::std::mem::offset_of!(eqepBASE, QEPSTS) - 56usize];
-    ["Offset of field: eqepBASE::QCTMR"][::std::mem::offset_of!(eqepBASE, QCTMR) - 58usize];
-    ["Offset of field: eqepBASE::QCPRD"][::std::mem::offset_of!(eqepBASE, QCPRD) - 60usize];
-    ["Offset of field: eqepBASE::QCTMRLAT"][::std::mem::offset_of!(eqepBASE, QCTMRLAT) - 62usize];
-    ["Offset of field: eqepBASE::QCPRDLAT"][::std::mem::offset_of!(eqepBASE, QCPRDLAT) - 64usize];
-    ["Offset of field: eqepBASE::rsvd_1"][::std::mem::offset_of!(eqepBASE, rsvd_1) - 66usize];
+    ["Size of eqepBASE"][::core::mem::size_of::<eqepBASE>() - 68usize];
+    ["Alignment of eqepBASE"][::core::mem::align_of::<eqepBASE>() - 4usize];
+    ["Offset of field: eqepBASE::QPOSCNT"][::core::mem::offset_of!(eqepBASE, QPOSCNT) - 0usize];
+    ["Offset of field: eqepBASE::QPOSINIT"][::core::mem::offset_of!(eqepBASE, QPOSINIT) - 4usize];
+    ["Offset of field: eqepBASE::QPOSMAX"][::core::mem::offset_of!(eqepBASE, QPOSMAX) - 8usize];
+    ["Offset of field: eqepBASE::QPOSCMP"][::core::mem::offset_of!(eqepBASE, QPOSCMP) - 12usize];
+    ["Offset of field: eqepBASE::QPOSILAT"][::core::mem::offset_of!(eqepBASE, QPOSILAT) - 16usize];
+    ["Offset of field: eqepBASE::QPOSSLAT"][::core::mem::offset_of!(eqepBASE, QPOSSLAT) - 20usize];
+    ["Offset of field: eqepBASE::QPOSLAT"][::core::mem::offset_of!(eqepBASE, QPOSLAT) - 24usize];
+    ["Offset of field: eqepBASE::QUTMR"][::core::mem::offset_of!(eqepBASE, QUTMR) - 28usize];
+    ["Offset of field: eqepBASE::QUPRD"][::core::mem::offset_of!(eqepBASE, QUPRD) - 32usize];
+    ["Offset of field: eqepBASE::QWDTMR"][::core::mem::offset_of!(eqepBASE, QWDTMR) - 36usize];
+    ["Offset of field: eqepBASE::QWDPRD"][::core::mem::offset_of!(eqepBASE, QWDPRD) - 38usize];
+    ["Offset of field: eqepBASE::QDECCTL"][::core::mem::offset_of!(eqepBASE, QDECCTL) - 40usize];
+    ["Offset of field: eqepBASE::QEPCTL"][::core::mem::offset_of!(eqepBASE, QEPCTL) - 42usize];
+    ["Offset of field: eqepBASE::QCAPCTL"][::core::mem::offset_of!(eqepBASE, QCAPCTL) - 44usize];
+    ["Offset of field: eqepBASE::QPOSCTL"][::core::mem::offset_of!(eqepBASE, QPOSCTL) - 46usize];
+    ["Offset of field: eqepBASE::QEINT"][::core::mem::offset_of!(eqepBASE, QEINT) - 48usize];
+    ["Offset of field: eqepBASE::QFLG"][::core::mem::offset_of!(eqepBASE, QFLG) - 50usize];
+    ["Offset of field: eqepBASE::QCLR"][::core::mem::offset_of!(eqepBASE, QCLR) - 52usize];
+    ["Offset of field: eqepBASE::QFRC"][::core::mem::offset_of!(eqepBASE, QFRC) - 54usize];
+    ["Offset of field: eqepBASE::QEPSTS"][::core::mem::offset_of!(eqepBASE, QEPSTS) - 56usize];
+    ["Offset of field: eqepBASE::QCTMR"][::core::mem::offset_of!(eqepBASE, QCTMR) - 58usize];
+    ["Offset of field: eqepBASE::QCPRD"][::core::mem::offset_of!(eqepBASE, QCPRD) - 60usize];
+    ["Offset of field: eqepBASE::QCTMRLAT"][::core::mem::offset_of!(eqepBASE, QCTMRLAT) - 62usize];
+    ["Offset of field: eqepBASE::QCPRDLAT"][::core::mem::offset_of!(eqepBASE, QCPRDLAT) - 64usize];
+    ["Offset of field: eqepBASE::rsvd_1"][::core::mem::offset_of!(eqepBASE, rsvd_1) - 66usize];
 };
 pub type eqepBASE_t = eqepBASE;
 pub const eQEP_Qsrc_t_eQEP_Qsrc_Quad_Count_Mode: eQEP_Qsrc_t = 0;
@@ -273,89 +273,89 @@ pub const eQEP_Qsrc_t_eQEP_Qsrc_Dir_Count_Mode: eQEP_Qsrc_t = 16384;
 pub const eQEP_Qsrc_t_eQEP_Qsrc_Up_Count_Mode: eQEP_Qsrc_t = 32768;
 pub const eQEP_Qsrc_t_eQEP_Qsrc_Down_Count_Mode: eQEP_Qsrc_t = 49152;
 #[doc = " the typedefs\n/\n/** @brief QEP counting mode"]
-pub type eQEP_Qsrc_t = ::std::os::raw::c_uint;
+pub type eQEP_Qsrc_t = ::core::ffi::c_uint;
 pub const eQEP_Spsel_t_eQEP_Spsel_Index_Pin_Sync_Output: eQEP_Spsel_t = 0;
 pub const eQEP_Spsel_t_eQEP_Spsel_Strobe_Pin_Sync_Output: eQEP_Spsel_t = 4096;
 #[doc = " @brief Sync output pin selection"]
-pub type eQEP_Spsel_t = ::std::os::raw::c_uint;
+pub type eQEP_Spsel_t = ::core::ffi::c_uint;
 pub const eQEP_Xcr_t_eQEP_Xcr_2x_Res: eQEP_Xcr_t = 0;
 pub const eQEP_Xcr_t_eQEP_Xcr_1x_Res: eQEP_Xcr_t = 2048;
 #[doc = " @brief External clock rate"]
-pub type eQEP_Xcr_t = ::std::os::raw::c_uint;
+pub type eQEP_Xcr_t = ::core::ffi::c_uint;
 pub const eQEP_Swap_t_eQEP_Swap_Not_Swapped: eQEP_Swap_t = 0;
 pub const eQEP_Swap_t_eQEP_Swap_Swapped: eQEP_Swap_t = 1024;
 #[doc = " @brief Swap A/B channels"]
-pub type eQEP_Swap_t = ::std::os::raw::c_uint;
+pub type eQEP_Swap_t = ::core::ffi::c_uint;
 pub const eQEP_Igate_t_eQEP_Igate_Disable: eQEP_Igate_t = 0;
 pub const eQEP_Igate_t_eQEP_Igate_Enable: eQEP_Igate_t = 512;
 #[doc = " @brief Index gating"]
-pub type eQEP_Igate_t = ::std::os::raw::c_uint;
+pub type eQEP_Igate_t = ::core::ffi::c_uint;
 pub const eQEP_Qap_t_eQEP_Qap_No_Effect: eQEP_Qap_t = 0;
 pub const eQEP_Qap_t_eQEP_Qap_Inverted: eQEP_Qap_t = 256;
 #[doc = " @brief Channel A polarity"]
-pub type eQEP_Qap_t = ::std::os::raw::c_uint;
+pub type eQEP_Qap_t = ::core::ffi::c_uint;
 pub const eQEP_Qbp_t_eQEP_Qbp_No_Effect: eQEP_Qbp_t = 0;
 pub const eQEP_Qbp_t_eQEP_Qbp_Inverted: eQEP_Qbp_t = 128;
 #[doc = " @brief Channel B polarity"]
-pub type eQEP_Qbp_t = ::std::os::raw::c_uint;
+pub type eQEP_Qbp_t = ::core::ffi::c_uint;
 pub const eQEP_Qip_t_eQEP_Qip_No_Effect: eQEP_Qip_t = 0;
 pub const eQEP_Qip_t_eQEP_Qip_Inverted: eQEP_Qip_t = 64;
 #[doc = " @brief Index polarity"]
-pub type eQEP_Qip_t = ::std::os::raw::c_uint;
+pub type eQEP_Qip_t = ::core::ffi::c_uint;
 pub const eQEP_Qsp_t_eQEP_Qsp_No_Effect: eQEP_Qsp_t = 0;
 pub const eQEP_Qsp_t_eQEP_Qsp_Inverted: eQEP_Qsp_t = 32;
 #[doc = " @brief Channel S polarity"]
-pub type eQEP_Qsp_t = ::std::os::raw::c_uint;
+pub type eQEP_Qsp_t = ::core::ffi::c_uint;
 pub const QEPCTL_Freesoft_t_QEPCTL_Freesoft_Immediate_Halt: QEPCTL_Freesoft_t = 0;
 pub const QEPCTL_Freesoft_t_QEPCTL_Freesoft_Rollover_Halt: QEPCTL_Freesoft_t = 16384;
 pub const QEPCTL_Freesoft_t_QEPCTL_Freesoft_Unaffected_Halt: QEPCTL_Freesoft_t = 32768;
 #[doc = " @brief Emulation control bits"]
-pub type QEPCTL_Freesoft_t = ::std::os::raw::c_uint;
+pub type QEPCTL_Freesoft_t = ::core::ffi::c_uint;
 pub const QEPCTL_Pcrm_t_QEPCTL_Pcrm_Index_Reset: QEPCTL_Pcrm_t = 0;
 pub const QEPCTL_Pcrm_t_QEPCTL_Pcrm_Max_Reset: QEPCTL_Pcrm_t = 4096;
 pub const QEPCTL_Pcrm_t_QEPCTL_Pcrm_First_Index_Reset: QEPCTL_Pcrm_t = 8192;
 pub const QEPCTL_Pcrm_t_QEPCTL_Pcrm_Unit_Time_Reset: QEPCTL_Pcrm_t = 12288;
 #[doc = " @brief Position counter reset mode"]
-pub type QEPCTL_Pcrm_t = ::std::os::raw::c_uint;
+pub type QEPCTL_Pcrm_t = ::core::ffi::c_uint;
 pub const QEPCTL_Sei_t_QEPCTL_Sei_Nothing: QEPCTL_Sei_t = 0;
 pub const QEPCTL_Sei_t_QEPCTL_Sei_Rising_Edge_Init: QEPCTL_Sei_t = 2048;
 pub const QEPCTL_Sei_t_QEPCTL_Sei_Rising_Falling_Edge_Init: QEPCTL_Sei_t = 3072;
 #[doc = " @brief Strobe event initialization of position counter"]
-pub type QEPCTL_Sei_t = ::std::os::raw::c_uint;
+pub type QEPCTL_Sei_t = ::core::ffi::c_uint;
 pub const QEPCTL_Iei_t_QEPCTL_Iei_Nothing: QEPCTL_Iei_t = 0;
 pub const QEPCTL_Iei_t_QEPCTL_Iei_Rising_Edge_Init: QEPCTL_Iei_t = 512;
 pub const QEPCTL_Iei_t_QEPCTL_Iei_Rising_Falling_Edge_Init: QEPCTL_Iei_t = 768;
 #[doc = " @brief Index event initialization of position counter"]
-pub type QEPCTL_Iei_t = ::std::os::raw::c_uint;
+pub type QEPCTL_Iei_t = ::core::ffi::c_uint;
 pub const QEPCTL_Swi_t_QEPCTL_Swi_Nothing: QEPCTL_Swi_t = 0;
 pub const QEPCTL_Swi_t_QEPCTL_Swi_Auto_Init_Counter: QEPCTL_Swi_t = 128;
 #[doc = " @brief Software initialization of position counter"]
-pub type QEPCTL_Swi_t = ::std::os::raw::c_uint;
+pub type QEPCTL_Swi_t = ::core::ffi::c_uint;
 pub const QEPCTL_Sel_t_QEPCTL_Sel_Rising_Edge: QEPCTL_Sel_t = 0;
 pub const QEPCTL_Sel_t_QEPCTL_Sel_Rising_Falling_Edge: QEPCTL_Sel_t = 64;
 #[doc = " @brief Strobe event latch of position counter"]
-pub type QEPCTL_Sel_t = ::std::os::raw::c_uint;
+pub type QEPCTL_Sel_t = ::core::ffi::c_uint;
 pub const QEPCTL_Iel_t_QEPCTL_Iel_Rising_Edge: QEPCTL_Iel_t = 16;
 pub const QEPCTL_Iel_t_QEPCTL_Iel_Falling_Edge: QEPCTL_Iel_t = 32;
 pub const QEPCTL_Iel_t_QEPCTL_Iel_Software_Index_Marker: QEPCTL_Iel_t = 48;
 #[doc = " @brief Index event latch of position counter (software index marker)"]
-pub type QEPCTL_Iel_t = ::std::os::raw::c_uint;
+pub type QEPCTL_Iel_t = ::core::ffi::c_uint;
 pub const QEPCTL_Qclm_t_QEPCTL_Qclm_Latch_on_CPU_Read: QEPCTL_Qclm_t = 0;
 pub const QEPCTL_Qclm_t_QEPCTL_Qclm_Latch_on_Unit_Timeout: QEPCTL_Qclm_t = 4;
 #[doc = " @brief QEP capture latch mode"]
-pub type QEPCTL_Qclm_t = ::std::os::raw::c_uint;
+pub type QEPCTL_Qclm_t = ::core::ffi::c_uint;
 pub const QPOSCTL_Pcshdw_t_QPOSCTL_Pcshdw_Load_Immediate: QPOSCTL_Pcshdw_t = 0;
 pub const QPOSCTL_Pcshdw_t_QPOSCTL_Pcshdw_Shadow_Enabled: QPOSCTL_Pcshdw_t = 32768;
 #[doc = " @brief Position compare shadow enable"]
-pub type QPOSCTL_Pcshdw_t = ::std::os::raw::c_uint;
+pub type QPOSCTL_Pcshdw_t = ::core::ffi::c_uint;
 pub const QPOSCTL_Pcload_t_QPOSCTL_Pcload_Load_Posn_Count_Zero: QPOSCTL_Pcload_t = 0;
 pub const QPOSCTL_Pcload_t_QPOSCTL_Pcload_Load_Posn_Count_Equal_Compare: QPOSCTL_Pcload_t = 16384;
 #[doc = " @brief Position compare shadow load mode"]
-pub type QPOSCTL_Pcload_t = ::std::os::raw::c_uint;
+pub type QPOSCTL_Pcload_t = ::core::ffi::c_uint;
 pub const QPOSCTL_Pcpol_t_QPOSCTL_Pcpol_Active_High: QPOSCTL_Pcpol_t = 0;
 pub const QPOSCTL_Pcpol_t_QPOSCTL_Pcpol_Active_Low: QPOSCTL_Pcpol_t = 8192;
 #[doc = " @brief Polarity of sync output"]
-pub type QPOSCTL_Pcpol_t = ::std::os::raw::c_uint;
+pub type QPOSCTL_Pcpol_t = ::core::ffi::c_uint;
 pub const QCAPCTL_Ccps_t_QCAPCTL_Ccps_Capture_Div_1: QCAPCTL_Ccps_t = 0;
 pub const QCAPCTL_Ccps_t_QCAPCTL_Ccps_Capture_Div_2: QCAPCTL_Ccps_t = 16;
 pub const QCAPCTL_Ccps_t_QCAPCTL_Ccps_Capture_Div_4: QCAPCTL_Ccps_t = 32;
@@ -365,7 +365,7 @@ pub const QCAPCTL_Ccps_t_QCAPCTL_Ccps_Capture_Div_32: QCAPCTL_Ccps_t = 80;
 pub const QCAPCTL_Ccps_t_QCAPCTL_Ccps_Capture_Div_64: QCAPCTL_Ccps_t = 96;
 pub const QCAPCTL_Ccps_t_QCAPCTL_Ccps_Capture_Div_128: QCAPCTL_Ccps_t = 112;
 #[doc = " @brief QEP capture timer clock prescaler"]
-pub type QCAPCTL_Ccps_t = ::std::os::raw::c_uint;
+pub type QCAPCTL_Ccps_t = ::core::ffi::c_uint;
 pub const QCAPCTL_Upps_t_QCAPCTL_Upps_Div_1_Prescale: QCAPCTL_Upps_t = 0;
 pub const QCAPCTL_Upps_t_QCAPCTL_Upps_Div_2_Prescale: QCAPCTL_Upps_t = 1;
 pub const QCAPCTL_Upps_t_QCAPCTL_Upps_Div_4_Prescale: QCAPCTL_Upps_t = 2;
@@ -379,7 +379,7 @@ pub const QCAPCTL_Upps_t_QCAPCTL_Upps_Div_512_Prescale: QCAPCTL_Upps_t = 9;
 pub const QCAPCTL_Upps_t_QCAPCTL_Upps_Div_1024_Prescale: QCAPCTL_Upps_t = 10;
 pub const QCAPCTL_Upps_t_QCAPCTL_Upps_Div_2048_Prescale: QCAPCTL_Upps_t = 11;
 #[doc = " @brief Unit position event prescaler"]
-pub type QCAPCTL_Upps_t = ::std::os::raw::c_uint;
+pub type QCAPCTL_Upps_t = ::core::ffi::c_uint;
 pub const QEINT_t_QEINT_Uto: QEINT_t = 2048;
 pub const QEINT_t_QEINT_Iel: QEINT_t = 1024;
 pub const QEINT_t_QEINT_Sel: QEINT_t = 512;
@@ -392,7 +392,7 @@ pub const QEINT_t_QEINT_Qdc: QEINT_t = 8;
 pub const QEINT_t_QEINT_Qpe: QEINT_t = 4;
 pub const QEINT_t_QEINT_Pce: QEINT_t = 2;
 #[doc = " @brief QEP interrupt enable flags"]
-pub type QEINT_t = ::std::os::raw::c_uint;
+pub type QEINT_t = ::core::ffi::c_uint;
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
 pub struct eqep_config_reg {
@@ -409,28 +409,28 @@ pub struct eqep_config_reg {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of eqep_config_reg"][::std::mem::size_of::<eqep_config_reg>() - 28usize];
-    ["Alignment of eqep_config_reg"][::std::mem::align_of::<eqep_config_reg>() - 4usize];
+    ["Size of eqep_config_reg"][::core::mem::size_of::<eqep_config_reg>() - 28usize];
+    ["Alignment of eqep_config_reg"][::core::mem::align_of::<eqep_config_reg>() - 4usize];
     ["Offset of field: eqep_config_reg::CONFIG_QPOSINIT"]
-        [::std::mem::offset_of!(eqep_config_reg, CONFIG_QPOSINIT) - 0usize];
+        [::core::mem::offset_of!(eqep_config_reg, CONFIG_QPOSINIT) - 0usize];
     ["Offset of field: eqep_config_reg::CONFIG_QPOSMAX"]
-        [::std::mem::offset_of!(eqep_config_reg, CONFIG_QPOSMAX) - 4usize];
+        [::core::mem::offset_of!(eqep_config_reg, CONFIG_QPOSMAX) - 4usize];
     ["Offset of field: eqep_config_reg::CONFIG_QPOSCMP"]
-        [::std::mem::offset_of!(eqep_config_reg, CONFIG_QPOSCMP) - 8usize];
+        [::core::mem::offset_of!(eqep_config_reg, CONFIG_QPOSCMP) - 8usize];
     ["Offset of field: eqep_config_reg::CONFIG_QUPRD"]
-        [::std::mem::offset_of!(eqep_config_reg, CONFIG_QUPRD) - 12usize];
+        [::core::mem::offset_of!(eqep_config_reg, CONFIG_QUPRD) - 12usize];
     ["Offset of field: eqep_config_reg::CONFIG_QWDPRD"]
-        [::std::mem::offset_of!(eqep_config_reg, CONFIG_QWDPRD) - 16usize];
+        [::core::mem::offset_of!(eqep_config_reg, CONFIG_QWDPRD) - 16usize];
     ["Offset of field: eqep_config_reg::CONFIG_QDECCTL"]
-        [::std::mem::offset_of!(eqep_config_reg, CONFIG_QDECCTL) - 18usize];
+        [::core::mem::offset_of!(eqep_config_reg, CONFIG_QDECCTL) - 18usize];
     ["Offset of field: eqep_config_reg::CONFIG_QEPCTL"]
-        [::std::mem::offset_of!(eqep_config_reg, CONFIG_QEPCTL) - 20usize];
+        [::core::mem::offset_of!(eqep_config_reg, CONFIG_QEPCTL) - 20usize];
     ["Offset of field: eqep_config_reg::CONFIG_QCAPCTL"]
-        [::std::mem::offset_of!(eqep_config_reg, CONFIG_QCAPCTL) - 22usize];
+        [::core::mem::offset_of!(eqep_config_reg, CONFIG_QCAPCTL) - 22usize];
     ["Offset of field: eqep_config_reg::CONFIG_QPOSCTL"]
-        [::std::mem::offset_of!(eqep_config_reg, CONFIG_QPOSCTL) - 24usize];
+        [::core::mem::offset_of!(eqep_config_reg, CONFIG_QPOSCTL) - 24usize];
     ["Offset of field: eqep_config_reg::CONFIG_QEINT"]
-        [::std::mem::offset_of!(eqep_config_reg, CONFIG_QEINT) - 26usize];
+        [::core::mem::offset_of!(eqep_config_reg, CONFIG_QEINT) - 26usize];
 };
 pub type eqep_config_reg_t = eqep_config_reg;
 unsafe extern "C" {

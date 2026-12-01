@@ -67,38 +67,38 @@ pub const STD_OFF: u32 = 0;
 pub const TRUE: u32 = 1;
 pub const FALSE: u32 = 0;
 pub const __little_endian__: u32 = 1;
-pub type __int8_t = ::std::os::raw::c_schar;
-pub type __uint8_t = ::std::os::raw::c_uchar;
-pub type __int16_t = ::std::os::raw::c_short;
-pub type __uint16_t = ::std::os::raw::c_ushort;
-pub type __int32_t = ::std::os::raw::c_int;
-pub type __uint32_t = ::std::os::raw::c_uint;
-pub type __int64_t = ::std::os::raw::c_longlong;
-pub type __uint64_t = ::std::os::raw::c_ulonglong;
-pub type __int_least8_t = ::std::os::raw::c_schar;
-pub type __uint_least8_t = ::std::os::raw::c_uchar;
-pub type __int_least16_t = ::std::os::raw::c_short;
-pub type __uint_least16_t = ::std::os::raw::c_ushort;
-pub type __int_least32_t = ::std::os::raw::c_int;
-pub type __uint_least32_t = ::std::os::raw::c_uint;
-pub type __int_least64_t = ::std::os::raw::c_longlong;
-pub type __uint_least64_t = ::std::os::raw::c_ulonglong;
-pub type __int_fast8_t = ::std::os::raw::c_schar;
-pub type __uint_fast8_t = ::std::os::raw::c_uchar;
-pub type __int_fast16_t = ::std::os::raw::c_short;
-pub type __uint_fast16_t = ::std::os::raw::c_ushort;
-pub type __int_fast32_t = ::std::os::raw::c_int;
-pub type __uint_fast32_t = ::std::os::raw::c_uint;
-pub type __int_fast64_t = ::std::os::raw::c_longlong;
-pub type __uint_fast64_t = ::std::os::raw::c_ulonglong;
-pub type __intmax_t = ::std::os::raw::c_longlong;
-pub type __uintmax_t = ::std::os::raw::c_ulonglong;
-pub type __intptr_t = ::std::os::raw::c_int;
-pub type __uintptr_t = ::std::os::raw::c_uint;
-pub type __ptrdiff_t = ::std::os::raw::c_int;
-pub type __wchar_t = ::std::os::raw::c_uint;
-pub type __char16_t = ::std::os::raw::c_ushort;
-pub type __char32_t = ::std::os::raw::c_uint;
+pub type __int8_t = ::core::ffi::c_schar;
+pub type __uint8_t = ::core::ffi::c_uchar;
+pub type __int16_t = ::core::ffi::c_short;
+pub type __uint16_t = ::core::ffi::c_ushort;
+pub type __int32_t = ::core::ffi::c_int;
+pub type __uint32_t = ::core::ffi::c_uint;
+pub type __int64_t = ::core::ffi::c_longlong;
+pub type __uint64_t = ::core::ffi::c_ulonglong;
+pub type __int_least8_t = ::core::ffi::c_schar;
+pub type __uint_least8_t = ::core::ffi::c_uchar;
+pub type __int_least16_t = ::core::ffi::c_short;
+pub type __uint_least16_t = ::core::ffi::c_ushort;
+pub type __int_least32_t = ::core::ffi::c_int;
+pub type __uint_least32_t = ::core::ffi::c_uint;
+pub type __int_least64_t = ::core::ffi::c_longlong;
+pub type __uint_least64_t = ::core::ffi::c_ulonglong;
+pub type __int_fast8_t = ::core::ffi::c_schar;
+pub type __uint_fast8_t = ::core::ffi::c_uchar;
+pub type __int_fast16_t = ::core::ffi::c_short;
+pub type __uint_fast16_t = ::core::ffi::c_ushort;
+pub type __int_fast32_t = ::core::ffi::c_int;
+pub type __uint_fast32_t = ::core::ffi::c_uint;
+pub type __int_fast64_t = ::core::ffi::c_longlong;
+pub type __uint_fast64_t = ::core::ffi::c_ulonglong;
+pub type __intmax_t = ::core::ffi::c_longlong;
+pub type __uintmax_t = ::core::ffi::c_ulonglong;
+pub type __intptr_t = ::core::ffi::c_int;
+pub type __uintptr_t = ::core::ffi::c_uint;
+pub type __ptrdiff_t = ::core::ffi::c_int;
+pub type __wchar_t = ::core::ffi::c_uint;
+pub type __char16_t = ::core::ffi::c_ushort;
+pub type __char32_t = ::core::ffi::c_uint;
 pub type intmax_t = __intmax_t;
 pub type uintmax_t = __uintmax_t;
 pub type int_least8_t = __int_least8_t;
@@ -141,33 +141,33 @@ pub struct Std_VersionInfoType {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of Std_VersionInfoType"][::std::mem::size_of::<Std_VersionInfoType>() - 8usize];
-    ["Alignment of Std_VersionInfoType"][::std::mem::align_of::<Std_VersionInfoType>() - 2usize];
+    ["Size of Std_VersionInfoType"][::core::mem::size_of::<Std_VersionInfoType>() - 8usize];
+    ["Alignment of Std_VersionInfoType"][::core::mem::align_of::<Std_VersionInfoType>() - 2usize];
     ["Offset of field: Std_VersionInfoType::vendorID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
     ["Offset of field: Std_VersionInfoType::moduleID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
     ["Offset of field: Std_VersionInfoType::instanceID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
     ["Offset of field: Std_VersionInfoType::sw_major_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
     ["Offset of field: Std_VersionInfoType::sw_minor_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
     ["Offset of field: Std_VersionInfoType::sw_patch_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
 };
-pub type StatusType = ::std::os::raw::c_uchar;
+pub type StatusType = ::core::ffi::c_uchar;
 pub type tBoolean = boolean;
 pub const loopBackType_Digital_Lbk: loopBackType = 0;
 pub const loopBackType_Analog_Lbk: loopBackType = 1;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
-pub type loopBackType = ::std::os::raw::c_uint;
+pub type loopBackType = ::core::ffi::c_uint;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
 pub use self::loopBackType as loopBackType_t;
 pub const config_value_type_InitialValue: config_value_type = 0;
 pub const config_value_type_CurrentValue: config_value_type = 1;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
-pub type config_value_type = ::std::os::raw::c_uint;
+pub type config_value_type = ::core::ffi::c_uint;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
 pub use self::config_value_type as config_value_type_t;
 #[doc = " @struct gioBase\n   @brief GIO Base Register Definition\n\n   This structure is used to access the GIO module registers.\n/\n/** @typedef gioBASE_t\n   @brief GIO Register Frame Type Definition\n\n   This type is used to access the GIO Registers."]
@@ -203,21 +203,21 @@ pub struct gioBase {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of gioBase"][::std::mem::size_of::<gioBase>() - 52usize];
-    ["Alignment of gioBase"][::std::mem::align_of::<gioBase>() - 4usize];
-    ["Offset of field: gioBase::GCR0"][::std::mem::offset_of!(gioBase, GCR0) - 0usize];
-    ["Offset of field: gioBase::rsvd"][::std::mem::offset_of!(gioBase, rsvd) - 4usize];
-    ["Offset of field: gioBase::INTDET"][::std::mem::offset_of!(gioBase, INTDET) - 8usize];
-    ["Offset of field: gioBase::POL"][::std::mem::offset_of!(gioBase, POL) - 12usize];
-    ["Offset of field: gioBase::ENASET"][::std::mem::offset_of!(gioBase, ENASET) - 16usize];
-    ["Offset of field: gioBase::ENACLR"][::std::mem::offset_of!(gioBase, ENACLR) - 20usize];
-    ["Offset of field: gioBase::LVLSET"][::std::mem::offset_of!(gioBase, LVLSET) - 24usize];
-    ["Offset of field: gioBase::LVLCLR"][::std::mem::offset_of!(gioBase, LVLCLR) - 28usize];
-    ["Offset of field: gioBase::FLG"][::std::mem::offset_of!(gioBase, FLG) - 32usize];
-    ["Offset of field: gioBase::OFF1"][::std::mem::offset_of!(gioBase, OFF1) - 36usize];
-    ["Offset of field: gioBase::OFF2"][::std::mem::offset_of!(gioBase, OFF2) - 40usize];
-    ["Offset of field: gioBase::EMU1"][::std::mem::offset_of!(gioBase, EMU1) - 44usize];
-    ["Offset of field: gioBase::EMU2"][::std::mem::offset_of!(gioBase, EMU2) - 48usize];
+    ["Size of gioBase"][::core::mem::size_of::<gioBase>() - 52usize];
+    ["Alignment of gioBase"][::core::mem::align_of::<gioBase>() - 4usize];
+    ["Offset of field: gioBase::GCR0"][::core::mem::offset_of!(gioBase, GCR0) - 0usize];
+    ["Offset of field: gioBase::rsvd"][::core::mem::offset_of!(gioBase, rsvd) - 4usize];
+    ["Offset of field: gioBase::INTDET"][::core::mem::offset_of!(gioBase, INTDET) - 8usize];
+    ["Offset of field: gioBase::POL"][::core::mem::offset_of!(gioBase, POL) - 12usize];
+    ["Offset of field: gioBase::ENASET"][::core::mem::offset_of!(gioBase, ENASET) - 16usize];
+    ["Offset of field: gioBase::ENACLR"][::core::mem::offset_of!(gioBase, ENACLR) - 20usize];
+    ["Offset of field: gioBase::LVLSET"][::core::mem::offset_of!(gioBase, LVLSET) - 24usize];
+    ["Offset of field: gioBase::LVLCLR"][::core::mem::offset_of!(gioBase, LVLCLR) - 28usize];
+    ["Offset of field: gioBase::FLG"][::core::mem::offset_of!(gioBase, FLG) - 32usize];
+    ["Offset of field: gioBase::OFF1"][::core::mem::offset_of!(gioBase, OFF1) - 36usize];
+    ["Offset of field: gioBase::OFF2"][::core::mem::offset_of!(gioBase, OFF2) - 40usize];
+    ["Offset of field: gioBase::EMU1"][::core::mem::offset_of!(gioBase, EMU1) - 44usize];
+    ["Offset of field: gioBase::EMU2"][::core::mem::offset_of!(gioBase, EMU2) - 48usize];
 };
 #[doc = " @struct gioBase\n   @brief GIO Base Register Definition\n\n   This structure is used to access the GIO module registers.\n/\n/** @typedef gioBASE_t\n   @brief GIO Register Frame Type Definition\n\n   This type is used to access the GIO Registers."]
 pub type gioBASE_t = gioBase;
@@ -244,16 +244,16 @@ pub struct gioPort {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of gioPort"][::std::mem::size_of::<gioPort>() - 32usize];
-    ["Alignment of gioPort"][::std::mem::align_of::<gioPort>() - 4usize];
-    ["Offset of field: gioPort::DIR"][::std::mem::offset_of!(gioPort, DIR) - 0usize];
-    ["Offset of field: gioPort::DIN"][::std::mem::offset_of!(gioPort, DIN) - 4usize];
-    ["Offset of field: gioPort::DOUT"][::std::mem::offset_of!(gioPort, DOUT) - 8usize];
-    ["Offset of field: gioPort::DSET"][::std::mem::offset_of!(gioPort, DSET) - 12usize];
-    ["Offset of field: gioPort::DCLR"][::std::mem::offset_of!(gioPort, DCLR) - 16usize];
-    ["Offset of field: gioPort::PDR"][::std::mem::offset_of!(gioPort, PDR) - 20usize];
-    ["Offset of field: gioPort::PULDIS"][::std::mem::offset_of!(gioPort, PULDIS) - 24usize];
-    ["Offset of field: gioPort::PSL"][::std::mem::offset_of!(gioPort, PSL) - 28usize];
+    ["Size of gioPort"][::core::mem::size_of::<gioPort>() - 32usize];
+    ["Alignment of gioPort"][::core::mem::align_of::<gioPort>() - 4usize];
+    ["Offset of field: gioPort::DIR"][::core::mem::offset_of!(gioPort, DIR) - 0usize];
+    ["Offset of field: gioPort::DIN"][::core::mem::offset_of!(gioPort, DIN) - 4usize];
+    ["Offset of field: gioPort::DOUT"][::core::mem::offset_of!(gioPort, DOUT) - 8usize];
+    ["Offset of field: gioPort::DSET"][::core::mem::offset_of!(gioPort, DSET) - 12usize];
+    ["Offset of field: gioPort::DCLR"][::core::mem::offset_of!(gioPort, DCLR) - 16usize];
+    ["Offset of field: gioPort::PDR"][::core::mem::offset_of!(gioPort, PDR) - 20usize];
+    ["Offset of field: gioPort::PULDIS"][::core::mem::offset_of!(gioPort, PULDIS) - 24usize];
+    ["Offset of field: gioPort::PSL"][::core::mem::offset_of!(gioPort, PSL) - 28usize];
 };
 #[doc = " @struct gioPort\n   @brief GIO Port Register Definition\n/\n/** @typedef gioPORT_t\n   @brief GIO Port Register Type Definition\n\n   This type is used to access the GIO Port Registers."]
 pub type gioPORT_t = gioPort;
@@ -327,116 +327,124 @@ pub struct systemBase1 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of systemBase1"][::std::mem::size_of::<systemBase1>() - 252usize];
-    ["Alignment of systemBase1"][::std::mem::align_of::<systemBase1>() - 4usize];
-    ["Offset of field: systemBase1::SYSPC1"][::std::mem::offset_of!(systemBase1, SYSPC1) - 0usize];
-    ["Offset of field: systemBase1::SYSPC2"][::std::mem::offset_of!(systemBase1, SYSPC2) - 4usize];
-    ["Offset of field: systemBase1::SYSPC3"][::std::mem::offset_of!(systemBase1, SYSPC3) - 8usize];
-    ["Offset of field: systemBase1::SYSPC4"][::std::mem::offset_of!(systemBase1, SYSPC4) - 12usize];
-    ["Offset of field: systemBase1::SYSPC5"][::std::mem::offset_of!(systemBase1, SYSPC5) - 16usize];
-    ["Offset of field: systemBase1::SYSPC6"][::std::mem::offset_of!(systemBase1, SYSPC6) - 20usize];
-    ["Offset of field: systemBase1::SYSPC7"][::std::mem::offset_of!(systemBase1, SYSPC7) - 24usize];
-    ["Offset of field: systemBase1::SYSPC8"][::std::mem::offset_of!(systemBase1, SYSPC8) - 28usize];
-    ["Offset of field: systemBase1::SYSPC9"][::std::mem::offset_of!(systemBase1, SYSPC9) - 32usize];
+    ["Size of systemBase1"][::core::mem::size_of::<systemBase1>() - 252usize];
+    ["Alignment of systemBase1"][::core::mem::align_of::<systemBase1>() - 4usize];
+    ["Offset of field: systemBase1::SYSPC1"][::core::mem::offset_of!(systemBase1, SYSPC1) - 0usize];
+    ["Offset of field: systemBase1::SYSPC2"][::core::mem::offset_of!(systemBase1, SYSPC2) - 4usize];
+    ["Offset of field: systemBase1::SYSPC3"][::core::mem::offset_of!(systemBase1, SYSPC3) - 8usize];
+    ["Offset of field: systemBase1::SYSPC4"]
+        [::core::mem::offset_of!(systemBase1, SYSPC4) - 12usize];
+    ["Offset of field: systemBase1::SYSPC5"]
+        [::core::mem::offset_of!(systemBase1, SYSPC5) - 16usize];
+    ["Offset of field: systemBase1::SYSPC6"]
+        [::core::mem::offset_of!(systemBase1, SYSPC6) - 20usize];
+    ["Offset of field: systemBase1::SYSPC7"]
+        [::core::mem::offset_of!(systemBase1, SYSPC7) - 24usize];
+    ["Offset of field: systemBase1::SYSPC8"]
+        [::core::mem::offset_of!(systemBase1, SYSPC8) - 28usize];
+    ["Offset of field: systemBase1::SYSPC9"]
+        [::core::mem::offset_of!(systemBase1, SYSPC9) - 32usize];
     ["Offset of field: systemBase1::SSWPLL1"]
-        [::std::mem::offset_of!(systemBase1, SSWPLL1) - 36usize];
+        [::core::mem::offset_of!(systemBase1, SSWPLL1) - 36usize];
     ["Offset of field: systemBase1::SSWPLL2"]
-        [::std::mem::offset_of!(systemBase1, SSWPLL2) - 40usize];
+        [::core::mem::offset_of!(systemBase1, SSWPLL2) - 40usize];
     ["Offset of field: systemBase1::SSWPLL3"]
-        [::std::mem::offset_of!(systemBase1, SSWPLL3) - 44usize];
-    ["Offset of field: systemBase1::CSDIS"][::std::mem::offset_of!(systemBase1, CSDIS) - 48usize];
+        [::core::mem::offset_of!(systemBase1, SSWPLL3) - 44usize];
+    ["Offset of field: systemBase1::CSDIS"][::core::mem::offset_of!(systemBase1, CSDIS) - 48usize];
     ["Offset of field: systemBase1::CSDISSET"]
-        [::std::mem::offset_of!(systemBase1, CSDISSET) - 52usize];
+        [::core::mem::offset_of!(systemBase1, CSDISSET) - 52usize];
     ["Offset of field: systemBase1::CSDISCLR"]
-        [::std::mem::offset_of!(systemBase1, CSDISCLR) - 56usize];
-    ["Offset of field: systemBase1::CDDIS"][::std::mem::offset_of!(systemBase1, CDDIS) - 60usize];
+        [::core::mem::offset_of!(systemBase1, CSDISCLR) - 56usize];
+    ["Offset of field: systemBase1::CDDIS"][::core::mem::offset_of!(systemBase1, CDDIS) - 60usize];
     ["Offset of field: systemBase1::CDDISSET"]
-        [::std::mem::offset_of!(systemBase1, CDDISSET) - 64usize];
+        [::core::mem::offset_of!(systemBase1, CDDISSET) - 64usize];
     ["Offset of field: systemBase1::CDDISCLR"]
-        [::std::mem::offset_of!(systemBase1, CDDISCLR) - 68usize];
-    ["Offset of field: systemBase1::GHVSRC"][::std::mem::offset_of!(systemBase1, GHVSRC) - 72usize];
+        [::core::mem::offset_of!(systemBase1, CDDISCLR) - 68usize];
+    ["Offset of field: systemBase1::GHVSRC"]
+        [::core::mem::offset_of!(systemBase1, GHVSRC) - 72usize];
     ["Offset of field: systemBase1::VCLKASRC"]
-        [::std::mem::offset_of!(systemBase1, VCLKASRC) - 76usize];
+        [::core::mem::offset_of!(systemBase1, VCLKASRC) - 76usize];
     ["Offset of field: systemBase1::RCLKSRC"]
-        [::std::mem::offset_of!(systemBase1, RCLKSRC) - 80usize];
+        [::core::mem::offset_of!(systemBase1, RCLKSRC) - 80usize];
     ["Offset of field: systemBase1::CSVSTAT"]
-        [::std::mem::offset_of!(systemBase1, CSVSTAT) - 84usize];
-    ["Offset of field: systemBase1::MSTGCR"][::std::mem::offset_of!(systemBase1, MSTGCR) - 88usize];
+        [::core::mem::offset_of!(systemBase1, CSVSTAT) - 84usize];
+    ["Offset of field: systemBase1::MSTGCR"]
+        [::core::mem::offset_of!(systemBase1, MSTGCR) - 88usize];
     ["Offset of field: systemBase1::MINITGCR"]
-        [::std::mem::offset_of!(systemBase1, MINITGCR) - 92usize];
+        [::core::mem::offset_of!(systemBase1, MINITGCR) - 92usize];
     ["Offset of field: systemBase1::MSINENA"]
-        [::std::mem::offset_of!(systemBase1, MSINENA) - 96usize];
+        [::core::mem::offset_of!(systemBase1, MSINENA) - 96usize];
     ["Offset of field: systemBase1::MSTFAIL"]
-        [::std::mem::offset_of!(systemBase1, MSTFAIL) - 100usize];
+        [::core::mem::offset_of!(systemBase1, MSTFAIL) - 100usize];
     ["Offset of field: systemBase1::MSTCGSTAT"]
-        [::std::mem::offset_of!(systemBase1, MSTCGSTAT) - 104usize];
+        [::core::mem::offset_of!(systemBase1, MSTCGSTAT) - 104usize];
     ["Offset of field: systemBase1::MINISTAT"]
-        [::std::mem::offset_of!(systemBase1, MINISTAT) - 108usize];
+        [::core::mem::offset_of!(systemBase1, MINISTAT) - 108usize];
     ["Offset of field: systemBase1::PLLCTL1"]
-        [::std::mem::offset_of!(systemBase1, PLLCTL1) - 112usize];
+        [::core::mem::offset_of!(systemBase1, PLLCTL1) - 112usize];
     ["Offset of field: systemBase1::PLLCTL2"]
-        [::std::mem::offset_of!(systemBase1, PLLCTL2) - 116usize];
+        [::core::mem::offset_of!(systemBase1, PLLCTL2) - 116usize];
     ["Offset of field: systemBase1::SYSPC10"]
-        [::std::mem::offset_of!(systemBase1, SYSPC10) - 120usize];
+        [::core::mem::offset_of!(systemBase1, SYSPC10) - 120usize];
     ["Offset of field: systemBase1::DIEIDL"]
-        [::std::mem::offset_of!(systemBase1, DIEIDL) - 124usize];
+        [::core::mem::offset_of!(systemBase1, DIEIDL) - 124usize];
     ["Offset of field: systemBase1::DIEIDH"]
-        [::std::mem::offset_of!(systemBase1, DIEIDH) - 128usize];
-    ["Offset of field: systemBase1::VRCTL"][::std::mem::offset_of!(systemBase1, VRCTL) - 132usize];
+        [::core::mem::offset_of!(systemBase1, DIEIDH) - 128usize];
+    ["Offset of field: systemBase1::VRCTL"][::core::mem::offset_of!(systemBase1, VRCTL) - 132usize];
     ["Offset of field: systemBase1::LPOMONCTL"]
-        [::std::mem::offset_of!(systemBase1, LPOMONCTL) - 136usize];
+        [::core::mem::offset_of!(systemBase1, LPOMONCTL) - 136usize];
     ["Offset of field: systemBase1::CLKTEST"]
-        [::std::mem::offset_of!(systemBase1, CLKTEST) - 140usize];
+        [::core::mem::offset_of!(systemBase1, CLKTEST) - 140usize];
     ["Offset of field: systemBase1::DFTCTRLREG1"]
-        [::std::mem::offset_of!(systemBase1, DFTCTRLREG1) - 144usize];
+        [::core::mem::offset_of!(systemBase1, DFTCTRLREG1) - 144usize];
     ["Offset of field: systemBase1::DFTCTRLREG2"]
-        [::std::mem::offset_of!(systemBase1, DFTCTRLREG2) - 148usize];
-    ["Offset of field: systemBase1::rsvd1"][::std::mem::offset_of!(systemBase1, rsvd1) - 152usize];
-    ["Offset of field: systemBase1::rsvd2"][::std::mem::offset_of!(systemBase1, rsvd2) - 156usize];
+        [::core::mem::offset_of!(systemBase1, DFTCTRLREG2) - 148usize];
+    ["Offset of field: systemBase1::rsvd1"][::core::mem::offset_of!(systemBase1, rsvd1) - 152usize];
+    ["Offset of field: systemBase1::rsvd2"][::core::mem::offset_of!(systemBase1, rsvd2) - 156usize];
     ["Offset of field: systemBase1::GPREG1"]
-        [::std::mem::offset_of!(systemBase1, GPREG1) - 160usize];
+        [::core::mem::offset_of!(systemBase1, GPREG1) - 160usize];
     ["Offset of field: systemBase1::BTRMSEL"]
-        [::std::mem::offset_of!(systemBase1, BTRMSEL) - 164usize];
+        [::core::mem::offset_of!(systemBase1, BTRMSEL) - 164usize];
     ["Offset of field: systemBase1::IMPFASTS"]
-        [::std::mem::offset_of!(systemBase1, IMPFASTS) - 168usize];
+        [::core::mem::offset_of!(systemBase1, IMPFASTS) - 168usize];
     ["Offset of field: systemBase1::IMPFTADD"]
-        [::std::mem::offset_of!(systemBase1, IMPFTADD) - 172usize];
+        [::core::mem::offset_of!(systemBase1, IMPFTADD) - 172usize];
     ["Offset of field: systemBase1::SSISR1"]
-        [::std::mem::offset_of!(systemBase1, SSISR1) - 176usize];
+        [::core::mem::offset_of!(systemBase1, SSISR1) - 176usize];
     ["Offset of field: systemBase1::SSISR2"]
-        [::std::mem::offset_of!(systemBase1, SSISR2) - 180usize];
+        [::core::mem::offset_of!(systemBase1, SSISR2) - 180usize];
     ["Offset of field: systemBase1::SSISR3"]
-        [::std::mem::offset_of!(systemBase1, SSISR3) - 184usize];
+        [::core::mem::offset_of!(systemBase1, SSISR3) - 184usize];
     ["Offset of field: systemBase1::SSISR4"]
-        [::std::mem::offset_of!(systemBase1, SSISR4) - 188usize];
+        [::core::mem::offset_of!(systemBase1, SSISR4) - 188usize];
     ["Offset of field: systemBase1::RAMGCR"]
-        [::std::mem::offset_of!(systemBase1, RAMGCR) - 192usize];
+        [::core::mem::offset_of!(systemBase1, RAMGCR) - 192usize];
     ["Offset of field: systemBase1::BMMCR1"]
-        [::std::mem::offset_of!(systemBase1, BMMCR1) - 196usize];
+        [::core::mem::offset_of!(systemBase1, BMMCR1) - 196usize];
     ["Offset of field: systemBase1::BMMCR2"]
-        [::std::mem::offset_of!(systemBase1, BMMCR2) - 200usize];
+        [::core::mem::offset_of!(systemBase1, BMMCR2) - 200usize];
     ["Offset of field: systemBase1::CPURSTCR"]
-        [::std::mem::offset_of!(systemBase1, CPURSTCR) - 204usize];
+        [::core::mem::offset_of!(systemBase1, CPURSTCR) - 204usize];
     ["Offset of field: systemBase1::CLKCNTL"]
-        [::std::mem::offset_of!(systemBase1, CLKCNTL) - 208usize];
+        [::core::mem::offset_of!(systemBase1, CLKCNTL) - 208usize];
     ["Offset of field: systemBase1::ECPCNTL"]
-        [::std::mem::offset_of!(systemBase1, ECPCNTL) - 212usize];
+        [::core::mem::offset_of!(systemBase1, ECPCNTL) - 212usize];
     ["Offset of field: systemBase1::DSPGCR"]
-        [::std::mem::offset_of!(systemBase1, DSPGCR) - 216usize];
+        [::core::mem::offset_of!(systemBase1, DSPGCR) - 216usize];
     ["Offset of field: systemBase1::DEVCR1"]
-        [::std::mem::offset_of!(systemBase1, DEVCR1) - 220usize];
+        [::core::mem::offset_of!(systemBase1, DEVCR1) - 220usize];
     ["Offset of field: systemBase1::SYSECR"]
-        [::std::mem::offset_of!(systemBase1, SYSECR) - 224usize];
+        [::core::mem::offset_of!(systemBase1, SYSECR) - 224usize];
     ["Offset of field: systemBase1::SYSESR"]
-        [::std::mem::offset_of!(systemBase1, SYSESR) - 228usize];
+        [::core::mem::offset_of!(systemBase1, SYSESR) - 228usize];
     ["Offset of field: systemBase1::SYSTASR"]
-        [::std::mem::offset_of!(systemBase1, SYSTASR) - 232usize];
+        [::core::mem::offset_of!(systemBase1, SYSTASR) - 232usize];
     ["Offset of field: systemBase1::GBLSTAT"]
-        [::std::mem::offset_of!(systemBase1, GBLSTAT) - 236usize];
-    ["Offset of field: systemBase1::DEV"][::std::mem::offset_of!(systemBase1, DEV) - 240usize];
+        [::core::mem::offset_of!(systemBase1, GBLSTAT) - 236usize];
+    ["Offset of field: systemBase1::DEV"][::core::mem::offset_of!(systemBase1, DEV) - 240usize];
     ["Offset of field: systemBase1::SSIVEC"]
-        [::std::mem::offset_of!(systemBase1, SSIVEC) - 244usize];
-    ["Offset of field: systemBase1::SSIF"][::std::mem::offset_of!(systemBase1, SSIF) - 248usize];
+        [::core::mem::offset_of!(systemBase1, SSIVEC) - 244usize];
+    ["Offset of field: systemBase1::SSIF"][::core::mem::offset_of!(systemBase1, SSIF) - 248usize];
 };
 #[doc = " @struct systemBase1\n   @brief System Register Frame 1 Definition\n\n   This type is used to access the System 1 Registers.\n/\n/** @typedef systemBASE1_t\n   @brief System Register Frame 1 Type Definition\n\n   This type is used to access the System 1 Registers."]
 pub type systemBASE1_t = systemBase1;
@@ -463,35 +471,35 @@ pub struct systemBase2 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of systemBase2"][::std::mem::size_of::<systemBase2>() - 256usize];
-    ["Alignment of systemBase2"][::std::mem::align_of::<systemBase2>() - 4usize];
+    ["Size of systemBase2"][::core::mem::size_of::<systemBase2>() - 256usize];
+    ["Alignment of systemBase2"][::core::mem::align_of::<systemBase2>() - 4usize];
     ["Offset of field: systemBase2::PLLCTL3"]
-        [::std::mem::offset_of!(systemBase2, PLLCTL3) - 0usize];
-    ["Offset of field: systemBase2::rsvd1"][::std::mem::offset_of!(systemBase2, rsvd1) - 4usize];
+        [::core::mem::offset_of!(systemBase2, PLLCTL3) - 0usize];
+    ["Offset of field: systemBase2::rsvd1"][::core::mem::offset_of!(systemBase2, rsvd1) - 4usize];
     ["Offset of field: systemBase2::STCCLKDIV"]
-        [::std::mem::offset_of!(systemBase2, STCCLKDIV) - 8usize];
-    ["Offset of field: systemBase2::rsvd2"][::std::mem::offset_of!(systemBase2, rsvd2) - 12usize];
+        [::core::mem::offset_of!(systemBase2, STCCLKDIV) - 8usize];
+    ["Offset of field: systemBase2::rsvd2"][::core::mem::offset_of!(systemBase2, rsvd2) - 12usize];
     ["Offset of field: systemBase2::ECPCNTRL0"]
-        [::std::mem::offset_of!(systemBase2, ECPCNTRL0) - 36usize];
-    ["Offset of field: systemBase2::rsvd3"][::std::mem::offset_of!(systemBase2, rsvd3) - 40usize];
+        [::core::mem::offset_of!(systemBase2, ECPCNTRL0) - 36usize];
+    ["Offset of field: systemBase2::rsvd3"][::core::mem::offset_of!(systemBase2, rsvd3) - 40usize];
     ["Offset of field: systemBase2::CLK2CNTL"]
-        [::std::mem::offset_of!(systemBase2, CLK2CNTL) - 60usize];
+        [::core::mem::offset_of!(systemBase2, CLK2CNTL) - 60usize];
     ["Offset of field: systemBase2::VCLKACON1"]
-        [::std::mem::offset_of!(systemBase2, VCLKACON1) - 64usize];
-    ["Offset of field: systemBase2::rsvd4"][::std::mem::offset_of!(systemBase2, rsvd4) - 68usize];
+        [::core::mem::offset_of!(systemBase2, VCLKACON1) - 64usize];
+    ["Offset of field: systemBase2::rsvd4"][::core::mem::offset_of!(systemBase2, rsvd4) - 68usize];
     ["Offset of field: systemBase2::CLKSLIP"]
-        [::std::mem::offset_of!(systemBase2, CLKSLIP) - 112usize];
-    ["Offset of field: systemBase2::rsvd5"][::std::mem::offset_of!(systemBase2, rsvd5) - 116usize];
+        [::core::mem::offset_of!(systemBase2, CLKSLIP) - 112usize];
+    ["Offset of field: systemBase2::rsvd5"][::core::mem::offset_of!(systemBase2, rsvd5) - 116usize];
     ["Offset of field: systemBase2::EFC_CTLEN"]
-        [::std::mem::offset_of!(systemBase2, EFC_CTLEN) - 236usize];
+        [::core::mem::offset_of!(systemBase2, EFC_CTLEN) - 236usize];
     ["Offset of field: systemBase2::DIEIDL_REG0"]
-        [::std::mem::offset_of!(systemBase2, DIEIDL_REG0) - 240usize];
+        [::core::mem::offset_of!(systemBase2, DIEIDL_REG0) - 240usize];
     ["Offset of field: systemBase2::DIEIDH_REG1"]
-        [::std::mem::offset_of!(systemBase2, DIEIDH_REG1) - 244usize];
+        [::core::mem::offset_of!(systemBase2, DIEIDH_REG1) - 244usize];
     ["Offset of field: systemBase2::DIEIDL_REG2"]
-        [::std::mem::offset_of!(systemBase2, DIEIDL_REG2) - 248usize];
+        [::core::mem::offset_of!(systemBase2, DIEIDL_REG2) - 248usize];
     ["Offset of field: systemBase2::DIEIDH_REG3"]
-        [::std::mem::offset_of!(systemBase2, DIEIDH_REG3) - 252usize];
+        [::core::mem::offset_of!(systemBase2, DIEIDH_REG3) - 252usize];
 };
 #[doc = " @struct systemBase2\n   @brief System Register Frame 2 Definition\n\n   This type is used to access the System 2 Registers.\n/\n/** @typedef systemBASE2_t\n   @brief System Register Frame 2 Type Definition\n\n   This type is used to access the System 2 Registers."]
 pub type systemBASE2_t = systemBase2;

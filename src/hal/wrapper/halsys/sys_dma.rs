@@ -77,38 +77,38 @@ pub const ADDR_OFFSET: u32 = 3;
 pub const INTERRUPT_ENABLE: u32 = 1;
 pub const INTERRUPT_DISABLE: u32 = 0;
 pub const DMA_GCTRL_BUSBUSY: u32 = 16384;
-pub type __int8_t = ::std::os::raw::c_schar;
-pub type __uint8_t = ::std::os::raw::c_uchar;
-pub type __int16_t = ::std::os::raw::c_short;
-pub type __uint16_t = ::std::os::raw::c_ushort;
-pub type __int32_t = ::std::os::raw::c_int;
-pub type __uint32_t = ::std::os::raw::c_uint;
-pub type __int64_t = ::std::os::raw::c_longlong;
-pub type __uint64_t = ::std::os::raw::c_ulonglong;
-pub type __int_least8_t = ::std::os::raw::c_schar;
-pub type __uint_least8_t = ::std::os::raw::c_uchar;
-pub type __int_least16_t = ::std::os::raw::c_short;
-pub type __uint_least16_t = ::std::os::raw::c_ushort;
-pub type __int_least32_t = ::std::os::raw::c_int;
-pub type __uint_least32_t = ::std::os::raw::c_uint;
-pub type __int_least64_t = ::std::os::raw::c_longlong;
-pub type __uint_least64_t = ::std::os::raw::c_ulonglong;
-pub type __int_fast8_t = ::std::os::raw::c_schar;
-pub type __uint_fast8_t = ::std::os::raw::c_uchar;
-pub type __int_fast16_t = ::std::os::raw::c_short;
-pub type __uint_fast16_t = ::std::os::raw::c_ushort;
-pub type __int_fast32_t = ::std::os::raw::c_int;
-pub type __uint_fast32_t = ::std::os::raw::c_uint;
-pub type __int_fast64_t = ::std::os::raw::c_longlong;
-pub type __uint_fast64_t = ::std::os::raw::c_ulonglong;
-pub type __intmax_t = ::std::os::raw::c_longlong;
-pub type __uintmax_t = ::std::os::raw::c_ulonglong;
-pub type __intptr_t = ::std::os::raw::c_int;
-pub type __uintptr_t = ::std::os::raw::c_uint;
-pub type __ptrdiff_t = ::std::os::raw::c_int;
-pub type __wchar_t = ::std::os::raw::c_uint;
-pub type __char16_t = ::std::os::raw::c_ushort;
-pub type __char32_t = ::std::os::raw::c_uint;
+pub type __int8_t = ::core::ffi::c_schar;
+pub type __uint8_t = ::core::ffi::c_uchar;
+pub type __int16_t = ::core::ffi::c_short;
+pub type __uint16_t = ::core::ffi::c_ushort;
+pub type __int32_t = ::core::ffi::c_int;
+pub type __uint32_t = ::core::ffi::c_uint;
+pub type __int64_t = ::core::ffi::c_longlong;
+pub type __uint64_t = ::core::ffi::c_ulonglong;
+pub type __int_least8_t = ::core::ffi::c_schar;
+pub type __uint_least8_t = ::core::ffi::c_uchar;
+pub type __int_least16_t = ::core::ffi::c_short;
+pub type __uint_least16_t = ::core::ffi::c_ushort;
+pub type __int_least32_t = ::core::ffi::c_int;
+pub type __uint_least32_t = ::core::ffi::c_uint;
+pub type __int_least64_t = ::core::ffi::c_longlong;
+pub type __uint_least64_t = ::core::ffi::c_ulonglong;
+pub type __int_fast8_t = ::core::ffi::c_schar;
+pub type __uint_fast8_t = ::core::ffi::c_uchar;
+pub type __int_fast16_t = ::core::ffi::c_short;
+pub type __uint_fast16_t = ::core::ffi::c_ushort;
+pub type __int_fast32_t = ::core::ffi::c_int;
+pub type __uint_fast32_t = ::core::ffi::c_uint;
+pub type __int_fast64_t = ::core::ffi::c_longlong;
+pub type __uint_fast64_t = ::core::ffi::c_ulonglong;
+pub type __intmax_t = ::core::ffi::c_longlong;
+pub type __uintmax_t = ::core::ffi::c_ulonglong;
+pub type __intptr_t = ::core::ffi::c_int;
+pub type __uintptr_t = ::core::ffi::c_uint;
+pub type __ptrdiff_t = ::core::ffi::c_int;
+pub type __wchar_t = ::core::ffi::c_uint;
+pub type __char16_t = ::core::ffi::c_ushort;
+pub type __char32_t = ::core::ffi::c_uint;
 pub type intmax_t = __intmax_t;
 pub type uintmax_t = __uintmax_t;
 pub type int_least8_t = __int_least8_t;
@@ -151,33 +151,33 @@ pub struct Std_VersionInfoType {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of Std_VersionInfoType"][::std::mem::size_of::<Std_VersionInfoType>() - 8usize];
-    ["Alignment of Std_VersionInfoType"][::std::mem::align_of::<Std_VersionInfoType>() - 2usize];
+    ["Size of Std_VersionInfoType"][::core::mem::size_of::<Std_VersionInfoType>() - 8usize];
+    ["Alignment of Std_VersionInfoType"][::core::mem::align_of::<Std_VersionInfoType>() - 2usize];
     ["Offset of field: Std_VersionInfoType::vendorID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
     ["Offset of field: Std_VersionInfoType::moduleID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
     ["Offset of field: Std_VersionInfoType::instanceID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
     ["Offset of field: Std_VersionInfoType::sw_major_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
     ["Offset of field: Std_VersionInfoType::sw_minor_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
     ["Offset of field: Std_VersionInfoType::sw_patch_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
 };
-pub type StatusType = ::std::os::raw::c_uchar;
+pub type StatusType = ::core::ffi::c_uchar;
 pub type tBoolean = boolean;
 pub const loopBackType_Digital_Lbk: loopBackType = 0;
 pub const loopBackType_Analog_Lbk: loopBackType = 1;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
-pub type loopBackType = ::std::os::raw::c_uint;
+pub type loopBackType = ::core::ffi::c_uint;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
 pub use self::loopBackType as loopBackType_t;
 pub const config_value_type_InitialValue: config_value_type = 0;
 pub const config_value_type_CurrentValue: config_value_type = 1;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
-pub type config_value_type = ::std::os::raw::c_uint;
+pub type config_value_type = ::core::ffi::c_uint;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
 pub use self::config_value_type as config_value_type_t;
 #[doc = " @struct dmaBase\n   @brief DMA Register Frame Definition\n\n   This type is used to access the DMA Registers.\n/\n/** @struct dmaBASE_t\n   @brief DMA Register Definition\n\n   This structure is used to access the DMA module egisters."]
@@ -376,127 +376,127 @@ pub struct dmaBase__bindgen_ty_1 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of dmaBase__bindgen_ty_1"][::std::mem::size_of::<dmaBase__bindgen_ty_1>() - 8usize];
+    ["Size of dmaBase__bindgen_ty_1"][::core::mem::size_of::<dmaBase__bindgen_ty_1>() - 8usize];
     ["Alignment of dmaBase__bindgen_ty_1"]
-        [::std::mem::align_of::<dmaBase__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<dmaBase__bindgen_ty_1>() - 4usize];
     ["Offset of field: dmaBase__bindgen_ty_1::STARTADD"]
-        [::std::mem::offset_of!(dmaBase__bindgen_ty_1, STARTADD) - 0usize];
+        [::core::mem::offset_of!(dmaBase__bindgen_ty_1, STARTADD) - 0usize];
     ["Offset of field: dmaBase__bindgen_ty_1::ENDADD"]
-        [::std::mem::offset_of!(dmaBase__bindgen_ty_1, ENDADD) - 4usize];
+        [::core::mem::offset_of!(dmaBase__bindgen_ty_1, ENDADD) - 4usize];
 };
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of dmaBase"][::std::mem::size_of::<dmaBase>() - 472usize];
-    ["Alignment of dmaBase"][::std::mem::align_of::<dmaBase>() - 4usize];
-    ["Offset of field: dmaBase::GCTRL"][::std::mem::offset_of!(dmaBase, GCTRL) - 0usize];
-    ["Offset of field: dmaBase::PEND"][::std::mem::offset_of!(dmaBase, PEND) - 4usize];
-    ["Offset of field: dmaBase::FBREG"][::std::mem::offset_of!(dmaBase, FBREG) - 8usize];
-    ["Offset of field: dmaBase::DMASTAT"][::std::mem::offset_of!(dmaBase, DMASTAT) - 12usize];
-    ["Offset of field: dmaBase::rsvd1"][::std::mem::offset_of!(dmaBase, rsvd1) - 16usize];
-    ["Offset of field: dmaBase::HWCHENAS"][::std::mem::offset_of!(dmaBase, HWCHENAS) - 20usize];
-    ["Offset of field: dmaBase::rsvd2"][::std::mem::offset_of!(dmaBase, rsvd2) - 24usize];
-    ["Offset of field: dmaBase::HWCHENAR"][::std::mem::offset_of!(dmaBase, HWCHENAR) - 28usize];
-    ["Offset of field: dmaBase::rsvd3"][::std::mem::offset_of!(dmaBase, rsvd3) - 32usize];
-    ["Offset of field: dmaBase::SWCHENAS"][::std::mem::offset_of!(dmaBase, SWCHENAS) - 36usize];
-    ["Offset of field: dmaBase::rsvd4"][::std::mem::offset_of!(dmaBase, rsvd4) - 40usize];
-    ["Offset of field: dmaBase::SWCHENAR"][::std::mem::offset_of!(dmaBase, SWCHENAR) - 44usize];
-    ["Offset of field: dmaBase::rsvd5"][::std::mem::offset_of!(dmaBase, rsvd5) - 48usize];
-    ["Offset of field: dmaBase::CHPRIOS"][::std::mem::offset_of!(dmaBase, CHPRIOS) - 52usize];
-    ["Offset of field: dmaBase::rsvd6"][::std::mem::offset_of!(dmaBase, rsvd6) - 56usize];
-    ["Offset of field: dmaBase::CHPRIOR"][::std::mem::offset_of!(dmaBase, CHPRIOR) - 60usize];
-    ["Offset of field: dmaBase::rsvd7"][::std::mem::offset_of!(dmaBase, rsvd7) - 64usize];
-    ["Offset of field: dmaBase::GCHIENAS"][::std::mem::offset_of!(dmaBase, GCHIENAS) - 68usize];
-    ["Offset of field: dmaBase::rsvd8"][::std::mem::offset_of!(dmaBase, rsvd8) - 72usize];
-    ["Offset of field: dmaBase::GCHIENAR"][::std::mem::offset_of!(dmaBase, GCHIENAR) - 76usize];
-    ["Offset of field: dmaBase::rsvd9"][::std::mem::offset_of!(dmaBase, rsvd9) - 80usize];
-    ["Offset of field: dmaBase::DREQASI"][::std::mem::offset_of!(dmaBase, DREQASI) - 84usize];
-    ["Offset of field: dmaBase::rsvd10"][::std::mem::offset_of!(dmaBase, rsvd10) - 116usize];
-    ["Offset of field: dmaBase::PAR"][::std::mem::offset_of!(dmaBase, PAR) - 148usize];
-    ["Offset of field: dmaBase::rsvd11"][::std::mem::offset_of!(dmaBase, rsvd11) - 164usize];
-    ["Offset of field: dmaBase::FTCMAP"][::std::mem::offset_of!(dmaBase, FTCMAP) - 180usize];
-    ["Offset of field: dmaBase::rsvd12"][::std::mem::offset_of!(dmaBase, rsvd12) - 184usize];
-    ["Offset of field: dmaBase::LFSMAP"][::std::mem::offset_of!(dmaBase, LFSMAP) - 188usize];
-    ["Offset of field: dmaBase::rsvd13"][::std::mem::offset_of!(dmaBase, rsvd13) - 192usize];
-    ["Offset of field: dmaBase::HBCMAP"][::std::mem::offset_of!(dmaBase, HBCMAP) - 196usize];
-    ["Offset of field: dmaBase::rsvd14"][::std::mem::offset_of!(dmaBase, rsvd14) - 200usize];
-    ["Offset of field: dmaBase::BTCMAP"][::std::mem::offset_of!(dmaBase, BTCMAP) - 204usize];
-    ["Offset of field: dmaBase::rsvd15"][::std::mem::offset_of!(dmaBase, rsvd15) - 208usize];
-    ["Offset of field: dmaBase::BERMAP"][::std::mem::offset_of!(dmaBase, BERMAP) - 212usize];
-    ["Offset of field: dmaBase::rsvd16"][::std::mem::offset_of!(dmaBase, rsvd16) - 216usize];
+    ["Size of dmaBase"][::core::mem::size_of::<dmaBase>() - 472usize];
+    ["Alignment of dmaBase"][::core::mem::align_of::<dmaBase>() - 4usize];
+    ["Offset of field: dmaBase::GCTRL"][::core::mem::offset_of!(dmaBase, GCTRL) - 0usize];
+    ["Offset of field: dmaBase::PEND"][::core::mem::offset_of!(dmaBase, PEND) - 4usize];
+    ["Offset of field: dmaBase::FBREG"][::core::mem::offset_of!(dmaBase, FBREG) - 8usize];
+    ["Offset of field: dmaBase::DMASTAT"][::core::mem::offset_of!(dmaBase, DMASTAT) - 12usize];
+    ["Offset of field: dmaBase::rsvd1"][::core::mem::offset_of!(dmaBase, rsvd1) - 16usize];
+    ["Offset of field: dmaBase::HWCHENAS"][::core::mem::offset_of!(dmaBase, HWCHENAS) - 20usize];
+    ["Offset of field: dmaBase::rsvd2"][::core::mem::offset_of!(dmaBase, rsvd2) - 24usize];
+    ["Offset of field: dmaBase::HWCHENAR"][::core::mem::offset_of!(dmaBase, HWCHENAR) - 28usize];
+    ["Offset of field: dmaBase::rsvd3"][::core::mem::offset_of!(dmaBase, rsvd3) - 32usize];
+    ["Offset of field: dmaBase::SWCHENAS"][::core::mem::offset_of!(dmaBase, SWCHENAS) - 36usize];
+    ["Offset of field: dmaBase::rsvd4"][::core::mem::offset_of!(dmaBase, rsvd4) - 40usize];
+    ["Offset of field: dmaBase::SWCHENAR"][::core::mem::offset_of!(dmaBase, SWCHENAR) - 44usize];
+    ["Offset of field: dmaBase::rsvd5"][::core::mem::offset_of!(dmaBase, rsvd5) - 48usize];
+    ["Offset of field: dmaBase::CHPRIOS"][::core::mem::offset_of!(dmaBase, CHPRIOS) - 52usize];
+    ["Offset of field: dmaBase::rsvd6"][::core::mem::offset_of!(dmaBase, rsvd6) - 56usize];
+    ["Offset of field: dmaBase::CHPRIOR"][::core::mem::offset_of!(dmaBase, CHPRIOR) - 60usize];
+    ["Offset of field: dmaBase::rsvd7"][::core::mem::offset_of!(dmaBase, rsvd7) - 64usize];
+    ["Offset of field: dmaBase::GCHIENAS"][::core::mem::offset_of!(dmaBase, GCHIENAS) - 68usize];
+    ["Offset of field: dmaBase::rsvd8"][::core::mem::offset_of!(dmaBase, rsvd8) - 72usize];
+    ["Offset of field: dmaBase::GCHIENAR"][::core::mem::offset_of!(dmaBase, GCHIENAR) - 76usize];
+    ["Offset of field: dmaBase::rsvd9"][::core::mem::offset_of!(dmaBase, rsvd9) - 80usize];
+    ["Offset of field: dmaBase::DREQASI"][::core::mem::offset_of!(dmaBase, DREQASI) - 84usize];
+    ["Offset of field: dmaBase::rsvd10"][::core::mem::offset_of!(dmaBase, rsvd10) - 116usize];
+    ["Offset of field: dmaBase::PAR"][::core::mem::offset_of!(dmaBase, PAR) - 148usize];
+    ["Offset of field: dmaBase::rsvd11"][::core::mem::offset_of!(dmaBase, rsvd11) - 164usize];
+    ["Offset of field: dmaBase::FTCMAP"][::core::mem::offset_of!(dmaBase, FTCMAP) - 180usize];
+    ["Offset of field: dmaBase::rsvd12"][::core::mem::offset_of!(dmaBase, rsvd12) - 184usize];
+    ["Offset of field: dmaBase::LFSMAP"][::core::mem::offset_of!(dmaBase, LFSMAP) - 188usize];
+    ["Offset of field: dmaBase::rsvd13"][::core::mem::offset_of!(dmaBase, rsvd13) - 192usize];
+    ["Offset of field: dmaBase::HBCMAP"][::core::mem::offset_of!(dmaBase, HBCMAP) - 196usize];
+    ["Offset of field: dmaBase::rsvd14"][::core::mem::offset_of!(dmaBase, rsvd14) - 200usize];
+    ["Offset of field: dmaBase::BTCMAP"][::core::mem::offset_of!(dmaBase, BTCMAP) - 204usize];
+    ["Offset of field: dmaBase::rsvd15"][::core::mem::offset_of!(dmaBase, rsvd15) - 208usize];
+    ["Offset of field: dmaBase::BERMAP"][::core::mem::offset_of!(dmaBase, BERMAP) - 212usize];
+    ["Offset of field: dmaBase::rsvd16"][::core::mem::offset_of!(dmaBase, rsvd16) - 216usize];
     ["Offset of field: dmaBase::FTCINTENAS"]
-        [::std::mem::offset_of!(dmaBase, FTCINTENAS) - 220usize];
-    ["Offset of field: dmaBase::rsvd17"][::std::mem::offset_of!(dmaBase, rsvd17) - 224usize];
+        [::core::mem::offset_of!(dmaBase, FTCINTENAS) - 220usize];
+    ["Offset of field: dmaBase::rsvd17"][::core::mem::offset_of!(dmaBase, rsvd17) - 224usize];
     ["Offset of field: dmaBase::FTCINTENAR"]
-        [::std::mem::offset_of!(dmaBase, FTCINTENAR) - 228usize];
-    ["Offset of field: dmaBase::rsvd18"][::std::mem::offset_of!(dmaBase, rsvd18) - 232usize];
+        [::core::mem::offset_of!(dmaBase, FTCINTENAR) - 228usize];
+    ["Offset of field: dmaBase::rsvd18"][::core::mem::offset_of!(dmaBase, rsvd18) - 232usize];
     ["Offset of field: dmaBase::LFSINTENAS"]
-        [::std::mem::offset_of!(dmaBase, LFSINTENAS) - 236usize];
-    ["Offset of field: dmaBase::rsvd19"][::std::mem::offset_of!(dmaBase, rsvd19) - 240usize];
+        [::core::mem::offset_of!(dmaBase, LFSINTENAS) - 236usize];
+    ["Offset of field: dmaBase::rsvd19"][::core::mem::offset_of!(dmaBase, rsvd19) - 240usize];
     ["Offset of field: dmaBase::LFSINTENAR"]
-        [::std::mem::offset_of!(dmaBase, LFSINTENAR) - 244usize];
-    ["Offset of field: dmaBase::rsvd20"][::std::mem::offset_of!(dmaBase, rsvd20) - 248usize];
+        [::core::mem::offset_of!(dmaBase, LFSINTENAR) - 244usize];
+    ["Offset of field: dmaBase::rsvd20"][::core::mem::offset_of!(dmaBase, rsvd20) - 248usize];
     ["Offset of field: dmaBase::HBCINTENAS"]
-        [::std::mem::offset_of!(dmaBase, HBCINTENAS) - 252usize];
-    ["Offset of field: dmaBase::rsvd21"][::std::mem::offset_of!(dmaBase, rsvd21) - 256usize];
+        [::core::mem::offset_of!(dmaBase, HBCINTENAS) - 252usize];
+    ["Offset of field: dmaBase::rsvd21"][::core::mem::offset_of!(dmaBase, rsvd21) - 256usize];
     ["Offset of field: dmaBase::HBCINTENAR"]
-        [::std::mem::offset_of!(dmaBase, HBCINTENAR) - 260usize];
-    ["Offset of field: dmaBase::rsvd22"][::std::mem::offset_of!(dmaBase, rsvd22) - 264usize];
+        [::core::mem::offset_of!(dmaBase, HBCINTENAR) - 260usize];
+    ["Offset of field: dmaBase::rsvd22"][::core::mem::offset_of!(dmaBase, rsvd22) - 264usize];
     ["Offset of field: dmaBase::BTCINTENAS"]
-        [::std::mem::offset_of!(dmaBase, BTCINTENAS) - 268usize];
-    ["Offset of field: dmaBase::rsvd23"][::std::mem::offset_of!(dmaBase, rsvd23) - 272usize];
+        [::core::mem::offset_of!(dmaBase, BTCINTENAS) - 268usize];
+    ["Offset of field: dmaBase::rsvd23"][::core::mem::offset_of!(dmaBase, rsvd23) - 272usize];
     ["Offset of field: dmaBase::BTCINTENAR"]
-        [::std::mem::offset_of!(dmaBase, BTCINTENAR) - 276usize];
-    ["Offset of field: dmaBase::rsvd24"][::std::mem::offset_of!(dmaBase, rsvd24) - 280usize];
-    ["Offset of field: dmaBase::GINTFLAG"][::std::mem::offset_of!(dmaBase, GINTFLAG) - 284usize];
-    ["Offset of field: dmaBase::rsvd25"][::std::mem::offset_of!(dmaBase, rsvd25) - 288usize];
-    ["Offset of field: dmaBase::FTCFLAG"][::std::mem::offset_of!(dmaBase, FTCFLAG) - 292usize];
-    ["Offset of field: dmaBase::rsvd26"][::std::mem::offset_of!(dmaBase, rsvd26) - 296usize];
-    ["Offset of field: dmaBase::LFSFLAG"][::std::mem::offset_of!(dmaBase, LFSFLAG) - 300usize];
-    ["Offset of field: dmaBase::rsvd27"][::std::mem::offset_of!(dmaBase, rsvd27) - 304usize];
-    ["Offset of field: dmaBase::HBCFLAG"][::std::mem::offset_of!(dmaBase, HBCFLAG) - 308usize];
-    ["Offset of field: dmaBase::rsvd28"][::std::mem::offset_of!(dmaBase, rsvd28) - 312usize];
-    ["Offset of field: dmaBase::BTCFLAG"][::std::mem::offset_of!(dmaBase, BTCFLAG) - 316usize];
-    ["Offset of field: dmaBase::rsvd29"][::std::mem::offset_of!(dmaBase, rsvd29) - 320usize];
-    ["Offset of field: dmaBase::BERFLAG"][::std::mem::offset_of!(dmaBase, BERFLAG) - 324usize];
-    ["Offset of field: dmaBase::rsvd30"][::std::mem::offset_of!(dmaBase, rsvd30) - 328usize];
+        [::core::mem::offset_of!(dmaBase, BTCINTENAR) - 276usize];
+    ["Offset of field: dmaBase::rsvd24"][::core::mem::offset_of!(dmaBase, rsvd24) - 280usize];
+    ["Offset of field: dmaBase::GINTFLAG"][::core::mem::offset_of!(dmaBase, GINTFLAG) - 284usize];
+    ["Offset of field: dmaBase::rsvd25"][::core::mem::offset_of!(dmaBase, rsvd25) - 288usize];
+    ["Offset of field: dmaBase::FTCFLAG"][::core::mem::offset_of!(dmaBase, FTCFLAG) - 292usize];
+    ["Offset of field: dmaBase::rsvd26"][::core::mem::offset_of!(dmaBase, rsvd26) - 296usize];
+    ["Offset of field: dmaBase::LFSFLAG"][::core::mem::offset_of!(dmaBase, LFSFLAG) - 300usize];
+    ["Offset of field: dmaBase::rsvd27"][::core::mem::offset_of!(dmaBase, rsvd27) - 304usize];
+    ["Offset of field: dmaBase::HBCFLAG"][::core::mem::offset_of!(dmaBase, HBCFLAG) - 308usize];
+    ["Offset of field: dmaBase::rsvd28"][::core::mem::offset_of!(dmaBase, rsvd28) - 312usize];
+    ["Offset of field: dmaBase::BTCFLAG"][::core::mem::offset_of!(dmaBase, BTCFLAG) - 316usize];
+    ["Offset of field: dmaBase::rsvd29"][::core::mem::offset_of!(dmaBase, rsvd29) - 320usize];
+    ["Offset of field: dmaBase::BERFLAG"][::core::mem::offset_of!(dmaBase, BERFLAG) - 324usize];
+    ["Offset of field: dmaBase::rsvd30"][::core::mem::offset_of!(dmaBase, rsvd30) - 328usize];
     ["Offset of field: dmaBase::FTCAOFFSET"]
-        [::std::mem::offset_of!(dmaBase, FTCAOFFSET) - 332usize];
+        [::core::mem::offset_of!(dmaBase, FTCAOFFSET) - 332usize];
     ["Offset of field: dmaBase::LFSAOFFSET"]
-        [::std::mem::offset_of!(dmaBase, LFSAOFFSET) - 336usize];
+        [::core::mem::offset_of!(dmaBase, LFSAOFFSET) - 336usize];
     ["Offset of field: dmaBase::HBCAOFFSET"]
-        [::std::mem::offset_of!(dmaBase, HBCAOFFSET) - 340usize];
+        [::core::mem::offset_of!(dmaBase, HBCAOFFSET) - 340usize];
     ["Offset of field: dmaBase::BTCAOFFSET"]
-        [::std::mem::offset_of!(dmaBase, BTCAOFFSET) - 344usize];
+        [::core::mem::offset_of!(dmaBase, BTCAOFFSET) - 344usize];
     ["Offset of field: dmaBase::BERAOFFSET"]
-        [::std::mem::offset_of!(dmaBase, BERAOFFSET) - 348usize];
+        [::core::mem::offset_of!(dmaBase, BERAOFFSET) - 348usize];
     ["Offset of field: dmaBase::FTCBOFFSET"]
-        [::std::mem::offset_of!(dmaBase, FTCBOFFSET) - 352usize];
+        [::core::mem::offset_of!(dmaBase, FTCBOFFSET) - 352usize];
     ["Offset of field: dmaBase::LFSBOFFSET"]
-        [::std::mem::offset_of!(dmaBase, LFSBOFFSET) - 356usize];
+        [::core::mem::offset_of!(dmaBase, LFSBOFFSET) - 356usize];
     ["Offset of field: dmaBase::HBCBOFFSET"]
-        [::std::mem::offset_of!(dmaBase, HBCBOFFSET) - 360usize];
+        [::core::mem::offset_of!(dmaBase, HBCBOFFSET) - 360usize];
     ["Offset of field: dmaBase::BTCBOFFSET"]
-        [::std::mem::offset_of!(dmaBase, BTCBOFFSET) - 364usize];
+        [::core::mem::offset_of!(dmaBase, BTCBOFFSET) - 364usize];
     ["Offset of field: dmaBase::BERBOFFSET"]
-        [::std::mem::offset_of!(dmaBase, BERBOFFSET) - 368usize];
-    ["Offset of field: dmaBase::rsvd31"][::std::mem::offset_of!(dmaBase, rsvd31) - 372usize];
-    ["Offset of field: dmaBase::PTCRL"][::std::mem::offset_of!(dmaBase, PTCRL) - 376usize];
-    ["Offset of field: dmaBase::RTCTRL"][::std::mem::offset_of!(dmaBase, RTCTRL) - 380usize];
-    ["Offset of field: dmaBase::DCTRL"][::std::mem::offset_of!(dmaBase, DCTRL) - 384usize];
-    ["Offset of field: dmaBase::WPR"][::std::mem::offset_of!(dmaBase, WPR) - 388usize];
-    ["Offset of field: dmaBase::WMR"][::std::mem::offset_of!(dmaBase, WMR) - 392usize];
-    ["Offset of field: dmaBase::PAACSADDR"][::std::mem::offset_of!(dmaBase, PAACSADDR) - 396usize];
-    ["Offset of field: dmaBase::PAACDADDR"][::std::mem::offset_of!(dmaBase, PAACDADDR) - 400usize];
-    ["Offset of field: dmaBase::PAACTC"][::std::mem::offset_of!(dmaBase, PAACTC) - 404usize];
-    ["Offset of field: dmaBase::PBACSADDR"][::std::mem::offset_of!(dmaBase, PBACSADDR) - 408usize];
-    ["Offset of field: dmaBase::PBACDADDR"][::std::mem::offset_of!(dmaBase, PBACDADDR) - 412usize];
-    ["Offset of field: dmaBase::PBACTC"][::std::mem::offset_of!(dmaBase, PBACTC) - 416usize];
-    ["Offset of field: dmaBase::rsvd32"][::std::mem::offset_of!(dmaBase, rsvd32) - 420usize];
-    ["Offset of field: dmaBase::DMAPCR"][::std::mem::offset_of!(dmaBase, DMAPCR) - 424usize];
-    ["Offset of field: dmaBase::DMAPAR"][::std::mem::offset_of!(dmaBase, DMAPAR) - 428usize];
-    ["Offset of field: dmaBase::DMAMPCTRL"][::std::mem::offset_of!(dmaBase, DMAMPCTRL) - 432usize];
-    ["Offset of field: dmaBase::DMAMPST"][::std::mem::offset_of!(dmaBase, DMAMPST) - 436usize];
-    ["Offset of field: dmaBase::DMAMPR"][::std::mem::offset_of!(dmaBase, DMAMPR) - 440usize];
+        [::core::mem::offset_of!(dmaBase, BERBOFFSET) - 368usize];
+    ["Offset of field: dmaBase::rsvd31"][::core::mem::offset_of!(dmaBase, rsvd31) - 372usize];
+    ["Offset of field: dmaBase::PTCRL"][::core::mem::offset_of!(dmaBase, PTCRL) - 376usize];
+    ["Offset of field: dmaBase::RTCTRL"][::core::mem::offset_of!(dmaBase, RTCTRL) - 380usize];
+    ["Offset of field: dmaBase::DCTRL"][::core::mem::offset_of!(dmaBase, DCTRL) - 384usize];
+    ["Offset of field: dmaBase::WPR"][::core::mem::offset_of!(dmaBase, WPR) - 388usize];
+    ["Offset of field: dmaBase::WMR"][::core::mem::offset_of!(dmaBase, WMR) - 392usize];
+    ["Offset of field: dmaBase::PAACSADDR"][::core::mem::offset_of!(dmaBase, PAACSADDR) - 396usize];
+    ["Offset of field: dmaBase::PAACDADDR"][::core::mem::offset_of!(dmaBase, PAACDADDR) - 400usize];
+    ["Offset of field: dmaBase::PAACTC"][::core::mem::offset_of!(dmaBase, PAACTC) - 404usize];
+    ["Offset of field: dmaBase::PBACSADDR"][::core::mem::offset_of!(dmaBase, PBACSADDR) - 408usize];
+    ["Offset of field: dmaBase::PBACDADDR"][::core::mem::offset_of!(dmaBase, PBACDADDR) - 412usize];
+    ["Offset of field: dmaBase::PBACTC"][::core::mem::offset_of!(dmaBase, PBACTC) - 416usize];
+    ["Offset of field: dmaBase::rsvd32"][::core::mem::offset_of!(dmaBase, rsvd32) - 420usize];
+    ["Offset of field: dmaBase::DMAPCR"][::core::mem::offset_of!(dmaBase, DMAPCR) - 424usize];
+    ["Offset of field: dmaBase::DMAPAR"][::core::mem::offset_of!(dmaBase, DMAPAR) - 428usize];
+    ["Offset of field: dmaBase::DMAMPCTRL"][::core::mem::offset_of!(dmaBase, DMAMPCTRL) - 432usize];
+    ["Offset of field: dmaBase::DMAMPST"][::core::mem::offset_of!(dmaBase, DMAMPST) - 436usize];
+    ["Offset of field: dmaBase::DMAMPR"][::core::mem::offset_of!(dmaBase, DMAMPR) - 440usize];
 };
 #[doc = " @struct dmaBase\n   @brief DMA Register Frame Definition\n\n   This type is used to access the DMA Registers.\n/\n/** @struct dmaBASE_t\n   @brief DMA Register Definition\n\n   This structure is used to access the DMA module egisters."]
 pub type dmaBASE_t = dmaBase;
@@ -505,7 +505,7 @@ pub const dmaREQTYPE_DMA_HW: dmaREQTYPE = 0;
 #[doc = "<  Software trigger"]
 pub const dmaREQTYPE_DMA_SW: dmaREQTYPE = 1;
 #[doc = " @enum dmaREQTYPE\n   @brief DMA TRANSFER Type definitions\n\n   Used to define DMA transfer type"]
-pub type dmaREQTYPE = ::std::os::raw::c_uint;
+pub type dmaREQTYPE = ::core::ffi::c_uint;
 pub const dmaCHANNEL_DMA_CH0: dmaCHANNEL = 0;
 pub const dmaCHANNEL_DMA_CH1: dmaCHANNEL = 1;
 pub const dmaCHANNEL_DMA_CH2: dmaCHANNEL = 2;
@@ -539,19 +539,19 @@ pub const dmaCHANNEL_DMA_CH29: dmaCHANNEL = 29;
 pub const dmaCHANNEL_DMA_CH30: dmaCHANNEL = 30;
 pub const dmaCHANNEL_DMA_CH31: dmaCHANNEL = 31;
 #[doc = " @enum dmaCHANNEL\n   @brief DMA CHANNEL definitions\n\n   Used to define DMA Channel Number"]
-pub type dmaCHANNEL = ::std::os::raw::c_uint;
+pub type dmaCHANNEL = ::core::ffi::c_uint;
 pub const dmaACCESS_ACCESS_8_BIT: dmaACCESS = 0;
 pub const dmaACCESS_ACCESS_16_BIT: dmaACCESS = 1;
 pub const dmaACCESS_ACCESS_32_BIT: dmaACCESS = 2;
 pub const dmaACCESS_ACCESS_64_BIT: dmaACCESS = 3;
 #[doc = " @enum dmaACCESS\n   @brief DMA ACESS WIDTH definitions\n\n   Used to define DMA access width"]
-pub type dmaACCESS = ::std::os::raw::c_uint;
+pub type dmaACCESS = ::core::ffi::c_uint;
 #[doc = " @enum dmaACCESS\n   @brief DMA ACESS WIDTH definitions\n\n   Used to define DMA access width"]
 pub use self::dmaACCESS as dmaACCESS_t;
 pub const dmaPRIORITY_LOWPRIORITY: dmaPRIORITY = 0;
 pub const dmaPRIORITY_HIGHPRIORITY: dmaPRIORITY = 1;
 #[doc = " @enum dmaPRIORITY\n   @brief DMA Channel Priority\n\n   Used to define to which priority queue a DMA channel is assigned to"]
-pub type dmaPRIORITY = ::std::os::raw::c_uint;
+pub type dmaPRIORITY = ::core::ffi::c_uint;
 #[doc = " @enum dmaPRIORITY\n   @brief DMA Channel Priority\n\n   Used to define to which priority queue a DMA channel is assigned to"]
 pub use self::dmaPRIORITY as dmaPRIORITY_t;
 pub const dmaREGION_DMA_REGION0: dmaREGION = 0;
@@ -559,7 +559,7 @@ pub const dmaREGION_DMA_REGION1: dmaREGION = 1;
 pub const dmaREGION_DMA_REGION2: dmaREGION = 2;
 pub const dmaREGION_DMA_REGION3: dmaREGION = 3;
 #[doc = " @enum dmaREGION\n   @brief DMA Memory Protection Region\n\n   Used to define DMA Memory Protection Region"]
-pub type dmaREGION = ::std::os::raw::c_uint;
+pub type dmaREGION = ::core::ffi::c_uint;
 #[doc = " @enum dmaREGION\n   @brief DMA Memory Protection Region\n\n   Used to define DMA Memory Protection Region"]
 pub use self::dmaREGION as dmaREGION_t;
 pub const dmaRegionAccess_FULLACCESS: dmaRegionAccess = 0;
@@ -567,7 +567,7 @@ pub const dmaRegionAccess_READONLY: dmaRegionAccess = 1;
 pub const dmaRegionAccess_WRITEONLY: dmaRegionAccess = 2;
 pub const dmaRegionAccess_NOACCESS: dmaRegionAccess = 3;
 #[doc = " @enum dmaRegionAccess\n   @brief DMA Memory Protection Region Access\n\n   Used to define access permission of DMA memory protection regions"]
-pub type dmaRegionAccess = ::std::os::raw::c_uint;
+pub type dmaRegionAccess = ::core::ffi::c_uint;
 #[doc = " @enum dmaRegionAccess\n   @brief DMA Memory Protection Region Access\n\n   Used to define access permission of DMA memory protection regions"]
 pub use self::dmaRegionAccess as dmaRegionAccess_t;
 #[doc = "<  Frame transfer complete Interrupt"]
@@ -579,7 +579,7 @@ pub const dmaInterrupt_HBC: dmaInterrupt = 3;
 #[doc = "<  Block transfer complete Interrupt"]
 pub const dmaInterrupt_BTC: dmaInterrupt = 4;
 #[doc = " @enum dmaInterrupt\n   @brief DMA Interrupt\n\n   Used to define DMA interrupts"]
-pub type dmaInterrupt = ::std::os::raw::c_uint;
+pub type dmaInterrupt = ::core::ffi::c_uint;
 #[doc = " @enum dmaInterrupt\n   @brief DMA Interrupt\n\n   Used to define DMA interrupts"]
 pub use self::dmaInterrupt as dmaInterrupt_t;
 #[doc = " @struct g_dmaCTRL\n   @brief Interrupt mode globals"]
@@ -606,33 +606,33 @@ pub struct dmaCTRLPKT {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of dmaCTRLPKT"][::std::mem::size_of::<dmaCTRLPKT>() - 68usize];
-    ["Alignment of dmaCTRLPKT"][::std::mem::align_of::<dmaCTRLPKT>() - 4usize];
-    ["Offset of field: dmaCTRLPKT::SADD"][::std::mem::offset_of!(dmaCTRLPKT, SADD) - 0usize];
-    ["Offset of field: dmaCTRLPKT::DADD"][::std::mem::offset_of!(dmaCTRLPKT, DADD) - 4usize];
-    ["Offset of field: dmaCTRLPKT::CHCTRL"][::std::mem::offset_of!(dmaCTRLPKT, CHCTRL) - 8usize];
-    ["Offset of field: dmaCTRLPKT::FRCNT"][::std::mem::offset_of!(dmaCTRLPKT, FRCNT) - 12usize];
-    ["Offset of field: dmaCTRLPKT::ELCNT"][::std::mem::offset_of!(dmaCTRLPKT, ELCNT) - 16usize];
+    ["Size of dmaCTRLPKT"][::core::mem::size_of::<dmaCTRLPKT>() - 68usize];
+    ["Alignment of dmaCTRLPKT"][::core::mem::align_of::<dmaCTRLPKT>() - 4usize];
+    ["Offset of field: dmaCTRLPKT::SADD"][::core::mem::offset_of!(dmaCTRLPKT, SADD) - 0usize];
+    ["Offset of field: dmaCTRLPKT::DADD"][::core::mem::offset_of!(dmaCTRLPKT, DADD) - 4usize];
+    ["Offset of field: dmaCTRLPKT::CHCTRL"][::core::mem::offset_of!(dmaCTRLPKT, CHCTRL) - 8usize];
+    ["Offset of field: dmaCTRLPKT::FRCNT"][::core::mem::offset_of!(dmaCTRLPKT, FRCNT) - 12usize];
+    ["Offset of field: dmaCTRLPKT::ELCNT"][::core::mem::offset_of!(dmaCTRLPKT, ELCNT) - 16usize];
     ["Offset of field: dmaCTRLPKT::ELDOFFSET"]
-        [::std::mem::offset_of!(dmaCTRLPKT, ELDOFFSET) - 20usize];
+        [::core::mem::offset_of!(dmaCTRLPKT, ELDOFFSET) - 20usize];
     ["Offset of field: dmaCTRLPKT::ELSOFFSET"]
-        [::std::mem::offset_of!(dmaCTRLPKT, ELSOFFSET) - 24usize];
+        [::core::mem::offset_of!(dmaCTRLPKT, ELSOFFSET) - 24usize];
     ["Offset of field: dmaCTRLPKT::FRDOFFSET"]
-        [::std::mem::offset_of!(dmaCTRLPKT, FRDOFFSET) - 28usize];
+        [::core::mem::offset_of!(dmaCTRLPKT, FRDOFFSET) - 28usize];
     ["Offset of field: dmaCTRLPKT::FRSOFFSET"]
-        [::std::mem::offset_of!(dmaCTRLPKT, FRSOFFSET) - 32usize];
+        [::core::mem::offset_of!(dmaCTRLPKT, FRSOFFSET) - 32usize];
     ["Offset of field: dmaCTRLPKT::PORTASGN"]
-        [::std::mem::offset_of!(dmaCTRLPKT, PORTASGN) - 36usize];
-    ["Offset of field: dmaCTRLPKT::RDSIZE"][::std::mem::offset_of!(dmaCTRLPKT, RDSIZE) - 40usize];
-    ["Offset of field: dmaCTRLPKT::WRSIZE"][::std::mem::offset_of!(dmaCTRLPKT, WRSIZE) - 44usize];
-    ["Offset of field: dmaCTRLPKT::TTYPE"][::std::mem::offset_of!(dmaCTRLPKT, TTYPE) - 48usize];
+        [::core::mem::offset_of!(dmaCTRLPKT, PORTASGN) - 36usize];
+    ["Offset of field: dmaCTRLPKT::RDSIZE"][::core::mem::offset_of!(dmaCTRLPKT, RDSIZE) - 40usize];
+    ["Offset of field: dmaCTRLPKT::WRSIZE"][::core::mem::offset_of!(dmaCTRLPKT, WRSIZE) - 44usize];
+    ["Offset of field: dmaCTRLPKT::TTYPE"][::core::mem::offset_of!(dmaCTRLPKT, TTYPE) - 48usize];
     ["Offset of field: dmaCTRLPKT::ADDMODERD"]
-        [::std::mem::offset_of!(dmaCTRLPKT, ADDMODERD) - 52usize];
+        [::core::mem::offset_of!(dmaCTRLPKT, ADDMODERD) - 52usize];
     ["Offset of field: dmaCTRLPKT::ADDMODEWR"]
-        [::std::mem::offset_of!(dmaCTRLPKT, ADDMODEWR) - 56usize];
+        [::core::mem::offset_of!(dmaCTRLPKT, ADDMODEWR) - 56usize];
     ["Offset of field: dmaCTRLPKT::AUTOINIT"]
-        [::std::mem::offset_of!(dmaCTRLPKT, AUTOINIT) - 60usize];
-    ["Offset of field: dmaCTRLPKT::COMBO"][::std::mem::offset_of!(dmaCTRLPKT, COMBO) - 64usize];
+        [::core::mem::offset_of!(dmaCTRLPKT, AUTOINIT) - 60usize];
+    ["Offset of field: dmaCTRLPKT::COMBO"][::core::mem::offset_of!(dmaCTRLPKT, COMBO) - 64usize];
 };
 #[doc = " @struct g_dmaCTRL\n   @brief Interrupt mode globals"]
 pub type g_dmaCTRL = dmaCTRLPKT;
@@ -658,25 +658,25 @@ pub struct _bindgen_ty_1__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of _bindgen_ty_1__bindgen_ty_1"]
-        [::std::mem::size_of::<_bindgen_ty_1__bindgen_ty_1>() - 32usize];
+        [::core::mem::size_of::<_bindgen_ty_1__bindgen_ty_1>() - 32usize];
     ["Alignment of _bindgen_ty_1__bindgen_ty_1"]
-        [::std::mem::align_of::<_bindgen_ty_1__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<_bindgen_ty_1__bindgen_ty_1>() - 4usize];
     ["Offset of field: _bindgen_ty_1__bindgen_ty_1::ISADDR"]
-        [::std::mem::offset_of!(_bindgen_ty_1__bindgen_ty_1, ISADDR) - 0usize];
+        [::core::mem::offset_of!(_bindgen_ty_1__bindgen_ty_1, ISADDR) - 0usize];
     ["Offset of field: _bindgen_ty_1__bindgen_ty_1::IDADDR"]
-        [::std::mem::offset_of!(_bindgen_ty_1__bindgen_ty_1, IDADDR) - 4usize];
+        [::core::mem::offset_of!(_bindgen_ty_1__bindgen_ty_1, IDADDR) - 4usize];
     ["Offset of field: _bindgen_ty_1__bindgen_ty_1::ITCOUNT"]
-        [::std::mem::offset_of!(_bindgen_ty_1__bindgen_ty_1, ITCOUNT) - 8usize];
+        [::core::mem::offset_of!(_bindgen_ty_1__bindgen_ty_1, ITCOUNT) - 8usize];
     ["Offset of field: _bindgen_ty_1__bindgen_ty_1::rsvd1"]
-        [::std::mem::offset_of!(_bindgen_ty_1__bindgen_ty_1, rsvd1) - 12usize];
+        [::core::mem::offset_of!(_bindgen_ty_1__bindgen_ty_1, rsvd1) - 12usize];
     ["Offset of field: _bindgen_ty_1__bindgen_ty_1::CHCTRL"]
-        [::std::mem::offset_of!(_bindgen_ty_1__bindgen_ty_1, CHCTRL) - 16usize];
+        [::core::mem::offset_of!(_bindgen_ty_1__bindgen_ty_1, CHCTRL) - 16usize];
     ["Offset of field: _bindgen_ty_1__bindgen_ty_1::EIOFF"]
-        [::std::mem::offset_of!(_bindgen_ty_1__bindgen_ty_1, EIOFF) - 20usize];
+        [::core::mem::offset_of!(_bindgen_ty_1__bindgen_ty_1, EIOFF) - 20usize];
     ["Offset of field: _bindgen_ty_1__bindgen_ty_1::FIOFF"]
-        [::std::mem::offset_of!(_bindgen_ty_1__bindgen_ty_1, FIOFF) - 24usize];
+        [::core::mem::offset_of!(_bindgen_ty_1__bindgen_ty_1, FIOFF) - 24usize];
     ["Offset of field: _bindgen_ty_1__bindgen_ty_1::rsvd2"]
-        [::std::mem::offset_of!(_bindgen_ty_1__bindgen_ty_1, rsvd2) - 28usize];
+        [::core::mem::offset_of!(_bindgen_ty_1__bindgen_ty_1, rsvd2) - 28usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -686,11 +686,11 @@ pub struct _bindgen_ty_1__bindgen_ty_2 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of _bindgen_ty_1__bindgen_ty_2"]
-        [::std::mem::size_of::<_bindgen_ty_1__bindgen_ty_2>() - 1024usize];
+        [::core::mem::size_of::<_bindgen_ty_1__bindgen_ty_2>() - 1024usize];
     ["Alignment of _bindgen_ty_1__bindgen_ty_2"]
-        [::std::mem::align_of::<_bindgen_ty_1__bindgen_ty_2>() - 4usize];
+        [::core::mem::align_of::<_bindgen_ty_1__bindgen_ty_2>() - 4usize];
     ["Offset of field: _bindgen_ty_1__bindgen_ty_2::res"]
-        [::std::mem::offset_of!(_bindgen_ty_1__bindgen_ty_2, res) - 0usize];
+        [::core::mem::offset_of!(_bindgen_ty_1__bindgen_ty_2, res) - 0usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -703,26 +703,27 @@ pub struct _bindgen_ty_1__bindgen_ty_3 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of _bindgen_ty_1__bindgen_ty_3"]
-        [::std::mem::size_of::<_bindgen_ty_1__bindgen_ty_3>() - 16usize];
+        [::core::mem::size_of::<_bindgen_ty_1__bindgen_ty_3>() - 16usize];
     ["Alignment of _bindgen_ty_1__bindgen_ty_3"]
-        [::std::mem::align_of::<_bindgen_ty_1__bindgen_ty_3>() - 4usize];
+        [::core::mem::align_of::<_bindgen_ty_1__bindgen_ty_3>() - 4usize];
     ["Offset of field: _bindgen_ty_1__bindgen_ty_3::CSADDR"]
-        [::std::mem::offset_of!(_bindgen_ty_1__bindgen_ty_3, CSADDR) - 0usize];
+        [::core::mem::offset_of!(_bindgen_ty_1__bindgen_ty_3, CSADDR) - 0usize];
     ["Offset of field: _bindgen_ty_1__bindgen_ty_3::CDADDR"]
-        [::std::mem::offset_of!(_bindgen_ty_1__bindgen_ty_3, CDADDR) - 4usize];
+        [::core::mem::offset_of!(_bindgen_ty_1__bindgen_ty_3, CDADDR) - 4usize];
     ["Offset of field: _bindgen_ty_1__bindgen_ty_3::CTCOUNT"]
-        [::std::mem::offset_of!(_bindgen_ty_1__bindgen_ty_3, CTCOUNT) - 8usize];
+        [::core::mem::offset_of!(_bindgen_ty_1__bindgen_ty_3, CTCOUNT) - 8usize];
     ["Offset of field: _bindgen_ty_1__bindgen_ty_3::rsvd3"]
-        [::std::mem::offset_of!(_bindgen_ty_1__bindgen_ty_3, rsvd3) - 12usize];
+        [::core::mem::offset_of!(_bindgen_ty_1__bindgen_ty_3, rsvd3) - 12usize];
 };
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of _bindgen_ty_1"][::std::mem::size_of::<_bindgen_ty_1>() - 2560usize];
-    ["Alignment of _bindgen_ty_1"][::std::mem::align_of::<_bindgen_ty_1>() - 4usize];
-    ["Offset of field: _bindgen_ty_1::PCP"][::std::mem::offset_of!(_bindgen_ty_1, PCP) - 0usize];
+    ["Size of _bindgen_ty_1"][::core::mem::size_of::<_bindgen_ty_1>() - 2560usize];
+    ["Alignment of _bindgen_ty_1"][::core::mem::align_of::<_bindgen_ty_1>() - 4usize];
+    ["Offset of field: _bindgen_ty_1::PCP"][::core::mem::offset_of!(_bindgen_ty_1, PCP) - 0usize];
     ["Offset of field: _bindgen_ty_1::RESERVED"]
-        [::std::mem::offset_of!(_bindgen_ty_1, RESERVED) - 1024usize];
-    ["Offset of field: _bindgen_ty_1::WCP"][::std::mem::offset_of!(_bindgen_ty_1, WCP) - 2048usize];
+        [::core::mem::offset_of!(_bindgen_ty_1, RESERVED) - 1024usize];
+    ["Offset of field: _bindgen_ty_1::WCP"]
+        [::core::mem::offset_of!(_bindgen_ty_1, WCP) - 2048usize];
 };
 pub type dmaRAMBASE_t = _bindgen_ty_1;
 #[repr(C)]
@@ -740,26 +741,26 @@ pub struct dma_config_reg {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of dma_config_reg"][::std::mem::size_of::<dma_config_reg>() - 64usize];
-    ["Alignment of dma_config_reg"][::std::mem::align_of::<dma_config_reg>() - 4usize];
+    ["Size of dma_config_reg"][::core::mem::size_of::<dma_config_reg>() - 64usize];
+    ["Alignment of dma_config_reg"][::core::mem::align_of::<dma_config_reg>() - 4usize];
     ["Offset of field: dma_config_reg::CONFIG_CHPRIOS"]
-        [::std::mem::offset_of!(dma_config_reg, CONFIG_CHPRIOS) - 0usize];
+        [::core::mem::offset_of!(dma_config_reg, CONFIG_CHPRIOS) - 0usize];
     ["Offset of field: dma_config_reg::CONFIG_GCHIENAS"]
-        [::std::mem::offset_of!(dma_config_reg, CONFIG_GCHIENAS) - 4usize];
+        [::core::mem::offset_of!(dma_config_reg, CONFIG_GCHIENAS) - 4usize];
     ["Offset of field: dma_config_reg::CONFIG_DREQASI"]
-        [::std::mem::offset_of!(dma_config_reg, CONFIG_DREQASI) - 8usize];
+        [::core::mem::offset_of!(dma_config_reg, CONFIG_DREQASI) - 8usize];
     ["Offset of field: dma_config_reg::CONFIG_FTCINTENAS"]
-        [::std::mem::offset_of!(dma_config_reg, CONFIG_FTCINTENAS) - 40usize];
+        [::core::mem::offset_of!(dma_config_reg, CONFIG_FTCINTENAS) - 40usize];
     ["Offset of field: dma_config_reg::CONFIG_LFSINTENAS"]
-        [::std::mem::offset_of!(dma_config_reg, CONFIG_LFSINTENAS) - 44usize];
+        [::core::mem::offset_of!(dma_config_reg, CONFIG_LFSINTENAS) - 44usize];
     ["Offset of field: dma_config_reg::CONFIG_HBCINTENAS"]
-        [::std::mem::offset_of!(dma_config_reg, CONFIG_HBCINTENAS) - 48usize];
+        [::core::mem::offset_of!(dma_config_reg, CONFIG_HBCINTENAS) - 48usize];
     ["Offset of field: dma_config_reg::CONFIG_BTCINTENAS"]
-        [::std::mem::offset_of!(dma_config_reg, CONFIG_BTCINTENAS) - 52usize];
+        [::core::mem::offset_of!(dma_config_reg, CONFIG_BTCINTENAS) - 52usize];
     ["Offset of field: dma_config_reg::CONFIG_DMAPCR"]
-        [::std::mem::offset_of!(dma_config_reg, CONFIG_DMAPCR) - 56usize];
+        [::core::mem::offset_of!(dma_config_reg, CONFIG_DMAPCR) - 56usize];
     ["Offset of field: dma_config_reg::CONFIG_DMAMPCTRL"]
-        [::std::mem::offset_of!(dma_config_reg, CONFIG_DMAMPCTRL) - 60usize];
+        [::core::mem::offset_of!(dma_config_reg, CONFIG_DMAMPCTRL) - 60usize];
 };
 pub type dma_config_reg_t = dma_config_reg;
 unsafe extern "C" {

@@ -67,38 +67,38 @@ pub const STD_OFF: u32 = 0;
 pub const TRUE: u32 = 1;
 pub const FALSE: u32 = 0;
 pub const __little_endian__: u32 = 1;
-pub type __int8_t = ::std::os::raw::c_schar;
-pub type __uint8_t = ::std::os::raw::c_uchar;
-pub type __int16_t = ::std::os::raw::c_short;
-pub type __uint16_t = ::std::os::raw::c_ushort;
-pub type __int32_t = ::std::os::raw::c_int;
-pub type __uint32_t = ::std::os::raw::c_uint;
-pub type __int64_t = ::std::os::raw::c_longlong;
-pub type __uint64_t = ::std::os::raw::c_ulonglong;
-pub type __int_least8_t = ::std::os::raw::c_schar;
-pub type __uint_least8_t = ::std::os::raw::c_uchar;
-pub type __int_least16_t = ::std::os::raw::c_short;
-pub type __uint_least16_t = ::std::os::raw::c_ushort;
-pub type __int_least32_t = ::std::os::raw::c_int;
-pub type __uint_least32_t = ::std::os::raw::c_uint;
-pub type __int_least64_t = ::std::os::raw::c_longlong;
-pub type __uint_least64_t = ::std::os::raw::c_ulonglong;
-pub type __int_fast8_t = ::std::os::raw::c_schar;
-pub type __uint_fast8_t = ::std::os::raw::c_uchar;
-pub type __int_fast16_t = ::std::os::raw::c_short;
-pub type __uint_fast16_t = ::std::os::raw::c_ushort;
-pub type __int_fast32_t = ::std::os::raw::c_int;
-pub type __uint_fast32_t = ::std::os::raw::c_uint;
-pub type __int_fast64_t = ::std::os::raw::c_longlong;
-pub type __uint_fast64_t = ::std::os::raw::c_ulonglong;
-pub type __intmax_t = ::std::os::raw::c_longlong;
-pub type __uintmax_t = ::std::os::raw::c_ulonglong;
-pub type __intptr_t = ::std::os::raw::c_int;
-pub type __uintptr_t = ::std::os::raw::c_uint;
-pub type __ptrdiff_t = ::std::os::raw::c_int;
-pub type __wchar_t = ::std::os::raw::c_uint;
-pub type __char16_t = ::std::os::raw::c_ushort;
-pub type __char32_t = ::std::os::raw::c_uint;
+pub type __int8_t = ::core::ffi::c_schar;
+pub type __uint8_t = ::core::ffi::c_uchar;
+pub type __int16_t = ::core::ffi::c_short;
+pub type __uint16_t = ::core::ffi::c_ushort;
+pub type __int32_t = ::core::ffi::c_int;
+pub type __uint32_t = ::core::ffi::c_uint;
+pub type __int64_t = ::core::ffi::c_longlong;
+pub type __uint64_t = ::core::ffi::c_ulonglong;
+pub type __int_least8_t = ::core::ffi::c_schar;
+pub type __uint_least8_t = ::core::ffi::c_uchar;
+pub type __int_least16_t = ::core::ffi::c_short;
+pub type __uint_least16_t = ::core::ffi::c_ushort;
+pub type __int_least32_t = ::core::ffi::c_int;
+pub type __uint_least32_t = ::core::ffi::c_uint;
+pub type __int_least64_t = ::core::ffi::c_longlong;
+pub type __uint_least64_t = ::core::ffi::c_ulonglong;
+pub type __int_fast8_t = ::core::ffi::c_schar;
+pub type __uint_fast8_t = ::core::ffi::c_uchar;
+pub type __int_fast16_t = ::core::ffi::c_short;
+pub type __uint_fast16_t = ::core::ffi::c_ushort;
+pub type __int_fast32_t = ::core::ffi::c_int;
+pub type __uint_fast32_t = ::core::ffi::c_uint;
+pub type __int_fast64_t = ::core::ffi::c_longlong;
+pub type __uint_fast64_t = ::core::ffi::c_ulonglong;
+pub type __intmax_t = ::core::ffi::c_longlong;
+pub type __uintmax_t = ::core::ffi::c_ulonglong;
+pub type __intptr_t = ::core::ffi::c_int;
+pub type __uintptr_t = ::core::ffi::c_uint;
+pub type __ptrdiff_t = ::core::ffi::c_int;
+pub type __wchar_t = ::core::ffi::c_uint;
+pub type __char16_t = ::core::ffi::c_ushort;
+pub type __char32_t = ::core::ffi::c_uint;
 pub type intmax_t = __intmax_t;
 pub type uintmax_t = __uintmax_t;
 pub type int_least8_t = __int_least8_t;
@@ -141,33 +141,33 @@ pub struct Std_VersionInfoType {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of Std_VersionInfoType"][::std::mem::size_of::<Std_VersionInfoType>() - 8usize];
-    ["Alignment of Std_VersionInfoType"][::std::mem::align_of::<Std_VersionInfoType>() - 2usize];
+    ["Size of Std_VersionInfoType"][::core::mem::size_of::<Std_VersionInfoType>() - 8usize];
+    ["Alignment of Std_VersionInfoType"][::core::mem::align_of::<Std_VersionInfoType>() - 2usize];
     ["Offset of field: Std_VersionInfoType::vendorID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
     ["Offset of field: Std_VersionInfoType::moduleID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
     ["Offset of field: Std_VersionInfoType::instanceID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
     ["Offset of field: Std_VersionInfoType::sw_major_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
     ["Offset of field: Std_VersionInfoType::sw_minor_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
     ["Offset of field: Std_VersionInfoType::sw_patch_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
 };
-pub type StatusType = ::std::os::raw::c_uchar;
+pub type StatusType = ::core::ffi::c_uchar;
 pub type tBoolean = boolean;
 pub const loopBackType_Digital_Lbk: loopBackType = 0;
 pub const loopBackType_Analog_Lbk: loopBackType = 1;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
-pub type loopBackType = ::std::os::raw::c_uint;
+pub type loopBackType = ::core::ffi::c_uint;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
 pub use self::loopBackType as loopBackType_t;
 pub const config_value_type_InitialValue: config_value_type = 0;
 pub const config_value_type_CurrentValue: config_value_type = 1;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
-pub type config_value_type = ::std::os::raw::c_uint;
+pub type config_value_type = ::core::ffi::c_uint;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
 pub use self::config_value_type as config_value_type_t;
 #[doc = " @struct tcramBase\n   @brief TCRAM Wrapper Register Frame Definition\n\n   This type is used to access the TCRAM Wrapper Registers.\n/\n/** @typedef tcramBASE_t\n   @brief TCRAM Wrapper Register Frame Type Definition\n\n   This type is used to access the TCRAM Wrapper Registers."]
@@ -190,28 +190,28 @@ pub struct tcramBase {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of tcramBase"][::std::mem::size_of::<tcramBase>() - 64usize];
-    ["Alignment of tcramBase"][::std::mem::align_of::<tcramBase>() - 4usize];
-    ["Offset of field: tcramBase::RAMCTRL"][::std::mem::offset_of!(tcramBase, RAMCTRL) - 0usize];
+    ["Size of tcramBase"][::core::mem::size_of::<tcramBase>() - 64usize];
+    ["Alignment of tcramBase"][::core::mem::align_of::<tcramBase>() - 4usize];
+    ["Offset of field: tcramBase::RAMCTRL"][::core::mem::offset_of!(tcramBase, RAMCTRL) - 0usize];
     ["Offset of field: tcramBase::RAMTHRESHOLD"]
-        [::std::mem::offset_of!(tcramBase, RAMTHRESHOLD) - 4usize];
-    ["Offset of field: tcramBase::RAMOCCUR"][::std::mem::offset_of!(tcramBase, RAMOCCUR) - 8usize];
+        [::core::mem::offset_of!(tcramBase, RAMTHRESHOLD) - 4usize];
+    ["Offset of field: tcramBase::RAMOCCUR"][::core::mem::offset_of!(tcramBase, RAMOCCUR) - 8usize];
     ["Offset of field: tcramBase::RAMINTCTRL"]
-        [::std::mem::offset_of!(tcramBase, RAMINTCTRL) - 12usize];
+        [::core::mem::offset_of!(tcramBase, RAMINTCTRL) - 12usize];
     ["Offset of field: tcramBase::RAMERRSTATUS"]
-        [::std::mem::offset_of!(tcramBase, RAMERRSTATUS) - 16usize];
+        [::core::mem::offset_of!(tcramBase, RAMERRSTATUS) - 16usize];
     ["Offset of field: tcramBase::RAMSERRADDR"]
-        [::std::mem::offset_of!(tcramBase, RAMSERRADDR) - 20usize];
-    ["Offset of field: tcramBase::rsvd1"][::std::mem::offset_of!(tcramBase, rsvd1) - 24usize];
+        [::core::mem::offset_of!(tcramBase, RAMSERRADDR) - 20usize];
+    ["Offset of field: tcramBase::rsvd1"][::core::mem::offset_of!(tcramBase, rsvd1) - 24usize];
     ["Offset of field: tcramBase::RAMUERRADDR"]
-        [::std::mem::offset_of!(tcramBase, RAMUERRADDR) - 28usize];
-    ["Offset of field: tcramBase::rsvd2"][::std::mem::offset_of!(tcramBase, rsvd2) - 32usize];
-    ["Offset of field: tcramBase::RAMTEST"][::std::mem::offset_of!(tcramBase, RAMTEST) - 48usize];
-    ["Offset of field: tcramBase::rsvd3"][::std::mem::offset_of!(tcramBase, rsvd3) - 52usize];
+        [::core::mem::offset_of!(tcramBase, RAMUERRADDR) - 28usize];
+    ["Offset of field: tcramBase::rsvd2"][::core::mem::offset_of!(tcramBase, rsvd2) - 32usize];
+    ["Offset of field: tcramBase::RAMTEST"][::core::mem::offset_of!(tcramBase, RAMTEST) - 48usize];
+    ["Offset of field: tcramBase::rsvd3"][::core::mem::offset_of!(tcramBase, rsvd3) - 52usize];
     ["Offset of field: tcramBase::RAMADDRDECVECT"]
-        [::std::mem::offset_of!(tcramBase, RAMADDRDECVECT) - 56usize];
+        [::core::mem::offset_of!(tcramBase, RAMADDRDECVECT) - 56usize];
     ["Offset of field: tcramBase::RAMPERADDR"]
-        [::std::mem::offset_of!(tcramBase, RAMPERADDR) - 60usize];
+        [::core::mem::offset_of!(tcramBase, RAMPERADDR) - 60usize];
 };
 #[doc = " @struct tcramBase\n   @brief TCRAM Wrapper Register Frame Definition\n\n   This type is used to access the TCRAM Wrapper Registers.\n/\n/** @typedef tcramBASE_t\n   @brief TCRAM Wrapper Register Frame Type Definition\n\n   This type is used to access the TCRAM Wrapper Registers."]
 pub type tcramBASE_t = tcramBase;

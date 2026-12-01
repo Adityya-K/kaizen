@@ -87,38 +87,38 @@ pub const RTI_UDCP0_CONFIGVALUE: u32 = 10000;
 pub const RTI_UDCP1_CONFIGVALUE: u32 = 50000;
 pub const RTI_UDCP2_CONFIGVALUE: u32 = 80000;
 pub const RTI_UDCP3_CONFIGVALUE: u32 = 100000;
-pub type __int8_t = ::std::os::raw::c_schar;
-pub type __uint8_t = ::std::os::raw::c_uchar;
-pub type __int16_t = ::std::os::raw::c_short;
-pub type __uint16_t = ::std::os::raw::c_ushort;
-pub type __int32_t = ::std::os::raw::c_int;
-pub type __uint32_t = ::std::os::raw::c_uint;
-pub type __int64_t = ::std::os::raw::c_longlong;
-pub type __uint64_t = ::std::os::raw::c_ulonglong;
-pub type __int_least8_t = ::std::os::raw::c_schar;
-pub type __uint_least8_t = ::std::os::raw::c_uchar;
-pub type __int_least16_t = ::std::os::raw::c_short;
-pub type __uint_least16_t = ::std::os::raw::c_ushort;
-pub type __int_least32_t = ::std::os::raw::c_int;
-pub type __uint_least32_t = ::std::os::raw::c_uint;
-pub type __int_least64_t = ::std::os::raw::c_longlong;
-pub type __uint_least64_t = ::std::os::raw::c_ulonglong;
-pub type __int_fast8_t = ::std::os::raw::c_schar;
-pub type __uint_fast8_t = ::std::os::raw::c_uchar;
-pub type __int_fast16_t = ::std::os::raw::c_short;
-pub type __uint_fast16_t = ::std::os::raw::c_ushort;
-pub type __int_fast32_t = ::std::os::raw::c_int;
-pub type __uint_fast32_t = ::std::os::raw::c_uint;
-pub type __int_fast64_t = ::std::os::raw::c_longlong;
-pub type __uint_fast64_t = ::std::os::raw::c_ulonglong;
-pub type __intmax_t = ::std::os::raw::c_longlong;
-pub type __uintmax_t = ::std::os::raw::c_ulonglong;
-pub type __intptr_t = ::std::os::raw::c_int;
-pub type __uintptr_t = ::std::os::raw::c_uint;
-pub type __ptrdiff_t = ::std::os::raw::c_int;
-pub type __wchar_t = ::std::os::raw::c_uint;
-pub type __char16_t = ::std::os::raw::c_ushort;
-pub type __char32_t = ::std::os::raw::c_uint;
+pub type __int8_t = ::core::ffi::c_schar;
+pub type __uint8_t = ::core::ffi::c_uchar;
+pub type __int16_t = ::core::ffi::c_short;
+pub type __uint16_t = ::core::ffi::c_ushort;
+pub type __int32_t = ::core::ffi::c_int;
+pub type __uint32_t = ::core::ffi::c_uint;
+pub type __int64_t = ::core::ffi::c_longlong;
+pub type __uint64_t = ::core::ffi::c_ulonglong;
+pub type __int_least8_t = ::core::ffi::c_schar;
+pub type __uint_least8_t = ::core::ffi::c_uchar;
+pub type __int_least16_t = ::core::ffi::c_short;
+pub type __uint_least16_t = ::core::ffi::c_ushort;
+pub type __int_least32_t = ::core::ffi::c_int;
+pub type __uint_least32_t = ::core::ffi::c_uint;
+pub type __int_least64_t = ::core::ffi::c_longlong;
+pub type __uint_least64_t = ::core::ffi::c_ulonglong;
+pub type __int_fast8_t = ::core::ffi::c_schar;
+pub type __uint_fast8_t = ::core::ffi::c_uchar;
+pub type __int_fast16_t = ::core::ffi::c_short;
+pub type __uint_fast16_t = ::core::ffi::c_ushort;
+pub type __int_fast32_t = ::core::ffi::c_int;
+pub type __uint_fast32_t = ::core::ffi::c_uint;
+pub type __int_fast64_t = ::core::ffi::c_longlong;
+pub type __uint_fast64_t = ::core::ffi::c_ulonglong;
+pub type __intmax_t = ::core::ffi::c_longlong;
+pub type __uintmax_t = ::core::ffi::c_ulonglong;
+pub type __intptr_t = ::core::ffi::c_int;
+pub type __uintptr_t = ::core::ffi::c_uint;
+pub type __ptrdiff_t = ::core::ffi::c_int;
+pub type __wchar_t = ::core::ffi::c_uint;
+pub type __char16_t = ::core::ffi::c_ushort;
+pub type __char32_t = ::core::ffi::c_uint;
 pub type intmax_t = __intmax_t;
 pub type uintmax_t = __uintmax_t;
 pub type int_least8_t = __int_least8_t;
@@ -161,33 +161,33 @@ pub struct Std_VersionInfoType {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of Std_VersionInfoType"][::std::mem::size_of::<Std_VersionInfoType>() - 8usize];
-    ["Alignment of Std_VersionInfoType"][::std::mem::align_of::<Std_VersionInfoType>() - 2usize];
+    ["Size of Std_VersionInfoType"][::core::mem::size_of::<Std_VersionInfoType>() - 8usize];
+    ["Alignment of Std_VersionInfoType"][::core::mem::align_of::<Std_VersionInfoType>() - 2usize];
     ["Offset of field: Std_VersionInfoType::vendorID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
     ["Offset of field: Std_VersionInfoType::moduleID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
     ["Offset of field: Std_VersionInfoType::instanceID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
     ["Offset of field: Std_VersionInfoType::sw_major_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
     ["Offset of field: Std_VersionInfoType::sw_minor_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
     ["Offset of field: Std_VersionInfoType::sw_patch_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
 };
-pub type StatusType = ::std::os::raw::c_uchar;
+pub type StatusType = ::core::ffi::c_uchar;
 pub type tBoolean = boolean;
 pub const loopBackType_Digital_Lbk: loopBackType = 0;
 pub const loopBackType_Analog_Lbk: loopBackType = 1;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
-pub type loopBackType = ::std::os::raw::c_uint;
+pub type loopBackType = ::core::ffi::c_uint;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
 pub use self::loopBackType as loopBackType_t;
 pub const config_value_type_InitialValue: config_value_type = 0;
 pub const config_value_type_CurrentValue: config_value_type = 1;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
-pub type config_value_type = ::std::os::raw::c_uint;
+pub type config_value_type = ::core::ffi::c_uint;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
 pub use self::config_value_type as config_value_type_t;
 #[doc = " @struct rtiBase\n   @brief RTI Register Frame Definition\n\n   This type is used to access the RTI Registers.\n/\n/** @typedef rtiBASE_t\n   @brief RTI Register Frame Type Definition\n\n   This type is used to access the RTI Registers."]
@@ -265,23 +265,23 @@ pub struct rtiBase__bindgen_ty_1 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of rtiBase__bindgen_ty_1"][::std::mem::size_of::<rtiBase__bindgen_ty_1>() - 32usize];
+    ["Size of rtiBase__bindgen_ty_1"][::core::mem::size_of::<rtiBase__bindgen_ty_1>() - 32usize];
     ["Alignment of rtiBase__bindgen_ty_1"]
-        [::std::mem::align_of::<rtiBase__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<rtiBase__bindgen_ty_1>() - 4usize];
     ["Offset of field: rtiBase__bindgen_ty_1::FRCx"]
-        [::std::mem::offset_of!(rtiBase__bindgen_ty_1, FRCx) - 0usize];
+        [::core::mem::offset_of!(rtiBase__bindgen_ty_1, FRCx) - 0usize];
     ["Offset of field: rtiBase__bindgen_ty_1::UCx"]
-        [::std::mem::offset_of!(rtiBase__bindgen_ty_1, UCx) - 4usize];
+        [::core::mem::offset_of!(rtiBase__bindgen_ty_1, UCx) - 4usize];
     ["Offset of field: rtiBase__bindgen_ty_1::CPUCx"]
-        [::std::mem::offset_of!(rtiBase__bindgen_ty_1, CPUCx) - 8usize];
+        [::core::mem::offset_of!(rtiBase__bindgen_ty_1, CPUCx) - 8usize];
     ["Offset of field: rtiBase__bindgen_ty_1::rsvd1"]
-        [::std::mem::offset_of!(rtiBase__bindgen_ty_1, rsvd1) - 12usize];
+        [::core::mem::offset_of!(rtiBase__bindgen_ty_1, rsvd1) - 12usize];
     ["Offset of field: rtiBase__bindgen_ty_1::CAFRCx"]
-        [::std::mem::offset_of!(rtiBase__bindgen_ty_1, CAFRCx) - 16usize];
+        [::core::mem::offset_of!(rtiBase__bindgen_ty_1, CAFRCx) - 16usize];
     ["Offset of field: rtiBase__bindgen_ty_1::CAUCx"]
-        [::std::mem::offset_of!(rtiBase__bindgen_ty_1, CAUCx) - 20usize];
+        [::core::mem::offset_of!(rtiBase__bindgen_ty_1, CAUCx) - 20usize];
     ["Offset of field: rtiBase__bindgen_ty_1::rsvd2"]
-        [::std::mem::offset_of!(rtiBase__bindgen_ty_1, rsvd2) - 24usize];
+        [::core::mem::offset_of!(rtiBase__bindgen_ty_1, rsvd2) - 24usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -293,47 +293,47 @@ pub struct rtiBase__bindgen_ty_2 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of rtiBase__bindgen_ty_2"][::std::mem::size_of::<rtiBase__bindgen_ty_2>() - 8usize];
+    ["Size of rtiBase__bindgen_ty_2"][::core::mem::size_of::<rtiBase__bindgen_ty_2>() - 8usize];
     ["Alignment of rtiBase__bindgen_ty_2"]
-        [::std::mem::align_of::<rtiBase__bindgen_ty_2>() - 4usize];
+        [::core::mem::align_of::<rtiBase__bindgen_ty_2>() - 4usize];
     ["Offset of field: rtiBase__bindgen_ty_2::COMPx"]
-        [::std::mem::offset_of!(rtiBase__bindgen_ty_2, COMPx) - 0usize];
+        [::core::mem::offset_of!(rtiBase__bindgen_ty_2, COMPx) - 0usize];
     ["Offset of field: rtiBase__bindgen_ty_2::UDCPx"]
-        [::std::mem::offset_of!(rtiBase__bindgen_ty_2, UDCPx) - 4usize];
+        [::core::mem::offset_of!(rtiBase__bindgen_ty_2, UDCPx) - 4usize];
 };
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of rtiBase"][::std::mem::size_of::<rtiBase>() - 192usize];
-    ["Alignment of rtiBase"][::std::mem::align_of::<rtiBase>() - 4usize];
-    ["Offset of field: rtiBase::GCTRL"][::std::mem::offset_of!(rtiBase, GCTRL) - 0usize];
-    ["Offset of field: rtiBase::TBCTRL"][::std::mem::offset_of!(rtiBase, TBCTRL) - 4usize];
-    ["Offset of field: rtiBase::CAPCTRL"][::std::mem::offset_of!(rtiBase, CAPCTRL) - 8usize];
-    ["Offset of field: rtiBase::COMPCTRL"][::std::mem::offset_of!(rtiBase, COMPCTRL) - 12usize];
-    ["Offset of field: rtiBase::CNT"][::std::mem::offset_of!(rtiBase, CNT) - 16usize];
-    ["Offset of field: rtiBase::CMP"][::std::mem::offset_of!(rtiBase, CMP) - 80usize];
-    ["Offset of field: rtiBase::TBLCOMP"][::std::mem::offset_of!(rtiBase, TBLCOMP) - 112usize];
-    ["Offset of field: rtiBase::TBHCOMP"][::std::mem::offset_of!(rtiBase, TBHCOMP) - 116usize];
-    ["Offset of field: rtiBase::rsvd3"][::std::mem::offset_of!(rtiBase, rsvd3) - 120usize];
-    ["Offset of field: rtiBase::SETINTENA"][::std::mem::offset_of!(rtiBase, SETINTENA) - 128usize];
+    ["Size of rtiBase"][::core::mem::size_of::<rtiBase>() - 192usize];
+    ["Alignment of rtiBase"][::core::mem::align_of::<rtiBase>() - 4usize];
+    ["Offset of field: rtiBase::GCTRL"][::core::mem::offset_of!(rtiBase, GCTRL) - 0usize];
+    ["Offset of field: rtiBase::TBCTRL"][::core::mem::offset_of!(rtiBase, TBCTRL) - 4usize];
+    ["Offset of field: rtiBase::CAPCTRL"][::core::mem::offset_of!(rtiBase, CAPCTRL) - 8usize];
+    ["Offset of field: rtiBase::COMPCTRL"][::core::mem::offset_of!(rtiBase, COMPCTRL) - 12usize];
+    ["Offset of field: rtiBase::CNT"][::core::mem::offset_of!(rtiBase, CNT) - 16usize];
+    ["Offset of field: rtiBase::CMP"][::core::mem::offset_of!(rtiBase, CMP) - 80usize];
+    ["Offset of field: rtiBase::TBLCOMP"][::core::mem::offset_of!(rtiBase, TBLCOMP) - 112usize];
+    ["Offset of field: rtiBase::TBHCOMP"][::core::mem::offset_of!(rtiBase, TBHCOMP) - 116usize];
+    ["Offset of field: rtiBase::rsvd3"][::core::mem::offset_of!(rtiBase, rsvd3) - 120usize];
+    ["Offset of field: rtiBase::SETINTENA"][::core::mem::offset_of!(rtiBase, SETINTENA) - 128usize];
     ["Offset of field: rtiBase::CLEARINTENA"]
-        [::std::mem::offset_of!(rtiBase, CLEARINTENA) - 132usize];
-    ["Offset of field: rtiBase::INTFLAG"][::std::mem::offset_of!(rtiBase, INTFLAG) - 136usize];
-    ["Offset of field: rtiBase::rsvd4"][::std::mem::offset_of!(rtiBase, rsvd4) - 140usize];
-    ["Offset of field: rtiBase::DWDCTRL"][::std::mem::offset_of!(rtiBase, DWDCTRL) - 144usize];
-    ["Offset of field: rtiBase::DWDPRLD"][::std::mem::offset_of!(rtiBase, DWDPRLD) - 148usize];
-    ["Offset of field: rtiBase::WDSTATUS"][::std::mem::offset_of!(rtiBase, WDSTATUS) - 152usize];
-    ["Offset of field: rtiBase::WDKEY"][::std::mem::offset_of!(rtiBase, WDKEY) - 156usize];
-    ["Offset of field: rtiBase::DWDCNTR"][::std::mem::offset_of!(rtiBase, DWDCNTR) - 160usize];
+        [::core::mem::offset_of!(rtiBase, CLEARINTENA) - 132usize];
+    ["Offset of field: rtiBase::INTFLAG"][::core::mem::offset_of!(rtiBase, INTFLAG) - 136usize];
+    ["Offset of field: rtiBase::rsvd4"][::core::mem::offset_of!(rtiBase, rsvd4) - 140usize];
+    ["Offset of field: rtiBase::DWDCTRL"][::core::mem::offset_of!(rtiBase, DWDCTRL) - 144usize];
+    ["Offset of field: rtiBase::DWDPRLD"][::core::mem::offset_of!(rtiBase, DWDPRLD) - 148usize];
+    ["Offset of field: rtiBase::WDSTATUS"][::core::mem::offset_of!(rtiBase, WDSTATUS) - 152usize];
+    ["Offset of field: rtiBase::WDKEY"][::core::mem::offset_of!(rtiBase, WDKEY) - 156usize];
+    ["Offset of field: rtiBase::DWDCNTR"][::core::mem::offset_of!(rtiBase, DWDCNTR) - 160usize];
     ["Offset of field: rtiBase::WWDRXNCTRL"]
-        [::std::mem::offset_of!(rtiBase, WWDRXNCTRL) - 164usize];
+        [::core::mem::offset_of!(rtiBase, WWDRXNCTRL) - 164usize];
     ["Offset of field: rtiBase::WWDSIZECTRL"]
-        [::std::mem::offset_of!(rtiBase, WWDSIZECTRL) - 168usize];
+        [::core::mem::offset_of!(rtiBase, WWDSIZECTRL) - 168usize];
     ["Offset of field: rtiBase::INTCLRENABLE"]
-        [::std::mem::offset_of!(rtiBase, INTCLRENABLE) - 172usize];
-    ["Offset of field: rtiBase::COMP0CLR"][::std::mem::offset_of!(rtiBase, COMP0CLR) - 176usize];
-    ["Offset of field: rtiBase::COMP1CLR"][::std::mem::offset_of!(rtiBase, COMP1CLR) - 180usize];
-    ["Offset of field: rtiBase::COMP2CLR"][::std::mem::offset_of!(rtiBase, COMP2CLR) - 184usize];
-    ["Offset of field: rtiBase::COMP3CLR"][::std::mem::offset_of!(rtiBase, COMP3CLR) - 188usize];
+        [::core::mem::offset_of!(rtiBase, INTCLRENABLE) - 172usize];
+    ["Offset of field: rtiBase::COMP0CLR"][::core::mem::offset_of!(rtiBase, COMP0CLR) - 176usize];
+    ["Offset of field: rtiBase::COMP1CLR"][::core::mem::offset_of!(rtiBase, COMP1CLR) - 180usize];
+    ["Offset of field: rtiBase::COMP2CLR"][::core::mem::offset_of!(rtiBase, COMP2CLR) - 184usize];
+    ["Offset of field: rtiBase::COMP3CLR"][::core::mem::offset_of!(rtiBase, COMP3CLR) - 188usize];
 };
 #[doc = " @struct rtiBase\n   @brief RTI Register Frame Definition\n\n   This type is used to access the RTI Registers.\n/\n/** @typedef rtiBASE_t\n   @brief RTI Register Frame Type Definition\n\n   This type is used to access the RTI Registers."]
 pub type rtiBASE_t = rtiBase;
@@ -343,19 +343,19 @@ pub const dwdViolationTag_EndTime_Window_Violation: dwdViolationTag = 2;
 pub const dwdViolationTag_StartTime_Window_Violation: dwdViolationTag = 3;
 pub const dwdViolationTag_Key_Seq_Violation: dwdViolationTag = 4;
 #[doc = " @enum dwdViolationTag\n   @brief DWD Violations"]
-pub type dwdViolationTag = ::std::os::raw::c_uint;
+pub type dwdViolationTag = ::core::ffi::c_uint;
 #[doc = " @enum dwdViolationTag\n   @brief DWD Violations"]
 pub use self::dwdViolationTag as dwdViolation_t;
 pub const dwdResetStatusTag_No_Reset_Generated: dwdResetStatusTag = 0;
 pub const dwdResetStatusTag_Reset_Generated: dwdResetStatusTag = 1;
 #[doc = " @enum dwdResetStatusTag\n   @brief DWD Reset status"]
-pub type dwdResetStatusTag = ::std::os::raw::c_uint;
+pub type dwdResetStatusTag = ::core::ffi::c_uint;
 #[doc = " @enum dwdResetStatusTag\n   @brief DWD Reset status"]
 pub use self::dwdResetStatusTag as dwdResetStatus_t;
 pub const dwwdReactionTag_Generate_Reset: dwwdReactionTag = 5;
 pub const dwwdReactionTag_Generate_NMI: dwwdReactionTag = 10;
 #[doc = " @enum dwwdReactionTag\n   @brief DWWD Reaction on vioaltion"]
-pub type dwwdReactionTag = ::std::os::raw::c_uint;
+pub type dwwdReactionTag = ::core::ffi::c_uint;
 #[doc = " @enum dwwdReactionTag\n   @brief DWWD Reaction on vioaltion"]
 pub use self::dwwdReactionTag as dwwdReaction_t;
 pub const dwwdWindowSizeTag_Size_100_Percent: dwwdWindowSizeTag = 5;
@@ -365,7 +365,7 @@ pub const dwwdWindowSizeTag_Size_12_5_Percent: dwwdWindowSizeTag = 20480;
 pub const dwwdWindowSizeTag_Size_6_25_Percent: dwwdWindowSizeTag = 327680;
 pub const dwwdWindowSizeTag_Size_3_125_Percent: dwwdWindowSizeTag = 5242880;
 #[doc = " @enum dwwdWindowSizeTag\n   @brief DWWD Window size"]
-pub type dwwdWindowSizeTag = ::std::os::raw::c_uint;
+pub type dwwdWindowSizeTag = ::core::ffi::c_uint;
 #[doc = " @enum dwwdWindowSizeTag\n   @brief DWWD Window size"]
 pub use self::dwwdWindowSizeTag as dwwdWindowSize_t;
 #[repr(C)]
@@ -382,24 +382,24 @@ pub struct rti_config_reg {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of rti_config_reg"][::std::mem::size_of::<rti_config_reg>() - 32usize];
-    ["Alignment of rti_config_reg"][::std::mem::align_of::<rti_config_reg>() - 4usize];
+    ["Size of rti_config_reg"][::core::mem::size_of::<rti_config_reg>() - 32usize];
+    ["Alignment of rti_config_reg"][::core::mem::align_of::<rti_config_reg>() - 4usize];
     ["Offset of field: rti_config_reg::CONFIG_GCTRL"]
-        [::std::mem::offset_of!(rti_config_reg, CONFIG_GCTRL) - 0usize];
+        [::core::mem::offset_of!(rti_config_reg, CONFIG_GCTRL) - 0usize];
     ["Offset of field: rti_config_reg::CONFIG_TBCTRL"]
-        [::std::mem::offset_of!(rti_config_reg, CONFIG_TBCTRL) - 4usize];
+        [::core::mem::offset_of!(rti_config_reg, CONFIG_TBCTRL) - 4usize];
     ["Offset of field: rti_config_reg::CONFIG_CAPCTRL"]
-        [::std::mem::offset_of!(rti_config_reg, CONFIG_CAPCTRL) - 8usize];
+        [::core::mem::offset_of!(rti_config_reg, CONFIG_CAPCTRL) - 8usize];
     ["Offset of field: rti_config_reg::CONFIG_COMPCTRL"]
-        [::std::mem::offset_of!(rti_config_reg, CONFIG_COMPCTRL) - 12usize];
+        [::core::mem::offset_of!(rti_config_reg, CONFIG_COMPCTRL) - 12usize];
     ["Offset of field: rti_config_reg::CONFIG_UDCP0"]
-        [::std::mem::offset_of!(rti_config_reg, CONFIG_UDCP0) - 16usize];
+        [::core::mem::offset_of!(rti_config_reg, CONFIG_UDCP0) - 16usize];
     ["Offset of field: rti_config_reg::CONFIG_UDCP1"]
-        [::std::mem::offset_of!(rti_config_reg, CONFIG_UDCP1) - 20usize];
+        [::core::mem::offset_of!(rti_config_reg, CONFIG_UDCP1) - 20usize];
     ["Offset of field: rti_config_reg::CONFIG_UDCP2"]
-        [::std::mem::offset_of!(rti_config_reg, CONFIG_UDCP2) - 24usize];
+        [::core::mem::offset_of!(rti_config_reg, CONFIG_UDCP2) - 24usize];
     ["Offset of field: rti_config_reg::CONFIG_UDCP3"]
-        [::std::mem::offset_of!(rti_config_reg, CONFIG_UDCP3) - 28usize];
+        [::core::mem::offset_of!(rti_config_reg, CONFIG_UDCP3) - 28usize];
 };
 pub type rti_config_reg_t = rti_config_reg;
 unsafe extern "C" {

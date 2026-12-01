@@ -76,38 +76,38 @@ pub const I2C_EMDR_CONFIGVALUE: u32 = 0;
 pub const I2C_PSC_CONFIGVALUE: u32 = 13;
 pub const I2C_DMAC_CONFIGVALUE: u32 = 0;
 pub const I2C_FUN_CONFIGVALUE: u32 = 0;
-pub type __int8_t = ::std::os::raw::c_schar;
-pub type __uint8_t = ::std::os::raw::c_uchar;
-pub type __int16_t = ::std::os::raw::c_short;
-pub type __uint16_t = ::std::os::raw::c_ushort;
-pub type __int32_t = ::std::os::raw::c_int;
-pub type __uint32_t = ::std::os::raw::c_uint;
-pub type __int64_t = ::std::os::raw::c_longlong;
-pub type __uint64_t = ::std::os::raw::c_ulonglong;
-pub type __int_least8_t = ::std::os::raw::c_schar;
-pub type __uint_least8_t = ::std::os::raw::c_uchar;
-pub type __int_least16_t = ::std::os::raw::c_short;
-pub type __uint_least16_t = ::std::os::raw::c_ushort;
-pub type __int_least32_t = ::std::os::raw::c_int;
-pub type __uint_least32_t = ::std::os::raw::c_uint;
-pub type __int_least64_t = ::std::os::raw::c_longlong;
-pub type __uint_least64_t = ::std::os::raw::c_ulonglong;
-pub type __int_fast8_t = ::std::os::raw::c_schar;
-pub type __uint_fast8_t = ::std::os::raw::c_uchar;
-pub type __int_fast16_t = ::std::os::raw::c_short;
-pub type __uint_fast16_t = ::std::os::raw::c_ushort;
-pub type __int_fast32_t = ::std::os::raw::c_int;
-pub type __uint_fast32_t = ::std::os::raw::c_uint;
-pub type __int_fast64_t = ::std::os::raw::c_longlong;
-pub type __uint_fast64_t = ::std::os::raw::c_ulonglong;
-pub type __intmax_t = ::std::os::raw::c_longlong;
-pub type __uintmax_t = ::std::os::raw::c_ulonglong;
-pub type __intptr_t = ::std::os::raw::c_int;
-pub type __uintptr_t = ::std::os::raw::c_uint;
-pub type __ptrdiff_t = ::std::os::raw::c_int;
-pub type __wchar_t = ::std::os::raw::c_uint;
-pub type __char16_t = ::std::os::raw::c_ushort;
-pub type __char32_t = ::std::os::raw::c_uint;
+pub type __int8_t = ::core::ffi::c_schar;
+pub type __uint8_t = ::core::ffi::c_uchar;
+pub type __int16_t = ::core::ffi::c_short;
+pub type __uint16_t = ::core::ffi::c_ushort;
+pub type __int32_t = ::core::ffi::c_int;
+pub type __uint32_t = ::core::ffi::c_uint;
+pub type __int64_t = ::core::ffi::c_longlong;
+pub type __uint64_t = ::core::ffi::c_ulonglong;
+pub type __int_least8_t = ::core::ffi::c_schar;
+pub type __uint_least8_t = ::core::ffi::c_uchar;
+pub type __int_least16_t = ::core::ffi::c_short;
+pub type __uint_least16_t = ::core::ffi::c_ushort;
+pub type __int_least32_t = ::core::ffi::c_int;
+pub type __uint_least32_t = ::core::ffi::c_uint;
+pub type __int_least64_t = ::core::ffi::c_longlong;
+pub type __uint_least64_t = ::core::ffi::c_ulonglong;
+pub type __int_fast8_t = ::core::ffi::c_schar;
+pub type __uint_fast8_t = ::core::ffi::c_uchar;
+pub type __int_fast16_t = ::core::ffi::c_short;
+pub type __uint_fast16_t = ::core::ffi::c_ushort;
+pub type __int_fast32_t = ::core::ffi::c_int;
+pub type __uint_fast32_t = ::core::ffi::c_uint;
+pub type __int_fast64_t = ::core::ffi::c_longlong;
+pub type __uint_fast64_t = ::core::ffi::c_ulonglong;
+pub type __intmax_t = ::core::ffi::c_longlong;
+pub type __uintmax_t = ::core::ffi::c_ulonglong;
+pub type __intptr_t = ::core::ffi::c_int;
+pub type __uintptr_t = ::core::ffi::c_uint;
+pub type __ptrdiff_t = ::core::ffi::c_int;
+pub type __wchar_t = ::core::ffi::c_uint;
+pub type __char16_t = ::core::ffi::c_ushort;
+pub type __char32_t = ::core::ffi::c_uint;
 pub type intmax_t = __intmax_t;
 pub type uintmax_t = __uintmax_t;
 pub type int_least8_t = __int_least8_t;
@@ -150,33 +150,33 @@ pub struct Std_VersionInfoType {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of Std_VersionInfoType"][::std::mem::size_of::<Std_VersionInfoType>() - 8usize];
-    ["Alignment of Std_VersionInfoType"][::std::mem::align_of::<Std_VersionInfoType>() - 2usize];
+    ["Size of Std_VersionInfoType"][::core::mem::size_of::<Std_VersionInfoType>() - 8usize];
+    ["Alignment of Std_VersionInfoType"][::core::mem::align_of::<Std_VersionInfoType>() - 2usize];
     ["Offset of field: Std_VersionInfoType::vendorID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
     ["Offset of field: Std_VersionInfoType::moduleID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
     ["Offset of field: Std_VersionInfoType::instanceID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
     ["Offset of field: Std_VersionInfoType::sw_major_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
     ["Offset of field: Std_VersionInfoType::sw_minor_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
     ["Offset of field: Std_VersionInfoType::sw_patch_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
 };
-pub type StatusType = ::std::os::raw::c_uchar;
+pub type StatusType = ::core::ffi::c_uchar;
 pub type tBoolean = boolean;
 pub const loopBackType_Digital_Lbk: loopBackType = 0;
 pub const loopBackType_Analog_Lbk: loopBackType = 1;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
-pub type loopBackType = ::std::os::raw::c_uint;
+pub type loopBackType = ::core::ffi::c_uint;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
 pub use self::loopBackType as loopBackType_t;
 pub const config_value_type_InitialValue: config_value_type = 0;
 pub const config_value_type_CurrentValue: config_value_type = 1;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
-pub type config_value_type = ::std::os::raw::c_uint;
+pub type config_value_type = ::core::ffi::c_uint;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
 pub use self::config_value_type as config_value_type_t;
 #[doc = " @struct gioBase\n   @brief GIO Base Register Definition\n\n   This structure is used to access the GIO module registers.\n/\n/** @typedef gioBASE_t\n   @brief GIO Register Frame Type Definition\n\n   This type is used to access the GIO Registers."]
@@ -212,21 +212,21 @@ pub struct gioBase {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of gioBase"][::std::mem::size_of::<gioBase>() - 52usize];
-    ["Alignment of gioBase"][::std::mem::align_of::<gioBase>() - 4usize];
-    ["Offset of field: gioBase::GCR0"][::std::mem::offset_of!(gioBase, GCR0) - 0usize];
-    ["Offset of field: gioBase::rsvd"][::std::mem::offset_of!(gioBase, rsvd) - 4usize];
-    ["Offset of field: gioBase::INTDET"][::std::mem::offset_of!(gioBase, INTDET) - 8usize];
-    ["Offset of field: gioBase::POL"][::std::mem::offset_of!(gioBase, POL) - 12usize];
-    ["Offset of field: gioBase::ENASET"][::std::mem::offset_of!(gioBase, ENASET) - 16usize];
-    ["Offset of field: gioBase::ENACLR"][::std::mem::offset_of!(gioBase, ENACLR) - 20usize];
-    ["Offset of field: gioBase::LVLSET"][::std::mem::offset_of!(gioBase, LVLSET) - 24usize];
-    ["Offset of field: gioBase::LVLCLR"][::std::mem::offset_of!(gioBase, LVLCLR) - 28usize];
-    ["Offset of field: gioBase::FLG"][::std::mem::offset_of!(gioBase, FLG) - 32usize];
-    ["Offset of field: gioBase::OFF1"][::std::mem::offset_of!(gioBase, OFF1) - 36usize];
-    ["Offset of field: gioBase::OFF2"][::std::mem::offset_of!(gioBase, OFF2) - 40usize];
-    ["Offset of field: gioBase::EMU1"][::std::mem::offset_of!(gioBase, EMU1) - 44usize];
-    ["Offset of field: gioBase::EMU2"][::std::mem::offset_of!(gioBase, EMU2) - 48usize];
+    ["Size of gioBase"][::core::mem::size_of::<gioBase>() - 52usize];
+    ["Alignment of gioBase"][::core::mem::align_of::<gioBase>() - 4usize];
+    ["Offset of field: gioBase::GCR0"][::core::mem::offset_of!(gioBase, GCR0) - 0usize];
+    ["Offset of field: gioBase::rsvd"][::core::mem::offset_of!(gioBase, rsvd) - 4usize];
+    ["Offset of field: gioBase::INTDET"][::core::mem::offset_of!(gioBase, INTDET) - 8usize];
+    ["Offset of field: gioBase::POL"][::core::mem::offset_of!(gioBase, POL) - 12usize];
+    ["Offset of field: gioBase::ENASET"][::core::mem::offset_of!(gioBase, ENASET) - 16usize];
+    ["Offset of field: gioBase::ENACLR"][::core::mem::offset_of!(gioBase, ENACLR) - 20usize];
+    ["Offset of field: gioBase::LVLSET"][::core::mem::offset_of!(gioBase, LVLSET) - 24usize];
+    ["Offset of field: gioBase::LVLCLR"][::core::mem::offset_of!(gioBase, LVLCLR) - 28usize];
+    ["Offset of field: gioBase::FLG"][::core::mem::offset_of!(gioBase, FLG) - 32usize];
+    ["Offset of field: gioBase::OFF1"][::core::mem::offset_of!(gioBase, OFF1) - 36usize];
+    ["Offset of field: gioBase::OFF2"][::core::mem::offset_of!(gioBase, OFF2) - 40usize];
+    ["Offset of field: gioBase::EMU1"][::core::mem::offset_of!(gioBase, EMU1) - 44usize];
+    ["Offset of field: gioBase::EMU2"][::core::mem::offset_of!(gioBase, EMU2) - 48usize];
 };
 #[doc = " @struct gioBase\n   @brief GIO Base Register Definition\n\n   This structure is used to access the GIO module registers.\n/\n/** @typedef gioBASE_t\n   @brief GIO Register Frame Type Definition\n\n   This type is used to access the GIO Registers."]
 pub type gioBASE_t = gioBase;
@@ -253,16 +253,16 @@ pub struct gioPort {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of gioPort"][::std::mem::size_of::<gioPort>() - 32usize];
-    ["Alignment of gioPort"][::std::mem::align_of::<gioPort>() - 4usize];
-    ["Offset of field: gioPort::DIR"][::std::mem::offset_of!(gioPort, DIR) - 0usize];
-    ["Offset of field: gioPort::DIN"][::std::mem::offset_of!(gioPort, DIN) - 4usize];
-    ["Offset of field: gioPort::DOUT"][::std::mem::offset_of!(gioPort, DOUT) - 8usize];
-    ["Offset of field: gioPort::DSET"][::std::mem::offset_of!(gioPort, DSET) - 12usize];
-    ["Offset of field: gioPort::DCLR"][::std::mem::offset_of!(gioPort, DCLR) - 16usize];
-    ["Offset of field: gioPort::PDR"][::std::mem::offset_of!(gioPort, PDR) - 20usize];
-    ["Offset of field: gioPort::PULDIS"][::std::mem::offset_of!(gioPort, PULDIS) - 24usize];
-    ["Offset of field: gioPort::PSL"][::std::mem::offset_of!(gioPort, PSL) - 28usize];
+    ["Size of gioPort"][::core::mem::size_of::<gioPort>() - 32usize];
+    ["Alignment of gioPort"][::core::mem::align_of::<gioPort>() - 4usize];
+    ["Offset of field: gioPort::DIR"][::core::mem::offset_of!(gioPort, DIR) - 0usize];
+    ["Offset of field: gioPort::DIN"][::core::mem::offset_of!(gioPort, DIN) - 4usize];
+    ["Offset of field: gioPort::DOUT"][::core::mem::offset_of!(gioPort, DOUT) - 8usize];
+    ["Offset of field: gioPort::DSET"][::core::mem::offset_of!(gioPort, DSET) - 12usize];
+    ["Offset of field: gioPort::DCLR"][::core::mem::offset_of!(gioPort, DCLR) - 16usize];
+    ["Offset of field: gioPort::PDR"][::core::mem::offset_of!(gioPort, PDR) - 20usize];
+    ["Offset of field: gioPort::PULDIS"][::core::mem::offset_of!(gioPort, PULDIS) - 24usize];
+    ["Offset of field: gioPort::PSL"][::core::mem::offset_of!(gioPort, PSL) - 28usize];
 };
 #[doc = " @struct gioPort\n   @brief GIO Port Register Definition\n/\n/** @typedef gioPORT_t\n   @brief GIO Port Register Type Definition\n\n   This type is used to access the GIO Port Registers."]
 pub type gioPORT_t = gioPort;
@@ -341,42 +341,42 @@ pub struct i2cBase {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of i2cBase"][::std::mem::size_of::<i2cBase>() - 112usize];
-    ["Alignment of i2cBase"][::std::mem::align_of::<i2cBase>() - 4usize];
-    ["Offset of field: i2cBase::OAR"][::std::mem::offset_of!(i2cBase, OAR) - 0usize];
-    ["Offset of field: i2cBase::IMR"][::std::mem::offset_of!(i2cBase, IMR) - 4usize];
-    ["Offset of field: i2cBase::STR"][::std::mem::offset_of!(i2cBase, STR) - 8usize];
-    ["Offset of field: i2cBase::CKL"][::std::mem::offset_of!(i2cBase, CKL) - 12usize];
-    ["Offset of field: i2cBase::CKH"][::std::mem::offset_of!(i2cBase, CKH) - 16usize];
-    ["Offset of field: i2cBase::CNT"][::std::mem::offset_of!(i2cBase, CNT) - 20usize];
-    ["Offset of field: i2cBase::DRR"][::std::mem::offset_of!(i2cBase, DRR) - 24usize];
-    ["Offset of field: i2cBase::rsvd1"][::std::mem::offset_of!(i2cBase, rsvd1) - 25usize];
-    ["Offset of field: i2cBase::rsvd2"][::std::mem::offset_of!(i2cBase, rsvd2) - 26usize];
-    ["Offset of field: i2cBase::rsvd3"][::std::mem::offset_of!(i2cBase, rsvd3) - 27usize];
-    ["Offset of field: i2cBase::SAR"][::std::mem::offset_of!(i2cBase, SAR) - 28usize];
-    ["Offset of field: i2cBase::DXR"][::std::mem::offset_of!(i2cBase, DXR) - 32usize];
-    ["Offset of field: i2cBase::rsvd4"][::std::mem::offset_of!(i2cBase, rsvd4) - 33usize];
-    ["Offset of field: i2cBase::rsvd5"][::std::mem::offset_of!(i2cBase, rsvd5) - 34usize];
-    ["Offset of field: i2cBase::rsvd6"][::std::mem::offset_of!(i2cBase, rsvd6) - 35usize];
-    ["Offset of field: i2cBase::MDR"][::std::mem::offset_of!(i2cBase, MDR) - 36usize];
-    ["Offset of field: i2cBase::IVR"][::std::mem::offset_of!(i2cBase, IVR) - 40usize];
-    ["Offset of field: i2cBase::EMDR"][::std::mem::offset_of!(i2cBase, EMDR) - 44usize];
-    ["Offset of field: i2cBase::PSC"][::std::mem::offset_of!(i2cBase, PSC) - 48usize];
-    ["Offset of field: i2cBase::PID11"][::std::mem::offset_of!(i2cBase, PID11) - 52usize];
-    ["Offset of field: i2cBase::PID12"][::std::mem::offset_of!(i2cBase, PID12) - 56usize];
-    ["Offset of field: i2cBase::DMACR"][::std::mem::offset_of!(i2cBase, DMACR) - 60usize];
-    ["Offset of field: i2cBase::rsvd7"][::std::mem::offset_of!(i2cBase, rsvd7) - 64usize];
-    ["Offset of field: i2cBase::rsvd8"][::std::mem::offset_of!(i2cBase, rsvd8) - 68usize];
-    ["Offset of field: i2cBase::PFNC"][::std::mem::offset_of!(i2cBase, PFNC) - 72usize];
-    ["Offset of field: i2cBase::DIR"][::std::mem::offset_of!(i2cBase, DIR) - 76usize];
-    ["Offset of field: i2cBase::DIN"][::std::mem::offset_of!(i2cBase, DIN) - 80usize];
-    ["Offset of field: i2cBase::DOUT"][::std::mem::offset_of!(i2cBase, DOUT) - 84usize];
-    ["Offset of field: i2cBase::SET"][::std::mem::offset_of!(i2cBase, SET) - 88usize];
-    ["Offset of field: i2cBase::CLR"][::std::mem::offset_of!(i2cBase, CLR) - 92usize];
-    ["Offset of field: i2cBase::PDR"][::std::mem::offset_of!(i2cBase, PDR) - 96usize];
-    ["Offset of field: i2cBase::PDIS"][::std::mem::offset_of!(i2cBase, PDIS) - 100usize];
-    ["Offset of field: i2cBase::PSEL"][::std::mem::offset_of!(i2cBase, PSEL) - 104usize];
-    ["Offset of field: i2cBase::PSRS"][::std::mem::offset_of!(i2cBase, PSRS) - 108usize];
+    ["Size of i2cBase"][::core::mem::size_of::<i2cBase>() - 112usize];
+    ["Alignment of i2cBase"][::core::mem::align_of::<i2cBase>() - 4usize];
+    ["Offset of field: i2cBase::OAR"][::core::mem::offset_of!(i2cBase, OAR) - 0usize];
+    ["Offset of field: i2cBase::IMR"][::core::mem::offset_of!(i2cBase, IMR) - 4usize];
+    ["Offset of field: i2cBase::STR"][::core::mem::offset_of!(i2cBase, STR) - 8usize];
+    ["Offset of field: i2cBase::CKL"][::core::mem::offset_of!(i2cBase, CKL) - 12usize];
+    ["Offset of field: i2cBase::CKH"][::core::mem::offset_of!(i2cBase, CKH) - 16usize];
+    ["Offset of field: i2cBase::CNT"][::core::mem::offset_of!(i2cBase, CNT) - 20usize];
+    ["Offset of field: i2cBase::DRR"][::core::mem::offset_of!(i2cBase, DRR) - 24usize];
+    ["Offset of field: i2cBase::rsvd1"][::core::mem::offset_of!(i2cBase, rsvd1) - 25usize];
+    ["Offset of field: i2cBase::rsvd2"][::core::mem::offset_of!(i2cBase, rsvd2) - 26usize];
+    ["Offset of field: i2cBase::rsvd3"][::core::mem::offset_of!(i2cBase, rsvd3) - 27usize];
+    ["Offset of field: i2cBase::SAR"][::core::mem::offset_of!(i2cBase, SAR) - 28usize];
+    ["Offset of field: i2cBase::DXR"][::core::mem::offset_of!(i2cBase, DXR) - 32usize];
+    ["Offset of field: i2cBase::rsvd4"][::core::mem::offset_of!(i2cBase, rsvd4) - 33usize];
+    ["Offset of field: i2cBase::rsvd5"][::core::mem::offset_of!(i2cBase, rsvd5) - 34usize];
+    ["Offset of field: i2cBase::rsvd6"][::core::mem::offset_of!(i2cBase, rsvd6) - 35usize];
+    ["Offset of field: i2cBase::MDR"][::core::mem::offset_of!(i2cBase, MDR) - 36usize];
+    ["Offset of field: i2cBase::IVR"][::core::mem::offset_of!(i2cBase, IVR) - 40usize];
+    ["Offset of field: i2cBase::EMDR"][::core::mem::offset_of!(i2cBase, EMDR) - 44usize];
+    ["Offset of field: i2cBase::PSC"][::core::mem::offset_of!(i2cBase, PSC) - 48usize];
+    ["Offset of field: i2cBase::PID11"][::core::mem::offset_of!(i2cBase, PID11) - 52usize];
+    ["Offset of field: i2cBase::PID12"][::core::mem::offset_of!(i2cBase, PID12) - 56usize];
+    ["Offset of field: i2cBase::DMACR"][::core::mem::offset_of!(i2cBase, DMACR) - 60usize];
+    ["Offset of field: i2cBase::rsvd7"][::core::mem::offset_of!(i2cBase, rsvd7) - 64usize];
+    ["Offset of field: i2cBase::rsvd8"][::core::mem::offset_of!(i2cBase, rsvd8) - 68usize];
+    ["Offset of field: i2cBase::PFNC"][::core::mem::offset_of!(i2cBase, PFNC) - 72usize];
+    ["Offset of field: i2cBase::DIR"][::core::mem::offset_of!(i2cBase, DIR) - 76usize];
+    ["Offset of field: i2cBase::DIN"][::core::mem::offset_of!(i2cBase, DIN) - 80usize];
+    ["Offset of field: i2cBase::DOUT"][::core::mem::offset_of!(i2cBase, DOUT) - 84usize];
+    ["Offset of field: i2cBase::SET"][::core::mem::offset_of!(i2cBase, SET) - 88usize];
+    ["Offset of field: i2cBase::CLR"][::core::mem::offset_of!(i2cBase, CLR) - 92usize];
+    ["Offset of field: i2cBase::PDR"][::core::mem::offset_of!(i2cBase, PDR) - 96usize];
+    ["Offset of field: i2cBase::PDIS"][::core::mem::offset_of!(i2cBase, PDIS) - 100usize];
+    ["Offset of field: i2cBase::PSEL"][::core::mem::offset_of!(i2cBase, PSEL) - 104usize];
+    ["Offset of field: i2cBase::PSRS"][::core::mem::offset_of!(i2cBase, PSRS) - 108usize];
 };
 #[doc = " @struct i2cBase\n   @brief I2C Base Register Definition\n\n   This structure is used to access the I2C module registers.\n/\n/** @typedef i2cBASE_t\n   @brief I2C Register Frame Type Definition\n\n   This type is used to access the I2C Registers."]
 pub type i2cBASE_t = i2cBase;
@@ -397,7 +397,7 @@ pub const i2cMode_I2C_START_COND: i2cMode = 8192;
 pub const i2cMode_I2C_FREE_RUN: i2cMode = 16384;
 pub const i2cMode_I2C_NACK_MODE: i2cMode = 32768;
 #[doc = " @enum i2cMode\n   @brief Alias names for i2c modes\n   This enumeration is used to provide alias names for I2C modes:"]
-pub type i2cMode = ::std::os::raw::c_uint;
+pub type i2cMode = ::core::ffi::c_uint;
 pub const i2cBitCount_I2C_2_BIT: i2cBitCount = 2;
 pub const i2cBitCount_I2C_3_BIT: i2cBitCount = 3;
 pub const i2cBitCount_I2C_4_BIT: i2cBitCount = 4;
@@ -406,7 +406,7 @@ pub const i2cBitCount_I2C_6_BIT: i2cBitCount = 6;
 pub const i2cBitCount_I2C_7_BIT: i2cBitCount = 7;
 pub const i2cBitCount_I2C_8_BIT: i2cBitCount = 0;
 #[doc = " @enum i2cBitCount\n   @brief Alias names for i2c bit count\n   This enumeration is used to provide alias names for I2C bit count:"]
-pub type i2cBitCount = ::std::os::raw::c_uint;
+pub type i2cBitCount = ::core::ffi::c_uint;
 pub const i2cIntFlags_I2C_AL_INT: i2cIntFlags = 1;
 pub const i2cIntFlags_I2C_NACK_INT: i2cIntFlags = 2;
 pub const i2cIntFlags_I2C_ARDY_INT: i2cIntFlags = 4;
@@ -415,7 +415,7 @@ pub const i2cIntFlags_I2C_TX_INT: i2cIntFlags = 16;
 pub const i2cIntFlags_I2C_SCD_INT: i2cIntFlags = 32;
 pub const i2cIntFlags_I2C_AAS_INT: i2cIntFlags = 64;
 #[doc = " @enum i2cIntFlags\n   @brief Interrupt Flag Definitions\n\n   Used with I2CEnableNotification, I2CDisableNotification"]
-pub type i2cIntFlags = ::std::os::raw::c_uint;
+pub type i2cIntFlags = ::core::ffi::c_uint;
 pub const i2cStatFlags_I2C_AL: i2cStatFlags = 1;
 pub const i2cStatFlags_I2C_NACK: i2cStatFlags = 2;
 pub const i2cStatFlags_I2C_ARDY: i2cStatFlags = 4;
@@ -430,11 +430,11 @@ pub const i2cStatFlags_I2C_BUSBUSY: i2cStatFlags = 4096;
 pub const i2cStatFlags_I2C_NACKSNT: i2cStatFlags = 8192;
 pub const i2cStatFlags_I2C_SDIR: i2cStatFlags = 16384;
 #[doc = " @enum i2cStatFlags\n   @brief Interrupt Status Definitions"]
-pub type i2cStatFlags = ::std::os::raw::c_uint;
+pub type i2cStatFlags = ::core::ffi::c_uint;
 pub const i2cDMA_I2C_TXDMA: i2cDMA = 32;
 pub const i2cDMA_I2C_RXDMA: i2cDMA = 16;
 #[doc = " @enum i2cDMA\n   @brief I2C DMA definitions\n\n   Used before i2c transfer"]
-pub type i2cDMA = ::std::os::raw::c_uint;
+pub type i2cDMA = ::core::ffi::c_uint;
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
 pub struct i2c_config_reg {
@@ -456,38 +456,38 @@ pub struct i2c_config_reg {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of i2c_config_reg"][::std::mem::size_of::<i2c_config_reg>() - 60usize];
-    ["Alignment of i2c_config_reg"][::std::mem::align_of::<i2c_config_reg>() - 4usize];
+    ["Size of i2c_config_reg"][::core::mem::size_of::<i2c_config_reg>() - 60usize];
+    ["Alignment of i2c_config_reg"][::core::mem::align_of::<i2c_config_reg>() - 4usize];
     ["Offset of field: i2c_config_reg::CONFIG_OAR"]
-        [::std::mem::offset_of!(i2c_config_reg, CONFIG_OAR) - 0usize];
+        [::core::mem::offset_of!(i2c_config_reg, CONFIG_OAR) - 0usize];
     ["Offset of field: i2c_config_reg::CONFIG_IMR"]
-        [::std::mem::offset_of!(i2c_config_reg, CONFIG_IMR) - 4usize];
+        [::core::mem::offset_of!(i2c_config_reg, CONFIG_IMR) - 4usize];
     ["Offset of field: i2c_config_reg::CONFIG_CLKL"]
-        [::std::mem::offset_of!(i2c_config_reg, CONFIG_CLKL) - 8usize];
+        [::core::mem::offset_of!(i2c_config_reg, CONFIG_CLKL) - 8usize];
     ["Offset of field: i2c_config_reg::CONFIG_CLKH"]
-        [::std::mem::offset_of!(i2c_config_reg, CONFIG_CLKH) - 12usize];
+        [::core::mem::offset_of!(i2c_config_reg, CONFIG_CLKH) - 12usize];
     ["Offset of field: i2c_config_reg::CONFIG_CNT"]
-        [::std::mem::offset_of!(i2c_config_reg, CONFIG_CNT) - 16usize];
+        [::core::mem::offset_of!(i2c_config_reg, CONFIG_CNT) - 16usize];
     ["Offset of field: i2c_config_reg::CONFIG_SAR"]
-        [::std::mem::offset_of!(i2c_config_reg, CONFIG_SAR) - 20usize];
+        [::core::mem::offset_of!(i2c_config_reg, CONFIG_SAR) - 20usize];
     ["Offset of field: i2c_config_reg::CONFIG_MDR"]
-        [::std::mem::offset_of!(i2c_config_reg, CONFIG_MDR) - 24usize];
+        [::core::mem::offset_of!(i2c_config_reg, CONFIG_MDR) - 24usize];
     ["Offset of field: i2c_config_reg::CONFIG_EMDR"]
-        [::std::mem::offset_of!(i2c_config_reg, CONFIG_EMDR) - 28usize];
+        [::core::mem::offset_of!(i2c_config_reg, CONFIG_EMDR) - 28usize];
     ["Offset of field: i2c_config_reg::CONFIG_PSC"]
-        [::std::mem::offset_of!(i2c_config_reg, CONFIG_PSC) - 32usize];
+        [::core::mem::offset_of!(i2c_config_reg, CONFIG_PSC) - 32usize];
     ["Offset of field: i2c_config_reg::CONFIG_DMAC"]
-        [::std::mem::offset_of!(i2c_config_reg, CONFIG_DMAC) - 36usize];
+        [::core::mem::offset_of!(i2c_config_reg, CONFIG_DMAC) - 36usize];
     ["Offset of field: i2c_config_reg::CONFIG_FUN"]
-        [::std::mem::offset_of!(i2c_config_reg, CONFIG_FUN) - 40usize];
+        [::core::mem::offset_of!(i2c_config_reg, CONFIG_FUN) - 40usize];
     ["Offset of field: i2c_config_reg::CONFIG_DIR"]
-        [::std::mem::offset_of!(i2c_config_reg, CONFIG_DIR) - 44usize];
+        [::core::mem::offset_of!(i2c_config_reg, CONFIG_DIR) - 44usize];
     ["Offset of field: i2c_config_reg::CONFIG_ODR"]
-        [::std::mem::offset_of!(i2c_config_reg, CONFIG_ODR) - 48usize];
+        [::core::mem::offset_of!(i2c_config_reg, CONFIG_ODR) - 48usize];
     ["Offset of field: i2c_config_reg::CONFIG_PD"]
-        [::std::mem::offset_of!(i2c_config_reg, CONFIG_PD) - 52usize];
+        [::core::mem::offset_of!(i2c_config_reg, CONFIG_PD) - 52usize];
     ["Offset of field: i2c_config_reg::CONFIG_PSL"]
-        [::std::mem::offset_of!(i2c_config_reg, CONFIG_PSL) - 56usize];
+        [::core::mem::offset_of!(i2c_config_reg, CONFIG_PSL) - 56usize];
 };
 pub type i2c_config_reg_t = i2c_config_reg;
 unsafe extern "C" {

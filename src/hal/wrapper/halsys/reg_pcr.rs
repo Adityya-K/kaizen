@@ -67,38 +67,38 @@ pub const STD_OFF: u32 = 0;
 pub const TRUE: u32 = 1;
 pub const FALSE: u32 = 0;
 pub const __little_endian__: u32 = 1;
-pub type __int8_t = ::std::os::raw::c_schar;
-pub type __uint8_t = ::std::os::raw::c_uchar;
-pub type __int16_t = ::std::os::raw::c_short;
-pub type __uint16_t = ::std::os::raw::c_ushort;
-pub type __int32_t = ::std::os::raw::c_int;
-pub type __uint32_t = ::std::os::raw::c_uint;
-pub type __int64_t = ::std::os::raw::c_longlong;
-pub type __uint64_t = ::std::os::raw::c_ulonglong;
-pub type __int_least8_t = ::std::os::raw::c_schar;
-pub type __uint_least8_t = ::std::os::raw::c_uchar;
-pub type __int_least16_t = ::std::os::raw::c_short;
-pub type __uint_least16_t = ::std::os::raw::c_ushort;
-pub type __int_least32_t = ::std::os::raw::c_int;
-pub type __uint_least32_t = ::std::os::raw::c_uint;
-pub type __int_least64_t = ::std::os::raw::c_longlong;
-pub type __uint_least64_t = ::std::os::raw::c_ulonglong;
-pub type __int_fast8_t = ::std::os::raw::c_schar;
-pub type __uint_fast8_t = ::std::os::raw::c_uchar;
-pub type __int_fast16_t = ::std::os::raw::c_short;
-pub type __uint_fast16_t = ::std::os::raw::c_ushort;
-pub type __int_fast32_t = ::std::os::raw::c_int;
-pub type __uint_fast32_t = ::std::os::raw::c_uint;
-pub type __int_fast64_t = ::std::os::raw::c_longlong;
-pub type __uint_fast64_t = ::std::os::raw::c_ulonglong;
-pub type __intmax_t = ::std::os::raw::c_longlong;
-pub type __uintmax_t = ::std::os::raw::c_ulonglong;
-pub type __intptr_t = ::std::os::raw::c_int;
-pub type __uintptr_t = ::std::os::raw::c_uint;
-pub type __ptrdiff_t = ::std::os::raw::c_int;
-pub type __wchar_t = ::std::os::raw::c_uint;
-pub type __char16_t = ::std::os::raw::c_ushort;
-pub type __char32_t = ::std::os::raw::c_uint;
+pub type __int8_t = ::core::ffi::c_schar;
+pub type __uint8_t = ::core::ffi::c_uchar;
+pub type __int16_t = ::core::ffi::c_short;
+pub type __uint16_t = ::core::ffi::c_ushort;
+pub type __int32_t = ::core::ffi::c_int;
+pub type __uint32_t = ::core::ffi::c_uint;
+pub type __int64_t = ::core::ffi::c_longlong;
+pub type __uint64_t = ::core::ffi::c_ulonglong;
+pub type __int_least8_t = ::core::ffi::c_schar;
+pub type __uint_least8_t = ::core::ffi::c_uchar;
+pub type __int_least16_t = ::core::ffi::c_short;
+pub type __uint_least16_t = ::core::ffi::c_ushort;
+pub type __int_least32_t = ::core::ffi::c_int;
+pub type __uint_least32_t = ::core::ffi::c_uint;
+pub type __int_least64_t = ::core::ffi::c_longlong;
+pub type __uint_least64_t = ::core::ffi::c_ulonglong;
+pub type __int_fast8_t = ::core::ffi::c_schar;
+pub type __uint_fast8_t = ::core::ffi::c_uchar;
+pub type __int_fast16_t = ::core::ffi::c_short;
+pub type __uint_fast16_t = ::core::ffi::c_ushort;
+pub type __int_fast32_t = ::core::ffi::c_int;
+pub type __uint_fast32_t = ::core::ffi::c_uint;
+pub type __int_fast64_t = ::core::ffi::c_longlong;
+pub type __uint_fast64_t = ::core::ffi::c_ulonglong;
+pub type __intmax_t = ::core::ffi::c_longlong;
+pub type __uintmax_t = ::core::ffi::c_ulonglong;
+pub type __intptr_t = ::core::ffi::c_int;
+pub type __uintptr_t = ::core::ffi::c_uint;
+pub type __ptrdiff_t = ::core::ffi::c_int;
+pub type __wchar_t = ::core::ffi::c_uint;
+pub type __char16_t = ::core::ffi::c_ushort;
+pub type __char32_t = ::core::ffi::c_uint;
 pub type intmax_t = __intmax_t;
 pub type uintmax_t = __uintmax_t;
 pub type int_least8_t = __int_least8_t;
@@ -141,33 +141,33 @@ pub struct Std_VersionInfoType {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of Std_VersionInfoType"][::std::mem::size_of::<Std_VersionInfoType>() - 8usize];
-    ["Alignment of Std_VersionInfoType"][::std::mem::align_of::<Std_VersionInfoType>() - 2usize];
+    ["Size of Std_VersionInfoType"][::core::mem::size_of::<Std_VersionInfoType>() - 8usize];
+    ["Alignment of Std_VersionInfoType"][::core::mem::align_of::<Std_VersionInfoType>() - 2usize];
     ["Offset of field: Std_VersionInfoType::vendorID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
     ["Offset of field: Std_VersionInfoType::moduleID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
     ["Offset of field: Std_VersionInfoType::instanceID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
     ["Offset of field: Std_VersionInfoType::sw_major_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
     ["Offset of field: Std_VersionInfoType::sw_minor_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
     ["Offset of field: Std_VersionInfoType::sw_patch_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
 };
-pub type StatusType = ::std::os::raw::c_uchar;
+pub type StatusType = ::core::ffi::c_uchar;
 pub type tBoolean = boolean;
 pub const loopBackType_Digital_Lbk: loopBackType = 0;
 pub const loopBackType_Analog_Lbk: loopBackType = 1;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
-pub type loopBackType = ::std::os::raw::c_uint;
+pub type loopBackType = ::core::ffi::c_uint;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
 pub use self::loopBackType as loopBackType_t;
 pub const config_value_type_InitialValue: config_value_type = 0;
 pub const config_value_type_CurrentValue: config_value_type = 1;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
-pub type config_value_type = ::std::os::raw::c_uint;
+pub type config_value_type = ::core::ffi::c_uint;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
 pub use self::config_value_type as config_value_type_t;
 #[doc = " @struct pcrBase\n   @brief Pcr Register Frame Definition\n\n   This type is used to access the Pcr Registers.\n/\n/** @typedef pcrBASE_t\n   @brief PCR Register Frame Type Definition\n\n   This type is used to access the PCR Registers."]
@@ -208,51 +208,53 @@ pub struct pcrBase {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of pcrBase"][::std::mem::size_of::<pcrBase>() - 176usize];
-    ["Alignment of pcrBase"][::std::mem::align_of::<pcrBase>() - 4usize];
-    ["Offset of field: pcrBase::PMPROTSET0"][::std::mem::offset_of!(pcrBase, PMPROTSET0) - 0usize];
-    ["Offset of field: pcrBase::PMPROTSET1"][::std::mem::offset_of!(pcrBase, PMPROTSET1) - 4usize];
-    ["Offset of field: pcrBase::rsvd1"][::std::mem::offset_of!(pcrBase, rsvd1) - 8usize];
-    ["Offset of field: pcrBase::PMPROTCLR0"][::std::mem::offset_of!(pcrBase, PMPROTCLR0) - 16usize];
-    ["Offset of field: pcrBase::PMPROTCLR1"][::std::mem::offset_of!(pcrBase, PMPROTCLR1) - 20usize];
-    ["Offset of field: pcrBase::rsvd2"][::std::mem::offset_of!(pcrBase, rsvd2) - 24usize];
-    ["Offset of field: pcrBase::PPROTSET0"][::std::mem::offset_of!(pcrBase, PPROTSET0) - 32usize];
-    ["Offset of field: pcrBase::PPROTSET1"][::std::mem::offset_of!(pcrBase, PPROTSET1) - 36usize];
-    ["Offset of field: pcrBase::PPROTSET2"][::std::mem::offset_of!(pcrBase, PPROTSET2) - 40usize];
-    ["Offset of field: pcrBase::PPROTSET3"][::std::mem::offset_of!(pcrBase, PPROTSET3) - 44usize];
-    ["Offset of field: pcrBase::rsvd3"][::std::mem::offset_of!(pcrBase, rsvd3) - 48usize];
-    ["Offset of field: pcrBase::PPROTCLR0"][::std::mem::offset_of!(pcrBase, PPROTCLR0) - 64usize];
-    ["Offset of field: pcrBase::PPROTCLR1"][::std::mem::offset_of!(pcrBase, PPROTCLR1) - 68usize];
-    ["Offset of field: pcrBase::PPROTCLR2"][::std::mem::offset_of!(pcrBase, PPROTCLR2) - 72usize];
-    ["Offset of field: pcrBase::PPROTCLR3"][::std::mem::offset_of!(pcrBase, PPROTCLR3) - 76usize];
-    ["Offset of field: pcrBase::rsvd4"][::std::mem::offset_of!(pcrBase, rsvd4) - 80usize];
+    ["Size of pcrBase"][::core::mem::size_of::<pcrBase>() - 176usize];
+    ["Alignment of pcrBase"][::core::mem::align_of::<pcrBase>() - 4usize];
+    ["Offset of field: pcrBase::PMPROTSET0"][::core::mem::offset_of!(pcrBase, PMPROTSET0) - 0usize];
+    ["Offset of field: pcrBase::PMPROTSET1"][::core::mem::offset_of!(pcrBase, PMPROTSET1) - 4usize];
+    ["Offset of field: pcrBase::rsvd1"][::core::mem::offset_of!(pcrBase, rsvd1) - 8usize];
+    ["Offset of field: pcrBase::PMPROTCLR0"]
+        [::core::mem::offset_of!(pcrBase, PMPROTCLR0) - 16usize];
+    ["Offset of field: pcrBase::PMPROTCLR1"]
+        [::core::mem::offset_of!(pcrBase, PMPROTCLR1) - 20usize];
+    ["Offset of field: pcrBase::rsvd2"][::core::mem::offset_of!(pcrBase, rsvd2) - 24usize];
+    ["Offset of field: pcrBase::PPROTSET0"][::core::mem::offset_of!(pcrBase, PPROTSET0) - 32usize];
+    ["Offset of field: pcrBase::PPROTSET1"][::core::mem::offset_of!(pcrBase, PPROTSET1) - 36usize];
+    ["Offset of field: pcrBase::PPROTSET2"][::core::mem::offset_of!(pcrBase, PPROTSET2) - 40usize];
+    ["Offset of field: pcrBase::PPROTSET3"][::core::mem::offset_of!(pcrBase, PPROTSET3) - 44usize];
+    ["Offset of field: pcrBase::rsvd3"][::core::mem::offset_of!(pcrBase, rsvd3) - 48usize];
+    ["Offset of field: pcrBase::PPROTCLR0"][::core::mem::offset_of!(pcrBase, PPROTCLR0) - 64usize];
+    ["Offset of field: pcrBase::PPROTCLR1"][::core::mem::offset_of!(pcrBase, PPROTCLR1) - 68usize];
+    ["Offset of field: pcrBase::PPROTCLR2"][::core::mem::offset_of!(pcrBase, PPROTCLR2) - 72usize];
+    ["Offset of field: pcrBase::PPROTCLR3"][::core::mem::offset_of!(pcrBase, PPROTCLR3) - 76usize];
+    ["Offset of field: pcrBase::rsvd4"][::core::mem::offset_of!(pcrBase, rsvd4) - 80usize];
     ["Offset of field: pcrBase::PCSPWRDWNSET0"]
-        [::std::mem::offset_of!(pcrBase, PCSPWRDWNSET0) - 96usize];
+        [::core::mem::offset_of!(pcrBase, PCSPWRDWNSET0) - 96usize];
     ["Offset of field: pcrBase::PCSPWRDWNSET1"]
-        [::std::mem::offset_of!(pcrBase, PCSPWRDWNSET1) - 100usize];
-    ["Offset of field: pcrBase::rsvd5"][::std::mem::offset_of!(pcrBase, rsvd5) - 104usize];
+        [::core::mem::offset_of!(pcrBase, PCSPWRDWNSET1) - 100usize];
+    ["Offset of field: pcrBase::rsvd5"][::core::mem::offset_of!(pcrBase, rsvd5) - 104usize];
     ["Offset of field: pcrBase::PCSPWRDWNCLR0"]
-        [::std::mem::offset_of!(pcrBase, PCSPWRDWNCLR0) - 112usize];
+        [::core::mem::offset_of!(pcrBase, PCSPWRDWNCLR0) - 112usize];
     ["Offset of field: pcrBase::PCSPWRDWNCLR1"]
-        [::std::mem::offset_of!(pcrBase, PCSPWRDWNCLR1) - 116usize];
-    ["Offset of field: pcrBase::rsvd6"][::std::mem::offset_of!(pcrBase, rsvd6) - 120usize];
+        [::core::mem::offset_of!(pcrBase, PCSPWRDWNCLR1) - 116usize];
+    ["Offset of field: pcrBase::rsvd6"][::core::mem::offset_of!(pcrBase, rsvd6) - 120usize];
     ["Offset of field: pcrBase::PSPWRDWNSET0"]
-        [::std::mem::offset_of!(pcrBase, PSPWRDWNSET0) - 128usize];
+        [::core::mem::offset_of!(pcrBase, PSPWRDWNSET0) - 128usize];
     ["Offset of field: pcrBase::PSPWRDWNSET1"]
-        [::std::mem::offset_of!(pcrBase, PSPWRDWNSET1) - 132usize];
+        [::core::mem::offset_of!(pcrBase, PSPWRDWNSET1) - 132usize];
     ["Offset of field: pcrBase::PSPWRDWNSET2"]
-        [::std::mem::offset_of!(pcrBase, PSPWRDWNSET2) - 136usize];
+        [::core::mem::offset_of!(pcrBase, PSPWRDWNSET2) - 136usize];
     ["Offset of field: pcrBase::PSPWRDWNSET3"]
-        [::std::mem::offset_of!(pcrBase, PSPWRDWNSET3) - 140usize];
-    ["Offset of field: pcrBase::rsvd7"][::std::mem::offset_of!(pcrBase, rsvd7) - 144usize];
+        [::core::mem::offset_of!(pcrBase, PSPWRDWNSET3) - 140usize];
+    ["Offset of field: pcrBase::rsvd7"][::core::mem::offset_of!(pcrBase, rsvd7) - 144usize];
     ["Offset of field: pcrBase::PSPWRDWNCLR0"]
-        [::std::mem::offset_of!(pcrBase, PSPWRDWNCLR0) - 160usize];
+        [::core::mem::offset_of!(pcrBase, PSPWRDWNCLR0) - 160usize];
     ["Offset of field: pcrBase::PSPWRDWNCLR1"]
-        [::std::mem::offset_of!(pcrBase, PSPWRDWNCLR1) - 164usize];
+        [::core::mem::offset_of!(pcrBase, PSPWRDWNCLR1) - 164usize];
     ["Offset of field: pcrBase::PSPWRDWNCLR2"]
-        [::std::mem::offset_of!(pcrBase, PSPWRDWNCLR2) - 168usize];
+        [::core::mem::offset_of!(pcrBase, PSPWRDWNCLR2) - 168usize];
     ["Offset of field: pcrBase::PSPWRDWNCLR3"]
-        [::std::mem::offset_of!(pcrBase, PSPWRDWNCLR3) - 172usize];
+        [::core::mem::offset_of!(pcrBase, PSPWRDWNCLR3) - 172usize];
 };
 #[doc = " @struct pcrBase\n   @brief Pcr Register Frame Definition\n\n   This type is used to access the Pcr Registers.\n/\n/** @typedef pcrBASE_t\n   @brief PCR Register Frame Type Definition\n\n   This type is used to access the PCR Registers."]
 pub type pcrBASE_t = pcrBase;

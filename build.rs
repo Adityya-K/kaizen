@@ -49,13 +49,14 @@ fn main() {
         .compile("rm46-hal");
 
 
-    if let Ok(entries) = fs::read_dir("hal/boardfiles/include") {
+    if let Ok(entries) = fs::read_dir("src/hal/boardfiles/include") {
         for entry in entries {
             let file_name = &entry.expect("Could not parse entry").file_name().to_owned();
             let bindings = bindgen::Builder::default()
                 // The input header we would like to generate
                 // bindings for.
-                .header("hal/boardfiles/include/".to_owned() + file_name.to_str().expect("Could not convert"))
+                .header("src/hal/boardfiles/include/".to_owned() + file_name.to_str().expect("Could not convert"))
+                .use_core()
                 .clang_arg("--sysroot=/home/gaudium/arm-gnu-toolchain-15.3.rel1-x86_64-arm-none-eabi/arm-none-eabi/")
                 // Tell cargo to invalidate the built crate whenever any of the
                 // included header files changed.
@@ -66,7 +67,7 @@ fn main() {
                 .expect("Unable to generate bindings");
 
             bindings
-                .write_to_file("hal/wrapper/hal-sys/".to_owned() + file_name.to_str().expect("could not convert to string").split(".").next().expect("split unsuccessful") + ".rs")
+                .write_to_file("src/hal/wrapper/halsys/".to_owned() + file_name.to_str().expect("could not convert to string").split(".").next().expect("split unsuccessful") + ".rs")
                 .expect("Couldn't write bindings!");
         }
     }

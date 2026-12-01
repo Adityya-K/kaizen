@@ -195,38 +195,38 @@ pub const ETPWM7_DCFCTL_CONFIGVALUE: u32 = 0;
 pub const ETPWM7_DCCAPCTL_CONFIGVALUE: u32 = 0;
 pub const ETPWM7_DCFWINDOW_CONFIGVALUE: u32 = 0;
 pub const ETPWM7_DCFWINDOWCNT_CONFIGVALUE: u32 = 0;
-pub type __int8_t = ::std::os::raw::c_schar;
-pub type __uint8_t = ::std::os::raw::c_uchar;
-pub type __int16_t = ::std::os::raw::c_short;
-pub type __uint16_t = ::std::os::raw::c_ushort;
-pub type __int32_t = ::std::os::raw::c_int;
-pub type __uint32_t = ::std::os::raw::c_uint;
-pub type __int64_t = ::std::os::raw::c_longlong;
-pub type __uint64_t = ::std::os::raw::c_ulonglong;
-pub type __int_least8_t = ::std::os::raw::c_schar;
-pub type __uint_least8_t = ::std::os::raw::c_uchar;
-pub type __int_least16_t = ::std::os::raw::c_short;
-pub type __uint_least16_t = ::std::os::raw::c_ushort;
-pub type __int_least32_t = ::std::os::raw::c_int;
-pub type __uint_least32_t = ::std::os::raw::c_uint;
-pub type __int_least64_t = ::std::os::raw::c_longlong;
-pub type __uint_least64_t = ::std::os::raw::c_ulonglong;
-pub type __int_fast8_t = ::std::os::raw::c_schar;
-pub type __uint_fast8_t = ::std::os::raw::c_uchar;
-pub type __int_fast16_t = ::std::os::raw::c_short;
-pub type __uint_fast16_t = ::std::os::raw::c_ushort;
-pub type __int_fast32_t = ::std::os::raw::c_int;
-pub type __uint_fast32_t = ::std::os::raw::c_uint;
-pub type __int_fast64_t = ::std::os::raw::c_longlong;
-pub type __uint_fast64_t = ::std::os::raw::c_ulonglong;
-pub type __intmax_t = ::std::os::raw::c_longlong;
-pub type __uintmax_t = ::std::os::raw::c_ulonglong;
-pub type __intptr_t = ::std::os::raw::c_int;
-pub type __uintptr_t = ::std::os::raw::c_uint;
-pub type __ptrdiff_t = ::std::os::raw::c_int;
-pub type __wchar_t = ::std::os::raw::c_uint;
-pub type __char16_t = ::std::os::raw::c_ushort;
-pub type __char32_t = ::std::os::raw::c_uint;
+pub type __int8_t = ::core::ffi::c_schar;
+pub type __uint8_t = ::core::ffi::c_uchar;
+pub type __int16_t = ::core::ffi::c_short;
+pub type __uint16_t = ::core::ffi::c_ushort;
+pub type __int32_t = ::core::ffi::c_int;
+pub type __uint32_t = ::core::ffi::c_uint;
+pub type __int64_t = ::core::ffi::c_longlong;
+pub type __uint64_t = ::core::ffi::c_ulonglong;
+pub type __int_least8_t = ::core::ffi::c_schar;
+pub type __uint_least8_t = ::core::ffi::c_uchar;
+pub type __int_least16_t = ::core::ffi::c_short;
+pub type __uint_least16_t = ::core::ffi::c_ushort;
+pub type __int_least32_t = ::core::ffi::c_int;
+pub type __uint_least32_t = ::core::ffi::c_uint;
+pub type __int_least64_t = ::core::ffi::c_longlong;
+pub type __uint_least64_t = ::core::ffi::c_ulonglong;
+pub type __int_fast8_t = ::core::ffi::c_schar;
+pub type __uint_fast8_t = ::core::ffi::c_uchar;
+pub type __int_fast16_t = ::core::ffi::c_short;
+pub type __uint_fast16_t = ::core::ffi::c_ushort;
+pub type __int_fast32_t = ::core::ffi::c_int;
+pub type __uint_fast32_t = ::core::ffi::c_uint;
+pub type __int_fast64_t = ::core::ffi::c_longlong;
+pub type __uint_fast64_t = ::core::ffi::c_ulonglong;
+pub type __intmax_t = ::core::ffi::c_longlong;
+pub type __uintmax_t = ::core::ffi::c_ulonglong;
+pub type __intptr_t = ::core::ffi::c_int;
+pub type __uintptr_t = ::core::ffi::c_uint;
+pub type __ptrdiff_t = ::core::ffi::c_int;
+pub type __wchar_t = ::core::ffi::c_uint;
+pub type __char16_t = ::core::ffi::c_ushort;
+pub type __char32_t = ::core::ffi::c_uint;
 pub type intmax_t = __intmax_t;
 pub type uintmax_t = __uintmax_t;
 pub type int_least8_t = __int_least8_t;
@@ -269,33 +269,33 @@ pub struct Std_VersionInfoType {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of Std_VersionInfoType"][::std::mem::size_of::<Std_VersionInfoType>() - 8usize];
-    ["Alignment of Std_VersionInfoType"][::std::mem::align_of::<Std_VersionInfoType>() - 2usize];
+    ["Size of Std_VersionInfoType"][::core::mem::size_of::<Std_VersionInfoType>() - 8usize];
+    ["Alignment of Std_VersionInfoType"][::core::mem::align_of::<Std_VersionInfoType>() - 2usize];
     ["Offset of field: Std_VersionInfoType::vendorID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
     ["Offset of field: Std_VersionInfoType::moduleID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
     ["Offset of field: Std_VersionInfoType::instanceID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
     ["Offset of field: Std_VersionInfoType::sw_major_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
     ["Offset of field: Std_VersionInfoType::sw_minor_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
     ["Offset of field: Std_VersionInfoType::sw_patch_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
 };
-pub type StatusType = ::std::os::raw::c_uchar;
+pub type StatusType = ::core::ffi::c_uchar;
 pub type tBoolean = boolean;
 pub const loopBackType_Digital_Lbk: loopBackType = 0;
 pub const loopBackType_Analog_Lbk: loopBackType = 1;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
-pub type loopBackType = ::std::os::raw::c_uint;
+pub type loopBackType = ::core::ffi::c_uint;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
 pub use self::loopBackType as loopBackType_t;
 pub const config_value_type_InitialValue: config_value_type = 0;
 pub const config_value_type_CurrentValue: config_value_type = 1;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
-pub type config_value_type = ::std::os::raw::c_uint;
+pub type config_value_type = ::core::ffi::c_uint;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
 pub use self::config_value_type as config_value_type_t;
 #[repr(C)]
@@ -390,57 +390,57 @@ pub struct etpwmBASE {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of etpwmBASE"][::std::mem::size_of::<etpwmBASE>() - 116usize];
-    ["Alignment of etpwmBASE"][::std::mem::align_of::<etpwmBASE>() - 2usize];
-    ["Offset of field: etpwmBASE::TBCTL"][::std::mem::offset_of!(etpwmBASE, TBCTL) - 0usize];
-    ["Offset of field: etpwmBASE::TBSTS"][::std::mem::offset_of!(etpwmBASE, TBSTS) - 2usize];
-    ["Offset of field: etpwmBASE::rsvd1"][::std::mem::offset_of!(etpwmBASE, rsvd1) - 4usize];
-    ["Offset of field: etpwmBASE::TBPHS"][::std::mem::offset_of!(etpwmBASE, TBPHS) - 6usize];
-    ["Offset of field: etpwmBASE::TBCTR"][::std::mem::offset_of!(etpwmBASE, TBCTR) - 8usize];
-    ["Offset of field: etpwmBASE::TBPRD"][::std::mem::offset_of!(etpwmBASE, TBPRD) - 10usize];
-    ["Offset of field: etpwmBASE::rsvd2"][::std::mem::offset_of!(etpwmBASE, rsvd2) - 12usize];
-    ["Offset of field: etpwmBASE::CMPCTL"][::std::mem::offset_of!(etpwmBASE, CMPCTL) - 14usize];
-    ["Offset of field: etpwmBASE::rsvd3"][::std::mem::offset_of!(etpwmBASE, rsvd3) - 16usize];
-    ["Offset of field: etpwmBASE::CMPA"][::std::mem::offset_of!(etpwmBASE, CMPA) - 18usize];
-    ["Offset of field: etpwmBASE::CMPB"][::std::mem::offset_of!(etpwmBASE, CMPB) - 20usize];
-    ["Offset of field: etpwmBASE::AQCTLA"][::std::mem::offset_of!(etpwmBASE, AQCTLA) - 22usize];
-    ["Offset of field: etpwmBASE::AQCTLB"][::std::mem::offset_of!(etpwmBASE, AQCTLB) - 24usize];
-    ["Offset of field: etpwmBASE::AQSFRC"][::std::mem::offset_of!(etpwmBASE, AQSFRC) - 26usize];
-    ["Offset of field: etpwmBASE::AQCSFRC"][::std::mem::offset_of!(etpwmBASE, AQCSFRC) - 28usize];
-    ["Offset of field: etpwmBASE::DBCTL"][::std::mem::offset_of!(etpwmBASE, DBCTL) - 30usize];
-    ["Offset of field: etpwmBASE::DBRED"][::std::mem::offset_of!(etpwmBASE, DBRED) - 32usize];
-    ["Offset of field: etpwmBASE::DBFED"][::std::mem::offset_of!(etpwmBASE, DBFED) - 34usize];
-    ["Offset of field: etpwmBASE::TZSEL"][::std::mem::offset_of!(etpwmBASE, TZSEL) - 36usize];
-    ["Offset of field: etpwmBASE::TZDCSEL"][::std::mem::offset_of!(etpwmBASE, TZDCSEL) - 38usize];
-    ["Offset of field: etpwmBASE::TZCTL"][::std::mem::offset_of!(etpwmBASE, TZCTL) - 40usize];
-    ["Offset of field: etpwmBASE::TZEINT"][::std::mem::offset_of!(etpwmBASE, TZEINT) - 42usize];
-    ["Offset of field: etpwmBASE::TZFLG"][::std::mem::offset_of!(etpwmBASE, TZFLG) - 44usize];
-    ["Offset of field: etpwmBASE::TZCLR"][::std::mem::offset_of!(etpwmBASE, TZCLR) - 46usize];
-    ["Offset of field: etpwmBASE::TZFRC"][::std::mem::offset_of!(etpwmBASE, TZFRC) - 48usize];
-    ["Offset of field: etpwmBASE::ETSEL"][::std::mem::offset_of!(etpwmBASE, ETSEL) - 50usize];
-    ["Offset of field: etpwmBASE::ETPS"][::std::mem::offset_of!(etpwmBASE, ETPS) - 52usize];
-    ["Offset of field: etpwmBASE::ETFLG"][::std::mem::offset_of!(etpwmBASE, ETFLG) - 54usize];
-    ["Offset of field: etpwmBASE::ETCLR"][::std::mem::offset_of!(etpwmBASE, ETCLR) - 56usize];
-    ["Offset of field: etpwmBASE::ETFRC"][::std::mem::offset_of!(etpwmBASE, ETFRC) - 58usize];
-    ["Offset of field: etpwmBASE::PCCTL"][::std::mem::offset_of!(etpwmBASE, PCCTL) - 60usize];
-    ["Offset of field: etpwmBASE::rsvd4"][::std::mem::offset_of!(etpwmBASE, rsvd4) - 62usize];
-    ["Offset of field: etpwmBASE::rsvd5"][::std::mem::offset_of!(etpwmBASE, rsvd5) - 64usize];
+    ["Size of etpwmBASE"][::core::mem::size_of::<etpwmBASE>() - 116usize];
+    ["Alignment of etpwmBASE"][::core::mem::align_of::<etpwmBASE>() - 2usize];
+    ["Offset of field: etpwmBASE::TBCTL"][::core::mem::offset_of!(etpwmBASE, TBCTL) - 0usize];
+    ["Offset of field: etpwmBASE::TBSTS"][::core::mem::offset_of!(etpwmBASE, TBSTS) - 2usize];
+    ["Offset of field: etpwmBASE::rsvd1"][::core::mem::offset_of!(etpwmBASE, rsvd1) - 4usize];
+    ["Offset of field: etpwmBASE::TBPHS"][::core::mem::offset_of!(etpwmBASE, TBPHS) - 6usize];
+    ["Offset of field: etpwmBASE::TBCTR"][::core::mem::offset_of!(etpwmBASE, TBCTR) - 8usize];
+    ["Offset of field: etpwmBASE::TBPRD"][::core::mem::offset_of!(etpwmBASE, TBPRD) - 10usize];
+    ["Offset of field: etpwmBASE::rsvd2"][::core::mem::offset_of!(etpwmBASE, rsvd2) - 12usize];
+    ["Offset of field: etpwmBASE::CMPCTL"][::core::mem::offset_of!(etpwmBASE, CMPCTL) - 14usize];
+    ["Offset of field: etpwmBASE::rsvd3"][::core::mem::offset_of!(etpwmBASE, rsvd3) - 16usize];
+    ["Offset of field: etpwmBASE::CMPA"][::core::mem::offset_of!(etpwmBASE, CMPA) - 18usize];
+    ["Offset of field: etpwmBASE::CMPB"][::core::mem::offset_of!(etpwmBASE, CMPB) - 20usize];
+    ["Offset of field: etpwmBASE::AQCTLA"][::core::mem::offset_of!(etpwmBASE, AQCTLA) - 22usize];
+    ["Offset of field: etpwmBASE::AQCTLB"][::core::mem::offset_of!(etpwmBASE, AQCTLB) - 24usize];
+    ["Offset of field: etpwmBASE::AQSFRC"][::core::mem::offset_of!(etpwmBASE, AQSFRC) - 26usize];
+    ["Offset of field: etpwmBASE::AQCSFRC"][::core::mem::offset_of!(etpwmBASE, AQCSFRC) - 28usize];
+    ["Offset of field: etpwmBASE::DBCTL"][::core::mem::offset_of!(etpwmBASE, DBCTL) - 30usize];
+    ["Offset of field: etpwmBASE::DBRED"][::core::mem::offset_of!(etpwmBASE, DBRED) - 32usize];
+    ["Offset of field: etpwmBASE::DBFED"][::core::mem::offset_of!(etpwmBASE, DBFED) - 34usize];
+    ["Offset of field: etpwmBASE::TZSEL"][::core::mem::offset_of!(etpwmBASE, TZSEL) - 36usize];
+    ["Offset of field: etpwmBASE::TZDCSEL"][::core::mem::offset_of!(etpwmBASE, TZDCSEL) - 38usize];
+    ["Offset of field: etpwmBASE::TZCTL"][::core::mem::offset_of!(etpwmBASE, TZCTL) - 40usize];
+    ["Offset of field: etpwmBASE::TZEINT"][::core::mem::offset_of!(etpwmBASE, TZEINT) - 42usize];
+    ["Offset of field: etpwmBASE::TZFLG"][::core::mem::offset_of!(etpwmBASE, TZFLG) - 44usize];
+    ["Offset of field: etpwmBASE::TZCLR"][::core::mem::offset_of!(etpwmBASE, TZCLR) - 46usize];
+    ["Offset of field: etpwmBASE::TZFRC"][::core::mem::offset_of!(etpwmBASE, TZFRC) - 48usize];
+    ["Offset of field: etpwmBASE::ETSEL"][::core::mem::offset_of!(etpwmBASE, ETSEL) - 50usize];
+    ["Offset of field: etpwmBASE::ETPS"][::core::mem::offset_of!(etpwmBASE, ETPS) - 52usize];
+    ["Offset of field: etpwmBASE::ETFLG"][::core::mem::offset_of!(etpwmBASE, ETFLG) - 54usize];
+    ["Offset of field: etpwmBASE::ETCLR"][::core::mem::offset_of!(etpwmBASE, ETCLR) - 56usize];
+    ["Offset of field: etpwmBASE::ETFRC"][::core::mem::offset_of!(etpwmBASE, ETFRC) - 58usize];
+    ["Offset of field: etpwmBASE::PCCTL"][::core::mem::offset_of!(etpwmBASE, PCCTL) - 60usize];
+    ["Offset of field: etpwmBASE::rsvd4"][::core::mem::offset_of!(etpwmBASE, rsvd4) - 62usize];
+    ["Offset of field: etpwmBASE::rsvd5"][::core::mem::offset_of!(etpwmBASE, rsvd5) - 64usize];
     ["Offset of field: etpwmBASE::DCTRIPSEL"]
-        [::std::mem::offset_of!(etpwmBASE, DCTRIPSEL) - 96usize];
-    ["Offset of field: etpwmBASE::DCACTL"][::std::mem::offset_of!(etpwmBASE, DCACTL) - 98usize];
-    ["Offset of field: etpwmBASE::DCBCTL"][::std::mem::offset_of!(etpwmBASE, DCBCTL) - 100usize];
-    ["Offset of field: etpwmBASE::DCFCTL"][::std::mem::offset_of!(etpwmBASE, DCFCTL) - 102usize];
+        [::core::mem::offset_of!(etpwmBASE, DCTRIPSEL) - 96usize];
+    ["Offset of field: etpwmBASE::DCACTL"][::core::mem::offset_of!(etpwmBASE, DCACTL) - 98usize];
+    ["Offset of field: etpwmBASE::DCBCTL"][::core::mem::offset_of!(etpwmBASE, DCBCTL) - 100usize];
+    ["Offset of field: etpwmBASE::DCFCTL"][::core::mem::offset_of!(etpwmBASE, DCFCTL) - 102usize];
     ["Offset of field: etpwmBASE::DCCAPCTL"]
-        [::std::mem::offset_of!(etpwmBASE, DCCAPCTL) - 104usize];
+        [::core::mem::offset_of!(etpwmBASE, DCCAPCTL) - 104usize];
     ["Offset of field: etpwmBASE::DCFOFFSET"]
-        [::std::mem::offset_of!(etpwmBASE, DCFOFFSET) - 106usize];
+        [::core::mem::offset_of!(etpwmBASE, DCFOFFSET) - 106usize];
     ["Offset of field: etpwmBASE::DCFOFFSETCNT"]
-        [::std::mem::offset_of!(etpwmBASE, DCFOFFSETCNT) - 108usize];
+        [::core::mem::offset_of!(etpwmBASE, DCFOFFSETCNT) - 108usize];
     ["Offset of field: etpwmBASE::DCFWINDOW"]
-        [::std::mem::offset_of!(etpwmBASE, DCFWINDOW) - 110usize];
+        [::core::mem::offset_of!(etpwmBASE, DCFWINDOW) - 110usize];
     ["Offset of field: etpwmBASE::DCFWINDOWCNT"]
-        [::std::mem::offset_of!(etpwmBASE, DCFWINDOWCNT) - 112usize];
-    ["Offset of field: etpwmBASE::DCCAP"][::std::mem::offset_of!(etpwmBASE, DCCAP) - 114usize];
+        [::core::mem::offset_of!(etpwmBASE, DCFWINDOWCNT) - 112usize];
+    ["Offset of field: etpwmBASE::DCCAP"][::core::mem::offset_of!(etpwmBASE, DCCAP) - 114usize];
 };
 pub type etpwmBASE_t = etpwmBASE;
 pub const etpwmClkDiv_t_ClkDiv_by_1: etpwmClkDiv_t = 0;
@@ -459,7 +459,7 @@ pub const etpwmClkDiv_t_ClkDiv_by_64: etpwmClkDiv_t = 6144;
 #[doc = " CLKDIV = 64"]
 pub const etpwmClkDiv_t_ClkDiv_by_128: etpwmClkDiv_t = 7168;
 #[doc = " @brief Enumeration to define the pulse width modulation (ETPWM) clock divider\n   TBCLK = VCLK4 / (HSPCLKDIV � CLKDIV)"]
-pub type etpwmClkDiv_t = ::std::os::raw::c_uint;
+pub type etpwmClkDiv_t = ::core::ffi::c_uint;
 pub const etpwmHspClkDiv_t_HspClkDiv_by_1: etpwmHspClkDiv_t = 0;
 #[doc = " HSPCLKDIV = 1"]
 pub const etpwmHspClkDiv_t_HspClkDiv_by_2: etpwmHspClkDiv_t = 128;
@@ -476,7 +476,7 @@ pub const etpwmHspClkDiv_t_HspClkDiv_by_12: etpwmHspClkDiv_t = 768;
 #[doc = " HSPCLKDIV = 64"]
 pub const etpwmHspClkDiv_t_HspClkDiv_by_14: etpwmHspClkDiv_t = 896;
 #[doc = " @brief Enumeration to define the pulse width modulation (ETPWM) high speed clock divider\n   TBCLK = VCLK4 / (HSPCLKDIV � CLKDIV)"]
-pub type etpwmHspClkDiv_t = ::std::os::raw::c_uint;
+pub type etpwmHspClkDiv_t = ::core::ffi::c_uint;
 pub const etpwmSyncOut_t_SyncOut_EPWMxSYNCI: etpwmSyncOut_t = 0;
 #[doc = " EPWMxSYNCI"]
 pub const etpwmSyncOut_t_SyncOut_CtrEqZero: etpwmSyncOut_t = 16;
@@ -485,7 +485,7 @@ pub const etpwmSyncOut_t_SyncOut_CtrEqCmpB: etpwmSyncOut_t = 32;
 #[doc = " CTR = CMPB"]
 pub const etpwmSyncOut_t_SyncOut_Disable: etpwmSyncOut_t = 48;
 #[doc = " @brief Enumeration to select the source of Synchronization Output signal (EPWMxSYNCO)"]
-pub type etpwmSyncOut_t = ::std::os::raw::c_uint;
+pub type etpwmSyncOut_t = ::core::ffi::c_uint;
 pub const etpwmCounterMode_t_CounterMode_Up: etpwmCounterMode_t = 0;
 #[doc = " Up-count mode"]
 pub const etpwmCounterMode_t_Countermode_Down: etpwmCounterMode_t = 1;
@@ -494,7 +494,7 @@ pub const etpwmCounterMode_t_CounterMode_UpDown: etpwmCounterMode_t = 2;
 #[doc = " Up-down-count mode"]
 pub const etpwmCounterMode_t_CounterMode_Stop: etpwmCounterMode_t = 3;
 #[doc = " @brief Enumeration to define the pulse width modulation (ETPWM) counter modes"]
-pub type etpwmCounterMode_t = ::std::os::raw::c_uint;
+pub type etpwmCounterMode_t = ::core::ffi::c_uint;
 pub const etpwmRunMode_t_RunMode_SoftStopAfterIncr: etpwmRunMode_t = 0;
 #[doc = " Stop after the next time-base counter increment"]
 pub const etpwmRunMode_t_RunMode_SoftStopAfterDecr: etpwmRunMode_t = 0;
@@ -503,7 +503,7 @@ pub const etpwmRunMode_t_RunMode_SoftStopAfterCycle: etpwmRunMode_t = 16384;
 #[doc = " Stop when counter completes a whole cycle"]
 pub const etpwmRunMode_t_RunMode_FreeRun: etpwmRunMode_t = 32768;
 #[doc = " @brief Enumeration to the behavior of the ePWM time-base counter during emulation events"]
-pub type etpwmRunMode_t = ::std::os::raw::c_uint;
+pub type etpwmRunMode_t = ::core::ffi::c_uint;
 pub const etpwmLoadMode_t_LoadMode_CtrEqZero: etpwmLoadMode_t = 0;
 #[doc = " Load on CTR = Zero"]
 pub const etpwmLoadMode_t_LoadMode_CtrEqPeriod: etpwmLoadMode_t = 1;
@@ -512,7 +512,7 @@ pub const etpwmLoadMode_t_LoadMode_CtrEqZeroPeriod: etpwmLoadMode_t = 2;
 #[doc = " Load on CTR = Zero or CTR = PRD"]
 pub const etpwmLoadMode_t_LoadMode_Freeze: etpwmLoadMode_t = 3;
 #[doc = " @brief Enumeration to define the pulse width modulation (ETPWM) load modes"]
-pub type etpwmLoadMode_t = ::std::os::raw::c_uint;
+pub type etpwmLoadMode_t = ::core::ffi::c_uint;
 pub const etpwmTripZoneSrc_t_CycleByCycle_TZ1: etpwmTripZoneSrc_t = 1;
 pub const etpwmTripZoneSrc_t_CycleByCycle_TZ2: etpwmTripZoneSrc_t = 2;
 pub const etpwmTripZoneSrc_t_CycleByCycle_TZ3: etpwmTripZoneSrc_t = 4;
@@ -530,7 +530,7 @@ pub const etpwmTripZoneSrc_t_OneShot_TZ6: etpwmTripZoneSrc_t = 8192;
 pub const etpwmTripZoneSrc_t_OneShot_DCAEVT1: etpwmTripZoneSrc_t = 16384;
 pub const etpwmTripZoneSrc_t_OneShot_DCBEVT1: etpwmTripZoneSrc_t = 32768;
 #[doc = " @brief Enumeration to define the pulse width modulation (ETPWM) trip zone sources"]
-pub type etpwmTripZoneSrc_t = ::std::os::raw::c_uint;
+pub type etpwmTripZoneSrc_t = ::core::ffi::c_uint;
 pub const etpwmTrip_t_CycleByCycleTrip: etpwmTrip_t = 2;
 #[doc = " Trip Zone Cycle-By-Cycle"]
 pub const etpwmTrip_t_OneShotTrip: etpwmTrip_t = 4;
@@ -543,7 +543,7 @@ pub const etpwmTrip_t_DCBEVT1_inter: etpwmTrip_t = 32;
 #[doc = " Digital Comparator Output B Event 1"]
 pub const etpwmTrip_t_DCBEVT2_inter: etpwmTrip_t = 64;
 #[doc = " @brief Enumeration to define the pulse width modulation (ETPWM) trip events"]
-pub type etpwmTrip_t = ::std::os::raw::c_uint;
+pub type etpwmTrip_t = ::core::ffi::c_uint;
 pub const etpwmEventSrc_t_NO_EVENT: etpwmEventSrc_t = 0;
 #[doc = " Reserved"]
 pub const etpwmEventSrc_t_DCAEVT1: etpwmEventSrc_t = 0;
@@ -564,7 +564,7 @@ pub const etpwmEventSrc_t_CTR_UP_CMPB: etpwmEventSrc_t = 6;
 #[doc = " Event CTR = CMPB when when the timer is incrementing"]
 pub const etpwmEventSrc_t_CTR_D0WM_CMPB: etpwmEventSrc_t = 7;
 #[doc = " @brief Enumeration to define the sources for EPWMx_INT, SOCA or SOCB"]
-pub type etpwmEventSrc_t = ::std::os::raw::c_uint;
+pub type etpwmEventSrc_t = ::core::ffi::c_uint;
 pub const etpwmEventPeriod_t_EventPeriod_Disable: etpwmEventPeriod_t = 0;
 #[doc = " Disable EPWMx_INT/SOCA/SOCB event counter"]
 pub const etpwmEventPeriod_t_EventPeriod_FirstEvent: etpwmEventPeriod_t = 1;
@@ -573,14 +573,14 @@ pub const etpwmEventPeriod_t_EventPeriod_SecondEvent: etpwmEventPeriod_t = 2;
 #[doc = " Generate EPWMx_INT/SOCA/SOCB pulse on the second event"]
 pub const etpwmEventPeriod_t_EventPeriod_ThirdEvent: etpwmEventPeriod_t = 3;
 #[doc = " @brief Enumeration to define the period of EPWMx_INT, SOCA or SOCB"]
-pub type etpwmEventPeriod_t = ::std::os::raw::c_uint;
+pub type etpwmEventPeriod_t = ::core::ffi::c_uint;
 pub const etpwmEvent_t_Event_Interrupt: etpwmEvent_t = 1;
 #[doc = " EPWM Interrupt"]
 pub const etpwmEvent_t_Event_SOCA: etpwmEvent_t = 4;
 #[doc = " Start Of Conversion A"]
 pub const etpwmEvent_t_Event_SOCB: etpwmEvent_t = 8;
 #[doc = " @brief Enumeration to define the output events from ETPWMx"]
-pub type etpwmEvent_t = ::std::os::raw::c_uint;
+pub type etpwmEvent_t = ::core::ffi::c_uint;
 pub const etpwmActionQual_t_ActionQual_Disabled: etpwmActionQual_t = 0;
 #[doc = " Do nothing (action disabled)"]
 pub const etpwmActionQual_t_ActionQual_Clear: etpwmActionQual_t = 1;
@@ -591,7 +591,7 @@ pub const etpwmActionQual_t_ActionQual_Toggle: etpwmActionQual_t = 3;
 #[doc = " Toggle EPWMxA/ETPWMxB output"]
 pub const etpwmActionQual_t_ForceSize_ActionQual: etpwmActionQual_t = 65535;
 #[doc = " @brief Enumeration to define the pulse width modulation (ETPWM) action qualifiers\n\n   @note This enum should be use to populate the struct passed as the parameter\n   to the APIs etpwmSetActionQualPwmA and etpwmSetActionQualPwmB"]
-pub type etpwmActionQual_t = ::std::os::raw::c_uint;
+pub type etpwmActionQual_t = ::core::ffi::c_uint;
 pub const etpwmDeadBandInputMode_t_PWMA_RED_FED: etpwmDeadBandInputMode_t = 0;
 #[doc = " Source of Rising edge delay: ETPWMxA, Source of Falling edge delay: ETPWMxA"]
 pub const etpwmDeadBandInputMode_t_PWMA_FED_PWMB_RED: etpwmDeadBandInputMode_t = 16;
@@ -602,7 +602,7 @@ pub const etpwmDeadBandInputMode_t_PWMB_RED_FED: etpwmDeadBandInputMode_t = 48;
 #[doc = " Source of Rising edge delay: ETPWMxB, Source of Falling edge delay: ETPWMxB"]
 pub const etpwmDeadBandInputMode_t_ForceSize_DBInput: etpwmDeadBandInputMode_t = 65535;
 #[doc = " @brief Enumeration to define the DeadBand input mode\n\n   @note This enum should be use to populate the struct passed as the parameter\n   to the API etpwmEnableDeadBand"]
-pub type etpwmDeadBandInputMode_t = ::std::os::raw::c_uint;
+pub type etpwmDeadBandInputMode_t = ::core::ffi::c_uint;
 pub const etpwmDeadBandOutputMode_t_PWMA_PWMB_NIL: etpwmDeadBandOutputMode_t = 0;
 #[doc = " Deadband generation is bypassed for both output signals"]
 pub const etpwmDeadBandOutputMode_t_PWMA_NIL_PWMB_FED: etpwmDeadBandOutputMode_t = 1;
@@ -613,7 +613,7 @@ pub const etpwmDeadBandOutputMode_t_PWMB_FED_PWMA_RED: etpwmDeadBandOutputMode_t
 #[doc = " Rising-edge delayed signal on output EPWMxA and falling-edge delayed signal on output EPWMxB."]
 pub const etpwmDeadBandOutputMode_t_ForceSize_DBOutput: etpwmDeadBandOutputMode_t = 65535;
 #[doc = " @brief Enumeration to define the DeadBand output mode\n\n   @note This enum should be use to populate the struct passed as the parameter\n   to the API etpwmEnableDeadBand"]
-pub type etpwmDeadBandOutputMode_t = ::std::os::raw::c_uint;
+pub type etpwmDeadBandOutputMode_t = ::core::ffi::c_uint;
 pub const etpwmDeadBandPolarity_t_DisableInvert: etpwmDeadBandPolarity_t = 0;
 #[doc = " Neither EPWMxA nor EPWMxB is inverted"]
 pub const etpwmDeadBandPolarity_t_Invert_PWMA: etpwmDeadBandPolarity_t = 4;
@@ -624,7 +624,7 @@ pub const etpwmDeadBandPolarity_t_Invert_PWMA_PWMB: etpwmDeadBandPolarity_t = 12
 #[doc = " Both EPWMxA and EPWMxB are inverted"]
 pub const etpwmDeadBandPolarity_t_ForceSize_DBPol: etpwmDeadBandPolarity_t = 65535;
 #[doc = " @brief Enumeration to define the DeadBand polarity\n\n   @note This enum should be use to populate the struct passed as the parameter\n   to the API etpwmEnableDeadBand"]
-pub type etpwmDeadBandPolarity_t = ::std::os::raw::c_uint;
+pub type etpwmDeadBandPolarity_t = ::core::ffi::c_uint;
 pub const etpwmTripZoneState_t_TripZoneState_HighImp: etpwmTripZoneState_t = 0;
 #[doc = " High-Impedance state"]
 pub const etpwmTripZoneState_t_TripZoneState_EPWM_High: etpwmTripZoneState_t = 1;
@@ -635,7 +635,7 @@ pub const etpwmTripZoneState_t_TripZoneState_DoNothing: etpwmTripZoneState_t = 3
 #[doc = " Do nothing"]
 pub const etpwmTripZoneState_t_ForceSize_TripZoneState: etpwmTripZoneState_t = 65535;
 #[doc = " @brief Enumeration to define the action on EPWMA/EPWMB when a trip event happens\n\n   @note This enum should be use to populate the struct passed as the parameter\n   to the API etpwmSetTripAction"]
-pub type etpwmTripZoneState_t = ::std::os::raw::c_uint;
+pub type etpwmTripZoneState_t = ::core::ffi::c_uint;
 pub const etpwmChoppingPulseWidth_t_ChoppingPulseWidth_8_VCLK4: etpwmChoppingPulseWidth_t = 0;
 #[doc = " 1 x VCLK4/8 wide"]
 pub const etpwmChoppingPulseWidth_t_ChoppingPulseWidth_16_VCLK4: etpwmChoppingPulseWidth_t = 2;
@@ -670,7 +670,7 @@ pub const etpwmChoppingPulseWidth_t_ChoppingPulseWidth_128_VCLK4: etpwmChoppingP
 #[doc = " 16 x VCLK4/8 wide"]
 pub const etpwmChoppingPulseWidth_t_ForceSize_ChopPulseWidth: etpwmChoppingPulseWidth_t = 65535;
 #[doc = " @brief Enumeration to define One-Shot Pulse Width in chopper submodule\n\n   @note This enum should be use to populate the struct passed as the parameter\n   to the API etpwmEnableChopping"]
-pub type etpwmChoppingPulseWidth_t = ::std::os::raw::c_uint;
+pub type etpwmChoppingPulseWidth_t = ::core::ffi::c_uint;
 pub const etpwmChoppingClkFreq_t_ChoppingClkFreq_VCLK4_by_8: etpwmChoppingClkFreq_t = 0;
 #[doc = " VCLK4/8 divided by 1"]
 pub const etpwmChoppingClkFreq_t_ChoppingClkFreq_VCLK4_by_16: etpwmChoppingClkFreq_t = 32;
@@ -689,7 +689,7 @@ pub const etpwmChoppingClkFreq_t_ChoppingClkFreq_VCLK4_by_64: etpwmChoppingClkFr
 #[doc = " VCLK4/8 divided by 8"]
 pub const etpwmChoppingClkFreq_t_ForceSize_ChopClkFreq: etpwmChoppingClkFreq_t = 65535;
 #[doc = " @brief Enumeration to define Chopping Clock Frequency\n\n   @note This enum should be use to populate the struct passed as the parameter\n   to the API etpwmEnableChopping"]
-pub type etpwmChoppingClkFreq_t = ::std::os::raw::c_uint;
+pub type etpwmChoppingClkFreq_t = ::core::ffi::c_uint;
 pub const etpwmChoppingDutyCycle_t_ChoppingDutyCycle_One_Eighth: etpwmChoppingDutyCycle_t = 0;
 #[doc = " Duty = 1/8 (12.5%)"]
 pub const etpwmChoppingDutyCycle_t_ChoppingDutyCycle_Two_Eighths: etpwmChoppingDutyCycle_t = 256;
@@ -706,13 +706,13 @@ pub const etpwmChoppingDutyCycle_t_ChoppingDutyCycle_Seven_Eighths: etpwmChoppin
 #[doc = " Duty = 7/8 (87.5%)"]
 pub const etpwmChoppingDutyCycle_t_ForceSize_ChopDuty: etpwmChoppingDutyCycle_t = 65535;
 #[doc = " @brief Enumeration to define Chopping Clock duty cycle\n\n   @note This enum should be use to populate the struct passed as the parameter\n   to the API etpwmEnableChopping"]
-pub type etpwmChoppingDutyCycle_t = ::std::os::raw::c_uint;
+pub type etpwmChoppingDutyCycle_t = ::core::ffi::c_uint;
 pub const etpwmDCInput_t_TZ1: etpwmDCInput_t = 0;
 pub const etpwmDCInput_t_TZ2: etpwmDCInput_t = 1;
 pub const etpwmDCInput_t_TZ3: etpwmDCInput_t = 2;
 pub const etpwmDCInput_t_ForceSize_DCInput: etpwmDCInput_t = 65535;
 #[doc = " @brief Enumeration to define Digital Compare Input\n\n   @note This enum should be use to populate the struct passed as the parameter\n   to the API etpwmEnableDigitalCompareEvents"]
-pub type etpwmDCInput_t = ::std::os::raw::c_uint;
+pub type etpwmDCInput_t = ::core::ffi::c_uint;
 pub const etpwmDCOutputSelect_t_Event_Disabled: etpwmDCOutputSelect_t = 0;
 #[doc = " Event Disabled"]
 pub const etpwmDCOutputSelect_t_DCAH_Low: etpwmDCOutputSelect_t = 1;
@@ -737,7 +737,7 @@ pub const etpwmDCOutputSelect_t_DCBL_High_DCBH_low: etpwmDCOutputSelect_t = 5;
 #[doc = " DCBEVTx selection : DCBL = high, DCBH = low"]
 pub const etpwmDCOutputSelect_t_ForceSize_DCSelect: etpwmDCOutputSelect_t = 65535;
 #[doc = " @brief Enumeration to define Digital Compare Output selection\n\n   @note This enum should be use to populate the struct passed as the parameter\n   to the API etpwmEnableDigitalCompareEvents.\n   @note DCAH_Low, DCAH_High, DCAL_Low, DCAL_High, DCAL_High_DCAH_Low should be used only for selecting DCAEVT1_event and DCAEVT2_event\n   and DCBH_Low, DCBH_High, DCBL_Low, DCBL_High, DCBL_High_DCBH_Low should be used only for selecting DCBEVT1_event and DCBEVT2_event"]
-pub type etpwmDCOutputSelect_t = ::std::os::raw::c_uint;
+pub type etpwmDCOutputSelect_t = ::core::ffi::c_uint;
 #[doc = " @brief ETPWMx Action Qualifier configuration"]
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -751,21 +751,22 @@ pub struct etpwmActionQualConfig_t {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of etpwmActionQualConfig_t"][::std::mem::size_of::<etpwmActionQualConfig_t>() - 24usize];
+    ["Size of etpwmActionQualConfig_t"]
+        [::core::mem::size_of::<etpwmActionQualConfig_t>() - 24usize];
     ["Alignment of etpwmActionQualConfig_t"]
-        [::std::mem::align_of::<etpwmActionQualConfig_t>() - 4usize];
+        [::core::mem::align_of::<etpwmActionQualConfig_t>() - 4usize];
     ["Offset of field: etpwmActionQualConfig_t::CtrEqZero_Action"]
-        [::std::mem::offset_of!(etpwmActionQualConfig_t, CtrEqZero_Action) - 0usize];
+        [::core::mem::offset_of!(etpwmActionQualConfig_t, CtrEqZero_Action) - 0usize];
     ["Offset of field: etpwmActionQualConfig_t::CtrEqPeriod_Action"]
-        [::std::mem::offset_of!(etpwmActionQualConfig_t, CtrEqPeriod_Action) - 4usize];
+        [::core::mem::offset_of!(etpwmActionQualConfig_t, CtrEqPeriod_Action) - 4usize];
     ["Offset of field: etpwmActionQualConfig_t::CtrEqCmpAUp_Action"]
-        [::std::mem::offset_of!(etpwmActionQualConfig_t, CtrEqCmpAUp_Action) - 8usize];
+        [::core::mem::offset_of!(etpwmActionQualConfig_t, CtrEqCmpAUp_Action) - 8usize];
     ["Offset of field: etpwmActionQualConfig_t::CtrEqCmpADown_Action"]
-        [::std::mem::offset_of!(etpwmActionQualConfig_t, CtrEqCmpADown_Action) - 12usize];
+        [::core::mem::offset_of!(etpwmActionQualConfig_t, CtrEqCmpADown_Action) - 12usize];
     ["Offset of field: etpwmActionQualConfig_t::CtrEqCmpBUp_Action"]
-        [::std::mem::offset_of!(etpwmActionQualConfig_t, CtrEqCmpBUp_Action) - 16usize];
+        [::core::mem::offset_of!(etpwmActionQualConfig_t, CtrEqCmpBUp_Action) - 16usize];
     ["Offset of field: etpwmActionQualConfig_t::CtrEqCmpBDown_Action"]
-        [::std::mem::offset_of!(etpwmActionQualConfig_t, CtrEqCmpBDown_Action) - 20usize];
+        [::core::mem::offset_of!(etpwmActionQualConfig_t, CtrEqCmpBDown_Action) - 20usize];
 };
 #[doc = " @brief ETPWMx Deadband configuration"]
 #[repr(C)]
@@ -778,17 +779,17 @@ pub struct etpwmDeadBandConfig_t {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of etpwmDeadBandConfig_t"][::std::mem::size_of::<etpwmDeadBandConfig_t>() - 16usize];
+    ["Size of etpwmDeadBandConfig_t"][::core::mem::size_of::<etpwmDeadBandConfig_t>() - 16usize];
     ["Alignment of etpwmDeadBandConfig_t"]
-        [::std::mem::align_of::<etpwmDeadBandConfig_t>() - 4usize];
+        [::core::mem::align_of::<etpwmDeadBandConfig_t>() - 4usize];
     ["Offset of field: etpwmDeadBandConfig_t::inputmode"]
-        [::std::mem::offset_of!(etpwmDeadBandConfig_t, inputmode) - 0usize];
+        [::core::mem::offset_of!(etpwmDeadBandConfig_t, inputmode) - 0usize];
     ["Offset of field: etpwmDeadBandConfig_t::outputmode"]
-        [::std::mem::offset_of!(etpwmDeadBandConfig_t, outputmode) - 4usize];
+        [::core::mem::offset_of!(etpwmDeadBandConfig_t, outputmode) - 4usize];
     ["Offset of field: etpwmDeadBandConfig_t::polarity"]
-        [::std::mem::offset_of!(etpwmDeadBandConfig_t, polarity) - 8usize];
+        [::core::mem::offset_of!(etpwmDeadBandConfig_t, polarity) - 8usize];
     ["Offset of field: etpwmDeadBandConfig_t::halfCycleEnable"]
-        [::std::mem::offset_of!(etpwmDeadBandConfig_t, halfCycleEnable) - 12usize];
+        [::core::mem::offset_of!(etpwmDeadBandConfig_t, halfCycleEnable) - 12usize];
 };
 #[doc = " @brief ETPWMx Chopper configuration"]
 #[repr(C)]
@@ -800,15 +801,15 @@ pub struct etpwmChoppingConfig_t {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of etpwmChoppingConfig_t"][::std::mem::size_of::<etpwmChoppingConfig_t>() - 12usize];
+    ["Size of etpwmChoppingConfig_t"][::core::mem::size_of::<etpwmChoppingConfig_t>() - 12usize];
     ["Alignment of etpwmChoppingConfig_t"]
-        [::std::mem::align_of::<etpwmChoppingConfig_t>() - 4usize];
+        [::core::mem::align_of::<etpwmChoppingConfig_t>() - 4usize];
     ["Offset of field: etpwmChoppingConfig_t::oswdth"]
-        [::std::mem::offset_of!(etpwmChoppingConfig_t, oswdth) - 0usize];
+        [::core::mem::offset_of!(etpwmChoppingConfig_t, oswdth) - 0usize];
     ["Offset of field: etpwmChoppingConfig_t::freq"]
-        [::std::mem::offset_of!(etpwmChoppingConfig_t, freq) - 4usize];
+        [::core::mem::offset_of!(etpwmChoppingConfig_t, freq) - 4usize];
     ["Offset of field: etpwmChoppingConfig_t::duty"]
-        [::std::mem::offset_of!(etpwmChoppingConfig_t, duty) - 8usize];
+        [::core::mem::offset_of!(etpwmChoppingConfig_t, duty) - 8usize];
 };
 #[doc = " @brief ETPWMx Trip action configuration"]
 #[repr(C)]
@@ -823,21 +824,22 @@ pub struct etpwmTripActionConfig_t {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of etpwmTripActionConfig_t"][::std::mem::size_of::<etpwmTripActionConfig_t>() - 24usize];
+    ["Size of etpwmTripActionConfig_t"]
+        [::core::mem::size_of::<etpwmTripActionConfig_t>() - 24usize];
     ["Alignment of etpwmTripActionConfig_t"]
-        [::std::mem::align_of::<etpwmTripActionConfig_t>() - 4usize];
+        [::core::mem::align_of::<etpwmTripActionConfig_t>() - 4usize];
     ["Offset of field: etpwmTripActionConfig_t::TripEvent_ActionOnPWMA"]
-        [::std::mem::offset_of!(etpwmTripActionConfig_t, TripEvent_ActionOnPWMA) - 0usize];
+        [::core::mem::offset_of!(etpwmTripActionConfig_t, TripEvent_ActionOnPWMA) - 0usize];
     ["Offset of field: etpwmTripActionConfig_t::TripEvent_ActionOnPWMB"]
-        [::std::mem::offset_of!(etpwmTripActionConfig_t, TripEvent_ActionOnPWMB) - 4usize];
+        [::core::mem::offset_of!(etpwmTripActionConfig_t, TripEvent_ActionOnPWMB) - 4usize];
     ["Offset of field: etpwmTripActionConfig_t::DCAEVT1_ActionOnPWMA"]
-        [::std::mem::offset_of!(etpwmTripActionConfig_t, DCAEVT1_ActionOnPWMA) - 8usize];
+        [::core::mem::offset_of!(etpwmTripActionConfig_t, DCAEVT1_ActionOnPWMA) - 8usize];
     ["Offset of field: etpwmTripActionConfig_t::DCAEVT2_ActionOnPWMA"]
-        [::std::mem::offset_of!(etpwmTripActionConfig_t, DCAEVT2_ActionOnPWMA) - 12usize];
+        [::core::mem::offset_of!(etpwmTripActionConfig_t, DCAEVT2_ActionOnPWMA) - 12usize];
     ["Offset of field: etpwmTripActionConfig_t::DCBEVT1_ActionOnPWMB"]
-        [::std::mem::offset_of!(etpwmTripActionConfig_t, DCBEVT1_ActionOnPWMB) - 16usize];
+        [::core::mem::offset_of!(etpwmTripActionConfig_t, DCBEVT1_ActionOnPWMB) - 16usize];
     ["Offset of field: etpwmTripActionConfig_t::DCBEVT2_ActionOnPWMB"]
-        [::std::mem::offset_of!(etpwmTripActionConfig_t, DCBEVT2_ActionOnPWMB) - 20usize];
+        [::core::mem::offset_of!(etpwmTripActionConfig_t, DCBEVT2_ActionOnPWMB) - 20usize];
 };
 #[doc = " @brief ETPWMx Digital Compare configuration"]
 #[repr(C)]
@@ -855,25 +857,25 @@ pub struct etpwmDigitalCompareConfig_t {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of etpwmDigitalCompareConfig_t"]
-        [::std::mem::size_of::<etpwmDigitalCompareConfig_t>() - 32usize];
+        [::core::mem::size_of::<etpwmDigitalCompareConfig_t>() - 32usize];
     ["Alignment of etpwmDigitalCompareConfig_t"]
-        [::std::mem::align_of::<etpwmDigitalCompareConfig_t>() - 4usize];
+        [::core::mem::align_of::<etpwmDigitalCompareConfig_t>() - 4usize];
     ["Offset of field: etpwmDigitalCompareConfig_t::DCAH_src"]
-        [::std::mem::offset_of!(etpwmDigitalCompareConfig_t, DCAH_src) - 0usize];
+        [::core::mem::offset_of!(etpwmDigitalCompareConfig_t, DCAH_src) - 0usize];
     ["Offset of field: etpwmDigitalCompareConfig_t::DCAL_src"]
-        [::std::mem::offset_of!(etpwmDigitalCompareConfig_t, DCAL_src) - 4usize];
+        [::core::mem::offset_of!(etpwmDigitalCompareConfig_t, DCAL_src) - 4usize];
     ["Offset of field: etpwmDigitalCompareConfig_t::DCBH_src"]
-        [::std::mem::offset_of!(etpwmDigitalCompareConfig_t, DCBH_src) - 8usize];
+        [::core::mem::offset_of!(etpwmDigitalCompareConfig_t, DCBH_src) - 8usize];
     ["Offset of field: etpwmDigitalCompareConfig_t::DCBL_src"]
-        [::std::mem::offset_of!(etpwmDigitalCompareConfig_t, DCBL_src) - 12usize];
+        [::core::mem::offset_of!(etpwmDigitalCompareConfig_t, DCBL_src) - 12usize];
     ["Offset of field: etpwmDigitalCompareConfig_t::DCAEVT1_event"]
-        [::std::mem::offset_of!(etpwmDigitalCompareConfig_t, DCAEVT1_event) - 16usize];
+        [::core::mem::offset_of!(etpwmDigitalCompareConfig_t, DCAEVT1_event) - 16usize];
     ["Offset of field: etpwmDigitalCompareConfig_t::DCAEVT2_event"]
-        [::std::mem::offset_of!(etpwmDigitalCompareConfig_t, DCAEVT2_event) - 20usize];
+        [::core::mem::offset_of!(etpwmDigitalCompareConfig_t, DCAEVT2_event) - 20usize];
     ["Offset of field: etpwmDigitalCompareConfig_t::DCBEVT1_event"]
-        [::std::mem::offset_of!(etpwmDigitalCompareConfig_t, DCBEVT1_event) - 24usize];
+        [::core::mem::offset_of!(etpwmDigitalCompareConfig_t, DCBEVT1_event) - 24usize];
     ["Offset of field: etpwmDigitalCompareConfig_t::DCBEVT2_event"]
-        [::std::mem::offset_of!(etpwmDigitalCompareConfig_t, DCBEVT2_event) - 28usize];
+        [::core::mem::offset_of!(etpwmDigitalCompareConfig_t, DCBEVT2_event) - 28usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -906,58 +908,58 @@ pub struct etpwm_config_reg {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of etpwm_config_reg"][::std::mem::size_of::<etpwm_config_reg>() - 50usize];
-    ["Alignment of etpwm_config_reg"][::std::mem::align_of::<etpwm_config_reg>() - 2usize];
+    ["Size of etpwm_config_reg"][::core::mem::size_of::<etpwm_config_reg>() - 50usize];
+    ["Alignment of etpwm_config_reg"][::core::mem::align_of::<etpwm_config_reg>() - 2usize];
     ["Offset of field: etpwm_config_reg::CONFIG_TBCTL"]
-        [::std::mem::offset_of!(etpwm_config_reg, CONFIG_TBCTL) - 0usize];
+        [::core::mem::offset_of!(etpwm_config_reg, CONFIG_TBCTL) - 0usize];
     ["Offset of field: etpwm_config_reg::CONFIG_TBPHS"]
-        [::std::mem::offset_of!(etpwm_config_reg, CONFIG_TBPHS) - 2usize];
+        [::core::mem::offset_of!(etpwm_config_reg, CONFIG_TBPHS) - 2usize];
     ["Offset of field: etpwm_config_reg::CONFIG_TBPRD"]
-        [::std::mem::offset_of!(etpwm_config_reg, CONFIG_TBPRD) - 4usize];
+        [::core::mem::offset_of!(etpwm_config_reg, CONFIG_TBPRD) - 4usize];
     ["Offset of field: etpwm_config_reg::CONFIG_CMPCTL"]
-        [::std::mem::offset_of!(etpwm_config_reg, CONFIG_CMPCTL) - 6usize];
+        [::core::mem::offset_of!(etpwm_config_reg, CONFIG_CMPCTL) - 6usize];
     ["Offset of field: etpwm_config_reg::CONFIG_CMPA"]
-        [::std::mem::offset_of!(etpwm_config_reg, CONFIG_CMPA) - 8usize];
+        [::core::mem::offset_of!(etpwm_config_reg, CONFIG_CMPA) - 8usize];
     ["Offset of field: etpwm_config_reg::CONFIG_CMPB"]
-        [::std::mem::offset_of!(etpwm_config_reg, CONFIG_CMPB) - 10usize];
+        [::core::mem::offset_of!(etpwm_config_reg, CONFIG_CMPB) - 10usize];
     ["Offset of field: etpwm_config_reg::CONFIG_AQCTLA"]
-        [::std::mem::offset_of!(etpwm_config_reg, CONFIG_AQCTLA) - 12usize];
+        [::core::mem::offset_of!(etpwm_config_reg, CONFIG_AQCTLA) - 12usize];
     ["Offset of field: etpwm_config_reg::CONFIG_AQCTLB"]
-        [::std::mem::offset_of!(etpwm_config_reg, CONFIG_AQCTLB) - 14usize];
+        [::core::mem::offset_of!(etpwm_config_reg, CONFIG_AQCTLB) - 14usize];
     ["Offset of field: etpwm_config_reg::CONFIG_DBCTL"]
-        [::std::mem::offset_of!(etpwm_config_reg, CONFIG_DBCTL) - 16usize];
+        [::core::mem::offset_of!(etpwm_config_reg, CONFIG_DBCTL) - 16usize];
     ["Offset of field: etpwm_config_reg::CONFIG_DBRED"]
-        [::std::mem::offset_of!(etpwm_config_reg, CONFIG_DBRED) - 18usize];
+        [::core::mem::offset_of!(etpwm_config_reg, CONFIG_DBRED) - 18usize];
     ["Offset of field: etpwm_config_reg::CONFIG_DBFED"]
-        [::std::mem::offset_of!(etpwm_config_reg, CONFIG_DBFED) - 20usize];
+        [::core::mem::offset_of!(etpwm_config_reg, CONFIG_DBFED) - 20usize];
     ["Offset of field: etpwm_config_reg::CONFIG_TZSEL"]
-        [::std::mem::offset_of!(etpwm_config_reg, CONFIG_TZSEL) - 22usize];
+        [::core::mem::offset_of!(etpwm_config_reg, CONFIG_TZSEL) - 22usize];
     ["Offset of field: etpwm_config_reg::CONFIG_TZDCSEL"]
-        [::std::mem::offset_of!(etpwm_config_reg, CONFIG_TZDCSEL) - 24usize];
+        [::core::mem::offset_of!(etpwm_config_reg, CONFIG_TZDCSEL) - 24usize];
     ["Offset of field: etpwm_config_reg::CONFIG_TZCTL"]
-        [::std::mem::offset_of!(etpwm_config_reg, CONFIG_TZCTL) - 26usize];
+        [::core::mem::offset_of!(etpwm_config_reg, CONFIG_TZCTL) - 26usize];
     ["Offset of field: etpwm_config_reg::CONFIG_TZEINT"]
-        [::std::mem::offset_of!(etpwm_config_reg, CONFIG_TZEINT) - 28usize];
+        [::core::mem::offset_of!(etpwm_config_reg, CONFIG_TZEINT) - 28usize];
     ["Offset of field: etpwm_config_reg::CONFIG_ETSEL"]
-        [::std::mem::offset_of!(etpwm_config_reg, CONFIG_ETSEL) - 30usize];
+        [::core::mem::offset_of!(etpwm_config_reg, CONFIG_ETSEL) - 30usize];
     ["Offset of field: etpwm_config_reg::CONFIG_ETPS"]
-        [::std::mem::offset_of!(etpwm_config_reg, CONFIG_ETPS) - 32usize];
+        [::core::mem::offset_of!(etpwm_config_reg, CONFIG_ETPS) - 32usize];
     ["Offset of field: etpwm_config_reg::CONFIG_PCCTL"]
-        [::std::mem::offset_of!(etpwm_config_reg, CONFIG_PCCTL) - 34usize];
+        [::core::mem::offset_of!(etpwm_config_reg, CONFIG_PCCTL) - 34usize];
     ["Offset of field: etpwm_config_reg::CONFIG_DCTRIPSEL"]
-        [::std::mem::offset_of!(etpwm_config_reg, CONFIG_DCTRIPSEL) - 36usize];
+        [::core::mem::offset_of!(etpwm_config_reg, CONFIG_DCTRIPSEL) - 36usize];
     ["Offset of field: etpwm_config_reg::CONFIG_DCACTL"]
-        [::std::mem::offset_of!(etpwm_config_reg, CONFIG_DCACTL) - 38usize];
+        [::core::mem::offset_of!(etpwm_config_reg, CONFIG_DCACTL) - 38usize];
     ["Offset of field: etpwm_config_reg::CONFIG_DCBCTL"]
-        [::std::mem::offset_of!(etpwm_config_reg, CONFIG_DCBCTL) - 40usize];
+        [::core::mem::offset_of!(etpwm_config_reg, CONFIG_DCBCTL) - 40usize];
     ["Offset of field: etpwm_config_reg::CONFIG_DCFCTL"]
-        [::std::mem::offset_of!(etpwm_config_reg, CONFIG_DCFCTL) - 42usize];
+        [::core::mem::offset_of!(etpwm_config_reg, CONFIG_DCFCTL) - 42usize];
     ["Offset of field: etpwm_config_reg::CONFIG_DCCAPCTL"]
-        [::std::mem::offset_of!(etpwm_config_reg, CONFIG_DCCAPCTL) - 44usize];
+        [::core::mem::offset_of!(etpwm_config_reg, CONFIG_DCCAPCTL) - 44usize];
     ["Offset of field: etpwm_config_reg::CONFIG_DCFWINDOW"]
-        [::std::mem::offset_of!(etpwm_config_reg, CONFIG_DCFWINDOW) - 46usize];
+        [::core::mem::offset_of!(etpwm_config_reg, CONFIG_DCFWINDOW) - 46usize];
     ["Offset of field: etpwm_config_reg::CONFIG_DCFWINDOWCNT"]
-        [::std::mem::offset_of!(etpwm_config_reg, CONFIG_DCFWINDOWCNT) - 48usize];
+        [::core::mem::offset_of!(etpwm_config_reg, CONFIG_DCFWINDOWCNT) - 48usize];
 };
 pub type etpwm_config_reg_t = etpwm_config_reg;
 unsafe extern "C" {

@@ -67,38 +67,38 @@ pub const STD_OFF: u32 = 0;
 pub const TRUE: u32 = 1;
 pub const FALSE: u32 = 0;
 pub const __little_endian__: u32 = 1;
-pub type __int8_t = ::std::os::raw::c_schar;
-pub type __uint8_t = ::std::os::raw::c_uchar;
-pub type __int16_t = ::std::os::raw::c_short;
-pub type __uint16_t = ::std::os::raw::c_ushort;
-pub type __int32_t = ::std::os::raw::c_int;
-pub type __uint32_t = ::std::os::raw::c_uint;
-pub type __int64_t = ::std::os::raw::c_longlong;
-pub type __uint64_t = ::std::os::raw::c_ulonglong;
-pub type __int_least8_t = ::std::os::raw::c_schar;
-pub type __uint_least8_t = ::std::os::raw::c_uchar;
-pub type __int_least16_t = ::std::os::raw::c_short;
-pub type __uint_least16_t = ::std::os::raw::c_ushort;
-pub type __int_least32_t = ::std::os::raw::c_int;
-pub type __uint_least32_t = ::std::os::raw::c_uint;
-pub type __int_least64_t = ::std::os::raw::c_longlong;
-pub type __uint_least64_t = ::std::os::raw::c_ulonglong;
-pub type __int_fast8_t = ::std::os::raw::c_schar;
-pub type __uint_fast8_t = ::std::os::raw::c_uchar;
-pub type __int_fast16_t = ::std::os::raw::c_short;
-pub type __uint_fast16_t = ::std::os::raw::c_ushort;
-pub type __int_fast32_t = ::std::os::raw::c_int;
-pub type __uint_fast32_t = ::std::os::raw::c_uint;
-pub type __int_fast64_t = ::std::os::raw::c_longlong;
-pub type __uint_fast64_t = ::std::os::raw::c_ulonglong;
-pub type __intmax_t = ::std::os::raw::c_longlong;
-pub type __uintmax_t = ::std::os::raw::c_ulonglong;
-pub type __intptr_t = ::std::os::raw::c_int;
-pub type __uintptr_t = ::std::os::raw::c_uint;
-pub type __ptrdiff_t = ::std::os::raw::c_int;
-pub type __wchar_t = ::std::os::raw::c_uint;
-pub type __char16_t = ::std::os::raw::c_ushort;
-pub type __char32_t = ::std::os::raw::c_uint;
+pub type __int8_t = ::core::ffi::c_schar;
+pub type __uint8_t = ::core::ffi::c_uchar;
+pub type __int16_t = ::core::ffi::c_short;
+pub type __uint16_t = ::core::ffi::c_ushort;
+pub type __int32_t = ::core::ffi::c_int;
+pub type __uint32_t = ::core::ffi::c_uint;
+pub type __int64_t = ::core::ffi::c_longlong;
+pub type __uint64_t = ::core::ffi::c_ulonglong;
+pub type __int_least8_t = ::core::ffi::c_schar;
+pub type __uint_least8_t = ::core::ffi::c_uchar;
+pub type __int_least16_t = ::core::ffi::c_short;
+pub type __uint_least16_t = ::core::ffi::c_ushort;
+pub type __int_least32_t = ::core::ffi::c_int;
+pub type __uint_least32_t = ::core::ffi::c_uint;
+pub type __int_least64_t = ::core::ffi::c_longlong;
+pub type __uint_least64_t = ::core::ffi::c_ulonglong;
+pub type __int_fast8_t = ::core::ffi::c_schar;
+pub type __uint_fast8_t = ::core::ffi::c_uchar;
+pub type __int_fast16_t = ::core::ffi::c_short;
+pub type __uint_fast16_t = ::core::ffi::c_ushort;
+pub type __int_fast32_t = ::core::ffi::c_int;
+pub type __uint_fast32_t = ::core::ffi::c_uint;
+pub type __int_fast64_t = ::core::ffi::c_longlong;
+pub type __uint_fast64_t = ::core::ffi::c_ulonglong;
+pub type __intmax_t = ::core::ffi::c_longlong;
+pub type __uintmax_t = ::core::ffi::c_ulonglong;
+pub type __intptr_t = ::core::ffi::c_int;
+pub type __uintptr_t = ::core::ffi::c_uint;
+pub type __ptrdiff_t = ::core::ffi::c_int;
+pub type __wchar_t = ::core::ffi::c_uint;
+pub type __char16_t = ::core::ffi::c_ushort;
+pub type __char32_t = ::core::ffi::c_uint;
 pub type intmax_t = __intmax_t;
 pub type uintmax_t = __uintmax_t;
 pub type int_least8_t = __int_least8_t;
@@ -141,33 +141,33 @@ pub struct Std_VersionInfoType {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of Std_VersionInfoType"][::std::mem::size_of::<Std_VersionInfoType>() - 8usize];
-    ["Alignment of Std_VersionInfoType"][::std::mem::align_of::<Std_VersionInfoType>() - 2usize];
+    ["Size of Std_VersionInfoType"][::core::mem::size_of::<Std_VersionInfoType>() - 8usize];
+    ["Alignment of Std_VersionInfoType"][::core::mem::align_of::<Std_VersionInfoType>() - 2usize];
     ["Offset of field: Std_VersionInfoType::vendorID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
     ["Offset of field: Std_VersionInfoType::moduleID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
     ["Offset of field: Std_VersionInfoType::instanceID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
     ["Offset of field: Std_VersionInfoType::sw_major_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
     ["Offset of field: Std_VersionInfoType::sw_minor_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
     ["Offset of field: Std_VersionInfoType::sw_patch_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
 };
-pub type StatusType = ::std::os::raw::c_uchar;
+pub type StatusType = ::core::ffi::c_uchar;
 pub type tBoolean = boolean;
 pub const loopBackType_Digital_Lbk: loopBackType = 0;
 pub const loopBackType_Analog_Lbk: loopBackType = 1;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
-pub type loopBackType = ::std::os::raw::c_uint;
+pub type loopBackType = ::core::ffi::c_uint;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
 pub use self::loopBackType as loopBackType_t;
 pub const config_value_type_InitialValue: config_value_type = 0;
 pub const config_value_type_CurrentValue: config_value_type = 1;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
-pub type config_value_type = ::std::os::raw::c_uint;
+pub type config_value_type = ::core::ffi::c_uint;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
 pub use self::config_value_type as config_value_type_t;
 #[doc = " @struct POMBase\n   @brief POM Register Frame Definition\n\n   This structure is used to access the POM module registers(POM Register Map)."]
@@ -188,11 +188,11 @@ pub struct pomBASE_t__bindgen_ty_1 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of pomBASE_t__bindgen_ty_1"][::std::mem::size_of::<pomBASE_t__bindgen_ty_1>() - 4usize];
+    ["Size of pomBASE_t__bindgen_ty_1"][::core::mem::size_of::<pomBASE_t__bindgen_ty_1>() - 4usize];
     ["Alignment of pomBASE_t__bindgen_ty_1"]
-        [::std::mem::align_of::<pomBASE_t__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<pomBASE_t__bindgen_ty_1>() - 4usize];
     ["Offset of field: pomBASE_t__bindgen_ty_1::rsdv1"]
-        [::std::mem::offset_of!(pomBASE_t__bindgen_ty_1, rsdv1) - 0usize];
+        [::core::mem::offset_of!(pomBASE_t__bindgen_ty_1, rsdv1) - 0usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -204,32 +204,33 @@ pub struct pomBASE_t__bindgen_ty_2 {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of pomBASE_t__bindgen_ty_2"][::std::mem::size_of::<pomBASE_t__bindgen_ty_2>() - 16usize];
+    ["Size of pomBASE_t__bindgen_ty_2"]
+        [::core::mem::size_of::<pomBASE_t__bindgen_ty_2>() - 16usize];
     ["Alignment of pomBASE_t__bindgen_ty_2"]
-        [::std::mem::align_of::<pomBASE_t__bindgen_ty_2>() - 4usize];
+        [::core::mem::align_of::<pomBASE_t__bindgen_ty_2>() - 4usize];
     ["Offset of field: pomBASE_t__bindgen_ty_2::POMPROGSTART"]
-        [::std::mem::offset_of!(pomBASE_t__bindgen_ty_2, POMPROGSTART) - 0usize];
+        [::core::mem::offset_of!(pomBASE_t__bindgen_ty_2, POMPROGSTART) - 0usize];
     ["Offset of field: pomBASE_t__bindgen_ty_2::POMOVLSTART"]
-        [::std::mem::offset_of!(pomBASE_t__bindgen_ty_2, POMOVLSTART) - 4usize];
+        [::core::mem::offset_of!(pomBASE_t__bindgen_ty_2, POMOVLSTART) - 4usize];
     ["Offset of field: pomBASE_t__bindgen_ty_2::POMREGSIZE"]
-        [::std::mem::offset_of!(pomBASE_t__bindgen_ty_2, POMREGSIZE) - 8usize];
+        [::core::mem::offset_of!(pomBASE_t__bindgen_ty_2, POMREGSIZE) - 8usize];
     ["Offset of field: pomBASE_t__bindgen_ty_2::rsdv2"]
-        [::std::mem::offset_of!(pomBASE_t__bindgen_ty_2, rsdv2) - 12usize];
+        [::core::mem::offset_of!(pomBASE_t__bindgen_ty_2, rsdv2) - 12usize];
 };
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of pomBASE_t"][::std::mem::size_of::<pomBASE_t>() - 1024usize];
-    ["Alignment of pomBASE_t"][::std::mem::align_of::<pomBASE_t>() - 4usize];
+    ["Size of pomBASE_t"][::core::mem::size_of::<pomBASE_t>() - 1024usize];
+    ["Alignment of pomBASE_t"][::core::mem::align_of::<pomBASE_t>() - 4usize];
     ["Offset of field: pomBASE_t::POMGLBCTRL"]
-        [::std::mem::offset_of!(pomBASE_t, POMGLBCTRL) - 0usize];
-    ["Offset of field: pomBASE_t::POMREV"][::std::mem::offset_of!(pomBASE_t, POMREV) - 4usize];
+        [::core::mem::offset_of!(pomBASE_t, POMGLBCTRL) - 0usize];
+    ["Offset of field: pomBASE_t::POMREV"][::core::mem::offset_of!(pomBASE_t, POMREV) - 4usize];
     ["Offset of field: pomBASE_t::POMCLKCTRL"]
-        [::std::mem::offset_of!(pomBASE_t, POMCLKCTRL) - 8usize];
-    ["Offset of field: pomBASE_t::POMFLG"][::std::mem::offset_of!(pomBASE_t, POMFLG) - 12usize];
+        [::core::mem::offset_of!(pomBASE_t, POMCLKCTRL) - 8usize];
+    ["Offset of field: pomBASE_t::POMFLG"][::core::mem::offset_of!(pomBASE_t, POMFLG) - 12usize];
     ["Offset of field: pomBASE_t::RESERVED_REG"]
-        [::std::mem::offset_of!(pomBASE_t, RESERVED_REG) - 16usize];
+        [::core::mem::offset_of!(pomBASE_t, RESERVED_REG) - 16usize];
     ["Offset of field: pomBASE_t::POMRGNCONF_ST"]
-        [::std::mem::offset_of!(pomBASE_t, POMRGNCONF_ST) - 512usize];
+        [::core::mem::offset_of!(pomBASE_t, POMRGNCONF_ST) - 512usize];
 };
 #[doc = " @struct POM_CORESIGHT_ST\n   @brief POM_CORESIGHT_ST Register Definition\n\n   This structure is used to access the POM module registers(POM CoreSight Registers )."]
 #[repr(C)]
@@ -267,60 +268,60 @@ pub struct POM_CORESIGHT_ST__bindgen_ty_1 {
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of POM_CORESIGHT_ST__bindgen_ty_1"]
-        [::std::mem::size_of::<POM_CORESIGHT_ST__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<POM_CORESIGHT_ST__bindgen_ty_1>() - 4usize];
     ["Alignment of POM_CORESIGHT_ST__bindgen_ty_1"]
-        [::std::mem::align_of::<POM_CORESIGHT_ST__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<POM_CORESIGHT_ST__bindgen_ty_1>() - 4usize];
     ["Offset of field: POM_CORESIGHT_ST__bindgen_ty_1::Reserved_Reg"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST__bindgen_ty_1, Reserved_Reg) - 0usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST__bindgen_ty_1, Reserved_Reg) - 0usize];
 };
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of POM_CORESIGHT_ST"][::std::mem::size_of::<POM_CORESIGHT_ST>() - 256usize];
-    ["Alignment of POM_CORESIGHT_ST"][::std::mem::align_of::<POM_CORESIGHT_ST>() - 4usize];
+    ["Size of POM_CORESIGHT_ST"][::core::mem::size_of::<POM_CORESIGHT_ST>() - 256usize];
+    ["Alignment of POM_CORESIGHT_ST"][::core::mem::align_of::<POM_CORESIGHT_ST>() - 4usize];
     ["Offset of field: POM_CORESIGHT_ST::POMITCTRL"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMITCTRL) - 0usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMITCTRL) - 0usize];
     ["Offset of field: POM_CORESIGHT_ST::Reserved1_ST"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, Reserved1_ST) - 4usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, Reserved1_ST) - 4usize];
     ["Offset of field: POM_CORESIGHT_ST::POMCLAIMSET"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMCLAIMSET) - 160usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMCLAIMSET) - 160usize];
     ["Offset of field: POM_CORESIGHT_ST::POMCLAIMCLR"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMCLAIMCLR) - 164usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMCLAIMCLR) - 164usize];
     ["Offset of field: POM_CORESIGHT_ST::rsvd1"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, rsvd1) - 168usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, rsvd1) - 168usize];
     ["Offset of field: POM_CORESIGHT_ST::POMLOCKACCESS"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMLOCKACCESS) - 176usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMLOCKACCESS) - 176usize];
     ["Offset of field: POM_CORESIGHT_ST::POMLOCKSTATUS"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMLOCKSTATUS) - 180usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMLOCKSTATUS) - 180usize];
     ["Offset of field: POM_CORESIGHT_ST::POMAUTHSTATUS"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMAUTHSTATUS) - 184usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMAUTHSTATUS) - 184usize];
     ["Offset of field: POM_CORESIGHT_ST::rsvd2"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, rsvd2) - 188usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, rsvd2) - 188usize];
     ["Offset of field: POM_CORESIGHT_ST::POMDEVID"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMDEVID) - 200usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMDEVID) - 200usize];
     ["Offset of field: POM_CORESIGHT_ST::POMDEVTYPE"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMDEVTYPE) - 204usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMDEVTYPE) - 204usize];
     ["Offset of field: POM_CORESIGHT_ST::POMPERIPHERALID4"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMPERIPHERALID4) - 208usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMPERIPHERALID4) - 208usize];
     ["Offset of field: POM_CORESIGHT_ST::POMPERIPHERALID5"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMPERIPHERALID5) - 212usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMPERIPHERALID5) - 212usize];
     ["Offset of field: POM_CORESIGHT_ST::POMPERIPHERALID6"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMPERIPHERALID6) - 216usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMPERIPHERALID6) - 216usize];
     ["Offset of field: POM_CORESIGHT_ST::POMPERIPHERALID7"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMPERIPHERALID7) - 220usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMPERIPHERALID7) - 220usize];
     ["Offset of field: POM_CORESIGHT_ST::POMPERIPHERALID0"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMPERIPHERALID0) - 224usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMPERIPHERALID0) - 224usize];
     ["Offset of field: POM_CORESIGHT_ST::POMPERIPHERALID1"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMPERIPHERALID1) - 228usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMPERIPHERALID1) - 228usize];
     ["Offset of field: POM_CORESIGHT_ST::POMPERIPHERALID2"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMPERIPHERALID2) - 232usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMPERIPHERALID2) - 232usize];
     ["Offset of field: POM_CORESIGHT_ST::POMPERIPHERALID3"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMPERIPHERALID3) - 236usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMPERIPHERALID3) - 236usize];
     ["Offset of field: POM_CORESIGHT_ST::POMCOMPONENTID0"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMCOMPONENTID0) - 240usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMCOMPONENTID0) - 240usize];
     ["Offset of field: POM_CORESIGHT_ST::POMCOMPONENTID1"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMCOMPONENTID1) - 244usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMCOMPONENTID1) - 244usize];
     ["Offset of field: POM_CORESIGHT_ST::POMCOMPONENTID2"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMCOMPONENTID2) - 248usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMCOMPONENTID2) - 248usize];
     ["Offset of field: POM_CORESIGHT_ST::POMCOMPONENTID3"]
-        [::std::mem::offset_of!(POM_CORESIGHT_ST, POMCOMPONENTID3) - 252usize];
+        [::core::mem::offset_of!(POM_CORESIGHT_ST, POMCOMPONENTID3) - 252usize];
 };

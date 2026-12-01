@@ -90,38 +90,38 @@ pub const DCC1_CNT1SEED_CONFIGVALUE: u32 = 544500;
 pub const DCC2_CNT0SEED_CONFIGVALUE: u32 = 0;
 pub const DCC2_VALID0SEED_CONFIGVALUE: u32 = 0;
 pub const DCC2_CNT1SEED_CONFIGVALUE: u32 = 0;
-pub type __int8_t = ::std::os::raw::c_schar;
-pub type __uint8_t = ::std::os::raw::c_uchar;
-pub type __int16_t = ::std::os::raw::c_short;
-pub type __uint16_t = ::std::os::raw::c_ushort;
-pub type __int32_t = ::std::os::raw::c_int;
-pub type __uint32_t = ::std::os::raw::c_uint;
-pub type __int64_t = ::std::os::raw::c_longlong;
-pub type __uint64_t = ::std::os::raw::c_ulonglong;
-pub type __int_least8_t = ::std::os::raw::c_schar;
-pub type __uint_least8_t = ::std::os::raw::c_uchar;
-pub type __int_least16_t = ::std::os::raw::c_short;
-pub type __uint_least16_t = ::std::os::raw::c_ushort;
-pub type __int_least32_t = ::std::os::raw::c_int;
-pub type __uint_least32_t = ::std::os::raw::c_uint;
-pub type __int_least64_t = ::std::os::raw::c_longlong;
-pub type __uint_least64_t = ::std::os::raw::c_ulonglong;
-pub type __int_fast8_t = ::std::os::raw::c_schar;
-pub type __uint_fast8_t = ::std::os::raw::c_uchar;
-pub type __int_fast16_t = ::std::os::raw::c_short;
-pub type __uint_fast16_t = ::std::os::raw::c_ushort;
-pub type __int_fast32_t = ::std::os::raw::c_int;
-pub type __uint_fast32_t = ::std::os::raw::c_uint;
-pub type __int_fast64_t = ::std::os::raw::c_longlong;
-pub type __uint_fast64_t = ::std::os::raw::c_ulonglong;
-pub type __intmax_t = ::std::os::raw::c_longlong;
-pub type __uintmax_t = ::std::os::raw::c_ulonglong;
-pub type __intptr_t = ::std::os::raw::c_int;
-pub type __uintptr_t = ::std::os::raw::c_uint;
-pub type __ptrdiff_t = ::std::os::raw::c_int;
-pub type __wchar_t = ::std::os::raw::c_uint;
-pub type __char16_t = ::std::os::raw::c_ushort;
-pub type __char32_t = ::std::os::raw::c_uint;
+pub type __int8_t = ::core::ffi::c_schar;
+pub type __uint8_t = ::core::ffi::c_uchar;
+pub type __int16_t = ::core::ffi::c_short;
+pub type __uint16_t = ::core::ffi::c_ushort;
+pub type __int32_t = ::core::ffi::c_int;
+pub type __uint32_t = ::core::ffi::c_uint;
+pub type __int64_t = ::core::ffi::c_longlong;
+pub type __uint64_t = ::core::ffi::c_ulonglong;
+pub type __int_least8_t = ::core::ffi::c_schar;
+pub type __uint_least8_t = ::core::ffi::c_uchar;
+pub type __int_least16_t = ::core::ffi::c_short;
+pub type __uint_least16_t = ::core::ffi::c_ushort;
+pub type __int_least32_t = ::core::ffi::c_int;
+pub type __uint_least32_t = ::core::ffi::c_uint;
+pub type __int_least64_t = ::core::ffi::c_longlong;
+pub type __uint_least64_t = ::core::ffi::c_ulonglong;
+pub type __int_fast8_t = ::core::ffi::c_schar;
+pub type __uint_fast8_t = ::core::ffi::c_uchar;
+pub type __int_fast16_t = ::core::ffi::c_short;
+pub type __uint_fast16_t = ::core::ffi::c_ushort;
+pub type __int_fast32_t = ::core::ffi::c_int;
+pub type __uint_fast32_t = ::core::ffi::c_uint;
+pub type __int_fast64_t = ::core::ffi::c_longlong;
+pub type __uint_fast64_t = ::core::ffi::c_ulonglong;
+pub type __intmax_t = ::core::ffi::c_longlong;
+pub type __uintmax_t = ::core::ffi::c_ulonglong;
+pub type __intptr_t = ::core::ffi::c_int;
+pub type __uintptr_t = ::core::ffi::c_uint;
+pub type __ptrdiff_t = ::core::ffi::c_int;
+pub type __wchar_t = ::core::ffi::c_uint;
+pub type __char16_t = ::core::ffi::c_ushort;
+pub type __char32_t = ::core::ffi::c_uint;
 pub type intmax_t = __intmax_t;
 pub type uintmax_t = __uintmax_t;
 pub type int_least8_t = __int_least8_t;
@@ -164,33 +164,33 @@ pub struct Std_VersionInfoType {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of Std_VersionInfoType"][::std::mem::size_of::<Std_VersionInfoType>() - 8usize];
-    ["Alignment of Std_VersionInfoType"][::std::mem::align_of::<Std_VersionInfoType>() - 2usize];
+    ["Size of Std_VersionInfoType"][::core::mem::size_of::<Std_VersionInfoType>() - 8usize];
+    ["Alignment of Std_VersionInfoType"][::core::mem::align_of::<Std_VersionInfoType>() - 2usize];
     ["Offset of field: Std_VersionInfoType::vendorID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
     ["Offset of field: Std_VersionInfoType::moduleID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
     ["Offset of field: Std_VersionInfoType::instanceID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
     ["Offset of field: Std_VersionInfoType::sw_major_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
     ["Offset of field: Std_VersionInfoType::sw_minor_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
     ["Offset of field: Std_VersionInfoType::sw_patch_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
 };
-pub type StatusType = ::std::os::raw::c_uchar;
+pub type StatusType = ::core::ffi::c_uchar;
 pub type tBoolean = boolean;
 pub const loopBackType_Digital_Lbk: loopBackType = 0;
 pub const loopBackType_Analog_Lbk: loopBackType = 1;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
-pub type loopBackType = ::std::os::raw::c_uint;
+pub type loopBackType = ::core::ffi::c_uint;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
 pub use self::loopBackType as loopBackType_t;
 pub const config_value_type_InitialValue: config_value_type = 0;
 pub const config_value_type_CurrentValue: config_value_type = 1;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
-pub type config_value_type = ::std::os::raw::c_uint;
+pub type config_value_type = ::core::ffi::c_uint;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
 pub use self::config_value_type as config_value_type_t;
 #[doc = " @struct dccBase\n   @brief DCC Base Register Definition\n\n   This structure is used to access the DCC module registers.\n/\n/** @typedef dccBASE_t\n   @brief DCC Register Frame Type Definition\n\n   This type is used to access the DCC Registers."]
@@ -222,19 +222,22 @@ pub struct dccBase {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of dccBase"][::std::mem::size_of::<dccBase>() - 44usize];
-    ["Alignment of dccBase"][::std::mem::align_of::<dccBase>() - 4usize];
-    ["Offset of field: dccBase::GCTRL"][::std::mem::offset_of!(dccBase, GCTRL) - 0usize];
-    ["Offset of field: dccBase::REV"][::std::mem::offset_of!(dccBase, REV) - 4usize];
-    ["Offset of field: dccBase::CNT0SEED"][::std::mem::offset_of!(dccBase, CNT0SEED) - 8usize];
-    ["Offset of field: dccBase::VALID0SEED"][::std::mem::offset_of!(dccBase, VALID0SEED) - 12usize];
-    ["Offset of field: dccBase::CNT1SEED"][::std::mem::offset_of!(dccBase, CNT1SEED) - 16usize];
-    ["Offset of field: dccBase::STAT"][::std::mem::offset_of!(dccBase, STAT) - 20usize];
-    ["Offset of field: dccBase::CNT0"][::std::mem::offset_of!(dccBase, CNT0) - 24usize];
-    ["Offset of field: dccBase::VALID0"][::std::mem::offset_of!(dccBase, VALID0) - 28usize];
-    ["Offset of field: dccBase::CNT1"][::std::mem::offset_of!(dccBase, CNT1) - 32usize];
-    ["Offset of field: dccBase::CNT1CLKSRC"][::std::mem::offset_of!(dccBase, CNT1CLKSRC) - 36usize];
-    ["Offset of field: dccBase::CNT0CLKSRC"][::std::mem::offset_of!(dccBase, CNT0CLKSRC) - 40usize];
+    ["Size of dccBase"][::core::mem::size_of::<dccBase>() - 44usize];
+    ["Alignment of dccBase"][::core::mem::align_of::<dccBase>() - 4usize];
+    ["Offset of field: dccBase::GCTRL"][::core::mem::offset_of!(dccBase, GCTRL) - 0usize];
+    ["Offset of field: dccBase::REV"][::core::mem::offset_of!(dccBase, REV) - 4usize];
+    ["Offset of field: dccBase::CNT0SEED"][::core::mem::offset_of!(dccBase, CNT0SEED) - 8usize];
+    ["Offset of field: dccBase::VALID0SEED"]
+        [::core::mem::offset_of!(dccBase, VALID0SEED) - 12usize];
+    ["Offset of field: dccBase::CNT1SEED"][::core::mem::offset_of!(dccBase, CNT1SEED) - 16usize];
+    ["Offset of field: dccBase::STAT"][::core::mem::offset_of!(dccBase, STAT) - 20usize];
+    ["Offset of field: dccBase::CNT0"][::core::mem::offset_of!(dccBase, CNT0) - 24usize];
+    ["Offset of field: dccBase::VALID0"][::core::mem::offset_of!(dccBase, VALID0) - 28usize];
+    ["Offset of field: dccBase::CNT1"][::core::mem::offset_of!(dccBase, CNT1) - 32usize];
+    ["Offset of field: dccBase::CNT1CLKSRC"]
+        [::core::mem::offset_of!(dccBase, CNT1CLKSRC) - 36usize];
+    ["Offset of field: dccBase::CNT0CLKSRC"]
+        [::core::mem::offset_of!(dccBase, CNT0CLKSRC) - 40usize];
 };
 #[doc = " @struct dccBase\n   @brief DCC Base Register Definition\n\n   This structure is used to access the DCC module registers.\n/\n/** @typedef dccBASE_t\n   @brief DCC Register Frame Type Definition\n\n   This type is used to access the DCC Registers."]
 pub type dccBASE_t = dccBase;
@@ -261,7 +264,7 @@ pub const dcc1clocksource_DCC1_CNT1_VCLK: dcc1clocksource = 8;
 #[doc = "< Alias for DCC1 CNT 1 CLOCK SOURCE 9"]
 pub const dcc1clocksource_DCC1_CNT1_N2HET1_31: dcc1clocksource = 10;
 #[doc = " @enum dcc1clocksource\n   @brief Alias names for dcc clock sources\n\n   This enumeration is used to provide alias names for the clock sources:"]
-pub type dcc1clocksource = ::std::os::raw::c_uint;
+pub type dcc1clocksource = ::core::ffi::c_uint;
 #[doc = "< Alias for DCC1 CNT 0 CLOCK SOURCE 0"]
 pub const dcc2clocksource_DCC2_CNT0_OSCIN: dcc2clocksource = 15;
 #[doc = "< Alias for DCC1 CNT 0 CLOCK SOURCE 2"]
@@ -271,7 +274,7 @@ pub const dcc2clocksource_DCC2_CNT1_VCLK: dcc2clocksource = 8;
 #[doc = "< Alias for DCC1 CNT 1 CLOCK SOURCE 9"]
 pub const dcc2clocksource_DCC2_CNT1_N2HET2_0: dcc2clocksource = 10;
 #[doc = " @enum dcc2clocksource\n   @brief Alias names for dcc clock sources\n\n   This enumeration is used to provide alias names for the clock sources:"]
-pub type dcc2clocksource = ::std::os::raw::c_uint;
+pub type dcc2clocksource = ::core::ffi::c_uint;
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
 pub struct dcc_config_reg {
@@ -284,20 +287,20 @@ pub struct dcc_config_reg {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of dcc_config_reg"][::std::mem::size_of::<dcc_config_reg>() - 24usize];
-    ["Alignment of dcc_config_reg"][::std::mem::align_of::<dcc_config_reg>() - 4usize];
+    ["Size of dcc_config_reg"][::core::mem::size_of::<dcc_config_reg>() - 24usize];
+    ["Alignment of dcc_config_reg"][::core::mem::align_of::<dcc_config_reg>() - 4usize];
     ["Offset of field: dcc_config_reg::CONFIG_GCTRL"]
-        [::std::mem::offset_of!(dcc_config_reg, CONFIG_GCTRL) - 0usize];
+        [::core::mem::offset_of!(dcc_config_reg, CONFIG_GCTRL) - 0usize];
     ["Offset of field: dcc_config_reg::CONFIG_CNT0SEED"]
-        [::std::mem::offset_of!(dcc_config_reg, CONFIG_CNT0SEED) - 4usize];
+        [::core::mem::offset_of!(dcc_config_reg, CONFIG_CNT0SEED) - 4usize];
     ["Offset of field: dcc_config_reg::CONFIG_VALID0SEED"]
-        [::std::mem::offset_of!(dcc_config_reg, CONFIG_VALID0SEED) - 8usize];
+        [::core::mem::offset_of!(dcc_config_reg, CONFIG_VALID0SEED) - 8usize];
     ["Offset of field: dcc_config_reg::CONFIG_CNT1SEED"]
-        [::std::mem::offset_of!(dcc_config_reg, CONFIG_CNT1SEED) - 12usize];
+        [::core::mem::offset_of!(dcc_config_reg, CONFIG_CNT1SEED) - 12usize];
     ["Offset of field: dcc_config_reg::CONFIG_CNT1CLKSRC"]
-        [::std::mem::offset_of!(dcc_config_reg, CONFIG_CNT1CLKSRC) - 16usize];
+        [::core::mem::offset_of!(dcc_config_reg, CONFIG_CNT1CLKSRC) - 16usize];
     ["Offset of field: dcc_config_reg::CONFIG_CNT0CLKSRC"]
-        [::std::mem::offset_of!(dcc_config_reg, CONFIG_CNT0CLKSRC) - 20usize];
+        [::core::mem::offset_of!(dcc_config_reg, CONFIG_CNT0CLKSRC) - 20usize];
 };
 pub type dcc_config_reg_t = dcc_config_reg;
 unsafe extern "C" {

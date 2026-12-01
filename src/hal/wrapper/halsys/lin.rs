@@ -94,38 +94,38 @@ pub const LIN_DIR_CONFIGVALUE: u32 = 0;
 pub const LIN_ODR_CONFIGVALUE: u32 = 0;
 pub const LIN_PD_CONFIGVALUE: u32 = 0;
 pub const LIN_PSL_CONFIGVALUE: u32 = 7;
-pub type __int8_t = ::std::os::raw::c_schar;
-pub type __uint8_t = ::std::os::raw::c_uchar;
-pub type __int16_t = ::std::os::raw::c_short;
-pub type __uint16_t = ::std::os::raw::c_ushort;
-pub type __int32_t = ::std::os::raw::c_int;
-pub type __uint32_t = ::std::os::raw::c_uint;
-pub type __int64_t = ::std::os::raw::c_longlong;
-pub type __uint64_t = ::std::os::raw::c_ulonglong;
-pub type __int_least8_t = ::std::os::raw::c_schar;
-pub type __uint_least8_t = ::std::os::raw::c_uchar;
-pub type __int_least16_t = ::std::os::raw::c_short;
-pub type __uint_least16_t = ::std::os::raw::c_ushort;
-pub type __int_least32_t = ::std::os::raw::c_int;
-pub type __uint_least32_t = ::std::os::raw::c_uint;
-pub type __int_least64_t = ::std::os::raw::c_longlong;
-pub type __uint_least64_t = ::std::os::raw::c_ulonglong;
-pub type __int_fast8_t = ::std::os::raw::c_schar;
-pub type __uint_fast8_t = ::std::os::raw::c_uchar;
-pub type __int_fast16_t = ::std::os::raw::c_short;
-pub type __uint_fast16_t = ::std::os::raw::c_ushort;
-pub type __int_fast32_t = ::std::os::raw::c_int;
-pub type __uint_fast32_t = ::std::os::raw::c_uint;
-pub type __int_fast64_t = ::std::os::raw::c_longlong;
-pub type __uint_fast64_t = ::std::os::raw::c_ulonglong;
-pub type __intmax_t = ::std::os::raw::c_longlong;
-pub type __uintmax_t = ::std::os::raw::c_ulonglong;
-pub type __intptr_t = ::std::os::raw::c_int;
-pub type __uintptr_t = ::std::os::raw::c_uint;
-pub type __ptrdiff_t = ::std::os::raw::c_int;
-pub type __wchar_t = ::std::os::raw::c_uint;
-pub type __char16_t = ::std::os::raw::c_ushort;
-pub type __char32_t = ::std::os::raw::c_uint;
+pub type __int8_t = ::core::ffi::c_schar;
+pub type __uint8_t = ::core::ffi::c_uchar;
+pub type __int16_t = ::core::ffi::c_short;
+pub type __uint16_t = ::core::ffi::c_ushort;
+pub type __int32_t = ::core::ffi::c_int;
+pub type __uint32_t = ::core::ffi::c_uint;
+pub type __int64_t = ::core::ffi::c_longlong;
+pub type __uint64_t = ::core::ffi::c_ulonglong;
+pub type __int_least8_t = ::core::ffi::c_schar;
+pub type __uint_least8_t = ::core::ffi::c_uchar;
+pub type __int_least16_t = ::core::ffi::c_short;
+pub type __uint_least16_t = ::core::ffi::c_ushort;
+pub type __int_least32_t = ::core::ffi::c_int;
+pub type __uint_least32_t = ::core::ffi::c_uint;
+pub type __int_least64_t = ::core::ffi::c_longlong;
+pub type __uint_least64_t = ::core::ffi::c_ulonglong;
+pub type __int_fast8_t = ::core::ffi::c_schar;
+pub type __uint_fast8_t = ::core::ffi::c_uchar;
+pub type __int_fast16_t = ::core::ffi::c_short;
+pub type __uint_fast16_t = ::core::ffi::c_ushort;
+pub type __int_fast32_t = ::core::ffi::c_int;
+pub type __uint_fast32_t = ::core::ffi::c_uint;
+pub type __int_fast64_t = ::core::ffi::c_longlong;
+pub type __uint_fast64_t = ::core::ffi::c_ulonglong;
+pub type __intmax_t = ::core::ffi::c_longlong;
+pub type __uintmax_t = ::core::ffi::c_ulonglong;
+pub type __intptr_t = ::core::ffi::c_int;
+pub type __uintptr_t = ::core::ffi::c_uint;
+pub type __ptrdiff_t = ::core::ffi::c_int;
+pub type __wchar_t = ::core::ffi::c_uint;
+pub type __char16_t = ::core::ffi::c_ushort;
+pub type __char32_t = ::core::ffi::c_uint;
 pub type intmax_t = __intmax_t;
 pub type uintmax_t = __uintmax_t;
 pub type int_least8_t = __int_least8_t;
@@ -168,33 +168,33 @@ pub struct Std_VersionInfoType {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of Std_VersionInfoType"][::std::mem::size_of::<Std_VersionInfoType>() - 8usize];
-    ["Alignment of Std_VersionInfoType"][::std::mem::align_of::<Std_VersionInfoType>() - 2usize];
+    ["Size of Std_VersionInfoType"][::core::mem::size_of::<Std_VersionInfoType>() - 8usize];
+    ["Alignment of Std_VersionInfoType"][::core::mem::align_of::<Std_VersionInfoType>() - 2usize];
     ["Offset of field: Std_VersionInfoType::vendorID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
     ["Offset of field: Std_VersionInfoType::moduleID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
     ["Offset of field: Std_VersionInfoType::instanceID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
     ["Offset of field: Std_VersionInfoType::sw_major_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
     ["Offset of field: Std_VersionInfoType::sw_minor_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
     ["Offset of field: Std_VersionInfoType::sw_patch_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
 };
-pub type StatusType = ::std::os::raw::c_uchar;
+pub type StatusType = ::core::ffi::c_uchar;
 pub type tBoolean = boolean;
 pub const loopBackType_Digital_Lbk: loopBackType = 0;
 pub const loopBackType_Analog_Lbk: loopBackType = 1;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
-pub type loopBackType = ::std::os::raw::c_uint;
+pub type loopBackType = ::core::ffi::c_uint;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
 pub use self::loopBackType as loopBackType_t;
 pub const config_value_type_InitialValue: config_value_type = 0;
 pub const config_value_type_CurrentValue: config_value_type = 1;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
-pub type config_value_type = ::std::os::raw::c_uint;
+pub type config_value_type = ::core::ffi::c_uint;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
 pub use self::config_value_type as config_value_type_t;
 #[doc = " @struct gioBase\n   @brief GIO Base Register Definition\n\n   This structure is used to access the GIO module registers.\n/\n/** @typedef gioBASE_t\n   @brief GIO Register Frame Type Definition\n\n   This type is used to access the GIO Registers."]
@@ -230,21 +230,21 @@ pub struct gioBase {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of gioBase"][::std::mem::size_of::<gioBase>() - 52usize];
-    ["Alignment of gioBase"][::std::mem::align_of::<gioBase>() - 4usize];
-    ["Offset of field: gioBase::GCR0"][::std::mem::offset_of!(gioBase, GCR0) - 0usize];
-    ["Offset of field: gioBase::rsvd"][::std::mem::offset_of!(gioBase, rsvd) - 4usize];
-    ["Offset of field: gioBase::INTDET"][::std::mem::offset_of!(gioBase, INTDET) - 8usize];
-    ["Offset of field: gioBase::POL"][::std::mem::offset_of!(gioBase, POL) - 12usize];
-    ["Offset of field: gioBase::ENASET"][::std::mem::offset_of!(gioBase, ENASET) - 16usize];
-    ["Offset of field: gioBase::ENACLR"][::std::mem::offset_of!(gioBase, ENACLR) - 20usize];
-    ["Offset of field: gioBase::LVLSET"][::std::mem::offset_of!(gioBase, LVLSET) - 24usize];
-    ["Offset of field: gioBase::LVLCLR"][::std::mem::offset_of!(gioBase, LVLCLR) - 28usize];
-    ["Offset of field: gioBase::FLG"][::std::mem::offset_of!(gioBase, FLG) - 32usize];
-    ["Offset of field: gioBase::OFF1"][::std::mem::offset_of!(gioBase, OFF1) - 36usize];
-    ["Offset of field: gioBase::OFF2"][::std::mem::offset_of!(gioBase, OFF2) - 40usize];
-    ["Offset of field: gioBase::EMU1"][::std::mem::offset_of!(gioBase, EMU1) - 44usize];
-    ["Offset of field: gioBase::EMU2"][::std::mem::offset_of!(gioBase, EMU2) - 48usize];
+    ["Size of gioBase"][::core::mem::size_of::<gioBase>() - 52usize];
+    ["Alignment of gioBase"][::core::mem::align_of::<gioBase>() - 4usize];
+    ["Offset of field: gioBase::GCR0"][::core::mem::offset_of!(gioBase, GCR0) - 0usize];
+    ["Offset of field: gioBase::rsvd"][::core::mem::offset_of!(gioBase, rsvd) - 4usize];
+    ["Offset of field: gioBase::INTDET"][::core::mem::offset_of!(gioBase, INTDET) - 8usize];
+    ["Offset of field: gioBase::POL"][::core::mem::offset_of!(gioBase, POL) - 12usize];
+    ["Offset of field: gioBase::ENASET"][::core::mem::offset_of!(gioBase, ENASET) - 16usize];
+    ["Offset of field: gioBase::ENACLR"][::core::mem::offset_of!(gioBase, ENACLR) - 20usize];
+    ["Offset of field: gioBase::LVLSET"][::core::mem::offset_of!(gioBase, LVLSET) - 24usize];
+    ["Offset of field: gioBase::LVLCLR"][::core::mem::offset_of!(gioBase, LVLCLR) - 28usize];
+    ["Offset of field: gioBase::FLG"][::core::mem::offset_of!(gioBase, FLG) - 32usize];
+    ["Offset of field: gioBase::OFF1"][::core::mem::offset_of!(gioBase, OFF1) - 36usize];
+    ["Offset of field: gioBase::OFF2"][::core::mem::offset_of!(gioBase, OFF2) - 40usize];
+    ["Offset of field: gioBase::EMU1"][::core::mem::offset_of!(gioBase, EMU1) - 44usize];
+    ["Offset of field: gioBase::EMU2"][::core::mem::offset_of!(gioBase, EMU2) - 48usize];
 };
 #[doc = " @struct gioBase\n   @brief GIO Base Register Definition\n\n   This structure is used to access the GIO module registers.\n/\n/** @typedef gioBASE_t\n   @brief GIO Register Frame Type Definition\n\n   This type is used to access the GIO Registers."]
 pub type gioBASE_t = gioBase;
@@ -271,16 +271,16 @@ pub struct gioPort {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of gioPort"][::std::mem::size_of::<gioPort>() - 32usize];
-    ["Alignment of gioPort"][::std::mem::align_of::<gioPort>() - 4usize];
-    ["Offset of field: gioPort::DIR"][::std::mem::offset_of!(gioPort, DIR) - 0usize];
-    ["Offset of field: gioPort::DIN"][::std::mem::offset_of!(gioPort, DIN) - 4usize];
-    ["Offset of field: gioPort::DOUT"][::std::mem::offset_of!(gioPort, DOUT) - 8usize];
-    ["Offset of field: gioPort::DSET"][::std::mem::offset_of!(gioPort, DSET) - 12usize];
-    ["Offset of field: gioPort::DCLR"][::std::mem::offset_of!(gioPort, DCLR) - 16usize];
-    ["Offset of field: gioPort::PDR"][::std::mem::offset_of!(gioPort, PDR) - 20usize];
-    ["Offset of field: gioPort::PULDIS"][::std::mem::offset_of!(gioPort, PULDIS) - 24usize];
-    ["Offset of field: gioPort::PSL"][::std::mem::offset_of!(gioPort, PSL) - 28usize];
+    ["Size of gioPort"][::core::mem::size_of::<gioPort>() - 32usize];
+    ["Alignment of gioPort"][::core::mem::align_of::<gioPort>() - 4usize];
+    ["Offset of field: gioPort::DIR"][::core::mem::offset_of!(gioPort, DIR) - 0usize];
+    ["Offset of field: gioPort::DIN"][::core::mem::offset_of!(gioPort, DIN) - 4usize];
+    ["Offset of field: gioPort::DOUT"][::core::mem::offset_of!(gioPort, DOUT) - 8usize];
+    ["Offset of field: gioPort::DSET"][::core::mem::offset_of!(gioPort, DSET) - 12usize];
+    ["Offset of field: gioPort::DCLR"][::core::mem::offset_of!(gioPort, DCLR) - 16usize];
+    ["Offset of field: gioPort::PDR"][::core::mem::offset_of!(gioPort, PDR) - 20usize];
+    ["Offset of field: gioPort::PULDIS"][::core::mem::offset_of!(gioPort, PULDIS) - 24usize];
+    ["Offset of field: gioPort::PSL"][::core::mem::offset_of!(gioPort, PSL) - 28usize];
 };
 #[doc = " @struct gioPort\n   @brief GIO Port Register Definition\n/\n/** @typedef gioPORT_t\n   @brief GIO Port Register Type Definition\n\n   This type is used to access the GIO Port Registers."]
 pub type gioPORT_t = gioPort;
@@ -355,48 +355,48 @@ pub struct linBase {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of linBase"][::std::mem::size_of::<linBase>() - 148usize];
-    ["Alignment of linBase"][::std::mem::align_of::<linBase>() - 4usize];
-    ["Offset of field: linBase::GCR0"][::std::mem::offset_of!(linBase, GCR0) - 0usize];
-    ["Offset of field: linBase::GCR1"][::std::mem::offset_of!(linBase, GCR1) - 4usize];
-    ["Offset of field: linBase::GCR2"][::std::mem::offset_of!(linBase, GCR2) - 8usize];
-    ["Offset of field: linBase::SETINT"][::std::mem::offset_of!(linBase, SETINT) - 12usize];
-    ["Offset of field: linBase::CLEARINT"][::std::mem::offset_of!(linBase, CLEARINT) - 16usize];
-    ["Offset of field: linBase::SETINTLVL"][::std::mem::offset_of!(linBase, SETINTLVL) - 20usize];
+    ["Size of linBase"][::core::mem::size_of::<linBase>() - 148usize];
+    ["Alignment of linBase"][::core::mem::align_of::<linBase>() - 4usize];
+    ["Offset of field: linBase::GCR0"][::core::mem::offset_of!(linBase, GCR0) - 0usize];
+    ["Offset of field: linBase::GCR1"][::core::mem::offset_of!(linBase, GCR1) - 4usize];
+    ["Offset of field: linBase::GCR2"][::core::mem::offset_of!(linBase, GCR2) - 8usize];
+    ["Offset of field: linBase::SETINT"][::core::mem::offset_of!(linBase, SETINT) - 12usize];
+    ["Offset of field: linBase::CLEARINT"][::core::mem::offset_of!(linBase, CLEARINT) - 16usize];
+    ["Offset of field: linBase::SETINTLVL"][::core::mem::offset_of!(linBase, SETINTLVL) - 20usize];
     ["Offset of field: linBase::CLEARINTLVL"]
-        [::std::mem::offset_of!(linBase, CLEARINTLVL) - 24usize];
-    ["Offset of field: linBase::FLR"][::std::mem::offset_of!(linBase, FLR) - 28usize];
-    ["Offset of field: linBase::INTVECT0"][::std::mem::offset_of!(linBase, INTVECT0) - 32usize];
-    ["Offset of field: linBase::INTVECT1"][::std::mem::offset_of!(linBase, INTVECT1) - 36usize];
-    ["Offset of field: linBase::FORMAT"][::std::mem::offset_of!(linBase, FORMAT) - 40usize];
-    ["Offset of field: linBase::BRS"][::std::mem::offset_of!(linBase, BRS) - 44usize];
-    ["Offset of field: linBase::ED"][::std::mem::offset_of!(linBase, ED) - 48usize];
-    ["Offset of field: linBase::RD"][::std::mem::offset_of!(linBase, RD) - 52usize];
-    ["Offset of field: linBase::TD"][::std::mem::offset_of!(linBase, TD) - 56usize];
-    ["Offset of field: linBase::PIO0"][::std::mem::offset_of!(linBase, PIO0) - 60usize];
-    ["Offset of field: linBase::PIO1"][::std::mem::offset_of!(linBase, PIO1) - 64usize];
-    ["Offset of field: linBase::PIO2"][::std::mem::offset_of!(linBase, PIO2) - 68usize];
-    ["Offset of field: linBase::PIO3"][::std::mem::offset_of!(linBase, PIO3) - 72usize];
-    ["Offset of field: linBase::PIO4"][::std::mem::offset_of!(linBase, PIO4) - 76usize];
-    ["Offset of field: linBase::PIO5"][::std::mem::offset_of!(linBase, PIO5) - 80usize];
-    ["Offset of field: linBase::PIO6"][::std::mem::offset_of!(linBase, PIO6) - 84usize];
-    ["Offset of field: linBase::PIO7"][::std::mem::offset_of!(linBase, PIO7) - 88usize];
-    ["Offset of field: linBase::PIO8"][::std::mem::offset_of!(linBase, PIO8) - 92usize];
-    ["Offset of field: linBase::COMP"][::std::mem::offset_of!(linBase, COMP) - 96usize];
-    ["Offset of field: linBase::RDx"][::std::mem::offset_of!(linBase, RDx) - 100usize];
-    ["Offset of field: linBase::MASK"][::std::mem::offset_of!(linBase, MASK) - 108usize];
-    ["Offset of field: linBase::ID"][::std::mem::offset_of!(linBase, ID) - 112usize];
-    ["Offset of field: linBase::TDx"][::std::mem::offset_of!(linBase, TDx) - 116usize];
-    ["Offset of field: linBase::MBRSR"][::std::mem::offset_of!(linBase, MBRSR) - 124usize];
-    ["Offset of field: linBase::rsvd1"][::std::mem::offset_of!(linBase, rsvd1) - 128usize];
-    ["Offset of field: linBase::IODFTCTRL"][::std::mem::offset_of!(linBase, IODFTCTRL) - 144usize];
+        [::core::mem::offset_of!(linBase, CLEARINTLVL) - 24usize];
+    ["Offset of field: linBase::FLR"][::core::mem::offset_of!(linBase, FLR) - 28usize];
+    ["Offset of field: linBase::INTVECT0"][::core::mem::offset_of!(linBase, INTVECT0) - 32usize];
+    ["Offset of field: linBase::INTVECT1"][::core::mem::offset_of!(linBase, INTVECT1) - 36usize];
+    ["Offset of field: linBase::FORMAT"][::core::mem::offset_of!(linBase, FORMAT) - 40usize];
+    ["Offset of field: linBase::BRS"][::core::mem::offset_of!(linBase, BRS) - 44usize];
+    ["Offset of field: linBase::ED"][::core::mem::offset_of!(linBase, ED) - 48usize];
+    ["Offset of field: linBase::RD"][::core::mem::offset_of!(linBase, RD) - 52usize];
+    ["Offset of field: linBase::TD"][::core::mem::offset_of!(linBase, TD) - 56usize];
+    ["Offset of field: linBase::PIO0"][::core::mem::offset_of!(linBase, PIO0) - 60usize];
+    ["Offset of field: linBase::PIO1"][::core::mem::offset_of!(linBase, PIO1) - 64usize];
+    ["Offset of field: linBase::PIO2"][::core::mem::offset_of!(linBase, PIO2) - 68usize];
+    ["Offset of field: linBase::PIO3"][::core::mem::offset_of!(linBase, PIO3) - 72usize];
+    ["Offset of field: linBase::PIO4"][::core::mem::offset_of!(linBase, PIO4) - 76usize];
+    ["Offset of field: linBase::PIO5"][::core::mem::offset_of!(linBase, PIO5) - 80usize];
+    ["Offset of field: linBase::PIO6"][::core::mem::offset_of!(linBase, PIO6) - 84usize];
+    ["Offset of field: linBase::PIO7"][::core::mem::offset_of!(linBase, PIO7) - 88usize];
+    ["Offset of field: linBase::PIO8"][::core::mem::offset_of!(linBase, PIO8) - 92usize];
+    ["Offset of field: linBase::COMP"][::core::mem::offset_of!(linBase, COMP) - 96usize];
+    ["Offset of field: linBase::RDx"][::core::mem::offset_of!(linBase, RDx) - 100usize];
+    ["Offset of field: linBase::MASK"][::core::mem::offset_of!(linBase, MASK) - 108usize];
+    ["Offset of field: linBase::ID"][::core::mem::offset_of!(linBase, ID) - 112usize];
+    ["Offset of field: linBase::TDx"][::core::mem::offset_of!(linBase, TDx) - 116usize];
+    ["Offset of field: linBase::MBRSR"][::core::mem::offset_of!(linBase, MBRSR) - 124usize];
+    ["Offset of field: linBase::rsvd1"][::core::mem::offset_of!(linBase, rsvd1) - 128usize];
+    ["Offset of field: linBase::IODFTCTRL"][::core::mem::offset_of!(linBase, IODFTCTRL) - 144usize];
 };
 #[doc = " @struct linBase\n   @brief LIN Base Register Definition\n\n   This structure is used to access the LIN module registers.\n/\n/** @typedef linBASE_t\n   @brief LIN  Register Frame Type Definition\n\n   This type is used to access the LIN Registers."]
 pub type linBASE_t = linBase;
 pub const linPinSelect_PIN_LIN_TX: linPinSelect = 4;
 pub const linPinSelect_PIN_LIN_RX: linPinSelect = 2;
 #[doc = " @struct linBase\n   @brief LIN Register Definition\n\n   This structure is used to access the LIN module registers.\n/\n/** @typedef linBASE_t\n   @brief LIN Register Frame Type Definition\n\n   This type is used to access the LIN Registers."]
-pub type linPinSelect = ::std::os::raw::c_uint;
+pub type linPinSelect = ::core::ffi::c_uint;
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
 pub struct lin_config_reg {
@@ -418,38 +418,38 @@ pub struct lin_config_reg {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of lin_config_reg"][::std::mem::size_of::<lin_config_reg>() - 60usize];
-    ["Alignment of lin_config_reg"][::std::mem::align_of::<lin_config_reg>() - 4usize];
+    ["Size of lin_config_reg"][::core::mem::size_of::<lin_config_reg>() - 60usize];
+    ["Alignment of lin_config_reg"][::core::mem::align_of::<lin_config_reg>() - 4usize];
     ["Offset of field: lin_config_reg::CONFIG_GCR0"]
-        [::std::mem::offset_of!(lin_config_reg, CONFIG_GCR0) - 0usize];
+        [::core::mem::offset_of!(lin_config_reg, CONFIG_GCR0) - 0usize];
     ["Offset of field: lin_config_reg::CONFIG_GCR1"]
-        [::std::mem::offset_of!(lin_config_reg, CONFIG_GCR1) - 4usize];
+        [::core::mem::offset_of!(lin_config_reg, CONFIG_GCR1) - 4usize];
     ["Offset of field: lin_config_reg::CONFIG_GCR2"]
-        [::std::mem::offset_of!(lin_config_reg, CONFIG_GCR2) - 8usize];
+        [::core::mem::offset_of!(lin_config_reg, CONFIG_GCR2) - 8usize];
     ["Offset of field: lin_config_reg::CONFIG_SETINT"]
-        [::std::mem::offset_of!(lin_config_reg, CONFIG_SETINT) - 12usize];
+        [::core::mem::offset_of!(lin_config_reg, CONFIG_SETINT) - 12usize];
     ["Offset of field: lin_config_reg::CONFIG_SETINTLVL"]
-        [::std::mem::offset_of!(lin_config_reg, CONFIG_SETINTLVL) - 16usize];
+        [::core::mem::offset_of!(lin_config_reg, CONFIG_SETINTLVL) - 16usize];
     ["Offset of field: lin_config_reg::CONFIG_FORMAT"]
-        [::std::mem::offset_of!(lin_config_reg, CONFIG_FORMAT) - 20usize];
+        [::core::mem::offset_of!(lin_config_reg, CONFIG_FORMAT) - 20usize];
     ["Offset of field: lin_config_reg::CONFIG_BRSR"]
-        [::std::mem::offset_of!(lin_config_reg, CONFIG_BRSR) - 24usize];
+        [::core::mem::offset_of!(lin_config_reg, CONFIG_BRSR) - 24usize];
     ["Offset of field: lin_config_reg::CONFIG_FUN"]
-        [::std::mem::offset_of!(lin_config_reg, CONFIG_FUN) - 28usize];
+        [::core::mem::offset_of!(lin_config_reg, CONFIG_FUN) - 28usize];
     ["Offset of field: lin_config_reg::CONFIG_DIR"]
-        [::std::mem::offset_of!(lin_config_reg, CONFIG_DIR) - 32usize];
+        [::core::mem::offset_of!(lin_config_reg, CONFIG_DIR) - 32usize];
     ["Offset of field: lin_config_reg::CONFIG_ODR"]
-        [::std::mem::offset_of!(lin_config_reg, CONFIG_ODR) - 36usize];
+        [::core::mem::offset_of!(lin_config_reg, CONFIG_ODR) - 36usize];
     ["Offset of field: lin_config_reg::CONFIG_PD"]
-        [::std::mem::offset_of!(lin_config_reg, CONFIG_PD) - 40usize];
+        [::core::mem::offset_of!(lin_config_reg, CONFIG_PD) - 40usize];
     ["Offset of field: lin_config_reg::CONFIG_PSL"]
-        [::std::mem::offset_of!(lin_config_reg, CONFIG_PSL) - 44usize];
+        [::core::mem::offset_of!(lin_config_reg, CONFIG_PSL) - 44usize];
     ["Offset of field: lin_config_reg::CONFIG_COMP"]
-        [::std::mem::offset_of!(lin_config_reg, CONFIG_COMP) - 48usize];
+        [::core::mem::offset_of!(lin_config_reg, CONFIG_COMP) - 48usize];
     ["Offset of field: lin_config_reg::CONFIG_MASK"]
-        [::std::mem::offset_of!(lin_config_reg, CONFIG_MASK) - 52usize];
+        [::core::mem::offset_of!(lin_config_reg, CONFIG_MASK) - 52usize];
     ["Offset of field: lin_config_reg::CONFIG_MBRSR"]
-        [::std::mem::offset_of!(lin_config_reg, CONFIG_MBRSR) - 56usize];
+        [::core::mem::offset_of!(lin_config_reg, CONFIG_MBRSR) - 56usize];
 };
 pub type lin_config_reg_t = lin_config_reg;
 unsafe extern "C" {

@@ -147,38 +147,38 @@ pub const pwmEND_OF_PERIOD: u32 = 4;
 pub const pwmEND_OF_BOTH: u32 = 6;
 pub const HET1_GCR_CONFIGVALUE: u32 = 196609;
 pub const HET2_GCR_CONFIGVALUE: u32 = 196609;
-pub type __int8_t = ::std::os::raw::c_schar;
-pub type __uint8_t = ::std::os::raw::c_uchar;
-pub type __int16_t = ::std::os::raw::c_short;
-pub type __uint16_t = ::std::os::raw::c_ushort;
-pub type __int32_t = ::std::os::raw::c_int;
-pub type __uint32_t = ::std::os::raw::c_uint;
-pub type __int64_t = ::std::os::raw::c_longlong;
-pub type __uint64_t = ::std::os::raw::c_ulonglong;
-pub type __int_least8_t = ::std::os::raw::c_schar;
-pub type __uint_least8_t = ::std::os::raw::c_uchar;
-pub type __int_least16_t = ::std::os::raw::c_short;
-pub type __uint_least16_t = ::std::os::raw::c_ushort;
-pub type __int_least32_t = ::std::os::raw::c_int;
-pub type __uint_least32_t = ::std::os::raw::c_uint;
-pub type __int_least64_t = ::std::os::raw::c_longlong;
-pub type __uint_least64_t = ::std::os::raw::c_ulonglong;
-pub type __int_fast8_t = ::std::os::raw::c_schar;
-pub type __uint_fast8_t = ::std::os::raw::c_uchar;
-pub type __int_fast16_t = ::std::os::raw::c_short;
-pub type __uint_fast16_t = ::std::os::raw::c_ushort;
-pub type __int_fast32_t = ::std::os::raw::c_int;
-pub type __uint_fast32_t = ::std::os::raw::c_uint;
-pub type __int_fast64_t = ::std::os::raw::c_longlong;
-pub type __uint_fast64_t = ::std::os::raw::c_ulonglong;
-pub type __intmax_t = ::std::os::raw::c_longlong;
-pub type __uintmax_t = ::std::os::raw::c_ulonglong;
-pub type __intptr_t = ::std::os::raw::c_int;
-pub type __uintptr_t = ::std::os::raw::c_uint;
-pub type __ptrdiff_t = ::std::os::raw::c_int;
-pub type __wchar_t = ::std::os::raw::c_uint;
-pub type __char16_t = ::std::os::raw::c_ushort;
-pub type __char32_t = ::std::os::raw::c_uint;
+pub type __int8_t = ::core::ffi::c_schar;
+pub type __uint8_t = ::core::ffi::c_uchar;
+pub type __int16_t = ::core::ffi::c_short;
+pub type __uint16_t = ::core::ffi::c_ushort;
+pub type __int32_t = ::core::ffi::c_int;
+pub type __uint32_t = ::core::ffi::c_uint;
+pub type __int64_t = ::core::ffi::c_longlong;
+pub type __uint64_t = ::core::ffi::c_ulonglong;
+pub type __int_least8_t = ::core::ffi::c_schar;
+pub type __uint_least8_t = ::core::ffi::c_uchar;
+pub type __int_least16_t = ::core::ffi::c_short;
+pub type __uint_least16_t = ::core::ffi::c_ushort;
+pub type __int_least32_t = ::core::ffi::c_int;
+pub type __uint_least32_t = ::core::ffi::c_uint;
+pub type __int_least64_t = ::core::ffi::c_longlong;
+pub type __uint_least64_t = ::core::ffi::c_ulonglong;
+pub type __int_fast8_t = ::core::ffi::c_schar;
+pub type __uint_fast8_t = ::core::ffi::c_uchar;
+pub type __int_fast16_t = ::core::ffi::c_short;
+pub type __uint_fast16_t = ::core::ffi::c_ushort;
+pub type __int_fast32_t = ::core::ffi::c_int;
+pub type __uint_fast32_t = ::core::ffi::c_uint;
+pub type __int_fast64_t = ::core::ffi::c_longlong;
+pub type __uint_fast64_t = ::core::ffi::c_ulonglong;
+pub type __intmax_t = ::core::ffi::c_longlong;
+pub type __uintmax_t = ::core::ffi::c_ulonglong;
+pub type __intptr_t = ::core::ffi::c_int;
+pub type __uintptr_t = ::core::ffi::c_uint;
+pub type __ptrdiff_t = ::core::ffi::c_int;
+pub type __wchar_t = ::core::ffi::c_uint;
+pub type __char16_t = ::core::ffi::c_ushort;
+pub type __char32_t = ::core::ffi::c_uint;
 pub type intmax_t = __intmax_t;
 pub type uintmax_t = __uintmax_t;
 pub type int_least8_t = __int_least8_t;
@@ -221,33 +221,33 @@ pub struct Std_VersionInfoType {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of Std_VersionInfoType"][::std::mem::size_of::<Std_VersionInfoType>() - 8usize];
-    ["Alignment of Std_VersionInfoType"][::std::mem::align_of::<Std_VersionInfoType>() - 2usize];
+    ["Size of Std_VersionInfoType"][::core::mem::size_of::<Std_VersionInfoType>() - 8usize];
+    ["Alignment of Std_VersionInfoType"][::core::mem::align_of::<Std_VersionInfoType>() - 2usize];
     ["Offset of field: Std_VersionInfoType::vendorID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
     ["Offset of field: Std_VersionInfoType::moduleID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
     ["Offset of field: Std_VersionInfoType::instanceID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
     ["Offset of field: Std_VersionInfoType::sw_major_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
     ["Offset of field: Std_VersionInfoType::sw_minor_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
     ["Offset of field: Std_VersionInfoType::sw_patch_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
 };
-pub type StatusType = ::std::os::raw::c_uchar;
+pub type StatusType = ::core::ffi::c_uchar;
 pub type tBoolean = boolean;
 pub const loopBackType_Digital_Lbk: loopBackType = 0;
 pub const loopBackType_Analog_Lbk: loopBackType = 1;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
-pub type loopBackType = ::std::os::raw::c_uint;
+pub type loopBackType = ::core::ffi::c_uint;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
 pub use self::loopBackType as loopBackType_t;
 pub const config_value_type_InitialValue: config_value_type = 0;
 pub const config_value_type_CurrentValue: config_value_type = 1;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
-pub type config_value_type = ::std::os::raw::c_uint;
+pub type config_value_type = ::core::ffi::c_uint;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
 pub use self::config_value_type as config_value_type_t;
 #[doc = " @struct gioBase\n   @brief GIO Base Register Definition\n\n   This structure is used to access the GIO module registers.\n/\n/** @typedef gioBASE_t\n   @brief GIO Register Frame Type Definition\n\n   This type is used to access the GIO Registers."]
@@ -283,21 +283,21 @@ pub struct gioBase {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of gioBase"][::std::mem::size_of::<gioBase>() - 52usize];
-    ["Alignment of gioBase"][::std::mem::align_of::<gioBase>() - 4usize];
-    ["Offset of field: gioBase::GCR0"][::std::mem::offset_of!(gioBase, GCR0) - 0usize];
-    ["Offset of field: gioBase::rsvd"][::std::mem::offset_of!(gioBase, rsvd) - 4usize];
-    ["Offset of field: gioBase::INTDET"][::std::mem::offset_of!(gioBase, INTDET) - 8usize];
-    ["Offset of field: gioBase::POL"][::std::mem::offset_of!(gioBase, POL) - 12usize];
-    ["Offset of field: gioBase::ENASET"][::std::mem::offset_of!(gioBase, ENASET) - 16usize];
-    ["Offset of field: gioBase::ENACLR"][::std::mem::offset_of!(gioBase, ENACLR) - 20usize];
-    ["Offset of field: gioBase::LVLSET"][::std::mem::offset_of!(gioBase, LVLSET) - 24usize];
-    ["Offset of field: gioBase::LVLCLR"][::std::mem::offset_of!(gioBase, LVLCLR) - 28usize];
-    ["Offset of field: gioBase::FLG"][::std::mem::offset_of!(gioBase, FLG) - 32usize];
-    ["Offset of field: gioBase::OFF1"][::std::mem::offset_of!(gioBase, OFF1) - 36usize];
-    ["Offset of field: gioBase::OFF2"][::std::mem::offset_of!(gioBase, OFF2) - 40usize];
-    ["Offset of field: gioBase::EMU1"][::std::mem::offset_of!(gioBase, EMU1) - 44usize];
-    ["Offset of field: gioBase::EMU2"][::std::mem::offset_of!(gioBase, EMU2) - 48usize];
+    ["Size of gioBase"][::core::mem::size_of::<gioBase>() - 52usize];
+    ["Alignment of gioBase"][::core::mem::align_of::<gioBase>() - 4usize];
+    ["Offset of field: gioBase::GCR0"][::core::mem::offset_of!(gioBase, GCR0) - 0usize];
+    ["Offset of field: gioBase::rsvd"][::core::mem::offset_of!(gioBase, rsvd) - 4usize];
+    ["Offset of field: gioBase::INTDET"][::core::mem::offset_of!(gioBase, INTDET) - 8usize];
+    ["Offset of field: gioBase::POL"][::core::mem::offset_of!(gioBase, POL) - 12usize];
+    ["Offset of field: gioBase::ENASET"][::core::mem::offset_of!(gioBase, ENASET) - 16usize];
+    ["Offset of field: gioBase::ENACLR"][::core::mem::offset_of!(gioBase, ENACLR) - 20usize];
+    ["Offset of field: gioBase::LVLSET"][::core::mem::offset_of!(gioBase, LVLSET) - 24usize];
+    ["Offset of field: gioBase::LVLCLR"][::core::mem::offset_of!(gioBase, LVLCLR) - 28usize];
+    ["Offset of field: gioBase::FLG"][::core::mem::offset_of!(gioBase, FLG) - 32usize];
+    ["Offset of field: gioBase::OFF1"][::core::mem::offset_of!(gioBase, OFF1) - 36usize];
+    ["Offset of field: gioBase::OFF2"][::core::mem::offset_of!(gioBase, OFF2) - 40usize];
+    ["Offset of field: gioBase::EMU1"][::core::mem::offset_of!(gioBase, EMU1) - 44usize];
+    ["Offset of field: gioBase::EMU2"][::core::mem::offset_of!(gioBase, EMU2) - 48usize];
 };
 #[doc = " @struct gioBase\n   @brief GIO Base Register Definition\n\n   This structure is used to access the GIO module registers.\n/\n/** @typedef gioBASE_t\n   @brief GIO Register Frame Type Definition\n\n   This type is used to access the GIO Registers."]
 pub type gioBASE_t = gioBase;
@@ -324,16 +324,16 @@ pub struct gioPort {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of gioPort"][::std::mem::size_of::<gioPort>() - 32usize];
-    ["Alignment of gioPort"][::std::mem::align_of::<gioPort>() - 4usize];
-    ["Offset of field: gioPort::DIR"][::std::mem::offset_of!(gioPort, DIR) - 0usize];
-    ["Offset of field: gioPort::DIN"][::std::mem::offset_of!(gioPort, DIN) - 4usize];
-    ["Offset of field: gioPort::DOUT"][::std::mem::offset_of!(gioPort, DOUT) - 8usize];
-    ["Offset of field: gioPort::DSET"][::std::mem::offset_of!(gioPort, DSET) - 12usize];
-    ["Offset of field: gioPort::DCLR"][::std::mem::offset_of!(gioPort, DCLR) - 16usize];
-    ["Offset of field: gioPort::PDR"][::std::mem::offset_of!(gioPort, PDR) - 20usize];
-    ["Offset of field: gioPort::PULDIS"][::std::mem::offset_of!(gioPort, PULDIS) - 24usize];
-    ["Offset of field: gioPort::PSL"][::std::mem::offset_of!(gioPort, PSL) - 28usize];
+    ["Size of gioPort"][::core::mem::size_of::<gioPort>() - 32usize];
+    ["Alignment of gioPort"][::core::mem::align_of::<gioPort>() - 4usize];
+    ["Offset of field: gioPort::DIR"][::core::mem::offset_of!(gioPort, DIR) - 0usize];
+    ["Offset of field: gioPort::DIN"][::core::mem::offset_of!(gioPort, DIN) - 4usize];
+    ["Offset of field: gioPort::DOUT"][::core::mem::offset_of!(gioPort, DOUT) - 8usize];
+    ["Offset of field: gioPort::DSET"][::core::mem::offset_of!(gioPort, DSET) - 12usize];
+    ["Offset of field: gioPort::DCLR"][::core::mem::offset_of!(gioPort, DCLR) - 16usize];
+    ["Offset of field: gioPort::PDR"][::core::mem::offset_of!(gioPort, PDR) - 20usize];
+    ["Offset of field: gioPort::PULDIS"][::core::mem::offset_of!(gioPort, PULDIS) - 24usize];
+    ["Offset of field: gioPort::PSL"][::core::mem::offset_of!(gioPort, PSL) - 28usize];
 };
 #[doc = " @struct gioPort\n   @brief GIO Port Register Definition\n/\n/** @typedef gioPORT_t\n   @brief GIO Port Register Type Definition\n\n   This type is used to access the GIO Port Registers."]
 pub type gioPORT_t = gioPort;
@@ -420,46 +420,46 @@ pub struct hetBase {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of hetBase"][::std::mem::size_of::<hetBase>() - 152usize];
-    ["Alignment of hetBase"][::std::mem::align_of::<hetBase>() - 4usize];
-    ["Offset of field: hetBase::GCR"][::std::mem::offset_of!(hetBase, GCR) - 0usize];
-    ["Offset of field: hetBase::PFR"][::std::mem::offset_of!(hetBase, PFR) - 4usize];
-    ["Offset of field: hetBase::ADDR"][::std::mem::offset_of!(hetBase, ADDR) - 8usize];
-    ["Offset of field: hetBase::OFF1"][::std::mem::offset_of!(hetBase, OFF1) - 12usize];
-    ["Offset of field: hetBase::OFF2"][::std::mem::offset_of!(hetBase, OFF2) - 16usize];
-    ["Offset of field: hetBase::INTENAS"][::std::mem::offset_of!(hetBase, INTENAS) - 20usize];
-    ["Offset of field: hetBase::INTENAC"][::std::mem::offset_of!(hetBase, INTENAC) - 24usize];
-    ["Offset of field: hetBase::EXC1"][::std::mem::offset_of!(hetBase, EXC1) - 28usize];
-    ["Offset of field: hetBase::EXC2"][::std::mem::offset_of!(hetBase, EXC2) - 32usize];
-    ["Offset of field: hetBase::PRY"][::std::mem::offset_of!(hetBase, PRY) - 36usize];
-    ["Offset of field: hetBase::FLG"][::std::mem::offset_of!(hetBase, FLG) - 40usize];
-    ["Offset of field: hetBase::AND"][::std::mem::offset_of!(hetBase, AND) - 44usize];
-    ["Offset of field: hetBase::rsvd1"][::std::mem::offset_of!(hetBase, rsvd1) - 48usize];
-    ["Offset of field: hetBase::HRSH"][::std::mem::offset_of!(hetBase, HRSH) - 52usize];
-    ["Offset of field: hetBase::XOR"][::std::mem::offset_of!(hetBase, XOR) - 56usize];
-    ["Offset of field: hetBase::REQENS"][::std::mem::offset_of!(hetBase, REQENS) - 60usize];
-    ["Offset of field: hetBase::REQENC"][::std::mem::offset_of!(hetBase, REQENC) - 64usize];
-    ["Offset of field: hetBase::REQDS"][::std::mem::offset_of!(hetBase, REQDS) - 68usize];
-    ["Offset of field: hetBase::rsvd2"][::std::mem::offset_of!(hetBase, rsvd2) - 72usize];
-    ["Offset of field: hetBase::DIR"][::std::mem::offset_of!(hetBase, DIR) - 76usize];
-    ["Offset of field: hetBase::DIN"][::std::mem::offset_of!(hetBase, DIN) - 80usize];
-    ["Offset of field: hetBase::DOUT"][::std::mem::offset_of!(hetBase, DOUT) - 84usize];
-    ["Offset of field: hetBase::DSET"][::std::mem::offset_of!(hetBase, DSET) - 88usize];
-    ["Offset of field: hetBase::DCLR"][::std::mem::offset_of!(hetBase, DCLR) - 92usize];
-    ["Offset of field: hetBase::PDR"][::std::mem::offset_of!(hetBase, PDR) - 96usize];
-    ["Offset of field: hetBase::PULDIS"][::std::mem::offset_of!(hetBase, PULDIS) - 100usize];
-    ["Offset of field: hetBase::PSL"][::std::mem::offset_of!(hetBase, PSL) - 104usize];
-    ["Offset of field: hetBase::rsvd3"][::std::mem::offset_of!(hetBase, rsvd3) - 108usize];
-    ["Offset of field: hetBase::rsvd4"][::std::mem::offset_of!(hetBase, rsvd4) - 112usize];
-    ["Offset of field: hetBase::PCR"][::std::mem::offset_of!(hetBase, PCR) - 116usize];
-    ["Offset of field: hetBase::PAR"][::std::mem::offset_of!(hetBase, PAR) - 120usize];
-    ["Offset of field: hetBase::PPR"][::std::mem::offset_of!(hetBase, PPR) - 124usize];
-    ["Offset of field: hetBase::SFPRLD"][::std::mem::offset_of!(hetBase, SFPRLD) - 128usize];
-    ["Offset of field: hetBase::SFENA"][::std::mem::offset_of!(hetBase, SFENA) - 132usize];
-    ["Offset of field: hetBase::rsvd5"][::std::mem::offset_of!(hetBase, rsvd5) - 136usize];
-    ["Offset of field: hetBase::LBPSEL"][::std::mem::offset_of!(hetBase, LBPSEL) - 140usize];
-    ["Offset of field: hetBase::LBPDIR"][::std::mem::offset_of!(hetBase, LBPDIR) - 144usize];
-    ["Offset of field: hetBase::PINDIS"][::std::mem::offset_of!(hetBase, PINDIS) - 148usize];
+    ["Size of hetBase"][::core::mem::size_of::<hetBase>() - 152usize];
+    ["Alignment of hetBase"][::core::mem::align_of::<hetBase>() - 4usize];
+    ["Offset of field: hetBase::GCR"][::core::mem::offset_of!(hetBase, GCR) - 0usize];
+    ["Offset of field: hetBase::PFR"][::core::mem::offset_of!(hetBase, PFR) - 4usize];
+    ["Offset of field: hetBase::ADDR"][::core::mem::offset_of!(hetBase, ADDR) - 8usize];
+    ["Offset of field: hetBase::OFF1"][::core::mem::offset_of!(hetBase, OFF1) - 12usize];
+    ["Offset of field: hetBase::OFF2"][::core::mem::offset_of!(hetBase, OFF2) - 16usize];
+    ["Offset of field: hetBase::INTENAS"][::core::mem::offset_of!(hetBase, INTENAS) - 20usize];
+    ["Offset of field: hetBase::INTENAC"][::core::mem::offset_of!(hetBase, INTENAC) - 24usize];
+    ["Offset of field: hetBase::EXC1"][::core::mem::offset_of!(hetBase, EXC1) - 28usize];
+    ["Offset of field: hetBase::EXC2"][::core::mem::offset_of!(hetBase, EXC2) - 32usize];
+    ["Offset of field: hetBase::PRY"][::core::mem::offset_of!(hetBase, PRY) - 36usize];
+    ["Offset of field: hetBase::FLG"][::core::mem::offset_of!(hetBase, FLG) - 40usize];
+    ["Offset of field: hetBase::AND"][::core::mem::offset_of!(hetBase, AND) - 44usize];
+    ["Offset of field: hetBase::rsvd1"][::core::mem::offset_of!(hetBase, rsvd1) - 48usize];
+    ["Offset of field: hetBase::HRSH"][::core::mem::offset_of!(hetBase, HRSH) - 52usize];
+    ["Offset of field: hetBase::XOR"][::core::mem::offset_of!(hetBase, XOR) - 56usize];
+    ["Offset of field: hetBase::REQENS"][::core::mem::offset_of!(hetBase, REQENS) - 60usize];
+    ["Offset of field: hetBase::REQENC"][::core::mem::offset_of!(hetBase, REQENC) - 64usize];
+    ["Offset of field: hetBase::REQDS"][::core::mem::offset_of!(hetBase, REQDS) - 68usize];
+    ["Offset of field: hetBase::rsvd2"][::core::mem::offset_of!(hetBase, rsvd2) - 72usize];
+    ["Offset of field: hetBase::DIR"][::core::mem::offset_of!(hetBase, DIR) - 76usize];
+    ["Offset of field: hetBase::DIN"][::core::mem::offset_of!(hetBase, DIN) - 80usize];
+    ["Offset of field: hetBase::DOUT"][::core::mem::offset_of!(hetBase, DOUT) - 84usize];
+    ["Offset of field: hetBase::DSET"][::core::mem::offset_of!(hetBase, DSET) - 88usize];
+    ["Offset of field: hetBase::DCLR"][::core::mem::offset_of!(hetBase, DCLR) - 92usize];
+    ["Offset of field: hetBase::PDR"][::core::mem::offset_of!(hetBase, PDR) - 96usize];
+    ["Offset of field: hetBase::PULDIS"][::core::mem::offset_of!(hetBase, PULDIS) - 100usize];
+    ["Offset of field: hetBase::PSL"][::core::mem::offset_of!(hetBase, PSL) - 104usize];
+    ["Offset of field: hetBase::rsvd3"][::core::mem::offset_of!(hetBase, rsvd3) - 108usize];
+    ["Offset of field: hetBase::rsvd4"][::core::mem::offset_of!(hetBase, rsvd4) - 112usize];
+    ["Offset of field: hetBase::PCR"][::core::mem::offset_of!(hetBase, PCR) - 116usize];
+    ["Offset of field: hetBase::PAR"][::core::mem::offset_of!(hetBase, PAR) - 120usize];
+    ["Offset of field: hetBase::PPR"][::core::mem::offset_of!(hetBase, PPR) - 124usize];
+    ["Offset of field: hetBase::SFPRLD"][::core::mem::offset_of!(hetBase, SFPRLD) - 128usize];
+    ["Offset of field: hetBase::SFENA"][::core::mem::offset_of!(hetBase, SFENA) - 132usize];
+    ["Offset of field: hetBase::rsvd5"][::core::mem::offset_of!(hetBase, rsvd5) - 136usize];
+    ["Offset of field: hetBase::LBPSEL"][::core::mem::offset_of!(hetBase, LBPSEL) - 140usize];
+    ["Offset of field: hetBase::LBPDIR"][::core::mem::offset_of!(hetBase, LBPDIR) - 144usize];
+    ["Offset of field: hetBase::PINDIS"][::core::mem::offset_of!(hetBase, PINDIS) - 148usize];
 };
 #[doc = " @struct hetBase\n   @brief HET Base Register Definition\n\n   This structure is used to access the HET module registers.\n/\n/** @typedef hetBASE_t\n   @brief HET Register Frame Type Definition\n\n   This type is used to access the HET Registers."]
 pub type hetBASE_t = hetBase;
@@ -474,16 +474,16 @@ pub struct hetInstructionBase {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of hetInstructionBase"][::std::mem::size_of::<hetInstructionBase>() - 16usize];
-    ["Alignment of hetInstructionBase"][::std::mem::align_of::<hetInstructionBase>() - 4usize];
+    ["Size of hetInstructionBase"][::core::mem::size_of::<hetInstructionBase>() - 16usize];
+    ["Alignment of hetInstructionBase"][::core::mem::align_of::<hetInstructionBase>() - 4usize];
     ["Offset of field: hetInstructionBase::Program"]
-        [::std::mem::offset_of!(hetInstructionBase, Program) - 0usize];
+        [::core::mem::offset_of!(hetInstructionBase, Program) - 0usize];
     ["Offset of field: hetInstructionBase::Control"]
-        [::std::mem::offset_of!(hetInstructionBase, Control) - 4usize];
+        [::core::mem::offset_of!(hetInstructionBase, Control) - 4usize];
     ["Offset of field: hetInstructionBase::Data"]
-        [::std::mem::offset_of!(hetInstructionBase, Data) - 8usize];
+        [::core::mem::offset_of!(hetInstructionBase, Data) - 8usize];
     ["Offset of field: hetInstructionBase::rsvd1"]
-        [::std::mem::offset_of!(hetInstructionBase, rsvd1) - 12usize];
+        [::core::mem::offset_of!(hetInstructionBase, rsvd1) - 12usize];
 };
 #[doc = " @struct hetInstructionBase\n   @brief HET Instruction Definition\n\n   This structure is used to access the HET RAM.\n/\n/** @typedef hetINSTRUCTION_t\n   @brief HET Instruction Type Definition\n\n   This type is used to access a HET Instruction."]
 pub type hetINSTRUCTION_t = hetInstructionBase;
@@ -495,94 +495,94 @@ pub struct het1RamBase {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of het1RamBase"][::std::mem::size_of::<het1RamBase>() - 2560usize];
-    ["Alignment of het1RamBase"][::std::mem::align_of::<het1RamBase>() - 4usize];
+    ["Size of het1RamBase"][::core::mem::size_of::<het1RamBase>() - 2560usize];
+    ["Alignment of het1RamBase"][::core::mem::align_of::<het1RamBase>() - 4usize];
     ["Offset of field: het1RamBase::Instruction"]
-        [::std::mem::offset_of!(het1RamBase, Instruction) - 0usize];
+        [::core::mem::offset_of!(het1RamBase, Instruction) - 0usize];
 };
 #[doc = " @struct hetRamBase\n   @brief HET RAM Definition\n\n   This structure is used to access the HET RAM.\n/\n/** @typedef hetRAMBASE_t\n   @brief HET RAM Type Definition\n\n   This type is used to access the HET RAM."]
 pub type hetRAMBASE_t = het1RamBase;
-pub type wchar_t = ::std::os::raw::c_uint;
+pub type wchar_t = ::core::ffi::c_uint;
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
 pub struct max_align_t {
-    pub __clang_max_align_nonce1: ::std::os::raw::c_longlong,
+    pub __clang_max_align_nonce1: ::core::ffi::c_longlong,
     pub __clang_max_align_nonce2: f64,
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of max_align_t"][::std::mem::size_of::<max_align_t>() - 16usize];
-    ["Alignment of max_align_t"][::std::mem::align_of::<max_align_t>() - 8usize];
+    ["Size of max_align_t"][::core::mem::size_of::<max_align_t>() - 16usize];
+    ["Alignment of max_align_t"][::core::mem::align_of::<max_align_t>() - 8usize];
     ["Offset of field: max_align_t::__clang_max_align_nonce1"]
-        [::std::mem::offset_of!(max_align_t, __clang_max_align_nonce1) - 0usize];
+        [::core::mem::offset_of!(max_align_t, __clang_max_align_nonce1) - 0usize];
     ["Offset of field: max_align_t::__clang_max_align_nonce2"]
-        [::std::mem::offset_of!(max_align_t, __clang_max_align_nonce2) - 8usize];
+        [::core::mem::offset_of!(max_align_t, __clang_max_align_nonce2) - 8usize];
 };
-pub type wint_t = ::std::os::raw::c_int;
-pub type __blkcnt_t = ::std::os::raw::c_long;
-pub type __blksize_t = ::std::os::raw::c_long;
+pub type wint_t = ::core::ffi::c_int;
+pub type __blkcnt_t = ::core::ffi::c_long;
+pub type __blksize_t = ::core::ffi::c_long;
 pub type __fsblkcnt_t = __uint64_t;
 pub type __fsfilcnt_t = __uint32_t;
-pub type _off_t = ::std::os::raw::c_long;
-pub type __pid_t = ::std::os::raw::c_int;
-pub type __dev_t = ::std::os::raw::c_short;
-pub type __uid_t = ::std::os::raw::c_ushort;
-pub type __gid_t = ::std::os::raw::c_ushort;
+pub type _off_t = ::core::ffi::c_long;
+pub type __pid_t = ::core::ffi::c_int;
+pub type __dev_t = ::core::ffi::c_short;
+pub type __uid_t = ::core::ffi::c_ushort;
+pub type __gid_t = ::core::ffi::c_ushort;
 pub type __id_t = __uint32_t;
-pub type __ino_t = ::std::os::raw::c_ushort;
+pub type __ino_t = ::core::ffi::c_ushort;
 pub type __mode_t = __uint32_t;
-pub type _off64_t = ::std::os::raw::c_longlong;
+pub type _off64_t = ::core::ffi::c_longlong;
 pub type __off_t = _off_t;
 pub type __loff_t = _off64_t;
-pub type __key_t = ::std::os::raw::c_long;
-pub type _fpos_t = ::std::os::raw::c_long;
-pub type __size_t = ::std::os::raw::c_uint;
-pub type _ssize_t = ::std::os::raw::c_int;
+pub type __key_t = ::core::ffi::c_long;
+pub type _fpos_t = ::core::ffi::c_long;
+pub type __size_t = ::core::ffi::c_uint;
+pub type _ssize_t = ::core::ffi::c_int;
 pub type __ssize_t = _ssize_t;
 #[repr(C)]
 #[derive(Copy, Clone)]
 pub struct _mbstate_t {
-    pub __count: ::std::os::raw::c_int,
+    pub __count: ::core::ffi::c_int,
     pub __value: _mbstate_t__bindgen_ty_1,
 }
 #[repr(C)]
 #[derive(Copy, Clone)]
 pub union _mbstate_t__bindgen_ty_1 {
     pub __wch: wint_t,
-    pub __wchb: [::std::os::raw::c_uchar; 4usize],
+    pub __wchb: [::core::ffi::c_uchar; 4usize],
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of _mbstate_t__bindgen_ty_1"]
-        [::std::mem::size_of::<_mbstate_t__bindgen_ty_1>() - 4usize];
+        [::core::mem::size_of::<_mbstate_t__bindgen_ty_1>() - 4usize];
     ["Alignment of _mbstate_t__bindgen_ty_1"]
-        [::std::mem::align_of::<_mbstate_t__bindgen_ty_1>() - 4usize];
+        [::core::mem::align_of::<_mbstate_t__bindgen_ty_1>() - 4usize];
     ["Offset of field: _mbstate_t__bindgen_ty_1::__wch"]
-        [::std::mem::offset_of!(_mbstate_t__bindgen_ty_1, __wch) - 0usize];
+        [::core::mem::offset_of!(_mbstate_t__bindgen_ty_1, __wch) - 0usize];
     ["Offset of field: _mbstate_t__bindgen_ty_1::__wchb"]
-        [::std::mem::offset_of!(_mbstate_t__bindgen_ty_1, __wchb) - 0usize];
+        [::core::mem::offset_of!(_mbstate_t__bindgen_ty_1, __wchb) - 0usize];
 };
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of _mbstate_t"][::std::mem::size_of::<_mbstate_t>() - 8usize];
-    ["Alignment of _mbstate_t"][::std::mem::align_of::<_mbstate_t>() - 4usize];
-    ["Offset of field: _mbstate_t::__count"][::std::mem::offset_of!(_mbstate_t, __count) - 0usize];
-    ["Offset of field: _mbstate_t::__value"][::std::mem::offset_of!(_mbstate_t, __value) - 4usize];
+    ["Size of _mbstate_t"][::core::mem::size_of::<_mbstate_t>() - 8usize];
+    ["Alignment of _mbstate_t"][::core::mem::align_of::<_mbstate_t>() - 4usize];
+    ["Offset of field: _mbstate_t::__count"][::core::mem::offset_of!(_mbstate_t, __count) - 0usize];
+    ["Offset of field: _mbstate_t::__value"][::core::mem::offset_of!(_mbstate_t, __value) - 4usize];
 };
-pub type _iconv_t = *mut ::std::os::raw::c_void;
-pub type __clock_t = ::std::os::raw::c_ulong;
+pub type _iconv_t = *mut ::core::ffi::c_void;
+pub type __clock_t = ::core::ffi::c_ulong;
 pub type __time_t = __int_least64_t;
-pub type __clockid_t = ::std::os::raw::c_ulong;
-pub type __daddr_t = ::std::os::raw::c_long;
-pub type __timer_t = ::std::os::raw::c_ulong;
+pub type __clockid_t = ::core::ffi::c_ulong;
+pub type __daddr_t = ::core::ffi::c_long;
+pub type __timer_t = ::core::ffi::c_ulong;
 pub type __sa_family_t = __uint8_t;
 pub type __socklen_t = __uint32_t;
-pub type __nl_item = ::std::os::raw::c_int;
-pub type __nlink_t = ::std::os::raw::c_ushort;
-pub type __suseconds_t = ::std::os::raw::c_long;
-pub type __useconds_t = ::std::os::raw::c_ulong;
+pub type __nl_item = ::core::ffi::c_int;
+pub type __nlink_t = ::core::ffi::c_ushort;
+pub type __suseconds_t = ::core::ffi::c_long;
+pub type __useconds_t = ::core::ffi::c_ulong;
 pub type __va_list = u32;
-pub type __ULong = ::std::os::raw::c_ulong;
+pub type __ULong = ::core::ffi::c_ulong;
 #[repr(C)]
 #[derive(Debug)]
 pub struct __lock {
@@ -608,10 +608,10 @@ unsafe extern "C" {
     pub fn __retarget_lock_acquire_recursive(lock: _LOCK_T);
 }
 unsafe extern "C" {
-    pub fn __retarget_lock_try_acquire(lock: _LOCK_T) -> ::std::os::raw::c_int;
+    pub fn __retarget_lock_try_acquire(lock: _LOCK_T) -> ::core::ffi::c_int;
 }
 unsafe extern "C" {
-    pub fn __retarget_lock_try_acquire_recursive(lock: _LOCK_T) -> ::std::os::raw::c_int;
+    pub fn __retarget_lock_try_acquire_recursive(lock: _LOCK_T) -> ::core::ffi::c_int;
 }
 unsafe extern "C" {
     pub fn __retarget_lock_release(lock: _LOCK_T);
@@ -629,184 +629,184 @@ pub struct __locale_t {
 #[derive(Debug, Copy, Clone)]
 pub struct _Bigint {
     pub _next: *mut _Bigint,
-    pub _k: ::std::os::raw::c_int,
-    pub _maxwds: ::std::os::raw::c_int,
-    pub _sign: ::std::os::raw::c_int,
-    pub _wds: ::std::os::raw::c_int,
+    pub _k: ::core::ffi::c_int,
+    pub _maxwds: ::core::ffi::c_int,
+    pub _sign: ::core::ffi::c_int,
+    pub _wds: ::core::ffi::c_int,
     pub _x: [__ULong; 1usize],
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of _Bigint"][::std::mem::size_of::<_Bigint>() - 24usize];
-    ["Alignment of _Bigint"][::std::mem::align_of::<_Bigint>() - 4usize];
-    ["Offset of field: _Bigint::_next"][::std::mem::offset_of!(_Bigint, _next) - 0usize];
-    ["Offset of field: _Bigint::_k"][::std::mem::offset_of!(_Bigint, _k) - 4usize];
-    ["Offset of field: _Bigint::_maxwds"][::std::mem::offset_of!(_Bigint, _maxwds) - 8usize];
-    ["Offset of field: _Bigint::_sign"][::std::mem::offset_of!(_Bigint, _sign) - 12usize];
-    ["Offset of field: _Bigint::_wds"][::std::mem::offset_of!(_Bigint, _wds) - 16usize];
-    ["Offset of field: _Bigint::_x"][::std::mem::offset_of!(_Bigint, _x) - 20usize];
+    ["Size of _Bigint"][::core::mem::size_of::<_Bigint>() - 24usize];
+    ["Alignment of _Bigint"][::core::mem::align_of::<_Bigint>() - 4usize];
+    ["Offset of field: _Bigint::_next"][::core::mem::offset_of!(_Bigint, _next) - 0usize];
+    ["Offset of field: _Bigint::_k"][::core::mem::offset_of!(_Bigint, _k) - 4usize];
+    ["Offset of field: _Bigint::_maxwds"][::core::mem::offset_of!(_Bigint, _maxwds) - 8usize];
+    ["Offset of field: _Bigint::_sign"][::core::mem::offset_of!(_Bigint, _sign) - 12usize];
+    ["Offset of field: _Bigint::_wds"][::core::mem::offset_of!(_Bigint, _wds) - 16usize];
+    ["Offset of field: _Bigint::_x"][::core::mem::offset_of!(_Bigint, _x) - 20usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
 pub struct __tm {
-    pub __tm_sec: ::std::os::raw::c_int,
-    pub __tm_min: ::std::os::raw::c_int,
-    pub __tm_hour: ::std::os::raw::c_int,
-    pub __tm_mday: ::std::os::raw::c_int,
-    pub __tm_mon: ::std::os::raw::c_int,
-    pub __tm_year: ::std::os::raw::c_int,
-    pub __tm_wday: ::std::os::raw::c_int,
-    pub __tm_yday: ::std::os::raw::c_int,
-    pub __tm_isdst: ::std::os::raw::c_int,
+    pub __tm_sec: ::core::ffi::c_int,
+    pub __tm_min: ::core::ffi::c_int,
+    pub __tm_hour: ::core::ffi::c_int,
+    pub __tm_mday: ::core::ffi::c_int,
+    pub __tm_mon: ::core::ffi::c_int,
+    pub __tm_year: ::core::ffi::c_int,
+    pub __tm_wday: ::core::ffi::c_int,
+    pub __tm_yday: ::core::ffi::c_int,
+    pub __tm_isdst: ::core::ffi::c_int,
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of __tm"][::std::mem::size_of::<__tm>() - 36usize];
-    ["Alignment of __tm"][::std::mem::align_of::<__tm>() - 4usize];
-    ["Offset of field: __tm::__tm_sec"][::std::mem::offset_of!(__tm, __tm_sec) - 0usize];
-    ["Offset of field: __tm::__tm_min"][::std::mem::offset_of!(__tm, __tm_min) - 4usize];
-    ["Offset of field: __tm::__tm_hour"][::std::mem::offset_of!(__tm, __tm_hour) - 8usize];
-    ["Offset of field: __tm::__tm_mday"][::std::mem::offset_of!(__tm, __tm_mday) - 12usize];
-    ["Offset of field: __tm::__tm_mon"][::std::mem::offset_of!(__tm, __tm_mon) - 16usize];
-    ["Offset of field: __tm::__tm_year"][::std::mem::offset_of!(__tm, __tm_year) - 20usize];
-    ["Offset of field: __tm::__tm_wday"][::std::mem::offset_of!(__tm, __tm_wday) - 24usize];
-    ["Offset of field: __tm::__tm_yday"][::std::mem::offset_of!(__tm, __tm_yday) - 28usize];
-    ["Offset of field: __tm::__tm_isdst"][::std::mem::offset_of!(__tm, __tm_isdst) - 32usize];
+    ["Size of __tm"][::core::mem::size_of::<__tm>() - 36usize];
+    ["Alignment of __tm"][::core::mem::align_of::<__tm>() - 4usize];
+    ["Offset of field: __tm::__tm_sec"][::core::mem::offset_of!(__tm, __tm_sec) - 0usize];
+    ["Offset of field: __tm::__tm_min"][::core::mem::offset_of!(__tm, __tm_min) - 4usize];
+    ["Offset of field: __tm::__tm_hour"][::core::mem::offset_of!(__tm, __tm_hour) - 8usize];
+    ["Offset of field: __tm::__tm_mday"][::core::mem::offset_of!(__tm, __tm_mday) - 12usize];
+    ["Offset of field: __tm::__tm_mon"][::core::mem::offset_of!(__tm, __tm_mon) - 16usize];
+    ["Offset of field: __tm::__tm_year"][::core::mem::offset_of!(__tm, __tm_year) - 20usize];
+    ["Offset of field: __tm::__tm_wday"][::core::mem::offset_of!(__tm, __tm_wday) - 24usize];
+    ["Offset of field: __tm::__tm_yday"][::core::mem::offset_of!(__tm, __tm_yday) - 28usize];
+    ["Offset of field: __tm::__tm_isdst"][::core::mem::offset_of!(__tm, __tm_isdst) - 32usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
 pub struct _on_exit_args {
-    pub _fnargs: [*mut ::std::os::raw::c_void; 32usize],
-    pub _dso_handle: [*mut ::std::os::raw::c_void; 32usize],
+    pub _fnargs: [*mut ::core::ffi::c_void; 32usize],
+    pub _dso_handle: [*mut ::core::ffi::c_void; 32usize],
     pub _fntypes: __ULong,
     pub _is_cxa: __ULong,
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of _on_exit_args"][::std::mem::size_of::<_on_exit_args>() - 264usize];
-    ["Alignment of _on_exit_args"][::std::mem::align_of::<_on_exit_args>() - 4usize];
+    ["Size of _on_exit_args"][::core::mem::size_of::<_on_exit_args>() - 264usize];
+    ["Alignment of _on_exit_args"][::core::mem::align_of::<_on_exit_args>() - 4usize];
     ["Offset of field: _on_exit_args::_fnargs"]
-        [::std::mem::offset_of!(_on_exit_args, _fnargs) - 0usize];
+        [::core::mem::offset_of!(_on_exit_args, _fnargs) - 0usize];
     ["Offset of field: _on_exit_args::_dso_handle"]
-        [::std::mem::offset_of!(_on_exit_args, _dso_handle) - 128usize];
+        [::core::mem::offset_of!(_on_exit_args, _dso_handle) - 128usize];
     ["Offset of field: _on_exit_args::_fntypes"]
-        [::std::mem::offset_of!(_on_exit_args, _fntypes) - 256usize];
+        [::core::mem::offset_of!(_on_exit_args, _fntypes) - 256usize];
     ["Offset of field: _on_exit_args::_is_cxa"]
-        [::std::mem::offset_of!(_on_exit_args, _is_cxa) - 260usize];
+        [::core::mem::offset_of!(_on_exit_args, _is_cxa) - 260usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
 pub struct _atexit {
     pub _next: *mut _atexit,
-    pub _ind: ::std::os::raw::c_int,
-    pub _fns: [::std::option::Option<unsafe extern "C" fn()>; 32usize],
+    pub _ind: ::core::ffi::c_int,
+    pub _fns: [::core::option::Option<unsafe extern "C" fn()>; 32usize],
     pub _on_exit_args: _on_exit_args,
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of _atexit"][::std::mem::size_of::<_atexit>() - 400usize];
-    ["Alignment of _atexit"][::std::mem::align_of::<_atexit>() - 4usize];
-    ["Offset of field: _atexit::_next"][::std::mem::offset_of!(_atexit, _next) - 0usize];
-    ["Offset of field: _atexit::_ind"][::std::mem::offset_of!(_atexit, _ind) - 4usize];
-    ["Offset of field: _atexit::_fns"][::std::mem::offset_of!(_atexit, _fns) - 8usize];
+    ["Size of _atexit"][::core::mem::size_of::<_atexit>() - 400usize];
+    ["Alignment of _atexit"][::core::mem::align_of::<_atexit>() - 4usize];
+    ["Offset of field: _atexit::_next"][::core::mem::offset_of!(_atexit, _next) - 0usize];
+    ["Offset of field: _atexit::_ind"][::core::mem::offset_of!(_atexit, _ind) - 4usize];
+    ["Offset of field: _atexit::_fns"][::core::mem::offset_of!(_atexit, _fns) - 8usize];
     ["Offset of field: _atexit::_on_exit_args"]
-        [::std::mem::offset_of!(_atexit, _on_exit_args) - 136usize];
+        [::core::mem::offset_of!(_atexit, _on_exit_args) - 136usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
 pub struct __sbuf {
-    pub _base: *mut ::std::os::raw::c_uchar,
-    pub _size: ::std::os::raw::c_int,
+    pub _base: *mut ::core::ffi::c_uchar,
+    pub _size: ::core::ffi::c_int,
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of __sbuf"][::std::mem::size_of::<__sbuf>() - 8usize];
-    ["Alignment of __sbuf"][::std::mem::align_of::<__sbuf>() - 4usize];
-    ["Offset of field: __sbuf::_base"][::std::mem::offset_of!(__sbuf, _base) - 0usize];
-    ["Offset of field: __sbuf::_size"][::std::mem::offset_of!(__sbuf, _size) - 4usize];
+    ["Size of __sbuf"][::core::mem::size_of::<__sbuf>() - 8usize];
+    ["Alignment of __sbuf"][::core::mem::align_of::<__sbuf>() - 4usize];
+    ["Offset of field: __sbuf::_base"][::core::mem::offset_of!(__sbuf, _base) - 0usize];
+    ["Offset of field: __sbuf::_size"][::core::mem::offset_of!(__sbuf, _size) - 4usize];
 };
 #[repr(C)]
 #[derive(Copy, Clone)]
 pub struct __sFILE {
-    pub _p: *mut ::std::os::raw::c_uchar,
-    pub _r: ::std::os::raw::c_int,
-    pub _w: ::std::os::raw::c_int,
-    pub _flags: ::std::os::raw::c_short,
-    pub _file: ::std::os::raw::c_short,
+    pub _p: *mut ::core::ffi::c_uchar,
+    pub _r: ::core::ffi::c_int,
+    pub _w: ::core::ffi::c_int,
+    pub _flags: ::core::ffi::c_short,
+    pub _file: ::core::ffi::c_short,
     pub _bf: __sbuf,
-    pub _lbfsize: ::std::os::raw::c_int,
-    pub _cookie: *mut ::std::os::raw::c_void,
-    pub _read: ::std::option::Option<
+    pub _lbfsize: ::core::ffi::c_int,
+    pub _cookie: *mut ::core::ffi::c_void,
+    pub _read: ::core::option::Option<
         unsafe extern "C" fn(
             arg1: *mut _reent,
-            arg2: *mut ::std::os::raw::c_void,
-            arg3: *mut ::std::os::raw::c_char,
-            arg4: ::std::os::raw::c_int,
-        ) -> ::std::os::raw::c_int,
+            arg2: *mut ::core::ffi::c_void,
+            arg3: *mut ::core::ffi::c_char,
+            arg4: ::core::ffi::c_int,
+        ) -> ::core::ffi::c_int,
     >,
-    pub _write: ::std::option::Option<
+    pub _write: ::core::option::Option<
         unsafe extern "C" fn(
             arg1: *mut _reent,
-            arg2: *mut ::std::os::raw::c_void,
-            arg3: *const ::std::os::raw::c_char,
-            arg4: ::std::os::raw::c_int,
-        ) -> ::std::os::raw::c_int,
+            arg2: *mut ::core::ffi::c_void,
+            arg3: *const ::core::ffi::c_char,
+            arg4: ::core::ffi::c_int,
+        ) -> ::core::ffi::c_int,
     >,
-    pub _seek: ::std::option::Option<
+    pub _seek: ::core::option::Option<
         unsafe extern "C" fn(
             arg1: *mut _reent,
-            arg2: *mut ::std::os::raw::c_void,
+            arg2: *mut ::core::ffi::c_void,
             arg3: _fpos_t,
-            arg4: ::std::os::raw::c_int,
+            arg4: ::core::ffi::c_int,
         ) -> _fpos_t,
     >,
-    pub _close: ::std::option::Option<
+    pub _close: ::core::option::Option<
         unsafe extern "C" fn(
             arg1: *mut _reent,
-            arg2: *mut ::std::os::raw::c_void,
-        ) -> ::std::os::raw::c_int,
+            arg2: *mut ::core::ffi::c_void,
+        ) -> ::core::ffi::c_int,
     >,
     pub _ub: __sbuf,
-    pub _up: *mut ::std::os::raw::c_uchar,
-    pub _ur: ::std::os::raw::c_int,
-    pub _ubuf: [::std::os::raw::c_uchar; 3usize],
-    pub _nbuf: [::std::os::raw::c_uchar; 1usize],
+    pub _up: *mut ::core::ffi::c_uchar,
+    pub _ur: ::core::ffi::c_int,
+    pub _ubuf: [::core::ffi::c_uchar; 3usize],
+    pub _nbuf: [::core::ffi::c_uchar; 1usize],
     pub _lb: __sbuf,
-    pub _blksize: ::std::os::raw::c_int,
+    pub _blksize: ::core::ffi::c_int,
     pub _offset: _off_t,
     pub _data: *mut _reent,
     pub _lock: _flock_t,
     pub _mbstate: _mbstate_t,
-    pub _flags2: ::std::os::raw::c_int,
+    pub _flags2: ::core::ffi::c_int,
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of __sFILE"][::std::mem::size_of::<__sFILE>() - 104usize];
-    ["Alignment of __sFILE"][::std::mem::align_of::<__sFILE>() - 4usize];
-    ["Offset of field: __sFILE::_p"][::std::mem::offset_of!(__sFILE, _p) - 0usize];
-    ["Offset of field: __sFILE::_r"][::std::mem::offset_of!(__sFILE, _r) - 4usize];
-    ["Offset of field: __sFILE::_w"][::std::mem::offset_of!(__sFILE, _w) - 8usize];
-    ["Offset of field: __sFILE::_flags"][::std::mem::offset_of!(__sFILE, _flags) - 12usize];
-    ["Offset of field: __sFILE::_file"][::std::mem::offset_of!(__sFILE, _file) - 14usize];
-    ["Offset of field: __sFILE::_bf"][::std::mem::offset_of!(__sFILE, _bf) - 16usize];
-    ["Offset of field: __sFILE::_lbfsize"][::std::mem::offset_of!(__sFILE, _lbfsize) - 24usize];
-    ["Offset of field: __sFILE::_cookie"][::std::mem::offset_of!(__sFILE, _cookie) - 28usize];
-    ["Offset of field: __sFILE::_read"][::std::mem::offset_of!(__sFILE, _read) - 32usize];
-    ["Offset of field: __sFILE::_write"][::std::mem::offset_of!(__sFILE, _write) - 36usize];
-    ["Offset of field: __sFILE::_seek"][::std::mem::offset_of!(__sFILE, _seek) - 40usize];
-    ["Offset of field: __sFILE::_close"][::std::mem::offset_of!(__sFILE, _close) - 44usize];
-    ["Offset of field: __sFILE::_ub"][::std::mem::offset_of!(__sFILE, _ub) - 48usize];
-    ["Offset of field: __sFILE::_up"][::std::mem::offset_of!(__sFILE, _up) - 56usize];
-    ["Offset of field: __sFILE::_ur"][::std::mem::offset_of!(__sFILE, _ur) - 60usize];
-    ["Offset of field: __sFILE::_ubuf"][::std::mem::offset_of!(__sFILE, _ubuf) - 64usize];
-    ["Offset of field: __sFILE::_nbuf"][::std::mem::offset_of!(__sFILE, _nbuf) - 67usize];
-    ["Offset of field: __sFILE::_lb"][::std::mem::offset_of!(__sFILE, _lb) - 68usize];
-    ["Offset of field: __sFILE::_blksize"][::std::mem::offset_of!(__sFILE, _blksize) - 76usize];
-    ["Offset of field: __sFILE::_offset"][::std::mem::offset_of!(__sFILE, _offset) - 80usize];
-    ["Offset of field: __sFILE::_data"][::std::mem::offset_of!(__sFILE, _data) - 84usize];
-    ["Offset of field: __sFILE::_lock"][::std::mem::offset_of!(__sFILE, _lock) - 88usize];
-    ["Offset of field: __sFILE::_mbstate"][::std::mem::offset_of!(__sFILE, _mbstate) - 92usize];
-    ["Offset of field: __sFILE::_flags2"][::std::mem::offset_of!(__sFILE, _flags2) - 100usize];
+    ["Size of __sFILE"][::core::mem::size_of::<__sFILE>() - 104usize];
+    ["Alignment of __sFILE"][::core::mem::align_of::<__sFILE>() - 4usize];
+    ["Offset of field: __sFILE::_p"][::core::mem::offset_of!(__sFILE, _p) - 0usize];
+    ["Offset of field: __sFILE::_r"][::core::mem::offset_of!(__sFILE, _r) - 4usize];
+    ["Offset of field: __sFILE::_w"][::core::mem::offset_of!(__sFILE, _w) - 8usize];
+    ["Offset of field: __sFILE::_flags"][::core::mem::offset_of!(__sFILE, _flags) - 12usize];
+    ["Offset of field: __sFILE::_file"][::core::mem::offset_of!(__sFILE, _file) - 14usize];
+    ["Offset of field: __sFILE::_bf"][::core::mem::offset_of!(__sFILE, _bf) - 16usize];
+    ["Offset of field: __sFILE::_lbfsize"][::core::mem::offset_of!(__sFILE, _lbfsize) - 24usize];
+    ["Offset of field: __sFILE::_cookie"][::core::mem::offset_of!(__sFILE, _cookie) - 28usize];
+    ["Offset of field: __sFILE::_read"][::core::mem::offset_of!(__sFILE, _read) - 32usize];
+    ["Offset of field: __sFILE::_write"][::core::mem::offset_of!(__sFILE, _write) - 36usize];
+    ["Offset of field: __sFILE::_seek"][::core::mem::offset_of!(__sFILE, _seek) - 40usize];
+    ["Offset of field: __sFILE::_close"][::core::mem::offset_of!(__sFILE, _close) - 44usize];
+    ["Offset of field: __sFILE::_ub"][::core::mem::offset_of!(__sFILE, _ub) - 48usize];
+    ["Offset of field: __sFILE::_up"][::core::mem::offset_of!(__sFILE, _up) - 56usize];
+    ["Offset of field: __sFILE::_ur"][::core::mem::offset_of!(__sFILE, _ur) - 60usize];
+    ["Offset of field: __sFILE::_ubuf"][::core::mem::offset_of!(__sFILE, _ubuf) - 64usize];
+    ["Offset of field: __sFILE::_nbuf"][::core::mem::offset_of!(__sFILE, _nbuf) - 67usize];
+    ["Offset of field: __sFILE::_lb"][::core::mem::offset_of!(__sFILE, _lb) - 68usize];
+    ["Offset of field: __sFILE::_blksize"][::core::mem::offset_of!(__sFILE, _blksize) - 76usize];
+    ["Offset of field: __sFILE::_offset"][::core::mem::offset_of!(__sFILE, _offset) - 80usize];
+    ["Offset of field: __sFILE::_data"][::core::mem::offset_of!(__sFILE, _data) - 84usize];
+    ["Offset of field: __sFILE::_lock"][::core::mem::offset_of!(__sFILE, _lock) - 88usize];
+    ["Offset of field: __sFILE::_mbstate"][::core::mem::offset_of!(__sFILE, _mbstate) - 92usize];
+    ["Offset of field: __sFILE::_flags2"][::core::mem::offset_of!(__sFILE, _flags2) - 100usize];
 };
 pub type __FILE = __sFILE;
 unsafe extern "C" {
@@ -816,16 +816,16 @@ unsafe extern "C" {
 #[derive(Debug, Copy, Clone)]
 pub struct _glue {
     pub _next: *mut _glue,
-    pub _niobs: ::std::os::raw::c_int,
+    pub _niobs: ::core::ffi::c_int,
     pub _iobs: *mut __FILE,
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of _glue"][::std::mem::size_of::<_glue>() - 12usize];
-    ["Alignment of _glue"][::std::mem::align_of::<_glue>() - 4usize];
-    ["Offset of field: _glue::_next"][::std::mem::offset_of!(_glue, _next) - 0usize];
-    ["Offset of field: _glue::_niobs"][::std::mem::offset_of!(_glue, _niobs) - 4usize];
-    ["Offset of field: _glue::_iobs"][::std::mem::offset_of!(_glue, _iobs) - 8usize];
+    ["Size of _glue"][::core::mem::size_of::<_glue>() - 12usize];
+    ["Alignment of _glue"][::core::mem::align_of::<_glue>() - 4usize];
+    ["Offset of field: _glue::_next"][::core::mem::offset_of!(_glue, _next) - 0usize];
+    ["Offset of field: _glue::_niobs"][::core::mem::offset_of!(_glue, _niobs) - 4usize];
+    ["Offset of field: _glue::_iobs"][::core::mem::offset_of!(_glue, _iobs) - 8usize];
 };
 unsafe extern "C" {
     pub static mut __sglue: _glue;
@@ -833,37 +833,37 @@ unsafe extern "C" {
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
 pub struct _rand48 {
-    pub _seed: [::std::os::raw::c_ushort; 3usize],
-    pub _mult: [::std::os::raw::c_ushort; 3usize],
-    pub _add: ::std::os::raw::c_ushort,
+    pub _seed: [::core::ffi::c_ushort; 3usize],
+    pub _mult: [::core::ffi::c_ushort; 3usize],
+    pub _add: ::core::ffi::c_ushort,
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of _rand48"][::std::mem::size_of::<_rand48>() - 14usize];
-    ["Alignment of _rand48"][::std::mem::align_of::<_rand48>() - 2usize];
-    ["Offset of field: _rand48::_seed"][::std::mem::offset_of!(_rand48, _seed) - 0usize];
-    ["Offset of field: _rand48::_mult"][::std::mem::offset_of!(_rand48, _mult) - 6usize];
-    ["Offset of field: _rand48::_add"][::std::mem::offset_of!(_rand48, _add) - 12usize];
+    ["Size of _rand48"][::core::mem::size_of::<_rand48>() - 14usize];
+    ["Alignment of _rand48"][::core::mem::align_of::<_rand48>() - 2usize];
+    ["Offset of field: _rand48::_seed"][::core::mem::offset_of!(_rand48, _seed) - 0usize];
+    ["Offset of field: _rand48::_mult"][::core::mem::offset_of!(_rand48, _mult) - 6usize];
+    ["Offset of field: _rand48::_add"][::core::mem::offset_of!(_rand48, _add) - 12usize];
 };
 #[repr(C)]
 #[derive(Copy, Clone)]
 pub struct _reent {
-    pub _errno: ::std::os::raw::c_int,
+    pub _errno: ::core::ffi::c_int,
     pub _stdin: *mut __FILE,
     pub _stdout: *mut __FILE,
     pub _stderr: *mut __FILE,
-    pub _inc: ::std::os::raw::c_int,
-    pub _emergency: [::std::os::raw::c_char; 25usize],
+    pub _inc: ::core::ffi::c_int,
+    pub _emergency: [::core::ffi::c_char; 25usize],
     pub _locale: *mut __locale_t,
-    pub __cleanup: ::std::option::Option<unsafe extern "C" fn(arg1: *mut _reent)>,
+    pub __cleanup: ::core::option::Option<unsafe extern "C" fn(arg1: *mut _reent)>,
     pub _result: *mut _Bigint,
-    pub _result_k: ::std::os::raw::c_int,
+    pub _result_k: ::core::ffi::c_int,
     pub _p5s: *mut _Bigint,
     pub _freelist: *mut *mut _Bigint,
-    pub _cvtlen: ::std::os::raw::c_int,
-    pub _cvtbuf: *mut ::std::os::raw::c_char,
+    pub _cvtlen: ::core::ffi::c_int,
+    pub _cvtbuf: *mut ::core::ffi::c_char,
     pub _new: _reent__bindgen_ty_1,
-    pub _sig_func: *mut ::std::option::Option<unsafe extern "C" fn(arg1: ::std::os::raw::c_int)>,
+    pub _sig_func: *mut ::core::option::Option<unsafe extern "C" fn(arg1: ::core::ffi::c_int)>,
 }
 #[repr(C)]
 #[derive(Copy, Clone)]
@@ -873,100 +873,100 @@ pub union _reent__bindgen_ty_1 {
 #[repr(C)]
 #[derive(Copy, Clone)]
 pub struct _reent__bindgen_ty_1__bindgen_ty_1 {
-    pub _strtok_last: *mut ::std::os::raw::c_char,
-    pub _asctime_buf: [::std::os::raw::c_char; 26usize],
+    pub _strtok_last: *mut ::core::ffi::c_char,
+    pub _asctime_buf: [::core::ffi::c_char; 26usize],
     pub _localtime_buf: __tm,
-    pub _gamma_signgam: ::std::os::raw::c_int,
-    pub _rand_next: ::std::os::raw::c_ulonglong,
+    pub _gamma_signgam: ::core::ffi::c_int,
+    pub _rand_next: ::core::ffi::c_ulonglong,
     pub _r48: _rand48,
     pub _mblen_state: _mbstate_t,
     pub _mbtowc_state: _mbstate_t,
     pub _wctomb_state: _mbstate_t,
-    pub _l64a_buf: [::std::os::raw::c_char; 8usize],
-    pub _signal_buf: [::std::os::raw::c_char; 24usize],
-    pub _getdate_err: ::std::os::raw::c_int,
+    pub _l64a_buf: [::core::ffi::c_char; 8usize],
+    pub _signal_buf: [::core::ffi::c_char; 24usize],
+    pub _getdate_err: ::core::ffi::c_int,
     pub _mbrlen_state: _mbstate_t,
     pub _mbrtowc_state: _mbstate_t,
     pub _mbsrtowcs_state: _mbstate_t,
     pub _wcrtomb_state: _mbstate_t,
     pub _wcsrtombs_state: _mbstate_t,
-    pub _h_errno: ::std::os::raw::c_int,
-    pub _getlocalename_l_buf: [::std::os::raw::c_char; 224usize],
+    pub _h_errno: ::core::ffi::c_int,
+    pub _getlocalename_l_buf: [::core::ffi::c_char; 224usize],
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
     ["Size of _reent__bindgen_ty_1__bindgen_ty_1"]
-        [::std::mem::size_of::<_reent__bindgen_ty_1__bindgen_ty_1>() - 424usize];
+        [::core::mem::size_of::<_reent__bindgen_ty_1__bindgen_ty_1>() - 424usize];
     ["Alignment of _reent__bindgen_ty_1__bindgen_ty_1"]
-        [::std::mem::align_of::<_reent__bindgen_ty_1__bindgen_ty_1>() - 8usize];
+        [::core::mem::align_of::<_reent__bindgen_ty_1__bindgen_ty_1>() - 8usize];
     ["Offset of field: _reent__bindgen_ty_1__bindgen_ty_1::_strtok_last"]
-        [::std::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _strtok_last) - 0usize];
+        [::core::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _strtok_last) - 0usize];
     ["Offset of field: _reent__bindgen_ty_1__bindgen_ty_1::_asctime_buf"]
-        [::std::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _asctime_buf) - 4usize];
+        [::core::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _asctime_buf) - 4usize];
     ["Offset of field: _reent__bindgen_ty_1__bindgen_ty_1::_localtime_buf"]
-        [::std::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _localtime_buf) - 32usize];
+        [::core::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _localtime_buf) - 32usize];
     ["Offset of field: _reent__bindgen_ty_1__bindgen_ty_1::_gamma_signgam"]
-        [::std::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _gamma_signgam) - 68usize];
+        [::core::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _gamma_signgam) - 68usize];
     ["Offset of field: _reent__bindgen_ty_1__bindgen_ty_1::_rand_next"]
-        [::std::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _rand_next) - 72usize];
+        [::core::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _rand_next) - 72usize];
     ["Offset of field: _reent__bindgen_ty_1__bindgen_ty_1::_r48"]
-        [::std::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _r48) - 80usize];
+        [::core::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _r48) - 80usize];
     ["Offset of field: _reent__bindgen_ty_1__bindgen_ty_1::_mblen_state"]
-        [::std::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _mblen_state) - 96usize];
+        [::core::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _mblen_state) - 96usize];
     ["Offset of field: _reent__bindgen_ty_1__bindgen_ty_1::_mbtowc_state"]
-        [::std::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _mbtowc_state) - 104usize];
+        [::core::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _mbtowc_state) - 104usize];
     ["Offset of field: _reent__bindgen_ty_1__bindgen_ty_1::_wctomb_state"]
-        [::std::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _wctomb_state) - 112usize];
+        [::core::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _wctomb_state) - 112usize];
     ["Offset of field: _reent__bindgen_ty_1__bindgen_ty_1::_l64a_buf"]
-        [::std::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _l64a_buf) - 120usize];
+        [::core::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _l64a_buf) - 120usize];
     ["Offset of field: _reent__bindgen_ty_1__bindgen_ty_1::_signal_buf"]
-        [::std::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _signal_buf) - 128usize];
+        [::core::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _signal_buf) - 128usize];
     ["Offset of field: _reent__bindgen_ty_1__bindgen_ty_1::_getdate_err"]
-        [::std::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _getdate_err) - 152usize];
+        [::core::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _getdate_err) - 152usize];
     ["Offset of field: _reent__bindgen_ty_1__bindgen_ty_1::_mbrlen_state"]
-        [::std::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _mbrlen_state) - 156usize];
+        [::core::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _mbrlen_state) - 156usize];
     ["Offset of field: _reent__bindgen_ty_1__bindgen_ty_1::_mbrtowc_state"]
-        [::std::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _mbrtowc_state) - 164usize];
+        [::core::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _mbrtowc_state) - 164usize];
     ["Offset of field: _reent__bindgen_ty_1__bindgen_ty_1::_mbsrtowcs_state"]
-        [::std::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _mbsrtowcs_state) - 172usize];
+        [::core::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _mbsrtowcs_state) - 172usize];
     ["Offset of field: _reent__bindgen_ty_1__bindgen_ty_1::_wcrtomb_state"]
-        [::std::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _wcrtomb_state) - 180usize];
+        [::core::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _wcrtomb_state) - 180usize];
     ["Offset of field: _reent__bindgen_ty_1__bindgen_ty_1::_wcsrtombs_state"]
-        [::std::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _wcsrtombs_state) - 188usize];
+        [::core::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _wcsrtombs_state) - 188usize];
     ["Offset of field: _reent__bindgen_ty_1__bindgen_ty_1::_h_errno"]
-        [::std::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _h_errno) - 196usize];
-    ["Offset of field: _reent__bindgen_ty_1__bindgen_ty_1::_getlocalename_l_buf"][::std::mem::offset_of!(
+        [::core::mem::offset_of!(_reent__bindgen_ty_1__bindgen_ty_1, _h_errno) - 196usize];
+    ["Offset of field: _reent__bindgen_ty_1__bindgen_ty_1::_getlocalename_l_buf"][::core::mem::offset_of!(
         _reent__bindgen_ty_1__bindgen_ty_1,
         _getlocalename_l_buf
     ) - 200usize];
 };
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of _reent__bindgen_ty_1"][::std::mem::size_of::<_reent__bindgen_ty_1>() - 424usize];
-    ["Alignment of _reent__bindgen_ty_1"][::std::mem::align_of::<_reent__bindgen_ty_1>() - 8usize];
+    ["Size of _reent__bindgen_ty_1"][::core::mem::size_of::<_reent__bindgen_ty_1>() - 424usize];
+    ["Alignment of _reent__bindgen_ty_1"][::core::mem::align_of::<_reent__bindgen_ty_1>() - 8usize];
     ["Offset of field: _reent__bindgen_ty_1::_reent"]
-        [::std::mem::offset_of!(_reent__bindgen_ty_1, _reent) - 0usize];
+        [::core::mem::offset_of!(_reent__bindgen_ty_1, _reent) - 0usize];
 };
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of _reent"][::std::mem::size_of::<_reent>() - 512usize];
-    ["Alignment of _reent"][::std::mem::align_of::<_reent>() - 8usize];
-    ["Offset of field: _reent::_errno"][::std::mem::offset_of!(_reent, _errno) - 0usize];
-    ["Offset of field: _reent::_stdin"][::std::mem::offset_of!(_reent, _stdin) - 4usize];
-    ["Offset of field: _reent::_stdout"][::std::mem::offset_of!(_reent, _stdout) - 8usize];
-    ["Offset of field: _reent::_stderr"][::std::mem::offset_of!(_reent, _stderr) - 12usize];
-    ["Offset of field: _reent::_inc"][::std::mem::offset_of!(_reent, _inc) - 16usize];
-    ["Offset of field: _reent::_emergency"][::std::mem::offset_of!(_reent, _emergency) - 20usize];
-    ["Offset of field: _reent::_locale"][::std::mem::offset_of!(_reent, _locale) - 48usize];
-    ["Offset of field: _reent::__cleanup"][::std::mem::offset_of!(_reent, __cleanup) - 52usize];
-    ["Offset of field: _reent::_result"][::std::mem::offset_of!(_reent, _result) - 56usize];
-    ["Offset of field: _reent::_result_k"][::std::mem::offset_of!(_reent, _result_k) - 60usize];
-    ["Offset of field: _reent::_p5s"][::std::mem::offset_of!(_reent, _p5s) - 64usize];
-    ["Offset of field: _reent::_freelist"][::std::mem::offset_of!(_reent, _freelist) - 68usize];
-    ["Offset of field: _reent::_cvtlen"][::std::mem::offset_of!(_reent, _cvtlen) - 72usize];
-    ["Offset of field: _reent::_cvtbuf"][::std::mem::offset_of!(_reent, _cvtbuf) - 76usize];
-    ["Offset of field: _reent::_new"][::std::mem::offset_of!(_reent, _new) - 80usize];
-    ["Offset of field: _reent::_sig_func"][::std::mem::offset_of!(_reent, _sig_func) - 504usize];
+    ["Size of _reent"][::core::mem::size_of::<_reent>() - 512usize];
+    ["Alignment of _reent"][::core::mem::align_of::<_reent>() - 8usize];
+    ["Offset of field: _reent::_errno"][::core::mem::offset_of!(_reent, _errno) - 0usize];
+    ["Offset of field: _reent::_stdin"][::core::mem::offset_of!(_reent, _stdin) - 4usize];
+    ["Offset of field: _reent::_stdout"][::core::mem::offset_of!(_reent, _stdout) - 8usize];
+    ["Offset of field: _reent::_stderr"][::core::mem::offset_of!(_reent, _stderr) - 12usize];
+    ["Offset of field: _reent::_inc"][::core::mem::offset_of!(_reent, _inc) - 16usize];
+    ["Offset of field: _reent::_emergency"][::core::mem::offset_of!(_reent, _emergency) - 20usize];
+    ["Offset of field: _reent::_locale"][::core::mem::offset_of!(_reent, _locale) - 48usize];
+    ["Offset of field: _reent::__cleanup"][::core::mem::offset_of!(_reent, __cleanup) - 52usize];
+    ["Offset of field: _reent::_result"][::core::mem::offset_of!(_reent, _result) - 56usize];
+    ["Offset of field: _reent::_result_k"][::core::mem::offset_of!(_reent, _result_k) - 60usize];
+    ["Offset of field: _reent::_p5s"][::core::mem::offset_of!(_reent, _p5s) - 64usize];
+    ["Offset of field: _reent::_freelist"][::core::mem::offset_of!(_reent, _freelist) - 68usize];
+    ["Offset of field: _reent::_cvtlen"][::core::mem::offset_of!(_reent, _cvtlen) - 72usize];
+    ["Offset of field: _reent::_cvtbuf"][::core::mem::offset_of!(_reent, _cvtbuf) - 76usize];
+    ["Offset of field: _reent::_new"][::core::mem::offset_of!(_reent, _new) - 80usize];
+    ["Offset of field: _reent::_sig_func"][::core::mem::offset_of!(_reent, _sig_func) - 504usize];
 };
 unsafe extern "C" {
     pub static mut _impure_ptr: *mut _reent;
@@ -981,7 +981,7 @@ unsafe extern "C" {
     pub static mut __atexit0: _atexit;
 }
 unsafe extern "C" {
-    pub static mut __stdio_exit_handler: ::std::option::Option<unsafe extern "C" fn()>;
+    pub static mut __stdio_exit_handler: ::core::option::Option<unsafe extern "C" fn()>;
 }
 unsafe extern "C" {
     pub fn _reclaim_reent(arg1: *mut _reent);
@@ -989,370 +989,370 @@ unsafe extern "C" {
 unsafe extern "C" {
     pub fn _fwalk_sglue(
         arg1: *mut _reent,
-        arg2: ::std::option::Option<
-            unsafe extern "C" fn(arg1: *mut _reent, arg2: *mut __FILE) -> ::std::os::raw::c_int,
+        arg2: ::core::option::Option<
+            unsafe extern "C" fn(arg1: *mut _reent, arg2: *mut __FILE) -> ::core::ffi::c_int,
         >,
         arg3: *mut _glue,
-    ) -> ::std::os::raw::c_int;
+    ) -> ::core::ffi::c_int;
 }
 pub type locale_t = *mut __locale_t;
 unsafe extern "C" {
     pub fn bcmp(
-        arg1: *const ::std::os::raw::c_void,
-        arg2: *const ::std::os::raw::c_void,
-        arg3: ::std::os::raw::c_uint,
-    ) -> ::std::os::raw::c_int;
+        arg1: *const ::core::ffi::c_void,
+        arg2: *const ::core::ffi::c_void,
+        arg3: ::core::ffi::c_uint,
+    ) -> ::core::ffi::c_int;
 }
 unsafe extern "C" {
     pub fn bcopy(
-        arg1: *const ::std::os::raw::c_void,
-        arg2: *mut ::std::os::raw::c_void,
-        arg3: ::std::os::raw::c_uint,
+        arg1: *const ::core::ffi::c_void,
+        arg2: *mut ::core::ffi::c_void,
+        arg3: ::core::ffi::c_uint,
     );
 }
 unsafe extern "C" {
-    pub fn bzero(arg1: *mut ::std::os::raw::c_void, arg2: ::std::os::raw::c_uint);
+    pub fn bzero(arg1: *mut ::core::ffi::c_void, arg2: ::core::ffi::c_uint);
 }
 unsafe extern "C" {
-    pub fn explicit_bzero(arg1: *mut ::std::os::raw::c_void, arg2: usize);
+    pub fn explicit_bzero(arg1: *mut ::core::ffi::c_void, arg2: usize);
 }
 unsafe extern "C" {
-    pub fn ffs(arg1: ::std::os::raw::c_int) -> ::std::os::raw::c_int;
+    pub fn ffs(arg1: ::core::ffi::c_int) -> ::core::ffi::c_int;
 }
 unsafe extern "C" {
-    pub fn ffsl(arg1: ::std::os::raw::c_long) -> ::std::os::raw::c_int;
+    pub fn ffsl(arg1: ::core::ffi::c_long) -> ::core::ffi::c_int;
 }
 unsafe extern "C" {
-    pub fn ffsll(arg1: ::std::os::raw::c_longlong) -> ::std::os::raw::c_int;
+    pub fn ffsll(arg1: ::core::ffi::c_longlong) -> ::core::ffi::c_int;
 }
 unsafe extern "C" {
-    pub fn fls(arg1: ::std::os::raw::c_int) -> ::std::os::raw::c_int;
+    pub fn fls(arg1: ::core::ffi::c_int) -> ::core::ffi::c_int;
 }
 unsafe extern "C" {
-    pub fn flsl(arg1: ::std::os::raw::c_long) -> ::std::os::raw::c_int;
+    pub fn flsl(arg1: ::core::ffi::c_long) -> ::core::ffi::c_int;
 }
 unsafe extern "C" {
-    pub fn flsll(arg1: ::std::os::raw::c_longlong) -> ::std::os::raw::c_int;
+    pub fn flsll(arg1: ::core::ffi::c_longlong) -> ::core::ffi::c_int;
 }
 unsafe extern "C" {
     pub fn index(
-        arg1: *const ::std::os::raw::c_char,
-        arg2: ::std::os::raw::c_int,
-    ) -> *mut ::std::os::raw::c_char;
+        arg1: *const ::core::ffi::c_char,
+        arg2: ::core::ffi::c_int,
+    ) -> *mut ::core::ffi::c_char;
 }
 unsafe extern "C" {
     pub fn rindex(
-        arg1: *const ::std::os::raw::c_char,
-        arg2: ::std::os::raw::c_int,
-    ) -> *mut ::std::os::raw::c_char;
+        arg1: *const ::core::ffi::c_char,
+        arg2: ::core::ffi::c_int,
+    ) -> *mut ::core::ffi::c_char;
 }
 unsafe extern "C" {
     pub fn strcasecmp(
-        arg1: *const ::std::os::raw::c_char,
-        arg2: *const ::std::os::raw::c_char,
-    ) -> ::std::os::raw::c_int;
+        arg1: *const ::core::ffi::c_char,
+        arg2: *const ::core::ffi::c_char,
+    ) -> ::core::ffi::c_int;
 }
 unsafe extern "C" {
     pub fn strncasecmp(
-        arg1: *const ::std::os::raw::c_char,
-        arg2: *const ::std::os::raw::c_char,
-        arg3: ::std::os::raw::c_uint,
-    ) -> ::std::os::raw::c_int;
+        arg1: *const ::core::ffi::c_char,
+        arg2: *const ::core::ffi::c_char,
+        arg3: ::core::ffi::c_uint,
+    ) -> ::core::ffi::c_int;
 }
 unsafe extern "C" {
     pub fn strcasecmp_l(
-        arg1: *const ::std::os::raw::c_char,
-        arg2: *const ::std::os::raw::c_char,
+        arg1: *const ::core::ffi::c_char,
+        arg2: *const ::core::ffi::c_char,
         arg3: locale_t,
-    ) -> ::std::os::raw::c_int;
+    ) -> ::core::ffi::c_int;
 }
 unsafe extern "C" {
     pub fn strncasecmp_l(
-        arg1: *const ::std::os::raw::c_char,
-        arg2: *const ::std::os::raw::c_char,
+        arg1: *const ::core::ffi::c_char,
+        arg2: *const ::core::ffi::c_char,
         arg3: usize,
         arg4: locale_t,
-    ) -> ::std::os::raw::c_int;
+    ) -> ::core::ffi::c_int;
 }
 unsafe extern "C" {
     pub fn memchr(
-        arg1: *const ::std::os::raw::c_void,
-        arg2: ::std::os::raw::c_int,
-        arg3: ::std::os::raw::c_uint,
-    ) -> *mut ::std::os::raw::c_void;
+        arg1: *const ::core::ffi::c_void,
+        arg2: ::core::ffi::c_int,
+        arg3: ::core::ffi::c_uint,
+    ) -> *mut ::core::ffi::c_void;
 }
 unsafe extern "C" {
     pub fn memcmp(
-        arg1: *const ::std::os::raw::c_void,
-        arg2: *const ::std::os::raw::c_void,
-        arg3: ::std::os::raw::c_uint,
-    ) -> ::std::os::raw::c_int;
+        arg1: *const ::core::ffi::c_void,
+        arg2: *const ::core::ffi::c_void,
+        arg3: ::core::ffi::c_uint,
+    ) -> ::core::ffi::c_int;
 }
 unsafe extern "C" {
     pub fn memcpy(
-        arg1: *mut ::std::os::raw::c_void,
-        arg2: *const ::std::os::raw::c_void,
-        arg3: ::std::os::raw::c_uint,
-    ) -> *mut ::std::os::raw::c_void;
+        arg1: *mut ::core::ffi::c_void,
+        arg2: *const ::core::ffi::c_void,
+        arg3: ::core::ffi::c_uint,
+    ) -> *mut ::core::ffi::c_void;
 }
 unsafe extern "C" {
     pub fn memmove(
-        arg1: *mut ::std::os::raw::c_void,
-        arg2: *const ::std::os::raw::c_void,
-        arg3: ::std::os::raw::c_uint,
-    ) -> *mut ::std::os::raw::c_void;
+        arg1: *mut ::core::ffi::c_void,
+        arg2: *const ::core::ffi::c_void,
+        arg3: ::core::ffi::c_uint,
+    ) -> *mut ::core::ffi::c_void;
 }
 unsafe extern "C" {
     pub fn memset(
-        arg1: *mut ::std::os::raw::c_void,
-        arg2: ::std::os::raw::c_int,
-        arg3: ::std::os::raw::c_uint,
-    ) -> *mut ::std::os::raw::c_void;
+        arg1: *mut ::core::ffi::c_void,
+        arg2: ::core::ffi::c_int,
+        arg3: ::core::ffi::c_uint,
+    ) -> *mut ::core::ffi::c_void;
 }
 unsafe extern "C" {
     pub fn strcat(
-        arg1: *mut ::std::os::raw::c_char,
-        arg2: *const ::std::os::raw::c_char,
-    ) -> *mut ::std::os::raw::c_char;
+        arg1: *mut ::core::ffi::c_char,
+        arg2: *const ::core::ffi::c_char,
+    ) -> *mut ::core::ffi::c_char;
 }
 unsafe extern "C" {
     pub fn strchr(
-        arg1: *const ::std::os::raw::c_char,
-        arg2: ::std::os::raw::c_int,
-    ) -> *mut ::std::os::raw::c_char;
+        arg1: *const ::core::ffi::c_char,
+        arg2: ::core::ffi::c_int,
+    ) -> *mut ::core::ffi::c_char;
 }
 unsafe extern "C" {
     pub fn strcmp(
-        arg1: *const ::std::os::raw::c_char,
-        arg2: *const ::std::os::raw::c_char,
-    ) -> ::std::os::raw::c_int;
+        arg1: *const ::core::ffi::c_char,
+        arg2: *const ::core::ffi::c_char,
+    ) -> ::core::ffi::c_int;
 }
 unsafe extern "C" {
     pub fn strcoll(
-        arg1: *const ::std::os::raw::c_char,
-        arg2: *const ::std::os::raw::c_char,
-    ) -> ::std::os::raw::c_int;
+        arg1: *const ::core::ffi::c_char,
+        arg2: *const ::core::ffi::c_char,
+    ) -> ::core::ffi::c_int;
 }
 unsafe extern "C" {
     pub fn strcpy(
-        arg1: *mut ::std::os::raw::c_char,
-        arg2: *const ::std::os::raw::c_char,
-    ) -> *mut ::std::os::raw::c_char;
+        arg1: *mut ::core::ffi::c_char,
+        arg2: *const ::core::ffi::c_char,
+    ) -> *mut ::core::ffi::c_char;
 }
 unsafe extern "C" {
     pub fn strcspn(
-        arg1: *const ::std::os::raw::c_char,
-        arg2: *const ::std::os::raw::c_char,
-    ) -> ::std::os::raw::c_uint;
+        arg1: *const ::core::ffi::c_char,
+        arg2: *const ::core::ffi::c_char,
+    ) -> ::core::ffi::c_uint;
 }
 unsafe extern "C" {
-    pub fn strerror(arg1: ::std::os::raw::c_int) -> *mut ::std::os::raw::c_char;
+    pub fn strerror(arg1: ::core::ffi::c_int) -> *mut ::core::ffi::c_char;
 }
 unsafe extern "C" {
-    pub fn strlen(arg1: *const ::std::os::raw::c_char) -> ::std::os::raw::c_uint;
+    pub fn strlen(arg1: *const ::core::ffi::c_char) -> ::core::ffi::c_uint;
 }
 unsafe extern "C" {
     pub fn strncat(
-        arg1: *mut ::std::os::raw::c_char,
-        arg2: *const ::std::os::raw::c_char,
-        arg3: ::std::os::raw::c_uint,
-    ) -> *mut ::std::os::raw::c_char;
+        arg1: *mut ::core::ffi::c_char,
+        arg2: *const ::core::ffi::c_char,
+        arg3: ::core::ffi::c_uint,
+    ) -> *mut ::core::ffi::c_char;
 }
 unsafe extern "C" {
     pub fn strncmp(
-        arg1: *const ::std::os::raw::c_char,
-        arg2: *const ::std::os::raw::c_char,
-        arg3: ::std::os::raw::c_uint,
-    ) -> ::std::os::raw::c_int;
+        arg1: *const ::core::ffi::c_char,
+        arg2: *const ::core::ffi::c_char,
+        arg3: ::core::ffi::c_uint,
+    ) -> ::core::ffi::c_int;
 }
 unsafe extern "C" {
     pub fn strncpy(
-        arg1: *mut ::std::os::raw::c_char,
-        arg2: *const ::std::os::raw::c_char,
-        arg3: ::std::os::raw::c_uint,
-    ) -> *mut ::std::os::raw::c_char;
+        arg1: *mut ::core::ffi::c_char,
+        arg2: *const ::core::ffi::c_char,
+        arg3: ::core::ffi::c_uint,
+    ) -> *mut ::core::ffi::c_char;
 }
 unsafe extern "C" {
     pub fn strpbrk(
-        arg1: *const ::std::os::raw::c_char,
-        arg2: *const ::std::os::raw::c_char,
-    ) -> *mut ::std::os::raw::c_char;
+        arg1: *const ::core::ffi::c_char,
+        arg2: *const ::core::ffi::c_char,
+    ) -> *mut ::core::ffi::c_char;
 }
 unsafe extern "C" {
     pub fn strrchr(
-        arg1: *const ::std::os::raw::c_char,
-        arg2: ::std::os::raw::c_int,
-    ) -> *mut ::std::os::raw::c_char;
+        arg1: *const ::core::ffi::c_char,
+        arg2: ::core::ffi::c_int,
+    ) -> *mut ::core::ffi::c_char;
 }
 unsafe extern "C" {
     pub fn strspn(
-        arg1: *const ::std::os::raw::c_char,
-        arg2: *const ::std::os::raw::c_char,
-    ) -> ::std::os::raw::c_uint;
+        arg1: *const ::core::ffi::c_char,
+        arg2: *const ::core::ffi::c_char,
+    ) -> ::core::ffi::c_uint;
 }
 unsafe extern "C" {
     pub fn strstr(
-        arg1: *const ::std::os::raw::c_char,
-        arg2: *const ::std::os::raw::c_char,
-    ) -> *mut ::std::os::raw::c_char;
+        arg1: *const ::core::ffi::c_char,
+        arg2: *const ::core::ffi::c_char,
+    ) -> *mut ::core::ffi::c_char;
 }
 unsafe extern "C" {
     pub fn strtok(
-        arg1: *mut ::std::os::raw::c_char,
-        arg2: *const ::std::os::raw::c_char,
-    ) -> *mut ::std::os::raw::c_char;
+        arg1: *mut ::core::ffi::c_char,
+        arg2: *const ::core::ffi::c_char,
+    ) -> *mut ::core::ffi::c_char;
 }
 unsafe extern "C" {
     pub fn strxfrm(
-        arg1: *mut ::std::os::raw::c_char,
-        arg2: *const ::std::os::raw::c_char,
-        arg3: ::std::os::raw::c_uint,
-    ) -> ::std::os::raw::c_uint;
+        arg1: *mut ::core::ffi::c_char,
+        arg2: *const ::core::ffi::c_char,
+        arg3: ::core::ffi::c_uint,
+    ) -> ::core::ffi::c_uint;
 }
 unsafe extern "C" {
     pub fn strcoll_l(
-        arg1: *const ::std::os::raw::c_char,
-        arg2: *const ::std::os::raw::c_char,
+        arg1: *const ::core::ffi::c_char,
+        arg2: *const ::core::ffi::c_char,
         arg3: locale_t,
-    ) -> ::std::os::raw::c_int;
+    ) -> ::core::ffi::c_int;
 }
 unsafe extern "C" {
-    pub fn strerror_l(arg1: ::std::os::raw::c_int, arg2: locale_t) -> *mut ::std::os::raw::c_char;
+    pub fn strerror_l(arg1: ::core::ffi::c_int, arg2: locale_t) -> *mut ::core::ffi::c_char;
 }
 unsafe extern "C" {
     pub fn strxfrm_l(
-        arg1: *mut ::std::os::raw::c_char,
-        arg2: *const ::std::os::raw::c_char,
+        arg1: *mut ::core::ffi::c_char,
+        arg2: *const ::core::ffi::c_char,
         arg3: usize,
         arg4: locale_t,
     ) -> usize;
 }
 unsafe extern "C" {
     pub fn strtok_r(
-        arg1: *mut ::std::os::raw::c_char,
-        arg2: *const ::std::os::raw::c_char,
-        arg3: *mut *mut ::std::os::raw::c_char,
-    ) -> *mut ::std::os::raw::c_char;
+        arg1: *mut ::core::ffi::c_char,
+        arg2: *const ::core::ffi::c_char,
+        arg3: *mut *mut ::core::ffi::c_char,
+    ) -> *mut ::core::ffi::c_char;
 }
 unsafe extern "C" {
     pub fn timingsafe_bcmp(
-        arg1: *const ::std::os::raw::c_void,
-        arg2: *const ::std::os::raw::c_void,
+        arg1: *const ::core::ffi::c_void,
+        arg2: *const ::core::ffi::c_void,
         arg3: usize,
-    ) -> ::std::os::raw::c_int;
+    ) -> ::core::ffi::c_int;
 }
 unsafe extern "C" {
     pub fn timingsafe_memcmp(
-        arg1: *const ::std::os::raw::c_void,
-        arg2: *const ::std::os::raw::c_void,
+        arg1: *const ::core::ffi::c_void,
+        arg2: *const ::core::ffi::c_void,
         arg3: usize,
-    ) -> ::std::os::raw::c_int;
+    ) -> ::core::ffi::c_int;
 }
 unsafe extern "C" {
     pub fn memccpy(
-        arg1: *mut ::std::os::raw::c_void,
-        arg2: *const ::std::os::raw::c_void,
-        arg3: ::std::os::raw::c_int,
-        arg4: ::std::os::raw::c_uint,
-    ) -> *mut ::std::os::raw::c_void;
+        arg1: *mut ::core::ffi::c_void,
+        arg2: *const ::core::ffi::c_void,
+        arg3: ::core::ffi::c_int,
+        arg4: ::core::ffi::c_uint,
+    ) -> *mut ::core::ffi::c_void;
 }
 unsafe extern "C" {
     pub fn memmem(
-        arg1: *const ::std::os::raw::c_void,
+        arg1: *const ::core::ffi::c_void,
         arg2: usize,
-        arg3: *const ::std::os::raw::c_void,
+        arg3: *const ::core::ffi::c_void,
         arg4: usize,
-    ) -> *mut ::std::os::raw::c_void;
+    ) -> *mut ::core::ffi::c_void;
 }
 unsafe extern "C" {
     pub fn stpcpy(
-        arg1: *mut ::std::os::raw::c_char,
-        arg2: *const ::std::os::raw::c_char,
-    ) -> *mut ::std::os::raw::c_char;
+        arg1: *mut ::core::ffi::c_char,
+        arg2: *const ::core::ffi::c_char,
+    ) -> *mut ::core::ffi::c_char;
 }
 unsafe extern "C" {
     pub fn stpncpy(
-        arg1: *mut ::std::os::raw::c_char,
-        arg2: *const ::std::os::raw::c_char,
-        arg3: ::std::os::raw::c_uint,
-    ) -> *mut ::std::os::raw::c_char;
+        arg1: *mut ::core::ffi::c_char,
+        arg2: *const ::core::ffi::c_char,
+        arg3: ::core::ffi::c_uint,
+    ) -> *mut ::core::ffi::c_char;
 }
 unsafe extern "C" {
-    pub fn strdup(arg1: *const ::std::os::raw::c_char) -> *mut ::std::os::raw::c_char;
+    pub fn strdup(arg1: *const ::core::ffi::c_char) -> *mut ::core::ffi::c_char;
 }
 unsafe extern "C" {
     pub fn _strdup_r(
         arg1: *mut _reent,
-        arg2: *const ::std::os::raw::c_char,
-    ) -> *mut ::std::os::raw::c_char;
+        arg2: *const ::core::ffi::c_char,
+    ) -> *mut ::core::ffi::c_char;
 }
 unsafe extern "C" {
     pub fn strndup(
-        arg1: *const ::std::os::raw::c_char,
-        arg2: ::std::os::raw::c_uint,
-    ) -> *mut ::std::os::raw::c_char;
+        arg1: *const ::core::ffi::c_char,
+        arg2: ::core::ffi::c_uint,
+    ) -> *mut ::core::ffi::c_char;
 }
 unsafe extern "C" {
     pub fn _strndup_r(
         arg1: *mut _reent,
-        arg2: *const ::std::os::raw::c_char,
+        arg2: *const ::core::ffi::c_char,
         arg3: usize,
-    ) -> *mut ::std::os::raw::c_char;
+    ) -> *mut ::core::ffi::c_char;
 }
 unsafe extern "C" {
     #[link_name = "\u{1}__xpg_strerror_r"]
     pub fn strerror_r(
-        arg1: ::std::os::raw::c_int,
-        arg2: *mut ::std::os::raw::c_char,
+        arg1: ::core::ffi::c_int,
+        arg2: *mut ::core::ffi::c_char,
         arg3: usize,
-    ) -> ::std::os::raw::c_int;
+    ) -> ::core::ffi::c_int;
 }
 unsafe extern "C" {
     pub fn _strerror_r(
         arg1: *mut _reent,
-        arg2: ::std::os::raw::c_int,
-        arg3: ::std::os::raw::c_int,
-        arg4: *mut ::std::os::raw::c_int,
-    ) -> *mut ::std::os::raw::c_char;
+        arg2: ::core::ffi::c_int,
+        arg3: ::core::ffi::c_int,
+        arg4: *mut ::core::ffi::c_int,
+    ) -> *mut ::core::ffi::c_char;
 }
 unsafe extern "C" {
     pub fn strlcat(
-        arg1: *mut ::std::os::raw::c_char,
-        arg2: *const ::std::os::raw::c_char,
+        arg1: *mut ::core::ffi::c_char,
+        arg2: *const ::core::ffi::c_char,
         arg3: usize,
     ) -> usize;
 }
 unsafe extern "C" {
     pub fn strlcpy(
-        arg1: *mut ::std::os::raw::c_char,
-        arg2: *const ::std::os::raw::c_char,
+        arg1: *mut ::core::ffi::c_char,
+        arg2: *const ::core::ffi::c_char,
         arg3: usize,
     ) -> usize;
 }
 unsafe extern "C" {
-    pub fn strnlen(arg1: *const ::std::os::raw::c_char, arg2: usize) -> usize;
+    pub fn strnlen(arg1: *const ::core::ffi::c_char, arg2: usize) -> usize;
 }
 unsafe extern "C" {
     pub fn strsep(
-        arg1: *mut *mut ::std::os::raw::c_char,
-        arg2: *const ::std::os::raw::c_char,
-    ) -> *mut ::std::os::raw::c_char;
+        arg1: *mut *mut ::core::ffi::c_char,
+        arg2: *const ::core::ffi::c_char,
+    ) -> *mut ::core::ffi::c_char;
 }
 unsafe extern "C" {
     pub fn strnstr(
-        arg1: *const ::std::os::raw::c_char,
-        arg2: *const ::std::os::raw::c_char,
+        arg1: *const ::core::ffi::c_char,
+        arg2: *const ::core::ffi::c_char,
         arg3: usize,
-    ) -> *mut ::std::os::raw::c_char;
+    ) -> *mut ::core::ffi::c_char;
 }
 unsafe extern "C" {
-    pub fn strlwr(arg1: *mut ::std::os::raw::c_char) -> *mut ::std::os::raw::c_char;
+    pub fn strlwr(arg1: *mut ::core::ffi::c_char) -> *mut ::core::ffi::c_char;
 }
 unsafe extern "C" {
-    pub fn strupr(arg1: *mut ::std::os::raw::c_char) -> *mut ::std::os::raw::c_char;
+    pub fn strupr(arg1: *mut ::core::ffi::c_char) -> *mut ::core::ffi::c_char;
 }
 unsafe extern "C" {
-    pub fn strsignal(__signo: ::std::os::raw::c_int) -> *mut ::std::os::raw::c_char;
+    pub fn strsignal(__signo: ::core::ffi::c_int) -> *mut ::core::ffi::c_char;
 }
 pub const hetPinSelect_PIN_HET_0: hetPinSelect = 0;
 pub const hetPinSelect_PIN_HET_1: hetPinSelect = 1;
@@ -1387,7 +1387,7 @@ pub const hetPinSelect_PIN_HET_29: hetPinSelect = 29;
 pub const hetPinSelect_PIN_HET_30: hetPinSelect = 30;
 pub const hetPinSelect_PIN_HET_31: hetPinSelect = 31;
 #[doc = " @struct hetBase\n   @brief HET Register Definition\n\n   This structure is used to access the HET module registers.\n/\n/** @typedef hetBASE_t\n   @brief HET Register Frame Type Definition\n\n   This type is used to access the HET Registers."]
-pub type hetPinSelect = ::std::os::raw::c_uint;
+pub type hetPinSelect = ::core::ffi::c_uint;
 #[doc = " @struct hetSignal\n   @brief HET Signal Definition\n\n   This structure is used to define a pwm signal.\n/\n/** @typedef hetSIGNAL_t\n   @brief HET Signal Type Definition\n\n   This type is used to access HET Signal Information."]
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -1399,10 +1399,10 @@ pub struct hetSignal {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of hetSignal"][::std::mem::size_of::<hetSignal>() - 16usize];
-    ["Alignment of hetSignal"][::std::mem::align_of::<hetSignal>() - 8usize];
-    ["Offset of field: hetSignal::duty"][::std::mem::offset_of!(hetSignal, duty) - 0usize];
-    ["Offset of field: hetSignal::period"][::std::mem::offset_of!(hetSignal, period) - 8usize];
+    ["Size of hetSignal"][::core::mem::size_of::<hetSignal>() - 16usize];
+    ["Alignment of hetSignal"][::core::mem::align_of::<hetSignal>() - 8usize];
+    ["Offset of field: hetSignal::duty"][::core::mem::offset_of!(hetSignal, duty) - 0usize];
+    ["Offset of field: hetSignal::period"][::core::mem::offset_of!(hetSignal, period) - 8usize];
 };
 #[doc = " @struct hetSignal\n   @brief HET Signal Definition\n\n   This structure is used to define a pwm signal.\n/\n/** @typedef hetSIGNAL_t\n   @brief HET Signal Type Definition\n\n   This type is used to access HET Signal Information."]
 pub type hetSIGNAL_t = hetSignal;
@@ -1425,34 +1425,34 @@ pub struct het_config_reg {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of het_config_reg"][::std::mem::size_of::<het_config_reg>() - 52usize];
-    ["Alignment of het_config_reg"][::std::mem::align_of::<het_config_reg>() - 4usize];
+    ["Size of het_config_reg"][::core::mem::size_of::<het_config_reg>() - 52usize];
+    ["Alignment of het_config_reg"][::core::mem::align_of::<het_config_reg>() - 4usize];
     ["Offset of field: het_config_reg::CONFIG_GCR"]
-        [::std::mem::offset_of!(het_config_reg, CONFIG_GCR) - 0usize];
+        [::core::mem::offset_of!(het_config_reg, CONFIG_GCR) - 0usize];
     ["Offset of field: het_config_reg::CONFIG_PFR"]
-        [::std::mem::offset_of!(het_config_reg, CONFIG_PFR) - 4usize];
+        [::core::mem::offset_of!(het_config_reg, CONFIG_PFR) - 4usize];
     ["Offset of field: het_config_reg::CONFIG_INTENAS"]
-        [::std::mem::offset_of!(het_config_reg, CONFIG_INTENAS) - 8usize];
+        [::core::mem::offset_of!(het_config_reg, CONFIG_INTENAS) - 8usize];
     ["Offset of field: het_config_reg::CONFIG_INTENAC"]
-        [::std::mem::offset_of!(het_config_reg, CONFIG_INTENAC) - 12usize];
+        [::core::mem::offset_of!(het_config_reg, CONFIG_INTENAC) - 12usize];
     ["Offset of field: het_config_reg::CONFIG_PRY"]
-        [::std::mem::offset_of!(het_config_reg, CONFIG_PRY) - 16usize];
+        [::core::mem::offset_of!(het_config_reg, CONFIG_PRY) - 16usize];
     ["Offset of field: het_config_reg::CONFIG_AND"]
-        [::std::mem::offset_of!(het_config_reg, CONFIG_AND) - 20usize];
+        [::core::mem::offset_of!(het_config_reg, CONFIG_AND) - 20usize];
     ["Offset of field: het_config_reg::CONFIG_HRSH"]
-        [::std::mem::offset_of!(het_config_reg, CONFIG_HRSH) - 24usize];
+        [::core::mem::offset_of!(het_config_reg, CONFIG_HRSH) - 24usize];
     ["Offset of field: het_config_reg::CONFIG_XOR"]
-        [::std::mem::offset_of!(het_config_reg, CONFIG_XOR) - 28usize];
+        [::core::mem::offset_of!(het_config_reg, CONFIG_XOR) - 28usize];
     ["Offset of field: het_config_reg::CONFIG_DIR"]
-        [::std::mem::offset_of!(het_config_reg, CONFIG_DIR) - 32usize];
+        [::core::mem::offset_of!(het_config_reg, CONFIG_DIR) - 32usize];
     ["Offset of field: het_config_reg::CONFIG_PDR"]
-        [::std::mem::offset_of!(het_config_reg, CONFIG_PDR) - 36usize];
+        [::core::mem::offset_of!(het_config_reg, CONFIG_PDR) - 36usize];
     ["Offset of field: het_config_reg::CONFIG_PULDIS"]
-        [::std::mem::offset_of!(het_config_reg, CONFIG_PULDIS) - 40usize];
+        [::core::mem::offset_of!(het_config_reg, CONFIG_PULDIS) - 40usize];
     ["Offset of field: het_config_reg::CONFIG_PSL"]
-        [::std::mem::offset_of!(het_config_reg, CONFIG_PSL) - 44usize];
+        [::core::mem::offset_of!(het_config_reg, CONFIG_PSL) - 44usize];
     ["Offset of field: het_config_reg::CONFIG_PCR"]
-        [::std::mem::offset_of!(het_config_reg, CONFIG_PCR) - 48usize];
+        [::core::mem::offset_of!(het_config_reg, CONFIG_PCR) - 48usize];
 };
 pub type het_config_reg_t = het_config_reg;
 unsafe extern "C" {

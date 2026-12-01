@@ -559,38 +559,38 @@ pub const TRUE: u32 = 1;
 pub const FALSE: u32 = 0;
 pub const __little_endian__: u32 = 1;
 pub const HET_v2: u32 = 0;
-pub type __int8_t = ::std::os::raw::c_schar;
-pub type __uint8_t = ::std::os::raw::c_uchar;
-pub type __int16_t = ::std::os::raw::c_short;
-pub type __uint16_t = ::std::os::raw::c_ushort;
-pub type __int32_t = ::std::os::raw::c_int;
-pub type __uint32_t = ::std::os::raw::c_uint;
-pub type __int64_t = ::std::os::raw::c_longlong;
-pub type __uint64_t = ::std::os::raw::c_ulonglong;
-pub type __int_least8_t = ::std::os::raw::c_schar;
-pub type __uint_least8_t = ::std::os::raw::c_uchar;
-pub type __int_least16_t = ::std::os::raw::c_short;
-pub type __uint_least16_t = ::std::os::raw::c_ushort;
-pub type __int_least32_t = ::std::os::raw::c_int;
-pub type __uint_least32_t = ::std::os::raw::c_uint;
-pub type __int_least64_t = ::std::os::raw::c_longlong;
-pub type __uint_least64_t = ::std::os::raw::c_ulonglong;
-pub type __int_fast8_t = ::std::os::raw::c_schar;
-pub type __uint_fast8_t = ::std::os::raw::c_uchar;
-pub type __int_fast16_t = ::std::os::raw::c_short;
-pub type __uint_fast16_t = ::std::os::raw::c_ushort;
-pub type __int_fast32_t = ::std::os::raw::c_int;
-pub type __uint_fast32_t = ::std::os::raw::c_uint;
-pub type __int_fast64_t = ::std::os::raw::c_longlong;
-pub type __uint_fast64_t = ::std::os::raw::c_ulonglong;
-pub type __intmax_t = ::std::os::raw::c_longlong;
-pub type __uintmax_t = ::std::os::raw::c_ulonglong;
-pub type __intptr_t = ::std::os::raw::c_int;
-pub type __uintptr_t = ::std::os::raw::c_uint;
-pub type __ptrdiff_t = ::std::os::raw::c_int;
-pub type __wchar_t = ::std::os::raw::c_uint;
-pub type __char16_t = ::std::os::raw::c_ushort;
-pub type __char32_t = ::std::os::raw::c_uint;
+pub type __int8_t = ::core::ffi::c_schar;
+pub type __uint8_t = ::core::ffi::c_uchar;
+pub type __int16_t = ::core::ffi::c_short;
+pub type __uint16_t = ::core::ffi::c_ushort;
+pub type __int32_t = ::core::ffi::c_int;
+pub type __uint32_t = ::core::ffi::c_uint;
+pub type __int64_t = ::core::ffi::c_longlong;
+pub type __uint64_t = ::core::ffi::c_ulonglong;
+pub type __int_least8_t = ::core::ffi::c_schar;
+pub type __uint_least8_t = ::core::ffi::c_uchar;
+pub type __int_least16_t = ::core::ffi::c_short;
+pub type __uint_least16_t = ::core::ffi::c_ushort;
+pub type __int_least32_t = ::core::ffi::c_int;
+pub type __uint_least32_t = ::core::ffi::c_uint;
+pub type __int_least64_t = ::core::ffi::c_longlong;
+pub type __uint_least64_t = ::core::ffi::c_ulonglong;
+pub type __int_fast8_t = ::core::ffi::c_schar;
+pub type __uint_fast8_t = ::core::ffi::c_uchar;
+pub type __int_fast16_t = ::core::ffi::c_short;
+pub type __uint_fast16_t = ::core::ffi::c_ushort;
+pub type __int_fast32_t = ::core::ffi::c_int;
+pub type __uint_fast32_t = ::core::ffi::c_uint;
+pub type __int_fast64_t = ::core::ffi::c_longlong;
+pub type __uint_fast64_t = ::core::ffi::c_ulonglong;
+pub type __intmax_t = ::core::ffi::c_longlong;
+pub type __uintmax_t = ::core::ffi::c_ulonglong;
+pub type __intptr_t = ::core::ffi::c_int;
+pub type __uintptr_t = ::core::ffi::c_uint;
+pub type __ptrdiff_t = ::core::ffi::c_int;
+pub type __wchar_t = ::core::ffi::c_uint;
+pub type __char16_t = ::core::ffi::c_ushort;
+pub type __char32_t = ::core::ffi::c_uint;
 pub type intmax_t = __intmax_t;
 pub type uintmax_t = __uintmax_t;
 pub type int_least8_t = __int_least8_t;
@@ -633,33 +633,33 @@ pub struct Std_VersionInfoType {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of Std_VersionInfoType"][::std::mem::size_of::<Std_VersionInfoType>() - 8usize];
-    ["Alignment of Std_VersionInfoType"][::std::mem::align_of::<Std_VersionInfoType>() - 2usize];
+    ["Size of Std_VersionInfoType"][::core::mem::size_of::<Std_VersionInfoType>() - 8usize];
+    ["Alignment of Std_VersionInfoType"][::core::mem::align_of::<Std_VersionInfoType>() - 2usize];
     ["Offset of field: Std_VersionInfoType::vendorID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
     ["Offset of field: Std_VersionInfoType::moduleID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
     ["Offset of field: Std_VersionInfoType::instanceID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
     ["Offset of field: Std_VersionInfoType::sw_major_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
     ["Offset of field: Std_VersionInfoType::sw_minor_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
     ["Offset of field: Std_VersionInfoType::sw_patch_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
 };
-pub type StatusType = ::std::os::raw::c_uchar;
+pub type StatusType = ::core::ffi::c_uchar;
 pub type tBoolean = boolean;
 pub const loopBackType_Digital_Lbk: loopBackType = 0;
 pub const loopBackType_Analog_Lbk: loopBackType = 1;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
-pub type loopBackType = ::std::os::raw::c_uint;
+pub type loopBackType = ::core::ffi::c_uint;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
 pub use self::loopBackType as loopBackType_t;
 pub const config_value_type_InitialValue: config_value_type = 0;
 pub const config_value_type_CurrentValue: config_value_type = 1;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
-pub type config_value_type = ::std::os::raw::c_uint;
+pub type config_value_type = ::core::ffi::c_uint;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
 pub use self::config_value_type as config_value_type_t;
 #[repr(C)]
@@ -672,16 +672,16 @@ pub struct memory_format {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of memory_format"][::std::mem::size_of::<memory_format>() - 16usize];
-    ["Alignment of memory_format"][::std::mem::align_of::<memory_format>() - 4usize];
+    ["Size of memory_format"][::core::mem::size_of::<memory_format>() - 16usize];
+    ["Alignment of memory_format"][::core::mem::align_of::<memory_format>() - 4usize];
     ["Offset of field: memory_format::program_word"]
-        [::std::mem::offset_of!(memory_format, program_word) - 0usize];
+        [::core::mem::offset_of!(memory_format, program_word) - 0usize];
     ["Offset of field: memory_format::control_word"]
-        [::std::mem::offset_of!(memory_format, control_word) - 4usize];
+        [::core::mem::offset_of!(memory_format, control_word) - 4usize];
     ["Offset of field: memory_format::data_word"]
-        [::std::mem::offset_of!(memory_format, data_word) - 8usize];
+        [::core::mem::offset_of!(memory_format, data_word) - 8usize];
     ["Offset of field: memory_format::reserved_word"]
-        [::std::mem::offset_of!(memory_format, reserved_word) - 12usize];
+        [::core::mem::offset_of!(memory_format, reserved_word) - 12usize];
 };
 pub type HET_MEMORY = memory_format;
 #[repr(C)]
@@ -692,20 +692,20 @@ pub struct acmp_format {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of acmp_format"][::std::mem::size_of::<acmp_format>() - 12usize];
-    ["Alignment of acmp_format"][::std::mem::align_of::<acmp_format>() - 4usize];
+    ["Size of acmp_format"][::core::mem::size_of::<acmp_format>() - 12usize];
+    ["Alignment of acmp_format"][::core::mem::align_of::<acmp_format>() - 4usize];
 };
 impl acmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn op_code(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_op_code(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<9usize, 4u8>(val as u64)
         }
     }
@@ -713,20 +713,20 @@ impl acmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn op_code_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<9usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                9usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_op_code_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<9usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -734,13 +734,13 @@ impl acmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn next_program_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_next_program_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<13usize, 9u8>(val as u64)
         }
     }
@@ -748,10 +748,10 @@ impl acmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn next_program_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 13usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -759,9 +759,9 @@ impl acmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_next_program_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<13usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -769,13 +769,13 @@ impl acmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn brk(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_brk(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -783,10 +783,10 @@ impl acmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn brk_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 22usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -794,9 +794,9 @@ impl acmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_brk_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -804,13 +804,13 @@ impl acmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn reqnum(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<23usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<23usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_reqnum(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<23usize, 3u8>(val as u64)
         }
     }
@@ -818,10 +818,10 @@ impl acmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn reqnum_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 23usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -829,9 +829,9 @@ impl acmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_reqnum_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<23usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -839,13 +839,13 @@ impl acmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn interrupt_enable(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<32usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<32usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_interrupt_enable(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<32usize, 1u8>(val as u64)
         }
     }
@@ -853,10 +853,10 @@ impl acmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn interrupt_enable_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 32usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -864,9 +864,9 @@ impl acmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_interrupt_enable_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<32usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -874,13 +874,13 @@ impl acmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn ab_register_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<33usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<33usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_ab_register_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<33usize, 1u8>(val as u64)
         }
     }
@@ -888,10 +888,10 @@ impl acmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn ab_register_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 33usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -899,9 +899,9 @@ impl acmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_ab_register_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<33usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -909,13 +909,13 @@ impl acmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn t_register_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<34usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<34usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_t_register_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<34usize, 1u8>(val as u64)
         }
     }
@@ -923,10 +923,10 @@ impl acmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn t_register_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 34usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -934,9 +934,9 @@ impl acmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_t_register_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<34usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -944,13 +944,13 @@ impl acmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn pin_action(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<36usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<36usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_pin_action(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<36usize, 1u8>(val as u64)
         }
     }
@@ -958,10 +958,10 @@ impl acmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn pin_action_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 36usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -969,9 +969,9 @@ impl acmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_pin_action_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<36usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -979,13 +979,13 @@ impl acmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn pin_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_pin_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<40usize, 5u8>(val as u64)
         }
     }
@@ -993,10 +993,10 @@ impl acmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn pin_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 40usize,
                 5u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -1004,9 +1004,9 @@ impl acmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_pin_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<40usize, 5u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1014,13 +1014,13 @@ impl acmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn cond_addr(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<45usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<45usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_cond_addr(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<45usize, 9u8>(val as u64)
         }
     }
@@ -1028,10 +1028,10 @@ impl acmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn cond_addr_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 45usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -1039,9 +1039,9 @@ impl acmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_cond_addr_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<45usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1049,13 +1049,13 @@ impl acmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn en_pin_action(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<54usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<54usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_en_pin_action(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<54usize, 1u8>(val as u64)
         }
     }
@@ -1063,10 +1063,10 @@ impl acmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn en_pin_action_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 54usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -1074,9 +1074,9 @@ impl acmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_en_pin_action_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<54usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1084,13 +1084,13 @@ impl acmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn coutprv(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<57usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<57usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_coutprv(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<57usize, 1u8>(val as u64)
         }
     }
@@ -1098,10 +1098,10 @@ impl acmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn coutprv_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 57usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -1109,9 +1109,9 @@ impl acmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_coutprv_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<57usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1119,13 +1119,13 @@ impl acmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn auto_read_clear(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_auto_read_clear(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<58usize, 1u8>(val as u64)
         }
     }
@@ -1133,10 +1133,10 @@ impl acmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn auto_read_clear_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 58usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -1144,9 +1144,9 @@ impl acmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_auto_read_clear_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<58usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1154,13 +1154,13 @@ impl acmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn request(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_request(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<59usize, 2u8>(val as u64)
         }
     }
@@ -1168,10 +1168,10 @@ impl acmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn request_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 59usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -1179,9 +1179,9 @@ impl acmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_request_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<59usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1189,13 +1189,13 @@ impl acmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<71usize, 25u8>(val as u64)
         }
     }
@@ -1203,10 +1203,10 @@ impl acmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 71usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -1214,9 +1214,9 @@ impl acmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<71usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1242,63 +1242,63 @@ impl acmp_format {
     ) -> __BindgenBitfieldUnit<[u8; 12usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 12usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<9usize, 4u8>({
-            let op_code: u32 = unsafe { ::std::mem::transmute(op_code) };
+            let op_code: u32 = unsafe { ::core::mem::transmute(op_code) };
             op_code as u64
         });
         __bindgen_bitfield_unit.set_const::<13usize, 9u8>({
-            let next_program_address: u32 = unsafe { ::std::mem::transmute(next_program_address) };
+            let next_program_address: u32 = unsafe { ::core::mem::transmute(next_program_address) };
             next_program_address as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let brk: u32 = unsafe { ::std::mem::transmute(brk) };
+            let brk: u32 = unsafe { ::core::mem::transmute(brk) };
             brk as u64
         });
         __bindgen_bitfield_unit.set_const::<23usize, 3u8>({
-            let reqnum: u32 = unsafe { ::std::mem::transmute(reqnum) };
+            let reqnum: u32 = unsafe { ::core::mem::transmute(reqnum) };
             reqnum as u64
         });
         __bindgen_bitfield_unit.set_const::<32usize, 1u8>({
-            let interrupt_enable: u32 = unsafe { ::std::mem::transmute(interrupt_enable) };
+            let interrupt_enable: u32 = unsafe { ::core::mem::transmute(interrupt_enable) };
             interrupt_enable as u64
         });
         __bindgen_bitfield_unit.set_const::<33usize, 1u8>({
-            let ab_register_select: u32 = unsafe { ::std::mem::transmute(ab_register_select) };
+            let ab_register_select: u32 = unsafe { ::core::mem::transmute(ab_register_select) };
             ab_register_select as u64
         });
         __bindgen_bitfield_unit.set_const::<34usize, 1u8>({
-            let t_register_select: u32 = unsafe { ::std::mem::transmute(t_register_select) };
+            let t_register_select: u32 = unsafe { ::core::mem::transmute(t_register_select) };
             t_register_select as u64
         });
         __bindgen_bitfield_unit.set_const::<36usize, 1u8>({
-            let pin_action: u32 = unsafe { ::std::mem::transmute(pin_action) };
+            let pin_action: u32 = unsafe { ::core::mem::transmute(pin_action) };
             pin_action as u64
         });
         __bindgen_bitfield_unit.set_const::<40usize, 5u8>({
-            let pin_select: u32 = unsafe { ::std::mem::transmute(pin_select) };
+            let pin_select: u32 = unsafe { ::core::mem::transmute(pin_select) };
             pin_select as u64
         });
         __bindgen_bitfield_unit.set_const::<45usize, 9u8>({
-            let cond_addr: u32 = unsafe { ::std::mem::transmute(cond_addr) };
+            let cond_addr: u32 = unsafe { ::core::mem::transmute(cond_addr) };
             cond_addr as u64
         });
         __bindgen_bitfield_unit.set_const::<54usize, 1u8>({
-            let en_pin_action: u32 = unsafe { ::std::mem::transmute(en_pin_action) };
+            let en_pin_action: u32 = unsafe { ::core::mem::transmute(en_pin_action) };
             en_pin_action as u64
         });
         __bindgen_bitfield_unit.set_const::<57usize, 1u8>({
-            let coutprv: u32 = unsafe { ::std::mem::transmute(coutprv) };
+            let coutprv: u32 = unsafe { ::core::mem::transmute(coutprv) };
             coutprv as u64
         });
         __bindgen_bitfield_unit.set_const::<58usize, 1u8>({
-            let auto_read_clear: u32 = unsafe { ::std::mem::transmute(auto_read_clear) };
+            let auto_read_clear: u32 = unsafe { ::core::mem::transmute(auto_read_clear) };
             auto_read_clear as u64
         });
         __bindgen_bitfield_unit.set_const::<59usize, 2u8>({
-            let request: u32 = unsafe { ::std::mem::transmute(request) };
+            let request: u32 = unsafe { ::core::mem::transmute(request) };
             request as u64
         });
         __bindgen_bitfield_unit.set_const::<71usize, 25u8>({
-            let data: u32 = unsafe { ::std::mem::transmute(data) };
+            let data: u32 = unsafe { ::core::mem::transmute(data) };
             data as u64
         });
         __bindgen_bitfield_unit
@@ -1313,12 +1313,12 @@ pub union ACMP_INSTRUCTION {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of ACMP_INSTRUCTION"][::std::mem::size_of::<ACMP_INSTRUCTION>() - 16usize];
-    ["Alignment of ACMP_INSTRUCTION"][::std::mem::align_of::<ACMP_INSTRUCTION>() - 4usize];
+    ["Size of ACMP_INSTRUCTION"][::core::mem::size_of::<ACMP_INSTRUCTION>() - 16usize];
+    ["Alignment of ACMP_INSTRUCTION"][::core::mem::align_of::<ACMP_INSTRUCTION>() - 4usize];
     ["Offset of field: ACMP_INSTRUCTION::acmp"]
-        [::std::mem::offset_of!(ACMP_INSTRUCTION, acmp) - 0usize];
+        [::core::mem::offset_of!(ACMP_INSTRUCTION, acmp) - 0usize];
     ["Offset of field: ACMP_INSTRUCTION::memory"]
-        [::std::mem::offset_of!(ACMP_INSTRUCTION, memory) - 0usize];
+        [::core::mem::offset_of!(ACMP_INSTRUCTION, memory) - 0usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -1328,20 +1328,20 @@ pub struct ecmp_format {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of ecmp_format"][::std::mem::size_of::<ecmp_format>() - 12usize];
-    ["Alignment of ecmp_format"][::std::mem::align_of::<ecmp_format>() - 4usize];
+    ["Size of ecmp_format"][::core::mem::size_of::<ecmp_format>() - 12usize];
+    ["Alignment of ecmp_format"][::core::mem::align_of::<ecmp_format>() - 4usize];
 };
 impl ecmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn angle_compare(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<7usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<7usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_angle_compare(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<7usize, 1u8>(val as u64)
         }
     }
@@ -1349,20 +1349,20 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn angle_compare_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<7usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                7usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_angle_compare_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<7usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1370,13 +1370,13 @@ impl ecmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn hr_lr(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<8usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<8usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_hr_lr(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<8usize, 1u8>(val as u64)
         }
     }
@@ -1384,20 +1384,20 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn hr_lr_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<8usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                8usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_hr_lr_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<8usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1405,13 +1405,13 @@ impl ecmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn op_code(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_op_code(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<9usize, 4u8>(val as u64)
         }
     }
@@ -1419,20 +1419,20 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn op_code_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<9usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                9usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_op_code_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<9usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1440,13 +1440,13 @@ impl ecmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn next_program_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_next_program_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<13usize, 9u8>(val as u64)
         }
     }
@@ -1454,10 +1454,10 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn next_program_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 13usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -1465,9 +1465,9 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_next_program_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<13usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1475,13 +1475,13 @@ impl ecmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn brk(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_brk(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -1489,10 +1489,10 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn brk_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 22usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -1500,9 +1500,9 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_brk_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1510,13 +1510,13 @@ impl ecmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn reqnum(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<23usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<23usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_reqnum(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<23usize, 3u8>(val as u64)
         }
     }
@@ -1524,10 +1524,10 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn reqnum_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 23usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -1535,9 +1535,9 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_reqnum_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<23usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1545,13 +1545,13 @@ impl ecmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn interrupt_enable(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<32usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<32usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_interrupt_enable(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<32usize, 1u8>(val as u64)
         }
     }
@@ -1559,10 +1559,10 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn interrupt_enable_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 32usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -1570,9 +1570,9 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_interrupt_enable_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<32usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1580,13 +1580,13 @@ impl ecmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn ab_register_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<33usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<33usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_ab_register_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<33usize, 1u8>(val as u64)
         }
     }
@@ -1594,10 +1594,10 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn ab_register_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 33usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -1605,9 +1605,9 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_ab_register_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<33usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1615,13 +1615,13 @@ impl ecmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn t_register_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<34usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<34usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_t_register_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<34usize, 1u8>(val as u64)
         }
     }
@@ -1629,10 +1629,10 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn t_register_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 34usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -1640,9 +1640,9 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_t_register_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<34usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1650,13 +1650,13 @@ impl ecmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn opposite_action(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<35usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<35usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_opposite_action(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<35usize, 1u8>(val as u64)
         }
     }
@@ -1664,10 +1664,10 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn opposite_action_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 35usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -1675,9 +1675,9 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_opposite_action_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<35usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1685,13 +1685,13 @@ impl ecmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn pin_action(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<36usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<36usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_pin_action(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<36usize, 1u8>(val as u64)
         }
     }
@@ -1699,10 +1699,10 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn pin_action_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 36usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -1710,9 +1710,9 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_pin_action_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<36usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1720,13 +1720,13 @@ impl ecmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn sub_opcode(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<37usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<37usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_sub_opcode(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<37usize, 2u8>(val as u64)
         }
     }
@@ -1734,10 +1734,10 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn sub_opcode_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 37usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -1745,9 +1745,9 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_sub_opcode_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<37usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1755,13 +1755,13 @@ impl ecmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn pin_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_pin_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<40usize, 5u8>(val as u64)
         }
     }
@@ -1769,10 +1769,10 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn pin_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 40usize,
                 5u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -1780,9 +1780,9 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_pin_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<40usize, 5u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1790,13 +1790,13 @@ impl ecmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn cond_addr(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<45usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<45usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_cond_addr(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<45usize, 9u8>(val as u64)
         }
     }
@@ -1804,10 +1804,10 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn cond_addr_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 45usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -1815,9 +1815,9 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_cond_addr_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<45usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1825,13 +1825,13 @@ impl ecmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn en_pin_action(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<54usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<54usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_en_pin_action(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<54usize, 1u8>(val as u64)
         }
     }
@@ -1839,10 +1839,10 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn en_pin_action_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 54usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -1850,9 +1850,9 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_en_pin_action_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<54usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1860,13 +1860,13 @@ impl ecmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn auto_read_clear(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_auto_read_clear(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<58usize, 1u8>(val as u64)
         }
     }
@@ -1874,10 +1874,10 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn auto_read_clear_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 58usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -1885,9 +1885,9 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_auto_read_clear_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<58usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1895,13 +1895,13 @@ impl ecmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn request(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_request(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<59usize, 2u8>(val as u64)
         }
     }
@@ -1909,10 +1909,10 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn request_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 59usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -1920,9 +1920,9 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_request_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<59usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1930,13 +1930,13 @@ impl ecmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn hr_data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_hr_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<64usize, 7u8>(val as u64)
         }
     }
@@ -1944,10 +1944,10 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn hr_data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 64usize,
                 7u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -1955,9 +1955,9 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_hr_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<64usize, 7u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -1965,13 +1965,13 @@ impl ecmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<71usize, 25u8>(val as u64)
         }
     }
@@ -1979,10 +1979,10 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 71usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -1990,9 +1990,9 @@ impl ecmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<71usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2022,79 +2022,79 @@ impl ecmp_format {
     ) -> __BindgenBitfieldUnit<[u8; 12usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 12usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<7usize, 1u8>({
-            let angle_compare: u32 = unsafe { ::std::mem::transmute(angle_compare) };
+            let angle_compare: u32 = unsafe { ::core::mem::transmute(angle_compare) };
             angle_compare as u64
         });
         __bindgen_bitfield_unit.set_const::<8usize, 1u8>({
-            let hr_lr: u32 = unsafe { ::std::mem::transmute(hr_lr) };
+            let hr_lr: u32 = unsafe { ::core::mem::transmute(hr_lr) };
             hr_lr as u64
         });
         __bindgen_bitfield_unit.set_const::<9usize, 4u8>({
-            let op_code: u32 = unsafe { ::std::mem::transmute(op_code) };
+            let op_code: u32 = unsafe { ::core::mem::transmute(op_code) };
             op_code as u64
         });
         __bindgen_bitfield_unit.set_const::<13usize, 9u8>({
-            let next_program_address: u32 = unsafe { ::std::mem::transmute(next_program_address) };
+            let next_program_address: u32 = unsafe { ::core::mem::transmute(next_program_address) };
             next_program_address as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let brk: u32 = unsafe { ::std::mem::transmute(brk) };
+            let brk: u32 = unsafe { ::core::mem::transmute(brk) };
             brk as u64
         });
         __bindgen_bitfield_unit.set_const::<23usize, 3u8>({
-            let reqnum: u32 = unsafe { ::std::mem::transmute(reqnum) };
+            let reqnum: u32 = unsafe { ::core::mem::transmute(reqnum) };
             reqnum as u64
         });
         __bindgen_bitfield_unit.set_const::<32usize, 1u8>({
-            let interrupt_enable: u32 = unsafe { ::std::mem::transmute(interrupt_enable) };
+            let interrupt_enable: u32 = unsafe { ::core::mem::transmute(interrupt_enable) };
             interrupt_enable as u64
         });
         __bindgen_bitfield_unit.set_const::<33usize, 1u8>({
-            let ab_register_select: u32 = unsafe { ::std::mem::transmute(ab_register_select) };
+            let ab_register_select: u32 = unsafe { ::core::mem::transmute(ab_register_select) };
             ab_register_select as u64
         });
         __bindgen_bitfield_unit.set_const::<34usize, 1u8>({
-            let t_register_select: u32 = unsafe { ::std::mem::transmute(t_register_select) };
+            let t_register_select: u32 = unsafe { ::core::mem::transmute(t_register_select) };
             t_register_select as u64
         });
         __bindgen_bitfield_unit.set_const::<35usize, 1u8>({
-            let opposite_action: u32 = unsafe { ::std::mem::transmute(opposite_action) };
+            let opposite_action: u32 = unsafe { ::core::mem::transmute(opposite_action) };
             opposite_action as u64
         });
         __bindgen_bitfield_unit.set_const::<36usize, 1u8>({
-            let pin_action: u32 = unsafe { ::std::mem::transmute(pin_action) };
+            let pin_action: u32 = unsafe { ::core::mem::transmute(pin_action) };
             pin_action as u64
         });
         __bindgen_bitfield_unit.set_const::<37usize, 2u8>({
-            let sub_opcode: u32 = unsafe { ::std::mem::transmute(sub_opcode) };
+            let sub_opcode: u32 = unsafe { ::core::mem::transmute(sub_opcode) };
             sub_opcode as u64
         });
         __bindgen_bitfield_unit.set_const::<40usize, 5u8>({
-            let pin_select: u32 = unsafe { ::std::mem::transmute(pin_select) };
+            let pin_select: u32 = unsafe { ::core::mem::transmute(pin_select) };
             pin_select as u64
         });
         __bindgen_bitfield_unit.set_const::<45usize, 9u8>({
-            let cond_addr: u32 = unsafe { ::std::mem::transmute(cond_addr) };
+            let cond_addr: u32 = unsafe { ::core::mem::transmute(cond_addr) };
             cond_addr as u64
         });
         __bindgen_bitfield_unit.set_const::<54usize, 1u8>({
-            let en_pin_action: u32 = unsafe { ::std::mem::transmute(en_pin_action) };
+            let en_pin_action: u32 = unsafe { ::core::mem::transmute(en_pin_action) };
             en_pin_action as u64
         });
         __bindgen_bitfield_unit.set_const::<58usize, 1u8>({
-            let auto_read_clear: u32 = unsafe { ::std::mem::transmute(auto_read_clear) };
+            let auto_read_clear: u32 = unsafe { ::core::mem::transmute(auto_read_clear) };
             auto_read_clear as u64
         });
         __bindgen_bitfield_unit.set_const::<59usize, 2u8>({
-            let request: u32 = unsafe { ::std::mem::transmute(request) };
+            let request: u32 = unsafe { ::core::mem::transmute(request) };
             request as u64
         });
         __bindgen_bitfield_unit.set_const::<64usize, 7u8>({
-            let hr_data: u32 = unsafe { ::std::mem::transmute(hr_data) };
+            let hr_data: u32 = unsafe { ::core::mem::transmute(hr_data) };
             hr_data as u64
         });
         __bindgen_bitfield_unit.set_const::<71usize, 25u8>({
-            let data: u32 = unsafe { ::std::mem::transmute(data) };
+            let data: u32 = unsafe { ::core::mem::transmute(data) };
             data as u64
         });
         __bindgen_bitfield_unit
@@ -2109,12 +2109,12 @@ pub union ECMP_INSTRUCTION {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of ECMP_INSTRUCTION"][::std::mem::size_of::<ECMP_INSTRUCTION>() - 16usize];
-    ["Alignment of ECMP_INSTRUCTION"][::std::mem::align_of::<ECMP_INSTRUCTION>() - 4usize];
+    ["Size of ECMP_INSTRUCTION"][::core::mem::size_of::<ECMP_INSTRUCTION>() - 16usize];
+    ["Alignment of ECMP_INSTRUCTION"][::core::mem::align_of::<ECMP_INSTRUCTION>() - 4usize];
     ["Offset of field: ECMP_INSTRUCTION::ecmp"]
-        [::std::mem::offset_of!(ECMP_INSTRUCTION, ecmp) - 0usize];
+        [::core::mem::offset_of!(ECMP_INSTRUCTION, ecmp) - 0usize];
     ["Offset of field: ECMP_INSTRUCTION::memory"]
-        [::std::mem::offset_of!(ECMP_INSTRUCTION, memory) - 0usize];
+        [::core::mem::offset_of!(ECMP_INSTRUCTION, memory) - 0usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -2124,20 +2124,20 @@ pub struct scmp_format {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of scmp_format"][::std::mem::size_of::<scmp_format>() - 12usize];
-    ["Alignment of scmp_format"][::std::mem::align_of::<scmp_format>() - 4usize];
+    ["Size of scmp_format"][::core::mem::size_of::<scmp_format>() - 12usize];
+    ["Alignment of scmp_format"][::core::mem::align_of::<scmp_format>() - 4usize];
 };
 impl scmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn op_code(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_op_code(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<9usize, 4u8>(val as u64)
         }
     }
@@ -2145,20 +2145,20 @@ impl scmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn op_code_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<9usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                9usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_op_code_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<9usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2166,13 +2166,13 @@ impl scmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn next_program_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_next_program_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<13usize, 9u8>(val as u64)
         }
     }
@@ -2180,10 +2180,10 @@ impl scmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn next_program_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 13usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -2191,9 +2191,9 @@ impl scmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_next_program_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<13usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2201,13 +2201,13 @@ impl scmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn brk(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_brk(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -2215,10 +2215,10 @@ impl scmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn brk_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 22usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -2226,9 +2226,9 @@ impl scmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_brk_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2236,13 +2236,13 @@ impl scmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn reqnum(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<23usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<23usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_reqnum(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<23usize, 3u8>(val as u64)
         }
     }
@@ -2250,10 +2250,10 @@ impl scmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn reqnum_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 23usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -2261,9 +2261,9 @@ impl scmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_reqnum_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<23usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2271,13 +2271,13 @@ impl scmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn interrupt_enable(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<32usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<32usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_interrupt_enable(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<32usize, 1u8>(val as u64)
         }
     }
@@ -2285,10 +2285,10 @@ impl scmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn interrupt_enable_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 32usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -2296,9 +2296,9 @@ impl scmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_interrupt_enable_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<32usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2306,13 +2306,13 @@ impl scmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn restart_en(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<33usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<33usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_restart_en(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<33usize, 1u8>(val as u64)
         }
     }
@@ -2320,10 +2320,10 @@ impl scmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn restart_en_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 33usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -2331,9 +2331,9 @@ impl scmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_restart_en_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<33usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2341,13 +2341,13 @@ impl scmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn pin_action(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<36usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<36usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_pin_action(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<36usize, 1u8>(val as u64)
         }
     }
@@ -2355,10 +2355,10 @@ impl scmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn pin_action_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 36usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -2366,9 +2366,9 @@ impl scmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_pin_action_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<36usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2376,13 +2376,13 @@ impl scmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn compare_mode(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<37usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<37usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_compare_mode(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<37usize, 2u8>(val as u64)
         }
     }
@@ -2390,10 +2390,10 @@ impl scmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn compare_mode_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 37usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -2401,9 +2401,9 @@ impl scmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_compare_mode_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<37usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2411,13 +2411,13 @@ impl scmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn pin_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_pin_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<40usize, 5u8>(val as u64)
         }
     }
@@ -2425,10 +2425,10 @@ impl scmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn pin_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 40usize,
                 5u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -2436,9 +2436,9 @@ impl scmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_pin_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<40usize, 5u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2446,13 +2446,13 @@ impl scmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn cond_addr(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<45usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<45usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_cond_addr(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<45usize, 9u8>(val as u64)
         }
     }
@@ -2460,10 +2460,10 @@ impl scmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn cond_addr_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 45usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -2471,9 +2471,9 @@ impl scmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_cond_addr_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<45usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2481,13 +2481,13 @@ impl scmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn en_pin_action(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<54usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<54usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_en_pin_action(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<54usize, 1u8>(val as u64)
         }
     }
@@ -2495,10 +2495,10 @@ impl scmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn en_pin_action_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 54usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -2506,9 +2506,9 @@ impl scmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_en_pin_action_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<54usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2516,13 +2516,13 @@ impl scmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn coutprv(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<57usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<57usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_coutprv(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<57usize, 1u8>(val as u64)
         }
     }
@@ -2530,10 +2530,10 @@ impl scmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn coutprv_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 57usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -2541,9 +2541,9 @@ impl scmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_coutprv_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<57usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2551,13 +2551,13 @@ impl scmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn auto_read_clear(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_auto_read_clear(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<58usize, 1u8>(val as u64)
         }
     }
@@ -2565,10 +2565,10 @@ impl scmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn auto_read_clear_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 58usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -2576,9 +2576,9 @@ impl scmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_auto_read_clear_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<58usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2586,13 +2586,13 @@ impl scmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn request(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_request(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<59usize, 2u8>(val as u64)
         }
     }
@@ -2600,10 +2600,10 @@ impl scmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn request_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 59usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -2611,9 +2611,9 @@ impl scmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_request_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<59usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2621,13 +2621,13 @@ impl scmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<71usize, 25u8>(val as u64)
         }
     }
@@ -2635,10 +2635,10 @@ impl scmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 71usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -2646,9 +2646,9 @@ impl scmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<71usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2674,63 +2674,63 @@ impl scmp_format {
     ) -> __BindgenBitfieldUnit<[u8; 12usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 12usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<9usize, 4u8>({
-            let op_code: u32 = unsafe { ::std::mem::transmute(op_code) };
+            let op_code: u32 = unsafe { ::core::mem::transmute(op_code) };
             op_code as u64
         });
         __bindgen_bitfield_unit.set_const::<13usize, 9u8>({
-            let next_program_address: u32 = unsafe { ::std::mem::transmute(next_program_address) };
+            let next_program_address: u32 = unsafe { ::core::mem::transmute(next_program_address) };
             next_program_address as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let brk: u32 = unsafe { ::std::mem::transmute(brk) };
+            let brk: u32 = unsafe { ::core::mem::transmute(brk) };
             brk as u64
         });
         __bindgen_bitfield_unit.set_const::<23usize, 3u8>({
-            let reqnum: u32 = unsafe { ::std::mem::transmute(reqnum) };
+            let reqnum: u32 = unsafe { ::core::mem::transmute(reqnum) };
             reqnum as u64
         });
         __bindgen_bitfield_unit.set_const::<32usize, 1u8>({
-            let interrupt_enable: u32 = unsafe { ::std::mem::transmute(interrupt_enable) };
+            let interrupt_enable: u32 = unsafe { ::core::mem::transmute(interrupt_enable) };
             interrupt_enable as u64
         });
         __bindgen_bitfield_unit.set_const::<33usize, 1u8>({
-            let restart_en: u32 = unsafe { ::std::mem::transmute(restart_en) };
+            let restart_en: u32 = unsafe { ::core::mem::transmute(restart_en) };
             restart_en as u64
         });
         __bindgen_bitfield_unit.set_const::<36usize, 1u8>({
-            let pin_action: u32 = unsafe { ::std::mem::transmute(pin_action) };
+            let pin_action: u32 = unsafe { ::core::mem::transmute(pin_action) };
             pin_action as u64
         });
         __bindgen_bitfield_unit.set_const::<37usize, 2u8>({
-            let compare_mode: u32 = unsafe { ::std::mem::transmute(compare_mode) };
+            let compare_mode: u32 = unsafe { ::core::mem::transmute(compare_mode) };
             compare_mode as u64
         });
         __bindgen_bitfield_unit.set_const::<40usize, 5u8>({
-            let pin_select: u32 = unsafe { ::std::mem::transmute(pin_select) };
+            let pin_select: u32 = unsafe { ::core::mem::transmute(pin_select) };
             pin_select as u64
         });
         __bindgen_bitfield_unit.set_const::<45usize, 9u8>({
-            let cond_addr: u32 = unsafe { ::std::mem::transmute(cond_addr) };
+            let cond_addr: u32 = unsafe { ::core::mem::transmute(cond_addr) };
             cond_addr as u64
         });
         __bindgen_bitfield_unit.set_const::<54usize, 1u8>({
-            let en_pin_action: u32 = unsafe { ::std::mem::transmute(en_pin_action) };
+            let en_pin_action: u32 = unsafe { ::core::mem::transmute(en_pin_action) };
             en_pin_action as u64
         });
         __bindgen_bitfield_unit.set_const::<57usize, 1u8>({
-            let coutprv: u32 = unsafe { ::std::mem::transmute(coutprv) };
+            let coutprv: u32 = unsafe { ::core::mem::transmute(coutprv) };
             coutprv as u64
         });
         __bindgen_bitfield_unit.set_const::<58usize, 1u8>({
-            let auto_read_clear: u32 = unsafe { ::std::mem::transmute(auto_read_clear) };
+            let auto_read_clear: u32 = unsafe { ::core::mem::transmute(auto_read_clear) };
             auto_read_clear as u64
         });
         __bindgen_bitfield_unit.set_const::<59usize, 2u8>({
-            let request: u32 = unsafe { ::std::mem::transmute(request) };
+            let request: u32 = unsafe { ::core::mem::transmute(request) };
             request as u64
         });
         __bindgen_bitfield_unit.set_const::<71usize, 25u8>({
-            let data: u32 = unsafe { ::std::mem::transmute(data) };
+            let data: u32 = unsafe { ::core::mem::transmute(data) };
             data as u64
         });
         __bindgen_bitfield_unit
@@ -2745,12 +2745,12 @@ pub union SCMP_INSTRUCTION {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of SCMP_INSTRUCTION"][::std::mem::size_of::<SCMP_INSTRUCTION>() - 16usize];
-    ["Alignment of SCMP_INSTRUCTION"][::std::mem::align_of::<SCMP_INSTRUCTION>() - 4usize];
+    ["Size of SCMP_INSTRUCTION"][::core::mem::size_of::<SCMP_INSTRUCTION>() - 16usize];
+    ["Alignment of SCMP_INSTRUCTION"][::core::mem::align_of::<SCMP_INSTRUCTION>() - 4usize];
     ["Offset of field: SCMP_INSTRUCTION::scmp"]
-        [::std::mem::offset_of!(SCMP_INSTRUCTION, scmp) - 0usize];
+        [::core::mem::offset_of!(SCMP_INSTRUCTION, scmp) - 0usize];
     ["Offset of field: SCMP_INSTRUCTION::memory"]
-        [::std::mem::offset_of!(SCMP_INSTRUCTION, memory) - 0usize];
+        [::core::mem::offset_of!(SCMP_INSTRUCTION, memory) - 0usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -2760,20 +2760,20 @@ pub struct mcmp_format {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of mcmp_format"][::std::mem::size_of::<mcmp_format>() - 12usize];
-    ["Alignment of mcmp_format"][::std::mem::align_of::<mcmp_format>() - 4usize];
+    ["Size of mcmp_format"][::core::mem::size_of::<mcmp_format>() - 12usize];
+    ["Alignment of mcmp_format"][::core::mem::align_of::<mcmp_format>() - 4usize];
 };
 impl mcmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn save_subtract(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<5usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<5usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_save_subtract(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<5usize, 1u8>(val as u64)
         }
     }
@@ -2781,20 +2781,20 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn save_subtract_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<5usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                5usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_save_subtract_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<5usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2802,13 +2802,13 @@ impl mcmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn angle_compare(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<7usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<7usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_angle_compare(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<7usize, 1u8>(val as u64)
         }
     }
@@ -2816,20 +2816,20 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn angle_compare_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<7usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                7usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_angle_compare_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<7usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2837,13 +2837,13 @@ impl mcmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn hr_lr(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<8usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<8usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_hr_lr(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<8usize, 1u8>(val as u64)
         }
     }
@@ -2851,20 +2851,20 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn hr_lr_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<8usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                8usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_hr_lr_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<8usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2872,13 +2872,13 @@ impl mcmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn op_code(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_op_code(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<9usize, 4u8>(val as u64)
         }
     }
@@ -2886,20 +2886,20 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn op_code_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<9usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                9usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_op_code_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<9usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2907,13 +2907,13 @@ impl mcmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn next_program_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_next_program_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<13usize, 9u8>(val as u64)
         }
     }
@@ -2921,10 +2921,10 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn next_program_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 13usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -2932,9 +2932,9 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_next_program_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<13usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2942,13 +2942,13 @@ impl mcmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn brk(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_brk(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -2956,10 +2956,10 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn brk_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 22usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -2967,9 +2967,9 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_brk_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -2977,13 +2977,13 @@ impl mcmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn reqnum(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<23usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<23usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_reqnum(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<23usize, 3u8>(val as u64)
         }
     }
@@ -2991,10 +2991,10 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn reqnum_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 23usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -3002,9 +3002,9 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_reqnum_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<23usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3012,13 +3012,13 @@ impl mcmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn interrupt_enable(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<32usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<32usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_interrupt_enable(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<32usize, 1u8>(val as u64)
         }
     }
@@ -3026,10 +3026,10 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn interrupt_enable_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 32usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -3037,9 +3037,9 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_interrupt_enable_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<32usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3047,13 +3047,13 @@ impl mcmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn ab_register_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<33usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<33usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_ab_register_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<33usize, 1u8>(val as u64)
         }
     }
@@ -3061,10 +3061,10 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn ab_register_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 33usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -3072,9 +3072,9 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_ab_register_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<33usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3082,13 +3082,13 @@ impl mcmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn t_register_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<34usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<34usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_t_register_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<34usize, 1u8>(val as u64)
         }
     }
@@ -3096,10 +3096,10 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn t_register_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 34usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -3107,9 +3107,9 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_t_register_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<34usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3117,13 +3117,13 @@ impl mcmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn opposite_action(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<35usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<35usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_opposite_action(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<35usize, 1u8>(val as u64)
         }
     }
@@ -3131,10 +3131,10 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn opposite_action_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 35usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -3142,9 +3142,9 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_opposite_action_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<35usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3152,13 +3152,13 @@ impl mcmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn pin_action(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<36usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<36usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_pin_action(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<36usize, 1u8>(val as u64)
         }
     }
@@ -3166,10 +3166,10 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn pin_action_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 36usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -3177,9 +3177,9 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_pin_action_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<36usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3187,13 +3187,13 @@ impl mcmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn order(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<37usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<37usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_order(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<37usize, 1u8>(val as u64)
         }
     }
@@ -3201,10 +3201,10 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn order_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 37usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -3212,9 +3212,9 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_order_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<37usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3222,13 +3222,13 @@ impl mcmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn sub_opcode(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<38usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<38usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_sub_opcode(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<38usize, 1u8>(val as u64)
         }
     }
@@ -3236,10 +3236,10 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn sub_opcode_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 38usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -3247,9 +3247,9 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_sub_opcode_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<38usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3257,13 +3257,13 @@ impl mcmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn pin_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_pin_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<40usize, 5u8>(val as u64)
         }
     }
@@ -3271,10 +3271,10 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn pin_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 40usize,
                 5u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -3282,9 +3282,9 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_pin_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<40usize, 5u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3292,13 +3292,13 @@ impl mcmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn cond_addr(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<45usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<45usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_cond_addr(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<45usize, 9u8>(val as u64)
         }
     }
@@ -3306,10 +3306,10 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn cond_addr_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 45usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -3317,9 +3317,9 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_cond_addr_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<45usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3327,13 +3327,13 @@ impl mcmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn en_pin_action(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<54usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<54usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_en_pin_action(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<54usize, 1u8>(val as u64)
         }
     }
@@ -3341,10 +3341,10 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn en_pin_action_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 54usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -3352,9 +3352,9 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_en_pin_action_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<54usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3362,13 +3362,13 @@ impl mcmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn auto_read_clear(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_auto_read_clear(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<58usize, 1u8>(val as u64)
         }
     }
@@ -3376,10 +3376,10 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn auto_read_clear_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 58usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -3387,9 +3387,9 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_auto_read_clear_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<58usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3397,13 +3397,13 @@ impl mcmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn request(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_request(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<59usize, 2u8>(val as u64)
         }
     }
@@ -3411,10 +3411,10 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn request_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 59usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -3422,9 +3422,9 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_request_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<59usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3432,13 +3432,13 @@ impl mcmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn hr_data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_hr_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<64usize, 7u8>(val as u64)
         }
     }
@@ -3446,10 +3446,10 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn hr_data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 64usize,
                 7u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -3457,9 +3457,9 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_hr_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<64usize, 7u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3467,13 +3467,13 @@ impl mcmp_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<71usize, 25u8>(val as u64)
         }
     }
@@ -3481,10 +3481,10 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 71usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -3492,9 +3492,9 @@ impl mcmp_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<71usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3526,87 +3526,87 @@ impl mcmp_format {
     ) -> __BindgenBitfieldUnit<[u8; 12usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 12usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<5usize, 1u8>({
-            let save_subtract: u32 = unsafe { ::std::mem::transmute(save_subtract) };
+            let save_subtract: u32 = unsafe { ::core::mem::transmute(save_subtract) };
             save_subtract as u64
         });
         __bindgen_bitfield_unit.set_const::<7usize, 1u8>({
-            let angle_compare: u32 = unsafe { ::std::mem::transmute(angle_compare) };
+            let angle_compare: u32 = unsafe { ::core::mem::transmute(angle_compare) };
             angle_compare as u64
         });
         __bindgen_bitfield_unit.set_const::<8usize, 1u8>({
-            let hr_lr: u32 = unsafe { ::std::mem::transmute(hr_lr) };
+            let hr_lr: u32 = unsafe { ::core::mem::transmute(hr_lr) };
             hr_lr as u64
         });
         __bindgen_bitfield_unit.set_const::<9usize, 4u8>({
-            let op_code: u32 = unsafe { ::std::mem::transmute(op_code) };
+            let op_code: u32 = unsafe { ::core::mem::transmute(op_code) };
             op_code as u64
         });
         __bindgen_bitfield_unit.set_const::<13usize, 9u8>({
-            let next_program_address: u32 = unsafe { ::std::mem::transmute(next_program_address) };
+            let next_program_address: u32 = unsafe { ::core::mem::transmute(next_program_address) };
             next_program_address as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let brk: u32 = unsafe { ::std::mem::transmute(brk) };
+            let brk: u32 = unsafe { ::core::mem::transmute(brk) };
             brk as u64
         });
         __bindgen_bitfield_unit.set_const::<23usize, 3u8>({
-            let reqnum: u32 = unsafe { ::std::mem::transmute(reqnum) };
+            let reqnum: u32 = unsafe { ::core::mem::transmute(reqnum) };
             reqnum as u64
         });
         __bindgen_bitfield_unit.set_const::<32usize, 1u8>({
-            let interrupt_enable: u32 = unsafe { ::std::mem::transmute(interrupt_enable) };
+            let interrupt_enable: u32 = unsafe { ::core::mem::transmute(interrupt_enable) };
             interrupt_enable as u64
         });
         __bindgen_bitfield_unit.set_const::<33usize, 1u8>({
-            let ab_register_select: u32 = unsafe { ::std::mem::transmute(ab_register_select) };
+            let ab_register_select: u32 = unsafe { ::core::mem::transmute(ab_register_select) };
             ab_register_select as u64
         });
         __bindgen_bitfield_unit.set_const::<34usize, 1u8>({
-            let t_register_select: u32 = unsafe { ::std::mem::transmute(t_register_select) };
+            let t_register_select: u32 = unsafe { ::core::mem::transmute(t_register_select) };
             t_register_select as u64
         });
         __bindgen_bitfield_unit.set_const::<35usize, 1u8>({
-            let opposite_action: u32 = unsafe { ::std::mem::transmute(opposite_action) };
+            let opposite_action: u32 = unsafe { ::core::mem::transmute(opposite_action) };
             opposite_action as u64
         });
         __bindgen_bitfield_unit.set_const::<36usize, 1u8>({
-            let pin_action: u32 = unsafe { ::std::mem::transmute(pin_action) };
+            let pin_action: u32 = unsafe { ::core::mem::transmute(pin_action) };
             pin_action as u64
         });
         __bindgen_bitfield_unit.set_const::<37usize, 1u8>({
-            let order: u32 = unsafe { ::std::mem::transmute(order) };
+            let order: u32 = unsafe { ::core::mem::transmute(order) };
             order as u64
         });
         __bindgen_bitfield_unit.set_const::<38usize, 1u8>({
-            let sub_opcode: u32 = unsafe { ::std::mem::transmute(sub_opcode) };
+            let sub_opcode: u32 = unsafe { ::core::mem::transmute(sub_opcode) };
             sub_opcode as u64
         });
         __bindgen_bitfield_unit.set_const::<40usize, 5u8>({
-            let pin_select: u32 = unsafe { ::std::mem::transmute(pin_select) };
+            let pin_select: u32 = unsafe { ::core::mem::transmute(pin_select) };
             pin_select as u64
         });
         __bindgen_bitfield_unit.set_const::<45usize, 9u8>({
-            let cond_addr: u32 = unsafe { ::std::mem::transmute(cond_addr) };
+            let cond_addr: u32 = unsafe { ::core::mem::transmute(cond_addr) };
             cond_addr as u64
         });
         __bindgen_bitfield_unit.set_const::<54usize, 1u8>({
-            let en_pin_action: u32 = unsafe { ::std::mem::transmute(en_pin_action) };
+            let en_pin_action: u32 = unsafe { ::core::mem::transmute(en_pin_action) };
             en_pin_action as u64
         });
         __bindgen_bitfield_unit.set_const::<58usize, 1u8>({
-            let auto_read_clear: u32 = unsafe { ::std::mem::transmute(auto_read_clear) };
+            let auto_read_clear: u32 = unsafe { ::core::mem::transmute(auto_read_clear) };
             auto_read_clear as u64
         });
         __bindgen_bitfield_unit.set_const::<59usize, 2u8>({
-            let request: u32 = unsafe { ::std::mem::transmute(request) };
+            let request: u32 = unsafe { ::core::mem::transmute(request) };
             request as u64
         });
         __bindgen_bitfield_unit.set_const::<64usize, 7u8>({
-            let hr_data: u32 = unsafe { ::std::mem::transmute(hr_data) };
+            let hr_data: u32 = unsafe { ::core::mem::transmute(hr_data) };
             hr_data as u64
         });
         __bindgen_bitfield_unit.set_const::<71usize, 25u8>({
-            let data: u32 = unsafe { ::std::mem::transmute(data) };
+            let data: u32 = unsafe { ::core::mem::transmute(data) };
             data as u64
         });
         __bindgen_bitfield_unit
@@ -3621,12 +3621,12 @@ pub union MCMP_INSTRUCTION {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of MCMP_INSTRUCTION"][::std::mem::size_of::<MCMP_INSTRUCTION>() - 16usize];
-    ["Alignment of MCMP_INSTRUCTION"][::std::mem::align_of::<MCMP_INSTRUCTION>() - 4usize];
+    ["Size of MCMP_INSTRUCTION"][::core::mem::size_of::<MCMP_INSTRUCTION>() - 16usize];
+    ["Alignment of MCMP_INSTRUCTION"][::core::mem::align_of::<MCMP_INSTRUCTION>() - 4usize];
     ["Offset of field: MCMP_INSTRUCTION::mcmp"]
-        [::std::mem::offset_of!(MCMP_INSTRUCTION, mcmp) - 0usize];
+        [::core::mem::offset_of!(MCMP_INSTRUCTION, mcmp) - 0usize];
     ["Offset of field: MCMP_INSTRUCTION::memory"]
-        [::std::mem::offset_of!(MCMP_INSTRUCTION, memory) - 0usize];
+        [::core::mem::offset_of!(MCMP_INSTRUCTION, memory) - 0usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -3636,20 +3636,20 @@ pub struct mov64_format {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of mov64_format"][::std::mem::size_of::<mov64_format>() - 12usize];
-    ["Alignment of mov64_format"][::std::mem::align_of::<mov64_format>() - 4usize];
+    ["Size of mov64_format"][::core::mem::size_of::<mov64_format>() - 12usize];
+    ["Alignment of mov64_format"][::core::mem::align_of::<mov64_format>() - 4usize];
 };
 impl mov64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn remote_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_remote_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 9u8>(val as u64)
         }
     }
@@ -3657,20 +3657,20 @@ impl mov64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn remote_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<0usize, 9u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                0usize,
+                9u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_remote_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<0usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3678,13 +3678,13 @@ impl mov64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn op_code(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_op_code(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<9usize, 4u8>(val as u64)
         }
     }
@@ -3692,20 +3692,20 @@ impl mov64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn op_code_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<9usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                9usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_op_code_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<9usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3713,13 +3713,13 @@ impl mov64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn next_program_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_next_program_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<13usize, 9u8>(val as u64)
         }
     }
@@ -3727,10 +3727,10 @@ impl mov64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn next_program_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 13usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -3738,9 +3738,9 @@ impl mov64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_next_program_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<13usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3748,13 +3748,13 @@ impl mov64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn brk(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_brk(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -3762,10 +3762,10 @@ impl mov64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn brk_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 22usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -3773,9 +3773,9 @@ impl mov64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_brk_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3783,13 +3783,13 @@ impl mov64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn interrupt_enable(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<32usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<32usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_interrupt_enable(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<32usize, 1u8>(val as u64)
         }
     }
@@ -3797,10 +3797,10 @@ impl mov64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn interrupt_enable_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 32usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -3808,9 +3808,9 @@ impl mov64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_interrupt_enable_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<32usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3818,13 +3818,13 @@ impl mov64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn ab_register_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<33usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<33usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_ab_register_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<33usize, 1u8>(val as u64)
         }
     }
@@ -3832,10 +3832,10 @@ impl mov64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn ab_register_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 33usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -3843,9 +3843,9 @@ impl mov64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_ab_register_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<33usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3853,13 +3853,13 @@ impl mov64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn t_register_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<34usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<34usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_t_register_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<34usize, 1u8>(val as u64)
         }
     }
@@ -3867,10 +3867,10 @@ impl mov64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn t_register_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 34usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -3878,9 +3878,9 @@ impl mov64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_t_register_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<34usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3888,13 +3888,13 @@ impl mov64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn opposite_action(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<35usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<35usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_opposite_action(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<35usize, 1u8>(val as u64)
         }
     }
@@ -3902,10 +3902,10 @@ impl mov64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn opposite_action_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 35usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -3913,9 +3913,9 @@ impl mov64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_opposite_action_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<35usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3923,13 +3923,13 @@ impl mov64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn pin_action(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<36usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<36usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_pin_action(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<36usize, 1u8>(val as u64)
         }
     }
@@ -3937,10 +3937,10 @@ impl mov64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn pin_action_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 36usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -3948,9 +3948,9 @@ impl mov64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_pin_action_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<36usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3958,13 +3958,13 @@ impl mov64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn compare_mode(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<37usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<37usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_compare_mode(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<37usize, 2u8>(val as u64)
         }
     }
@@ -3972,10 +3972,10 @@ impl mov64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn compare_mode_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 37usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -3983,9 +3983,9 @@ impl mov64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_compare_mode_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<37usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -3993,13 +3993,13 @@ impl mov64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn pin_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_pin_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<40usize, 5u8>(val as u64)
         }
     }
@@ -4007,10 +4007,10 @@ impl mov64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn pin_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 40usize,
                 5u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -4018,9 +4018,9 @@ impl mov64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_pin_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<40usize, 5u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4028,13 +4028,13 @@ impl mov64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn cond_addr(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<45usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<45usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_cond_addr(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<45usize, 9u8>(val as u64)
         }
     }
@@ -4042,10 +4042,10 @@ impl mov64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn cond_addr_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 45usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -4053,9 +4053,9 @@ impl mov64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_cond_addr_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<45usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4063,13 +4063,13 @@ impl mov64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn en_pin_action(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<54usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<54usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_en_pin_action(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<54usize, 1u8>(val as u64)
         }
     }
@@ -4077,10 +4077,10 @@ impl mov64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn en_pin_action_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 54usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -4088,9 +4088,9 @@ impl mov64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_en_pin_action_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<54usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4098,13 +4098,13 @@ impl mov64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn auto_read_clear(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_auto_read_clear(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<58usize, 1u8>(val as u64)
         }
     }
@@ -4112,10 +4112,10 @@ impl mov64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn auto_read_clear_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 58usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -4123,9 +4123,9 @@ impl mov64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_auto_read_clear_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<58usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4133,13 +4133,13 @@ impl mov64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn request(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_request(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<59usize, 2u8>(val as u64)
         }
     }
@@ -4147,10 +4147,10 @@ impl mov64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn request_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 59usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -4158,9 +4158,9 @@ impl mov64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_request_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<59usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4168,13 +4168,13 @@ impl mov64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn hr_data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_hr_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<64usize, 7u8>(val as u64)
         }
     }
@@ -4182,10 +4182,10 @@ impl mov64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn hr_data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 64usize,
                 7u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -4193,9 +4193,9 @@ impl mov64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_hr_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<64usize, 7u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4203,13 +4203,13 @@ impl mov64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<71usize, 25u8>(val as u64)
         }
     }
@@ -4217,10 +4217,10 @@ impl mov64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 71usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -4228,9 +4228,9 @@ impl mov64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<71usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4258,71 +4258,71 @@ impl mov64_format {
     ) -> __BindgenBitfieldUnit<[u8; 12usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 12usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 9u8>({
-            let remote_address: u32 = unsafe { ::std::mem::transmute(remote_address) };
+            let remote_address: u32 = unsafe { ::core::mem::transmute(remote_address) };
             remote_address as u64
         });
         __bindgen_bitfield_unit.set_const::<9usize, 4u8>({
-            let op_code: u32 = unsafe { ::std::mem::transmute(op_code) };
+            let op_code: u32 = unsafe { ::core::mem::transmute(op_code) };
             op_code as u64
         });
         __bindgen_bitfield_unit.set_const::<13usize, 9u8>({
-            let next_program_address: u32 = unsafe { ::std::mem::transmute(next_program_address) };
+            let next_program_address: u32 = unsafe { ::core::mem::transmute(next_program_address) };
             next_program_address as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let brk: u32 = unsafe { ::std::mem::transmute(brk) };
+            let brk: u32 = unsafe { ::core::mem::transmute(brk) };
             brk as u64
         });
         __bindgen_bitfield_unit.set_const::<32usize, 1u8>({
-            let interrupt_enable: u32 = unsafe { ::std::mem::transmute(interrupt_enable) };
+            let interrupt_enable: u32 = unsafe { ::core::mem::transmute(interrupt_enable) };
             interrupt_enable as u64
         });
         __bindgen_bitfield_unit.set_const::<33usize, 1u8>({
-            let ab_register_select: u32 = unsafe { ::std::mem::transmute(ab_register_select) };
+            let ab_register_select: u32 = unsafe { ::core::mem::transmute(ab_register_select) };
             ab_register_select as u64
         });
         __bindgen_bitfield_unit.set_const::<34usize, 1u8>({
-            let t_register_select: u32 = unsafe { ::std::mem::transmute(t_register_select) };
+            let t_register_select: u32 = unsafe { ::core::mem::transmute(t_register_select) };
             t_register_select as u64
         });
         __bindgen_bitfield_unit.set_const::<35usize, 1u8>({
-            let opposite_action: u32 = unsafe { ::std::mem::transmute(opposite_action) };
+            let opposite_action: u32 = unsafe { ::core::mem::transmute(opposite_action) };
             opposite_action as u64
         });
         __bindgen_bitfield_unit.set_const::<36usize, 1u8>({
-            let pin_action: u32 = unsafe { ::std::mem::transmute(pin_action) };
+            let pin_action: u32 = unsafe { ::core::mem::transmute(pin_action) };
             pin_action as u64
         });
         __bindgen_bitfield_unit.set_const::<37usize, 2u8>({
-            let compare_mode: u32 = unsafe { ::std::mem::transmute(compare_mode) };
+            let compare_mode: u32 = unsafe { ::core::mem::transmute(compare_mode) };
             compare_mode as u64
         });
         __bindgen_bitfield_unit.set_const::<40usize, 5u8>({
-            let pin_select: u32 = unsafe { ::std::mem::transmute(pin_select) };
+            let pin_select: u32 = unsafe { ::core::mem::transmute(pin_select) };
             pin_select as u64
         });
         __bindgen_bitfield_unit.set_const::<45usize, 9u8>({
-            let cond_addr: u32 = unsafe { ::std::mem::transmute(cond_addr) };
+            let cond_addr: u32 = unsafe { ::core::mem::transmute(cond_addr) };
             cond_addr as u64
         });
         __bindgen_bitfield_unit.set_const::<54usize, 1u8>({
-            let en_pin_action: u32 = unsafe { ::std::mem::transmute(en_pin_action) };
+            let en_pin_action: u32 = unsafe { ::core::mem::transmute(en_pin_action) };
             en_pin_action as u64
         });
         __bindgen_bitfield_unit.set_const::<58usize, 1u8>({
-            let auto_read_clear: u32 = unsafe { ::std::mem::transmute(auto_read_clear) };
+            let auto_read_clear: u32 = unsafe { ::core::mem::transmute(auto_read_clear) };
             auto_read_clear as u64
         });
         __bindgen_bitfield_unit.set_const::<59usize, 2u8>({
-            let request: u32 = unsafe { ::std::mem::transmute(request) };
+            let request: u32 = unsafe { ::core::mem::transmute(request) };
             request as u64
         });
         __bindgen_bitfield_unit.set_const::<64usize, 7u8>({
-            let hr_data: u32 = unsafe { ::std::mem::transmute(hr_data) };
+            let hr_data: u32 = unsafe { ::core::mem::transmute(hr_data) };
             hr_data as u64
         });
         __bindgen_bitfield_unit.set_const::<71usize, 25u8>({
-            let data: u32 = unsafe { ::std::mem::transmute(data) };
+            let data: u32 = unsafe { ::core::mem::transmute(data) };
             data as u64
         });
         __bindgen_bitfield_unit
@@ -4337,12 +4337,12 @@ pub union MOV64_INSTRUCTION {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of MOV64_INSTRUCTION"][::std::mem::size_of::<MOV64_INSTRUCTION>() - 16usize];
-    ["Alignment of MOV64_INSTRUCTION"][::std::mem::align_of::<MOV64_INSTRUCTION>() - 4usize];
+    ["Size of MOV64_INSTRUCTION"][::core::mem::size_of::<MOV64_INSTRUCTION>() - 16usize];
+    ["Alignment of MOV64_INSTRUCTION"][::core::mem::align_of::<MOV64_INSTRUCTION>() - 4usize];
     ["Offset of field: MOV64_INSTRUCTION::mov64"]
-        [::std::mem::offset_of!(MOV64_INSTRUCTION, mov64) - 0usize];
+        [::core::mem::offset_of!(MOV64_INSTRUCTION, mov64) - 0usize];
     ["Offset of field: MOV64_INSTRUCTION::memory"]
-        [::std::mem::offset_of!(MOV64_INSTRUCTION, memory) - 0usize];
+        [::core::mem::offset_of!(MOV64_INSTRUCTION, memory) - 0usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -4352,20 +4352,20 @@ pub struct dadm64_format {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of dadm64_format"][::std::mem::size_of::<dadm64_format>() - 12usize];
-    ["Alignment of dadm64_format"][::std::mem::align_of::<dadm64_format>() - 4usize];
+    ["Size of dadm64_format"][::core::mem::size_of::<dadm64_format>() - 12usize];
+    ["Alignment of dadm64_format"][::core::mem::align_of::<dadm64_format>() - 4usize];
 };
 impl dadm64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn remote_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_remote_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 9u8>(val as u64)
         }
     }
@@ -4373,20 +4373,20 @@ impl dadm64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn remote_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<0usize, 9u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                0usize,
+                9u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_remote_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<0usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4394,13 +4394,13 @@ impl dadm64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn op_code(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_op_code(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<9usize, 4u8>(val as u64)
         }
     }
@@ -4408,20 +4408,20 @@ impl dadm64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn op_code_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<9usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                9usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_op_code_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<9usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4429,13 +4429,13 @@ impl dadm64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn next_program_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_next_program_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<13usize, 9u8>(val as u64)
         }
     }
@@ -4443,10 +4443,10 @@ impl dadm64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn next_program_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 13usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -4454,9 +4454,9 @@ impl dadm64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_next_program_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<13usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4464,13 +4464,13 @@ impl dadm64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn brk(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_brk(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -4478,10 +4478,10 @@ impl dadm64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn brk_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 22usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -4489,9 +4489,9 @@ impl dadm64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_brk_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4499,13 +4499,13 @@ impl dadm64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn interrupt_enable(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<32usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<32usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_interrupt_enable(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<32usize, 1u8>(val as u64)
         }
     }
@@ -4513,10 +4513,10 @@ impl dadm64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn interrupt_enable_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 32usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -4524,9 +4524,9 @@ impl dadm64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_interrupt_enable_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<32usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4534,13 +4534,13 @@ impl dadm64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn ab_register_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<33usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<33usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_ab_register_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<33usize, 1u8>(val as u64)
         }
     }
@@ -4548,10 +4548,10 @@ impl dadm64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn ab_register_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 33usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -4559,9 +4559,9 @@ impl dadm64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_ab_register_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<33usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4569,13 +4569,13 @@ impl dadm64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn t_register_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<34usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<34usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_t_register_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<34usize, 1u8>(val as u64)
         }
     }
@@ -4583,10 +4583,10 @@ impl dadm64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn t_register_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 34usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -4594,9 +4594,9 @@ impl dadm64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_t_register_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<34usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4604,13 +4604,13 @@ impl dadm64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn opposite_action(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<35usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<35usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_opposite_action(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<35usize, 1u8>(val as u64)
         }
     }
@@ -4618,10 +4618,10 @@ impl dadm64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn opposite_action_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 35usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -4629,9 +4629,9 @@ impl dadm64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_opposite_action_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<35usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4639,13 +4639,13 @@ impl dadm64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn pin_action(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<36usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<36usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_pin_action(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<36usize, 1u8>(val as u64)
         }
     }
@@ -4653,10 +4653,10 @@ impl dadm64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn pin_action_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 36usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -4664,9 +4664,9 @@ impl dadm64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_pin_action_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<36usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4674,13 +4674,13 @@ impl dadm64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn compare_mode(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<37usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<37usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_compare_mode(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<37usize, 2u8>(val as u64)
         }
     }
@@ -4688,10 +4688,10 @@ impl dadm64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn compare_mode_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 37usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -4699,9 +4699,9 @@ impl dadm64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_compare_mode_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<37usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4709,13 +4709,13 @@ impl dadm64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn pin_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_pin_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<40usize, 5u8>(val as u64)
         }
     }
@@ -4723,10 +4723,10 @@ impl dadm64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn pin_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 40usize,
                 5u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -4734,9 +4734,9 @@ impl dadm64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_pin_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<40usize, 5u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4744,13 +4744,13 @@ impl dadm64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn cond_addr(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<45usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<45usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_cond_addr(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<45usize, 9u8>(val as u64)
         }
     }
@@ -4758,10 +4758,10 @@ impl dadm64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn cond_addr_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 45usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -4769,9 +4769,9 @@ impl dadm64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_cond_addr_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<45usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4779,13 +4779,13 @@ impl dadm64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn en_pin_action(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<54usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<54usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_en_pin_action(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<54usize, 1u8>(val as u64)
         }
     }
@@ -4793,10 +4793,10 @@ impl dadm64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn en_pin_action_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 54usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -4804,9 +4804,9 @@ impl dadm64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_en_pin_action_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<54usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4814,13 +4814,13 @@ impl dadm64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn auto_read_clear(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_auto_read_clear(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<58usize, 1u8>(val as u64)
         }
     }
@@ -4828,10 +4828,10 @@ impl dadm64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn auto_read_clear_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 58usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -4839,9 +4839,9 @@ impl dadm64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_auto_read_clear_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<58usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4849,13 +4849,13 @@ impl dadm64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn request(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_request(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<59usize, 2u8>(val as u64)
         }
     }
@@ -4863,10 +4863,10 @@ impl dadm64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn request_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 59usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -4874,9 +4874,9 @@ impl dadm64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_request_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<59usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4884,13 +4884,13 @@ impl dadm64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn hr_data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_hr_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<64usize, 7u8>(val as u64)
         }
     }
@@ -4898,10 +4898,10 @@ impl dadm64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn hr_data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 64usize,
                 7u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -4909,9 +4909,9 @@ impl dadm64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_hr_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<64usize, 7u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4919,13 +4919,13 @@ impl dadm64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<71usize, 25u8>(val as u64)
         }
     }
@@ -4933,10 +4933,10 @@ impl dadm64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 71usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -4944,9 +4944,9 @@ impl dadm64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<71usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -4974,71 +4974,71 @@ impl dadm64_format {
     ) -> __BindgenBitfieldUnit<[u8; 12usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 12usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 9u8>({
-            let remote_address: u32 = unsafe { ::std::mem::transmute(remote_address) };
+            let remote_address: u32 = unsafe { ::core::mem::transmute(remote_address) };
             remote_address as u64
         });
         __bindgen_bitfield_unit.set_const::<9usize, 4u8>({
-            let op_code: u32 = unsafe { ::std::mem::transmute(op_code) };
+            let op_code: u32 = unsafe { ::core::mem::transmute(op_code) };
             op_code as u64
         });
         __bindgen_bitfield_unit.set_const::<13usize, 9u8>({
-            let next_program_address: u32 = unsafe { ::std::mem::transmute(next_program_address) };
+            let next_program_address: u32 = unsafe { ::core::mem::transmute(next_program_address) };
             next_program_address as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let brk: u32 = unsafe { ::std::mem::transmute(brk) };
+            let brk: u32 = unsafe { ::core::mem::transmute(brk) };
             brk as u64
         });
         __bindgen_bitfield_unit.set_const::<32usize, 1u8>({
-            let interrupt_enable: u32 = unsafe { ::std::mem::transmute(interrupt_enable) };
+            let interrupt_enable: u32 = unsafe { ::core::mem::transmute(interrupt_enable) };
             interrupt_enable as u64
         });
         __bindgen_bitfield_unit.set_const::<33usize, 1u8>({
-            let ab_register_select: u32 = unsafe { ::std::mem::transmute(ab_register_select) };
+            let ab_register_select: u32 = unsafe { ::core::mem::transmute(ab_register_select) };
             ab_register_select as u64
         });
         __bindgen_bitfield_unit.set_const::<34usize, 1u8>({
-            let t_register_select: u32 = unsafe { ::std::mem::transmute(t_register_select) };
+            let t_register_select: u32 = unsafe { ::core::mem::transmute(t_register_select) };
             t_register_select as u64
         });
         __bindgen_bitfield_unit.set_const::<35usize, 1u8>({
-            let opposite_action: u32 = unsafe { ::std::mem::transmute(opposite_action) };
+            let opposite_action: u32 = unsafe { ::core::mem::transmute(opposite_action) };
             opposite_action as u64
         });
         __bindgen_bitfield_unit.set_const::<36usize, 1u8>({
-            let pin_action: u32 = unsafe { ::std::mem::transmute(pin_action) };
+            let pin_action: u32 = unsafe { ::core::mem::transmute(pin_action) };
             pin_action as u64
         });
         __bindgen_bitfield_unit.set_const::<37usize, 2u8>({
-            let compare_mode: u32 = unsafe { ::std::mem::transmute(compare_mode) };
+            let compare_mode: u32 = unsafe { ::core::mem::transmute(compare_mode) };
             compare_mode as u64
         });
         __bindgen_bitfield_unit.set_const::<40usize, 5u8>({
-            let pin_select: u32 = unsafe { ::std::mem::transmute(pin_select) };
+            let pin_select: u32 = unsafe { ::core::mem::transmute(pin_select) };
             pin_select as u64
         });
         __bindgen_bitfield_unit.set_const::<45usize, 9u8>({
-            let cond_addr: u32 = unsafe { ::std::mem::transmute(cond_addr) };
+            let cond_addr: u32 = unsafe { ::core::mem::transmute(cond_addr) };
             cond_addr as u64
         });
         __bindgen_bitfield_unit.set_const::<54usize, 1u8>({
-            let en_pin_action: u32 = unsafe { ::std::mem::transmute(en_pin_action) };
+            let en_pin_action: u32 = unsafe { ::core::mem::transmute(en_pin_action) };
             en_pin_action as u64
         });
         __bindgen_bitfield_unit.set_const::<58usize, 1u8>({
-            let auto_read_clear: u32 = unsafe { ::std::mem::transmute(auto_read_clear) };
+            let auto_read_clear: u32 = unsafe { ::core::mem::transmute(auto_read_clear) };
             auto_read_clear as u64
         });
         __bindgen_bitfield_unit.set_const::<59usize, 2u8>({
-            let request: u32 = unsafe { ::std::mem::transmute(request) };
+            let request: u32 = unsafe { ::core::mem::transmute(request) };
             request as u64
         });
         __bindgen_bitfield_unit.set_const::<64usize, 7u8>({
-            let hr_data: u32 = unsafe { ::std::mem::transmute(hr_data) };
+            let hr_data: u32 = unsafe { ::core::mem::transmute(hr_data) };
             hr_data as u64
         });
         __bindgen_bitfield_unit.set_const::<71usize, 25u8>({
-            let data: u32 = unsafe { ::std::mem::transmute(data) };
+            let data: u32 = unsafe { ::core::mem::transmute(data) };
             data as u64
         });
         __bindgen_bitfield_unit
@@ -5053,12 +5053,12 @@ pub union DADM64_INSTRUCTION {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of DADM64_INSTRUCTION"][::std::mem::size_of::<DADM64_INSTRUCTION>() - 16usize];
-    ["Alignment of DADM64_INSTRUCTION"][::std::mem::align_of::<DADM64_INSTRUCTION>() - 4usize];
+    ["Size of DADM64_INSTRUCTION"][::core::mem::size_of::<DADM64_INSTRUCTION>() - 16usize];
+    ["Alignment of DADM64_INSTRUCTION"][::core::mem::align_of::<DADM64_INSTRUCTION>() - 4usize];
     ["Offset of field: DADM64_INSTRUCTION::dadm64"]
-        [::std::mem::offset_of!(DADM64_INSTRUCTION, dadm64) - 0usize];
+        [::core::mem::offset_of!(DADM64_INSTRUCTION, dadm64) - 0usize];
     ["Offset of field: DADM64_INSTRUCTION::memory"]
-        [::std::mem::offset_of!(DADM64_INSTRUCTION, memory) - 0usize];
+        [::core::mem::offset_of!(DADM64_INSTRUCTION, memory) - 0usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -5068,20 +5068,20 @@ pub struct RADM64_format {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of RADM64_format"][::std::mem::size_of::<RADM64_format>() - 12usize];
-    ["Alignment of RADM64_format"][::std::mem::align_of::<RADM64_format>() - 4usize];
+    ["Size of RADM64_format"][::core::mem::size_of::<RADM64_format>() - 12usize];
+    ["Alignment of RADM64_format"][::core::mem::align_of::<RADM64_format>() - 4usize];
 };
 impl RADM64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn remote_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_remote_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 9u8>(val as u64)
         }
     }
@@ -5089,20 +5089,20 @@ impl RADM64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn remote_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<0usize, 9u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                0usize,
+                9u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_remote_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<0usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5110,13 +5110,13 @@ impl RADM64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn op_code(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_op_code(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<9usize, 4u8>(val as u64)
         }
     }
@@ -5124,20 +5124,20 @@ impl RADM64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn op_code_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<9usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                9usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_op_code_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<9usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5145,13 +5145,13 @@ impl RADM64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn next_program_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_next_program_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<13usize, 9u8>(val as u64)
         }
     }
@@ -5159,10 +5159,10 @@ impl RADM64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn next_program_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 13usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -5170,9 +5170,9 @@ impl RADM64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_next_program_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<13usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5180,13 +5180,13 @@ impl RADM64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn brk(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_brk(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -5194,10 +5194,10 @@ impl RADM64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn brk_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 22usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -5205,9 +5205,9 @@ impl RADM64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_brk_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5215,13 +5215,13 @@ impl RADM64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn interrupt_enable(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<32usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<32usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_interrupt_enable(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<32usize, 1u8>(val as u64)
         }
     }
@@ -5229,10 +5229,10 @@ impl RADM64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn interrupt_enable_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 32usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -5240,9 +5240,9 @@ impl RADM64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_interrupt_enable_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<32usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5250,13 +5250,13 @@ impl RADM64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn ab_register_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<33usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<33usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_ab_register_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<33usize, 1u8>(val as u64)
         }
     }
@@ -5264,10 +5264,10 @@ impl RADM64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn ab_register_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 33usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -5275,9 +5275,9 @@ impl RADM64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_ab_register_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<33usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5285,13 +5285,13 @@ impl RADM64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn t_register_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<34usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<34usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_t_register_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<34usize, 1u8>(val as u64)
         }
     }
@@ -5299,10 +5299,10 @@ impl RADM64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn t_register_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 34usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -5310,9 +5310,9 @@ impl RADM64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_t_register_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<34usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5320,13 +5320,13 @@ impl RADM64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn opposite_action(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<35usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<35usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_opposite_action(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<35usize, 1u8>(val as u64)
         }
     }
@@ -5334,10 +5334,10 @@ impl RADM64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn opposite_action_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 35usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -5345,9 +5345,9 @@ impl RADM64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_opposite_action_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<35usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5355,13 +5355,13 @@ impl RADM64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn pin_action(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<36usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<36usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_pin_action(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<36usize, 1u8>(val as u64)
         }
     }
@@ -5369,10 +5369,10 @@ impl RADM64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn pin_action_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 36usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -5380,9 +5380,9 @@ impl RADM64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_pin_action_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<36usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5390,13 +5390,13 @@ impl RADM64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn compare_mode(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<37usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<37usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_compare_mode(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<37usize, 2u8>(val as u64)
         }
     }
@@ -5404,10 +5404,10 @@ impl RADM64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn compare_mode_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 37usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -5415,9 +5415,9 @@ impl RADM64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_compare_mode_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<37usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5425,13 +5425,13 @@ impl RADM64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn pin_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_pin_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<40usize, 5u8>(val as u64)
         }
     }
@@ -5439,10 +5439,10 @@ impl RADM64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn pin_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 40usize,
                 5u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -5450,9 +5450,9 @@ impl RADM64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_pin_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<40usize, 5u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5460,13 +5460,13 @@ impl RADM64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn cond_addr(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<45usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<45usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_cond_addr(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<45usize, 9u8>(val as u64)
         }
     }
@@ -5474,10 +5474,10 @@ impl RADM64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn cond_addr_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 45usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -5485,9 +5485,9 @@ impl RADM64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_cond_addr_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<45usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5495,13 +5495,13 @@ impl RADM64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn en_pin_action(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<54usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<54usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_en_pin_action(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<54usize, 1u8>(val as u64)
         }
     }
@@ -5509,10 +5509,10 @@ impl RADM64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn en_pin_action_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 54usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -5520,9 +5520,9 @@ impl RADM64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_en_pin_action_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<54usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5530,13 +5530,13 @@ impl RADM64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn auto_read_clear(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_auto_read_clear(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<58usize, 1u8>(val as u64)
         }
     }
@@ -5544,10 +5544,10 @@ impl RADM64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn auto_read_clear_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 58usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -5555,9 +5555,9 @@ impl RADM64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_auto_read_clear_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<58usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5565,13 +5565,13 @@ impl RADM64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn request(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_request(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<59usize, 2u8>(val as u64)
         }
     }
@@ -5579,10 +5579,10 @@ impl RADM64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn request_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 59usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -5590,9 +5590,9 @@ impl RADM64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_request_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<59usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5600,13 +5600,13 @@ impl RADM64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn hr_data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_hr_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<64usize, 7u8>(val as u64)
         }
     }
@@ -5614,10 +5614,10 @@ impl RADM64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn hr_data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 64usize,
                 7u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -5625,9 +5625,9 @@ impl RADM64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_hr_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<64usize, 7u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5635,13 +5635,13 @@ impl RADM64_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<71usize, 25u8>(val as u64)
         }
     }
@@ -5649,10 +5649,10 @@ impl RADM64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 71usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -5660,9 +5660,9 @@ impl RADM64_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<71usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5690,71 +5690,71 @@ impl RADM64_format {
     ) -> __BindgenBitfieldUnit<[u8; 12usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 12usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 9u8>({
-            let remote_address: u32 = unsafe { ::std::mem::transmute(remote_address) };
+            let remote_address: u32 = unsafe { ::core::mem::transmute(remote_address) };
             remote_address as u64
         });
         __bindgen_bitfield_unit.set_const::<9usize, 4u8>({
-            let op_code: u32 = unsafe { ::std::mem::transmute(op_code) };
+            let op_code: u32 = unsafe { ::core::mem::transmute(op_code) };
             op_code as u64
         });
         __bindgen_bitfield_unit.set_const::<13usize, 9u8>({
-            let next_program_address: u32 = unsafe { ::std::mem::transmute(next_program_address) };
+            let next_program_address: u32 = unsafe { ::core::mem::transmute(next_program_address) };
             next_program_address as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let brk: u32 = unsafe { ::std::mem::transmute(brk) };
+            let brk: u32 = unsafe { ::core::mem::transmute(brk) };
             brk as u64
         });
         __bindgen_bitfield_unit.set_const::<32usize, 1u8>({
-            let interrupt_enable: u32 = unsafe { ::std::mem::transmute(interrupt_enable) };
+            let interrupt_enable: u32 = unsafe { ::core::mem::transmute(interrupt_enable) };
             interrupt_enable as u64
         });
         __bindgen_bitfield_unit.set_const::<33usize, 1u8>({
-            let ab_register_select: u32 = unsafe { ::std::mem::transmute(ab_register_select) };
+            let ab_register_select: u32 = unsafe { ::core::mem::transmute(ab_register_select) };
             ab_register_select as u64
         });
         __bindgen_bitfield_unit.set_const::<34usize, 1u8>({
-            let t_register_select: u32 = unsafe { ::std::mem::transmute(t_register_select) };
+            let t_register_select: u32 = unsafe { ::core::mem::transmute(t_register_select) };
             t_register_select as u64
         });
         __bindgen_bitfield_unit.set_const::<35usize, 1u8>({
-            let opposite_action: u32 = unsafe { ::std::mem::transmute(opposite_action) };
+            let opposite_action: u32 = unsafe { ::core::mem::transmute(opposite_action) };
             opposite_action as u64
         });
         __bindgen_bitfield_unit.set_const::<36usize, 1u8>({
-            let pin_action: u32 = unsafe { ::std::mem::transmute(pin_action) };
+            let pin_action: u32 = unsafe { ::core::mem::transmute(pin_action) };
             pin_action as u64
         });
         __bindgen_bitfield_unit.set_const::<37usize, 2u8>({
-            let compare_mode: u32 = unsafe { ::std::mem::transmute(compare_mode) };
+            let compare_mode: u32 = unsafe { ::core::mem::transmute(compare_mode) };
             compare_mode as u64
         });
         __bindgen_bitfield_unit.set_const::<40usize, 5u8>({
-            let pin_select: u32 = unsafe { ::std::mem::transmute(pin_select) };
+            let pin_select: u32 = unsafe { ::core::mem::transmute(pin_select) };
             pin_select as u64
         });
         __bindgen_bitfield_unit.set_const::<45usize, 9u8>({
-            let cond_addr: u32 = unsafe { ::std::mem::transmute(cond_addr) };
+            let cond_addr: u32 = unsafe { ::core::mem::transmute(cond_addr) };
             cond_addr as u64
         });
         __bindgen_bitfield_unit.set_const::<54usize, 1u8>({
-            let en_pin_action: u32 = unsafe { ::std::mem::transmute(en_pin_action) };
+            let en_pin_action: u32 = unsafe { ::core::mem::transmute(en_pin_action) };
             en_pin_action as u64
         });
         __bindgen_bitfield_unit.set_const::<58usize, 1u8>({
-            let auto_read_clear: u32 = unsafe { ::std::mem::transmute(auto_read_clear) };
+            let auto_read_clear: u32 = unsafe { ::core::mem::transmute(auto_read_clear) };
             auto_read_clear as u64
         });
         __bindgen_bitfield_unit.set_const::<59usize, 2u8>({
-            let request: u32 = unsafe { ::std::mem::transmute(request) };
+            let request: u32 = unsafe { ::core::mem::transmute(request) };
             request as u64
         });
         __bindgen_bitfield_unit.set_const::<64usize, 7u8>({
-            let hr_data: u32 = unsafe { ::std::mem::transmute(hr_data) };
+            let hr_data: u32 = unsafe { ::core::mem::transmute(hr_data) };
             hr_data as u64
         });
         __bindgen_bitfield_unit.set_const::<71usize, 25u8>({
-            let data: u32 = unsafe { ::std::mem::transmute(data) };
+            let data: u32 = unsafe { ::core::mem::transmute(data) };
             data as u64
         });
         __bindgen_bitfield_unit
@@ -5769,12 +5769,12 @@ pub union RADM64_INSTRUCTION {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of RADM64_INSTRUCTION"][::std::mem::size_of::<RADM64_INSTRUCTION>() - 16usize];
-    ["Alignment of RADM64_INSTRUCTION"][::std::mem::align_of::<RADM64_INSTRUCTION>() - 4usize];
+    ["Size of RADM64_INSTRUCTION"][::core::mem::size_of::<RADM64_INSTRUCTION>() - 16usize];
+    ["Alignment of RADM64_INSTRUCTION"][::core::mem::align_of::<RADM64_INSTRUCTION>() - 4usize];
     ["Offset of field: RADM64_INSTRUCTION::radm64"]
-        [::std::mem::offset_of!(RADM64_INSTRUCTION, radm64) - 0usize];
+        [::core::mem::offset_of!(RADM64_INSTRUCTION, radm64) - 0usize];
     ["Offset of field: RADM64_INSTRUCTION::memory"]
-        [::std::mem::offset_of!(RADM64_INSTRUCTION, memory) - 0usize];
+        [::core::mem::offset_of!(RADM64_INSTRUCTION, memory) - 0usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -5784,20 +5784,20 @@ pub struct MOV32_format {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of MOV32_format"][::std::mem::size_of::<MOV32_format>() - 12usize];
-    ["Alignment of MOV32_format"][::std::mem::align_of::<MOV32_format>() - 4usize];
+    ["Size of MOV32_format"][::core::mem::size_of::<MOV32_format>() - 12usize];
+    ["Alignment of MOV32_format"][::core::mem::align_of::<MOV32_format>() - 4usize];
 };
 impl MOV32_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn remote_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_remote_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 9u8>(val as u64)
         }
     }
@@ -5805,20 +5805,20 @@ impl MOV32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn remote_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<0usize, 9u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                0usize,
+                9u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_remote_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<0usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5826,13 +5826,13 @@ impl MOV32_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn op_code(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_op_code(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<9usize, 4u8>(val as u64)
         }
     }
@@ -5840,20 +5840,20 @@ impl MOV32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn op_code_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<9usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                9usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_op_code_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<9usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5861,13 +5861,13 @@ impl MOV32_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn next_program_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_next_program_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<13usize, 9u8>(val as u64)
         }
     }
@@ -5875,10 +5875,10 @@ impl MOV32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn next_program_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 13usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -5886,9 +5886,9 @@ impl MOV32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_next_program_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<13usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5896,13 +5896,13 @@ impl MOV32_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn brk(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_brk(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -5910,10 +5910,10 @@ impl MOV32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn brk_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 22usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -5921,9 +5921,9 @@ impl MOV32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_brk_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5931,13 +5931,13 @@ impl MOV32_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn ab_register_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<33usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<33usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_ab_register_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<33usize, 1u8>(val as u64)
         }
     }
@@ -5945,10 +5945,10 @@ impl MOV32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn ab_register_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 33usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -5956,9 +5956,9 @@ impl MOV32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_ab_register_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<33usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -5966,13 +5966,13 @@ impl MOV32_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn t_register_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<34usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<34usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_t_register_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<34usize, 1u8>(val as u64)
         }
     }
@@ -5980,10 +5980,10 @@ impl MOV32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn t_register_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 34usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -5991,9 +5991,9 @@ impl MOV32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_t_register_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<34usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6001,13 +6001,13 @@ impl MOV32_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn move_type(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<35usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<35usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_move_type(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<35usize, 2u8>(val as u64)
         }
     }
@@ -6015,10 +6015,10 @@ impl MOV32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn move_type_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 35usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -6026,9 +6026,9 @@ impl MOV32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_move_type_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<35usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6036,13 +6036,13 @@ impl MOV32_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn sub_opcode(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<37usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<37usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_sub_opcode(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<37usize, 1u8>(val as u64)
         }
     }
@@ -6050,10 +6050,10 @@ impl MOV32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn sub_opcode_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 37usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -6061,9 +6061,9 @@ impl MOV32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_sub_opcode_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<37usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6071,13 +6071,13 @@ impl MOV32_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn init_flag(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<38usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<38usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_init_flag(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<38usize, 1u8>(val as u64)
         }
     }
@@ -6085,10 +6085,10 @@ impl MOV32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn init_flag_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 38usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -6096,9 +6096,9 @@ impl MOV32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_init_flag_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<38usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6106,13 +6106,13 @@ impl MOV32_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn z_flag(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<54usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<54usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_z_flag(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<54usize, 1u8>(val as u64)
         }
     }
@@ -6120,10 +6120,10 @@ impl MOV32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn z_flag_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 54usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -6131,9 +6131,9 @@ impl MOV32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_z_flag_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<54usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6141,13 +6141,13 @@ impl MOV32_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn auto_read_clear(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_auto_read_clear(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<58usize, 1u8>(val as u64)
         }
     }
@@ -6155,10 +6155,10 @@ impl MOV32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn auto_read_clear_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 58usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -6166,9 +6166,9 @@ impl MOV32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_auto_read_clear_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<58usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6176,13 +6176,13 @@ impl MOV32_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn hr_data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_hr_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<64usize, 7u8>(val as u64)
         }
     }
@@ -6190,10 +6190,10 @@ impl MOV32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn hr_data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 64usize,
                 7u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -6201,9 +6201,9 @@ impl MOV32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_hr_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<64usize, 7u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6211,13 +6211,13 @@ impl MOV32_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<71usize, 25u8>(val as u64)
         }
     }
@@ -6225,10 +6225,10 @@ impl MOV32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 71usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -6236,9 +6236,9 @@ impl MOV32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<71usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6262,55 +6262,55 @@ impl MOV32_format {
     ) -> __BindgenBitfieldUnit<[u8; 12usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 12usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 9u8>({
-            let remote_address: u32 = unsafe { ::std::mem::transmute(remote_address) };
+            let remote_address: u32 = unsafe { ::core::mem::transmute(remote_address) };
             remote_address as u64
         });
         __bindgen_bitfield_unit.set_const::<9usize, 4u8>({
-            let op_code: u32 = unsafe { ::std::mem::transmute(op_code) };
+            let op_code: u32 = unsafe { ::core::mem::transmute(op_code) };
             op_code as u64
         });
         __bindgen_bitfield_unit.set_const::<13usize, 9u8>({
-            let next_program_address: u32 = unsafe { ::std::mem::transmute(next_program_address) };
+            let next_program_address: u32 = unsafe { ::core::mem::transmute(next_program_address) };
             next_program_address as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let brk: u32 = unsafe { ::std::mem::transmute(brk) };
+            let brk: u32 = unsafe { ::core::mem::transmute(brk) };
             brk as u64
         });
         __bindgen_bitfield_unit.set_const::<33usize, 1u8>({
-            let ab_register_select: u32 = unsafe { ::std::mem::transmute(ab_register_select) };
+            let ab_register_select: u32 = unsafe { ::core::mem::transmute(ab_register_select) };
             ab_register_select as u64
         });
         __bindgen_bitfield_unit.set_const::<34usize, 1u8>({
-            let t_register_select: u32 = unsafe { ::std::mem::transmute(t_register_select) };
+            let t_register_select: u32 = unsafe { ::core::mem::transmute(t_register_select) };
             t_register_select as u64
         });
         __bindgen_bitfield_unit.set_const::<35usize, 2u8>({
-            let move_type: u32 = unsafe { ::std::mem::transmute(move_type) };
+            let move_type: u32 = unsafe { ::core::mem::transmute(move_type) };
             move_type as u64
         });
         __bindgen_bitfield_unit.set_const::<37usize, 1u8>({
-            let sub_opcode: u32 = unsafe { ::std::mem::transmute(sub_opcode) };
+            let sub_opcode: u32 = unsafe { ::core::mem::transmute(sub_opcode) };
             sub_opcode as u64
         });
         __bindgen_bitfield_unit.set_const::<38usize, 1u8>({
-            let init_flag: u32 = unsafe { ::std::mem::transmute(init_flag) };
+            let init_flag: u32 = unsafe { ::core::mem::transmute(init_flag) };
             init_flag as u64
         });
         __bindgen_bitfield_unit.set_const::<54usize, 1u8>({
-            let z_flag: u32 = unsafe { ::std::mem::transmute(z_flag) };
+            let z_flag: u32 = unsafe { ::core::mem::transmute(z_flag) };
             z_flag as u64
         });
         __bindgen_bitfield_unit.set_const::<58usize, 1u8>({
-            let auto_read_clear: u32 = unsafe { ::std::mem::transmute(auto_read_clear) };
+            let auto_read_clear: u32 = unsafe { ::core::mem::transmute(auto_read_clear) };
             auto_read_clear as u64
         });
         __bindgen_bitfield_unit.set_const::<64usize, 7u8>({
-            let hr_data: u32 = unsafe { ::std::mem::transmute(hr_data) };
+            let hr_data: u32 = unsafe { ::core::mem::transmute(hr_data) };
             hr_data as u64
         });
         __bindgen_bitfield_unit.set_const::<71usize, 25u8>({
-            let data: u32 = unsafe { ::std::mem::transmute(data) };
+            let data: u32 = unsafe { ::core::mem::transmute(data) };
             data as u64
         });
         __bindgen_bitfield_unit
@@ -6325,12 +6325,12 @@ pub union MOV32_INSTRUCTION {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of MOV32_INSTRUCTION"][::std::mem::size_of::<MOV32_INSTRUCTION>() - 16usize];
-    ["Alignment of MOV32_INSTRUCTION"][::std::mem::align_of::<MOV32_INSTRUCTION>() - 4usize];
+    ["Size of MOV32_INSTRUCTION"][::core::mem::size_of::<MOV32_INSTRUCTION>() - 16usize];
+    ["Alignment of MOV32_INSTRUCTION"][::core::mem::align_of::<MOV32_INSTRUCTION>() - 4usize];
     ["Offset of field: MOV32_INSTRUCTION::mov32"]
-        [::std::mem::offset_of!(MOV32_INSTRUCTION, mov32) - 0usize];
+        [::core::mem::offset_of!(MOV32_INSTRUCTION, mov32) - 0usize];
     ["Offset of field: MOV32_INSTRUCTION::memory"]
-        [::std::mem::offset_of!(MOV32_INSTRUCTION, memory) - 0usize];
+        [::core::mem::offset_of!(MOV32_INSTRUCTION, memory) - 0usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -6340,20 +6340,20 @@ pub struct ADM32_format {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of ADM32_format"][::std::mem::size_of::<ADM32_format>() - 12usize];
-    ["Alignment of ADM32_format"][::std::mem::align_of::<ADM32_format>() - 4usize];
+    ["Size of ADM32_format"][::core::mem::size_of::<ADM32_format>() - 12usize];
+    ["Alignment of ADM32_format"][::core::mem::align_of::<ADM32_format>() - 4usize];
 };
 impl ADM32_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn remote_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_remote_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 9u8>(val as u64)
         }
     }
@@ -6361,20 +6361,20 @@ impl ADM32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn remote_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<0usize, 9u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                0usize,
+                9u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_remote_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<0usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6382,13 +6382,13 @@ impl ADM32_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn op_code(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_op_code(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<9usize, 4u8>(val as u64)
         }
     }
@@ -6396,20 +6396,20 @@ impl ADM32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn op_code_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<9usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                9usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_op_code_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<9usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6417,13 +6417,13 @@ impl ADM32_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn next_program_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_next_program_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<13usize, 9u8>(val as u64)
         }
     }
@@ -6431,10 +6431,10 @@ impl ADM32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn next_program_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 13usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -6442,9 +6442,9 @@ impl ADM32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_next_program_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<13usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6452,13 +6452,13 @@ impl ADM32_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn brk(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_brk(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -6466,10 +6466,10 @@ impl ADM32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn brk_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 22usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -6477,9 +6477,9 @@ impl ADM32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_brk_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6487,13 +6487,13 @@ impl ADM32_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn ab_register_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<33usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<33usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_ab_register_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<33usize, 1u8>(val as u64)
         }
     }
@@ -6501,10 +6501,10 @@ impl ADM32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn ab_register_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 33usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -6512,9 +6512,9 @@ impl ADM32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_ab_register_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<33usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6522,13 +6522,13 @@ impl ADM32_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn t_register_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<34usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<34usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_t_register_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<34usize, 1u8>(val as u64)
         }
     }
@@ -6536,10 +6536,10 @@ impl ADM32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn t_register_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 34usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -6547,9 +6547,9 @@ impl ADM32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_t_register_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<34usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6557,13 +6557,13 @@ impl ADM32_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn move_type(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<35usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<35usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_move_type(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<35usize, 2u8>(val as u64)
         }
     }
@@ -6571,10 +6571,10 @@ impl ADM32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn move_type_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 35usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -6582,9 +6582,9 @@ impl ADM32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_move_type_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<35usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6592,13 +6592,13 @@ impl ADM32_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn sub_opcode(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<37usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<37usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_sub_opcode(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<37usize, 1u8>(val as u64)
         }
     }
@@ -6606,10 +6606,10 @@ impl ADM32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn sub_opcode_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 37usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -6617,9 +6617,9 @@ impl ADM32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_sub_opcode_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<37usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6627,13 +6627,13 @@ impl ADM32_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn init_flag(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<38usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<38usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_init_flag(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<38usize, 1u8>(val as u64)
         }
     }
@@ -6641,10 +6641,10 @@ impl ADM32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn init_flag_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 38usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -6652,9 +6652,9 @@ impl ADM32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_init_flag_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<38usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6662,13 +6662,13 @@ impl ADM32_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn auto_read_clear(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_auto_read_clear(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<58usize, 1u8>(val as u64)
         }
     }
@@ -6676,10 +6676,10 @@ impl ADM32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn auto_read_clear_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 58usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -6687,9 +6687,9 @@ impl ADM32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_auto_read_clear_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<58usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6697,13 +6697,13 @@ impl ADM32_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn hr_data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_hr_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<64usize, 7u8>(val as u64)
         }
     }
@@ -6711,10 +6711,10 @@ impl ADM32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn hr_data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 64usize,
                 7u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -6722,9 +6722,9 @@ impl ADM32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_hr_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<64usize, 7u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6732,13 +6732,13 @@ impl ADM32_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<71usize, 25u8>(val as u64)
         }
     }
@@ -6746,10 +6746,10 @@ impl ADM32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 71usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -6757,9 +6757,9 @@ impl ADM32_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<71usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6782,51 +6782,51 @@ impl ADM32_format {
     ) -> __BindgenBitfieldUnit<[u8; 12usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 12usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 9u8>({
-            let remote_address: u32 = unsafe { ::std::mem::transmute(remote_address) };
+            let remote_address: u32 = unsafe { ::core::mem::transmute(remote_address) };
             remote_address as u64
         });
         __bindgen_bitfield_unit.set_const::<9usize, 4u8>({
-            let op_code: u32 = unsafe { ::std::mem::transmute(op_code) };
+            let op_code: u32 = unsafe { ::core::mem::transmute(op_code) };
             op_code as u64
         });
         __bindgen_bitfield_unit.set_const::<13usize, 9u8>({
-            let next_program_address: u32 = unsafe { ::std::mem::transmute(next_program_address) };
+            let next_program_address: u32 = unsafe { ::core::mem::transmute(next_program_address) };
             next_program_address as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let brk: u32 = unsafe { ::std::mem::transmute(brk) };
+            let brk: u32 = unsafe { ::core::mem::transmute(brk) };
             brk as u64
         });
         __bindgen_bitfield_unit.set_const::<33usize, 1u8>({
-            let ab_register_select: u32 = unsafe { ::std::mem::transmute(ab_register_select) };
+            let ab_register_select: u32 = unsafe { ::core::mem::transmute(ab_register_select) };
             ab_register_select as u64
         });
         __bindgen_bitfield_unit.set_const::<34usize, 1u8>({
-            let t_register_select: u32 = unsafe { ::std::mem::transmute(t_register_select) };
+            let t_register_select: u32 = unsafe { ::core::mem::transmute(t_register_select) };
             t_register_select as u64
         });
         __bindgen_bitfield_unit.set_const::<35usize, 2u8>({
-            let move_type: u32 = unsafe { ::std::mem::transmute(move_type) };
+            let move_type: u32 = unsafe { ::core::mem::transmute(move_type) };
             move_type as u64
         });
         __bindgen_bitfield_unit.set_const::<37usize, 1u8>({
-            let sub_opcode: u32 = unsafe { ::std::mem::transmute(sub_opcode) };
+            let sub_opcode: u32 = unsafe { ::core::mem::transmute(sub_opcode) };
             sub_opcode as u64
         });
         __bindgen_bitfield_unit.set_const::<38usize, 1u8>({
-            let init_flag: u32 = unsafe { ::std::mem::transmute(init_flag) };
+            let init_flag: u32 = unsafe { ::core::mem::transmute(init_flag) };
             init_flag as u64
         });
         __bindgen_bitfield_unit.set_const::<58usize, 1u8>({
-            let auto_read_clear: u32 = unsafe { ::std::mem::transmute(auto_read_clear) };
+            let auto_read_clear: u32 = unsafe { ::core::mem::transmute(auto_read_clear) };
             auto_read_clear as u64
         });
         __bindgen_bitfield_unit.set_const::<64usize, 7u8>({
-            let hr_data: u32 = unsafe { ::std::mem::transmute(hr_data) };
+            let hr_data: u32 = unsafe { ::core::mem::transmute(hr_data) };
             hr_data as u64
         });
         __bindgen_bitfield_unit.set_const::<71usize, 25u8>({
-            let data: u32 = unsafe { ::std::mem::transmute(data) };
+            let data: u32 = unsafe { ::core::mem::transmute(data) };
             data as u64
         });
         __bindgen_bitfield_unit
@@ -6841,12 +6841,12 @@ pub union ADM32_INSTRUCTION {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of ADM32_INSTRUCTION"][::std::mem::size_of::<ADM32_INSTRUCTION>() - 16usize];
-    ["Alignment of ADM32_INSTRUCTION"][::std::mem::align_of::<ADM32_INSTRUCTION>() - 4usize];
+    ["Size of ADM32_INSTRUCTION"][::core::mem::size_of::<ADM32_INSTRUCTION>() - 16usize];
+    ["Alignment of ADM32_INSTRUCTION"][::core::mem::align_of::<ADM32_INSTRUCTION>() - 4usize];
     ["Offset of field: ADM32_INSTRUCTION::adm32"]
-        [::std::mem::offset_of!(ADM32_INSTRUCTION, adm32) - 0usize];
+        [::core::mem::offset_of!(ADM32_INSTRUCTION, adm32) - 0usize];
     ["Offset of field: ADM32_INSTRUCTION::memory"]
-        [::std::mem::offset_of!(ADM32_INSTRUCTION, memory) - 0usize];
+        [::core::mem::offset_of!(ADM32_INSTRUCTION, memory) - 0usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -6856,20 +6856,20 @@ pub struct ADCNST_format {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of ADCNST_format"][::std::mem::size_of::<ADCNST_format>() - 12usize];
-    ["Alignment of ADCNST_format"][::std::mem::align_of::<ADCNST_format>() - 4usize];
+    ["Size of ADCNST_format"][::core::mem::size_of::<ADCNST_format>() - 12usize];
+    ["Alignment of ADCNST_format"][::core::mem::align_of::<ADCNST_format>() - 4usize];
 };
 impl ADCNST_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn remote_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_remote_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 9u8>(val as u64)
         }
     }
@@ -6877,20 +6877,20 @@ impl ADCNST_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn remote_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<0usize, 9u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                0usize,
+                9u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_remote_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<0usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6898,13 +6898,13 @@ impl ADCNST_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn op_code(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_op_code(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<9usize, 4u8>(val as u64)
         }
     }
@@ -6912,20 +6912,20 @@ impl ADCNST_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn op_code_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<9usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                9usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_op_code_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<9usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6933,13 +6933,13 @@ impl ADCNST_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn next_program_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_next_program_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<13usize, 9u8>(val as u64)
         }
     }
@@ -6947,10 +6947,10 @@ impl ADCNST_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn next_program_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 13usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -6958,9 +6958,9 @@ impl ADCNST_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_next_program_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<13usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -6968,13 +6968,13 @@ impl ADCNST_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn brk(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_brk(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -6982,10 +6982,10 @@ impl ADCNST_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn brk_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 22usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -6993,9 +6993,9 @@ impl ADCNST_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_brk_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7003,13 +7003,13 @@ impl ADCNST_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn constant(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<32usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<32usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_constant(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<32usize, 25u8>(val as u64)
         }
     }
@@ -7017,10 +7017,10 @@ impl ADCNST_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn constant_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 32usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -7028,9 +7028,9 @@ impl ADCNST_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_constant_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<32usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7038,13 +7038,13 @@ impl ADCNST_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn hr_data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_hr_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<64usize, 7u8>(val as u64)
         }
     }
@@ -7052,10 +7052,10 @@ impl ADCNST_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn hr_data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 64usize,
                 7u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -7063,9 +7063,9 @@ impl ADCNST_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_hr_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<64usize, 7u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7073,13 +7073,13 @@ impl ADCNST_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<71usize, 25u8>(val as u64)
         }
     }
@@ -7087,10 +7087,10 @@ impl ADCNST_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 71usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -7098,9 +7098,9 @@ impl ADCNST_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<71usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7118,31 +7118,31 @@ impl ADCNST_format {
     ) -> __BindgenBitfieldUnit<[u8; 12usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 12usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 9u8>({
-            let remote_address: u32 = unsafe { ::std::mem::transmute(remote_address) };
+            let remote_address: u32 = unsafe { ::core::mem::transmute(remote_address) };
             remote_address as u64
         });
         __bindgen_bitfield_unit.set_const::<9usize, 4u8>({
-            let op_code: u32 = unsafe { ::std::mem::transmute(op_code) };
+            let op_code: u32 = unsafe { ::core::mem::transmute(op_code) };
             op_code as u64
         });
         __bindgen_bitfield_unit.set_const::<13usize, 9u8>({
-            let next_program_address: u32 = unsafe { ::std::mem::transmute(next_program_address) };
+            let next_program_address: u32 = unsafe { ::core::mem::transmute(next_program_address) };
             next_program_address as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let brk: u32 = unsafe { ::std::mem::transmute(brk) };
+            let brk: u32 = unsafe { ::core::mem::transmute(brk) };
             brk as u64
         });
         __bindgen_bitfield_unit.set_const::<32usize, 25u8>({
-            let constant: u32 = unsafe { ::std::mem::transmute(constant) };
+            let constant: u32 = unsafe { ::core::mem::transmute(constant) };
             constant as u64
         });
         __bindgen_bitfield_unit.set_const::<64usize, 7u8>({
-            let hr_data: u32 = unsafe { ::std::mem::transmute(hr_data) };
+            let hr_data: u32 = unsafe { ::core::mem::transmute(hr_data) };
             hr_data as u64
         });
         __bindgen_bitfield_unit.set_const::<71usize, 25u8>({
-            let data: u32 = unsafe { ::std::mem::transmute(data) };
+            let data: u32 = unsafe { ::core::mem::transmute(data) };
             data as u64
         });
         __bindgen_bitfield_unit
@@ -7157,12 +7157,12 @@ pub union ADCNST_INSTRUCTION {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of ADCNST_INSTRUCTION"][::std::mem::size_of::<ADCNST_INSTRUCTION>() - 16usize];
-    ["Alignment of ADCNST_INSTRUCTION"][::std::mem::align_of::<ADCNST_INSTRUCTION>() - 4usize];
+    ["Size of ADCNST_INSTRUCTION"][::core::mem::size_of::<ADCNST_INSTRUCTION>() - 16usize];
+    ["Alignment of ADCNST_INSTRUCTION"][::core::mem::align_of::<ADCNST_INSTRUCTION>() - 4usize];
     ["Offset of field: ADCNST_INSTRUCTION::adcnst"]
-        [::std::mem::offset_of!(ADCNST_INSTRUCTION, adcnst) - 0usize];
+        [::core::mem::offset_of!(ADCNST_INSTRUCTION, adcnst) - 0usize];
     ["Offset of field: ADCNST_INSTRUCTION::memory"]
-        [::std::mem::offset_of!(ADCNST_INSTRUCTION, memory) - 0usize];
+        [::core::mem::offset_of!(ADCNST_INSTRUCTION, memory) - 0usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -7172,20 +7172,20 @@ pub struct ADD_format {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of ADD_format"][::std::mem::size_of::<ADD_format>() - 12usize];
-    ["Alignment of ADD_format"][::std::mem::align_of::<ADD_format>() - 4usize];
+    ["Size of ADD_format"][::core::mem::size_of::<ADD_format>() - 12usize];
+    ["Alignment of ADD_format"][::core::mem::align_of::<ADD_format>() - 4usize];
 };
 impl ADD_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn remote_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_remote_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 9u8>(val as u64)
         }
     }
@@ -7193,20 +7193,20 @@ impl ADD_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn remote_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<0usize, 9u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                0usize,
+                9u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_remote_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<0usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7214,13 +7214,13 @@ impl ADD_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn op_code(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_op_code(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<9usize, 4u8>(val as u64)
         }
     }
@@ -7228,20 +7228,20 @@ impl ADD_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn op_code_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<9usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                9usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_op_code_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<9usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7249,13 +7249,13 @@ impl ADD_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn next_program_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_next_program_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<13usize, 9u8>(val as u64)
         }
     }
@@ -7263,10 +7263,10 @@ impl ADD_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn next_program_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 13usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -7274,9 +7274,9 @@ impl ADD_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_next_program_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<13usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7284,13 +7284,13 @@ impl ADD_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn brk(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_brk(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -7298,10 +7298,10 @@ impl ADD_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn brk_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 22usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -7309,9 +7309,9 @@ impl ADD_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_brk_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7319,13 +7319,13 @@ impl ADD_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn reg(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<33usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<33usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_reg(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<33usize, 2u8>(val as u64)
         }
     }
@@ -7333,10 +7333,10 @@ impl ADD_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn reg_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 33usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -7344,9 +7344,9 @@ impl ADD_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_reg_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<33usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7354,13 +7354,13 @@ impl ADD_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn rem_dest(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<35usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<35usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_rem_dest(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<35usize, 2u8>(val as u64)
         }
     }
@@ -7368,10 +7368,10 @@ impl ADD_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn rem_dest_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 35usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -7379,9 +7379,9 @@ impl ADD_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_rem_dest_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<35usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7389,13 +7389,13 @@ impl ADD_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn sub_opcode1(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<37usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<37usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_sub_opcode1(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<37usize, 1u8>(val as u64)
         }
     }
@@ -7403,10 +7403,10 @@ impl ADD_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn sub_opcode1_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 37usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -7414,9 +7414,9 @@ impl ADD_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_sub_opcode1_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<37usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7424,13 +7424,13 @@ impl ADD_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn init_flag(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<38usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<38usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_init_flag(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<38usize, 1u8>(val as u64)
         }
     }
@@ -7438,10 +7438,10 @@ impl ADD_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn init_flag_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 38usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -7449,9 +7449,9 @@ impl ADD_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_init_flag_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<38usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7459,13 +7459,13 @@ impl ADD_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn reg_ext(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<39usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<39usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_reg_ext(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<39usize, 1u8>(val as u64)
         }
     }
@@ -7473,10 +7473,10 @@ impl ADD_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn reg_ext_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 39usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -7484,9 +7484,9 @@ impl ADD_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_reg_ext_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<39usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7494,13 +7494,13 @@ impl ADD_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn shft_cnt(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_shft_cnt(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<40usize, 5u8>(val as u64)
         }
     }
@@ -7508,10 +7508,10 @@ impl ADD_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn shft_cnt_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 40usize,
                 5u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -7519,9 +7519,9 @@ impl ADD_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_shft_cnt_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<40usize, 5u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7529,13 +7529,13 @@ impl ADD_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn shft_mode(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<45usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<45usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_shft_mode(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<45usize, 3u8>(val as u64)
         }
     }
@@ -7543,10 +7543,10 @@ impl ADD_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn shft_mode_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 45usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -7554,9 +7554,9 @@ impl ADD_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_shft_mode_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<45usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7564,13 +7564,13 @@ impl ADD_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn src_2(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<48usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<48usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_src_2(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<48usize, 3u8>(val as u64)
         }
     }
@@ -7578,10 +7578,10 @@ impl ADD_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn src_2_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 48usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -7589,9 +7589,9 @@ impl ADD_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_src_2_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<48usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7599,13 +7599,13 @@ impl ADD_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn src_1(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<51usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<51usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_src_1(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<51usize, 4u8>(val as u64)
         }
     }
@@ -7613,10 +7613,10 @@ impl ADD_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn src_1_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 51usize,
                 4u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -7624,9 +7624,9 @@ impl ADD_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_src_1_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<51usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7634,13 +7634,13 @@ impl ADD_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn sub_opcode3(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<55usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<55usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_sub_opcode3(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<55usize, 3u8>(val as u64)
         }
     }
@@ -7648,10 +7648,10 @@ impl ADD_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn sub_opcode3_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 55usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -7659,9 +7659,9 @@ impl ADD_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_sub_opcode3_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<55usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7669,13 +7669,13 @@ impl ADD_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn control(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_control(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<58usize, 1u8>(val as u64)
         }
     }
@@ -7683,10 +7683,10 @@ impl ADD_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn control_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 58usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -7694,9 +7694,9 @@ impl ADD_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_control_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<58usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7704,13 +7704,13 @@ impl ADD_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn hr_data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_hr_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<64usize, 7u8>(val as u64)
         }
     }
@@ -7718,10 +7718,10 @@ impl ADD_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn hr_data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 64usize,
                 7u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -7729,9 +7729,9 @@ impl ADD_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_hr_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<64usize, 7u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7739,13 +7739,13 @@ impl ADD_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<71usize, 25u8>(val as u64)
         }
     }
@@ -7753,10 +7753,10 @@ impl ADD_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 71usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -7764,9 +7764,9 @@ impl ADD_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<71usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7794,71 +7794,71 @@ impl ADD_format {
     ) -> __BindgenBitfieldUnit<[u8; 12usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 12usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 9u8>({
-            let remote_address: u32 = unsafe { ::std::mem::transmute(remote_address) };
+            let remote_address: u32 = unsafe { ::core::mem::transmute(remote_address) };
             remote_address as u64
         });
         __bindgen_bitfield_unit.set_const::<9usize, 4u8>({
-            let op_code: u32 = unsafe { ::std::mem::transmute(op_code) };
+            let op_code: u32 = unsafe { ::core::mem::transmute(op_code) };
             op_code as u64
         });
         __bindgen_bitfield_unit.set_const::<13usize, 9u8>({
-            let next_program_address: u32 = unsafe { ::std::mem::transmute(next_program_address) };
+            let next_program_address: u32 = unsafe { ::core::mem::transmute(next_program_address) };
             next_program_address as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let brk: u32 = unsafe { ::std::mem::transmute(brk) };
+            let brk: u32 = unsafe { ::core::mem::transmute(brk) };
             brk as u64
         });
         __bindgen_bitfield_unit.set_const::<33usize, 2u8>({
-            let reg: u32 = unsafe { ::std::mem::transmute(reg) };
+            let reg: u32 = unsafe { ::core::mem::transmute(reg) };
             reg as u64
         });
         __bindgen_bitfield_unit.set_const::<35usize, 2u8>({
-            let rem_dest: u32 = unsafe { ::std::mem::transmute(rem_dest) };
+            let rem_dest: u32 = unsafe { ::core::mem::transmute(rem_dest) };
             rem_dest as u64
         });
         __bindgen_bitfield_unit.set_const::<37usize, 1u8>({
-            let sub_opcode1: u32 = unsafe { ::std::mem::transmute(sub_opcode1) };
+            let sub_opcode1: u32 = unsafe { ::core::mem::transmute(sub_opcode1) };
             sub_opcode1 as u64
         });
         __bindgen_bitfield_unit.set_const::<38usize, 1u8>({
-            let init_flag: u32 = unsafe { ::std::mem::transmute(init_flag) };
+            let init_flag: u32 = unsafe { ::core::mem::transmute(init_flag) };
             init_flag as u64
         });
         __bindgen_bitfield_unit.set_const::<39usize, 1u8>({
-            let reg_ext: u32 = unsafe { ::std::mem::transmute(reg_ext) };
+            let reg_ext: u32 = unsafe { ::core::mem::transmute(reg_ext) };
             reg_ext as u64
         });
         __bindgen_bitfield_unit.set_const::<40usize, 5u8>({
-            let shft_cnt: u32 = unsafe { ::std::mem::transmute(shft_cnt) };
+            let shft_cnt: u32 = unsafe { ::core::mem::transmute(shft_cnt) };
             shft_cnt as u64
         });
         __bindgen_bitfield_unit.set_const::<45usize, 3u8>({
-            let shft_mode: u32 = unsafe { ::std::mem::transmute(shft_mode) };
+            let shft_mode: u32 = unsafe { ::core::mem::transmute(shft_mode) };
             shft_mode as u64
         });
         __bindgen_bitfield_unit.set_const::<48usize, 3u8>({
-            let src_2: u32 = unsafe { ::std::mem::transmute(src_2) };
+            let src_2: u32 = unsafe { ::core::mem::transmute(src_2) };
             src_2 as u64
         });
         __bindgen_bitfield_unit.set_const::<51usize, 4u8>({
-            let src_1: u32 = unsafe { ::std::mem::transmute(src_1) };
+            let src_1: u32 = unsafe { ::core::mem::transmute(src_1) };
             src_1 as u64
         });
         __bindgen_bitfield_unit.set_const::<55usize, 3u8>({
-            let sub_opcode3: u32 = unsafe { ::std::mem::transmute(sub_opcode3) };
+            let sub_opcode3: u32 = unsafe { ::core::mem::transmute(sub_opcode3) };
             sub_opcode3 as u64
         });
         __bindgen_bitfield_unit.set_const::<58usize, 1u8>({
-            let control: u32 = unsafe { ::std::mem::transmute(control) };
+            let control: u32 = unsafe { ::core::mem::transmute(control) };
             control as u64
         });
         __bindgen_bitfield_unit.set_const::<64usize, 7u8>({
-            let hr_data: u32 = unsafe { ::std::mem::transmute(hr_data) };
+            let hr_data: u32 = unsafe { ::core::mem::transmute(hr_data) };
             hr_data as u64
         });
         __bindgen_bitfield_unit.set_const::<71usize, 25u8>({
-            let data: u32 = unsafe { ::std::mem::transmute(data) };
+            let data: u32 = unsafe { ::core::mem::transmute(data) };
             data as u64
         });
         __bindgen_bitfield_unit
@@ -7873,12 +7873,12 @@ pub union ADD_INSTRUCTION {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of ADD_INSTRUCTION"][::std::mem::size_of::<ADD_INSTRUCTION>() - 16usize];
-    ["Alignment of ADD_INSTRUCTION"][::std::mem::align_of::<ADD_INSTRUCTION>() - 4usize];
+    ["Size of ADD_INSTRUCTION"][::core::mem::size_of::<ADD_INSTRUCTION>() - 16usize];
+    ["Alignment of ADD_INSTRUCTION"][::core::mem::align_of::<ADD_INSTRUCTION>() - 4usize];
     ["Offset of field: ADD_INSTRUCTION::add"]
-        [::std::mem::offset_of!(ADD_INSTRUCTION, add) - 0usize];
+        [::core::mem::offset_of!(ADD_INSTRUCTION, add) - 0usize];
     ["Offset of field: ADD_INSTRUCTION::memory"]
-        [::std::mem::offset_of!(ADD_INSTRUCTION, memory) - 0usize];
+        [::core::mem::offset_of!(ADD_INSTRUCTION, memory) - 0usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -7888,20 +7888,20 @@ pub struct ADC_format {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of ADC_format"][::std::mem::size_of::<ADC_format>() - 12usize];
-    ["Alignment of ADC_format"][::std::mem::align_of::<ADC_format>() - 4usize];
+    ["Size of ADC_format"][::core::mem::size_of::<ADC_format>() - 12usize];
+    ["Alignment of ADC_format"][::core::mem::align_of::<ADC_format>() - 4usize];
 };
 impl ADC_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn remote_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_remote_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 9u8>(val as u64)
         }
     }
@@ -7909,20 +7909,20 @@ impl ADC_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn remote_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<0usize, 9u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                0usize,
+                9u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_remote_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<0usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7930,13 +7930,13 @@ impl ADC_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn op_code(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_op_code(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<9usize, 4u8>(val as u64)
         }
     }
@@ -7944,20 +7944,20 @@ impl ADC_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn op_code_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<9usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                9usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_op_code_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<9usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -7965,13 +7965,13 @@ impl ADC_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn next_program_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_next_program_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<13usize, 9u8>(val as u64)
         }
     }
@@ -7979,10 +7979,10 @@ impl ADC_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn next_program_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 13usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -7990,9 +7990,9 @@ impl ADC_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_next_program_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<13usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8000,13 +8000,13 @@ impl ADC_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn brk(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_brk(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -8014,10 +8014,10 @@ impl ADC_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn brk_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 22usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -8025,9 +8025,9 @@ impl ADC_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_brk_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8035,13 +8035,13 @@ impl ADC_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn reg(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<33usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<33usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_reg(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<33usize, 2u8>(val as u64)
         }
     }
@@ -8049,10 +8049,10 @@ impl ADC_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn reg_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 33usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -8060,9 +8060,9 @@ impl ADC_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_reg_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<33usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8070,13 +8070,13 @@ impl ADC_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn rem_dest(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<35usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<35usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_rem_dest(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<35usize, 2u8>(val as u64)
         }
     }
@@ -8084,10 +8084,10 @@ impl ADC_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn rem_dest_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 35usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -8095,9 +8095,9 @@ impl ADC_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_rem_dest_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<35usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8105,13 +8105,13 @@ impl ADC_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn sub_opcode1(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<37usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<37usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_sub_opcode1(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<37usize, 1u8>(val as u64)
         }
     }
@@ -8119,10 +8119,10 @@ impl ADC_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn sub_opcode1_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 37usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -8130,9 +8130,9 @@ impl ADC_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_sub_opcode1_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<37usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8140,13 +8140,13 @@ impl ADC_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn init_flag(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<38usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<38usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_init_flag(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<38usize, 1u8>(val as u64)
         }
     }
@@ -8154,10 +8154,10 @@ impl ADC_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn init_flag_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 38usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -8165,9 +8165,9 @@ impl ADC_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_init_flag_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<38usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8175,13 +8175,13 @@ impl ADC_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn reg_ext(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<39usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<39usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_reg_ext(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<39usize, 1u8>(val as u64)
         }
     }
@@ -8189,10 +8189,10 @@ impl ADC_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn reg_ext_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 39usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -8200,9 +8200,9 @@ impl ADC_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_reg_ext_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<39usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8210,13 +8210,13 @@ impl ADC_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn shft_cnt(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_shft_cnt(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<40usize, 5u8>(val as u64)
         }
     }
@@ -8224,10 +8224,10 @@ impl ADC_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn shft_cnt_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 40usize,
                 5u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -8235,9 +8235,9 @@ impl ADC_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_shft_cnt_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<40usize, 5u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8245,13 +8245,13 @@ impl ADC_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn shft_mode(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<45usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<45usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_shft_mode(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<45usize, 3u8>(val as u64)
         }
     }
@@ -8259,10 +8259,10 @@ impl ADC_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn shft_mode_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 45usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -8270,9 +8270,9 @@ impl ADC_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_shft_mode_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<45usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8280,13 +8280,13 @@ impl ADC_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn src_2(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<48usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<48usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_src_2(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<48usize, 3u8>(val as u64)
         }
     }
@@ -8294,10 +8294,10 @@ impl ADC_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn src_2_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 48usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -8305,9 +8305,9 @@ impl ADC_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_src_2_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<48usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8315,13 +8315,13 @@ impl ADC_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn src_1(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<51usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<51usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_src_1(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<51usize, 4u8>(val as u64)
         }
     }
@@ -8329,10 +8329,10 @@ impl ADC_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn src_1_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 51usize,
                 4u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -8340,9 +8340,9 @@ impl ADC_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_src_1_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<51usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8350,13 +8350,13 @@ impl ADC_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn sub_opcode3(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<55usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<55usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_sub_opcode3(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<55usize, 3u8>(val as u64)
         }
     }
@@ -8364,10 +8364,10 @@ impl ADC_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn sub_opcode3_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 55usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -8375,9 +8375,9 @@ impl ADC_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_sub_opcode3_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<55usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8385,13 +8385,13 @@ impl ADC_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn control(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_control(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<58usize, 1u8>(val as u64)
         }
     }
@@ -8399,10 +8399,10 @@ impl ADC_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn control_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 58usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -8410,9 +8410,9 @@ impl ADC_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_control_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<58usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8420,13 +8420,13 @@ impl ADC_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn hr_data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_hr_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<64usize, 7u8>(val as u64)
         }
     }
@@ -8434,10 +8434,10 @@ impl ADC_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn hr_data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 64usize,
                 7u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -8445,9 +8445,9 @@ impl ADC_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_hr_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<64usize, 7u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8455,13 +8455,13 @@ impl ADC_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<71usize, 25u8>(val as u64)
         }
     }
@@ -8469,10 +8469,10 @@ impl ADC_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 71usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -8480,9 +8480,9 @@ impl ADC_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<71usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8510,71 +8510,71 @@ impl ADC_format {
     ) -> __BindgenBitfieldUnit<[u8; 12usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 12usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 9u8>({
-            let remote_address: u32 = unsafe { ::std::mem::transmute(remote_address) };
+            let remote_address: u32 = unsafe { ::core::mem::transmute(remote_address) };
             remote_address as u64
         });
         __bindgen_bitfield_unit.set_const::<9usize, 4u8>({
-            let op_code: u32 = unsafe { ::std::mem::transmute(op_code) };
+            let op_code: u32 = unsafe { ::core::mem::transmute(op_code) };
             op_code as u64
         });
         __bindgen_bitfield_unit.set_const::<13usize, 9u8>({
-            let next_program_address: u32 = unsafe { ::std::mem::transmute(next_program_address) };
+            let next_program_address: u32 = unsafe { ::core::mem::transmute(next_program_address) };
             next_program_address as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let brk: u32 = unsafe { ::std::mem::transmute(brk) };
+            let brk: u32 = unsafe { ::core::mem::transmute(brk) };
             brk as u64
         });
         __bindgen_bitfield_unit.set_const::<33usize, 2u8>({
-            let reg: u32 = unsafe { ::std::mem::transmute(reg) };
+            let reg: u32 = unsafe { ::core::mem::transmute(reg) };
             reg as u64
         });
         __bindgen_bitfield_unit.set_const::<35usize, 2u8>({
-            let rem_dest: u32 = unsafe { ::std::mem::transmute(rem_dest) };
+            let rem_dest: u32 = unsafe { ::core::mem::transmute(rem_dest) };
             rem_dest as u64
         });
         __bindgen_bitfield_unit.set_const::<37usize, 1u8>({
-            let sub_opcode1: u32 = unsafe { ::std::mem::transmute(sub_opcode1) };
+            let sub_opcode1: u32 = unsafe { ::core::mem::transmute(sub_opcode1) };
             sub_opcode1 as u64
         });
         __bindgen_bitfield_unit.set_const::<38usize, 1u8>({
-            let init_flag: u32 = unsafe { ::std::mem::transmute(init_flag) };
+            let init_flag: u32 = unsafe { ::core::mem::transmute(init_flag) };
             init_flag as u64
         });
         __bindgen_bitfield_unit.set_const::<39usize, 1u8>({
-            let reg_ext: u32 = unsafe { ::std::mem::transmute(reg_ext) };
+            let reg_ext: u32 = unsafe { ::core::mem::transmute(reg_ext) };
             reg_ext as u64
         });
         __bindgen_bitfield_unit.set_const::<40usize, 5u8>({
-            let shft_cnt: u32 = unsafe { ::std::mem::transmute(shft_cnt) };
+            let shft_cnt: u32 = unsafe { ::core::mem::transmute(shft_cnt) };
             shft_cnt as u64
         });
         __bindgen_bitfield_unit.set_const::<45usize, 3u8>({
-            let shft_mode: u32 = unsafe { ::std::mem::transmute(shft_mode) };
+            let shft_mode: u32 = unsafe { ::core::mem::transmute(shft_mode) };
             shft_mode as u64
         });
         __bindgen_bitfield_unit.set_const::<48usize, 3u8>({
-            let src_2: u32 = unsafe { ::std::mem::transmute(src_2) };
+            let src_2: u32 = unsafe { ::core::mem::transmute(src_2) };
             src_2 as u64
         });
         __bindgen_bitfield_unit.set_const::<51usize, 4u8>({
-            let src_1: u32 = unsafe { ::std::mem::transmute(src_1) };
+            let src_1: u32 = unsafe { ::core::mem::transmute(src_1) };
             src_1 as u64
         });
         __bindgen_bitfield_unit.set_const::<55usize, 3u8>({
-            let sub_opcode3: u32 = unsafe { ::std::mem::transmute(sub_opcode3) };
+            let sub_opcode3: u32 = unsafe { ::core::mem::transmute(sub_opcode3) };
             sub_opcode3 as u64
         });
         __bindgen_bitfield_unit.set_const::<58usize, 1u8>({
-            let control: u32 = unsafe { ::std::mem::transmute(control) };
+            let control: u32 = unsafe { ::core::mem::transmute(control) };
             control as u64
         });
         __bindgen_bitfield_unit.set_const::<64usize, 7u8>({
-            let hr_data: u32 = unsafe { ::std::mem::transmute(hr_data) };
+            let hr_data: u32 = unsafe { ::core::mem::transmute(hr_data) };
             hr_data as u64
         });
         __bindgen_bitfield_unit.set_const::<71usize, 25u8>({
-            let data: u32 = unsafe { ::std::mem::transmute(data) };
+            let data: u32 = unsafe { ::core::mem::transmute(data) };
             data as u64
         });
         __bindgen_bitfield_unit
@@ -8589,12 +8589,12 @@ pub union ADC_INSTRUCTION {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of ADC_INSTRUCTION"][::std::mem::size_of::<ADC_INSTRUCTION>() - 16usize];
-    ["Alignment of ADC_INSTRUCTION"][::std::mem::align_of::<ADC_INSTRUCTION>() - 4usize];
+    ["Size of ADC_INSTRUCTION"][::core::mem::size_of::<ADC_INSTRUCTION>() - 16usize];
+    ["Alignment of ADC_INSTRUCTION"][::core::mem::align_of::<ADC_INSTRUCTION>() - 4usize];
     ["Offset of field: ADC_INSTRUCTION::adc"]
-        [::std::mem::offset_of!(ADC_INSTRUCTION, adc) - 0usize];
+        [::core::mem::offset_of!(ADC_INSTRUCTION, adc) - 0usize];
     ["Offset of field: ADC_INSTRUCTION::memory"]
-        [::std::mem::offset_of!(ADC_INSTRUCTION, memory) - 0usize];
+        [::core::mem::offset_of!(ADC_INSTRUCTION, memory) - 0usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -8604,20 +8604,20 @@ pub struct SUB_format {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of SUB_format"][::std::mem::size_of::<SUB_format>() - 12usize];
-    ["Alignment of SUB_format"][::std::mem::align_of::<SUB_format>() - 4usize];
+    ["Size of SUB_format"][::core::mem::size_of::<SUB_format>() - 12usize];
+    ["Alignment of SUB_format"][::core::mem::align_of::<SUB_format>() - 4usize];
 };
 impl SUB_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn remote_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_remote_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 9u8>(val as u64)
         }
     }
@@ -8625,20 +8625,20 @@ impl SUB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn remote_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<0usize, 9u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                0usize,
+                9u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_remote_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<0usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8646,13 +8646,13 @@ impl SUB_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn op_code(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_op_code(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<9usize, 4u8>(val as u64)
         }
     }
@@ -8660,20 +8660,20 @@ impl SUB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn op_code_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<9usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                9usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_op_code_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<9usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8681,13 +8681,13 @@ impl SUB_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn next_program_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_next_program_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<13usize, 9u8>(val as u64)
         }
     }
@@ -8695,10 +8695,10 @@ impl SUB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn next_program_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 13usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -8706,9 +8706,9 @@ impl SUB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_next_program_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<13usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8716,13 +8716,13 @@ impl SUB_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn brk(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_brk(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -8730,10 +8730,10 @@ impl SUB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn brk_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 22usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -8741,9 +8741,9 @@ impl SUB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_brk_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8751,13 +8751,13 @@ impl SUB_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn reg(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<33usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<33usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_reg(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<33usize, 2u8>(val as u64)
         }
     }
@@ -8765,10 +8765,10 @@ impl SUB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn reg_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 33usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -8776,9 +8776,9 @@ impl SUB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_reg_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<33usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8786,13 +8786,13 @@ impl SUB_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn rem_dest(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<35usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<35usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_rem_dest(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<35usize, 2u8>(val as u64)
         }
     }
@@ -8800,10 +8800,10 @@ impl SUB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn rem_dest_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 35usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -8811,9 +8811,9 @@ impl SUB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_rem_dest_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<35usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8821,13 +8821,13 @@ impl SUB_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn sub_opcode1(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<37usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<37usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_sub_opcode1(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<37usize, 1u8>(val as u64)
         }
     }
@@ -8835,10 +8835,10 @@ impl SUB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn sub_opcode1_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 37usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -8846,9 +8846,9 @@ impl SUB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_sub_opcode1_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<37usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8856,13 +8856,13 @@ impl SUB_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn init_flag(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<38usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<38usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_init_flag(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<38usize, 1u8>(val as u64)
         }
     }
@@ -8870,10 +8870,10 @@ impl SUB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn init_flag_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 38usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -8881,9 +8881,9 @@ impl SUB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_init_flag_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<38usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8891,13 +8891,13 @@ impl SUB_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn reg_ext(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<39usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<39usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_reg_ext(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<39usize, 1u8>(val as u64)
         }
     }
@@ -8905,10 +8905,10 @@ impl SUB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn reg_ext_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 39usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -8916,9 +8916,9 @@ impl SUB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_reg_ext_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<39usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8926,13 +8926,13 @@ impl SUB_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn shft_cnt(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_shft_cnt(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<40usize, 5u8>(val as u64)
         }
     }
@@ -8940,10 +8940,10 @@ impl SUB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn shft_cnt_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 40usize,
                 5u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -8951,9 +8951,9 @@ impl SUB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_shft_cnt_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<40usize, 5u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8961,13 +8961,13 @@ impl SUB_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn shft_mode(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<45usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<45usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_shft_mode(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<45usize, 3u8>(val as u64)
         }
     }
@@ -8975,10 +8975,10 @@ impl SUB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn shft_mode_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 45usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -8986,9 +8986,9 @@ impl SUB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_shft_mode_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<45usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -8996,13 +8996,13 @@ impl SUB_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn src_2(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<48usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<48usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_src_2(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<48usize, 3u8>(val as u64)
         }
     }
@@ -9010,10 +9010,10 @@ impl SUB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn src_2_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 48usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -9021,9 +9021,9 @@ impl SUB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_src_2_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<48usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9031,13 +9031,13 @@ impl SUB_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn src_1(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<51usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<51usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_src_1(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<51usize, 4u8>(val as u64)
         }
     }
@@ -9045,10 +9045,10 @@ impl SUB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn src_1_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 51usize,
                 4u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -9056,9 +9056,9 @@ impl SUB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_src_1_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<51usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9066,13 +9066,13 @@ impl SUB_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn sub_opcode3(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<55usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<55usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_sub_opcode3(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<55usize, 3u8>(val as u64)
         }
     }
@@ -9080,10 +9080,10 @@ impl SUB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn sub_opcode3_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 55usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -9091,9 +9091,9 @@ impl SUB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_sub_opcode3_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<55usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9101,13 +9101,13 @@ impl SUB_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn control(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_control(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<58usize, 1u8>(val as u64)
         }
     }
@@ -9115,10 +9115,10 @@ impl SUB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn control_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 58usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -9126,9 +9126,9 @@ impl SUB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_control_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<58usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9136,13 +9136,13 @@ impl SUB_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn hr_data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_hr_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<64usize, 7u8>(val as u64)
         }
     }
@@ -9150,10 +9150,10 @@ impl SUB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn hr_data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 64usize,
                 7u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -9161,9 +9161,9 @@ impl SUB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_hr_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<64usize, 7u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9171,13 +9171,13 @@ impl SUB_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<71usize, 25u8>(val as u64)
         }
     }
@@ -9185,10 +9185,10 @@ impl SUB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 71usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -9196,9 +9196,9 @@ impl SUB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<71usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9226,71 +9226,71 @@ impl SUB_format {
     ) -> __BindgenBitfieldUnit<[u8; 12usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 12usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 9u8>({
-            let remote_address: u32 = unsafe { ::std::mem::transmute(remote_address) };
+            let remote_address: u32 = unsafe { ::core::mem::transmute(remote_address) };
             remote_address as u64
         });
         __bindgen_bitfield_unit.set_const::<9usize, 4u8>({
-            let op_code: u32 = unsafe { ::std::mem::transmute(op_code) };
+            let op_code: u32 = unsafe { ::core::mem::transmute(op_code) };
             op_code as u64
         });
         __bindgen_bitfield_unit.set_const::<13usize, 9u8>({
-            let next_program_address: u32 = unsafe { ::std::mem::transmute(next_program_address) };
+            let next_program_address: u32 = unsafe { ::core::mem::transmute(next_program_address) };
             next_program_address as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let brk: u32 = unsafe { ::std::mem::transmute(brk) };
+            let brk: u32 = unsafe { ::core::mem::transmute(brk) };
             brk as u64
         });
         __bindgen_bitfield_unit.set_const::<33usize, 2u8>({
-            let reg: u32 = unsafe { ::std::mem::transmute(reg) };
+            let reg: u32 = unsafe { ::core::mem::transmute(reg) };
             reg as u64
         });
         __bindgen_bitfield_unit.set_const::<35usize, 2u8>({
-            let rem_dest: u32 = unsafe { ::std::mem::transmute(rem_dest) };
+            let rem_dest: u32 = unsafe { ::core::mem::transmute(rem_dest) };
             rem_dest as u64
         });
         __bindgen_bitfield_unit.set_const::<37usize, 1u8>({
-            let sub_opcode1: u32 = unsafe { ::std::mem::transmute(sub_opcode1) };
+            let sub_opcode1: u32 = unsafe { ::core::mem::transmute(sub_opcode1) };
             sub_opcode1 as u64
         });
         __bindgen_bitfield_unit.set_const::<38usize, 1u8>({
-            let init_flag: u32 = unsafe { ::std::mem::transmute(init_flag) };
+            let init_flag: u32 = unsafe { ::core::mem::transmute(init_flag) };
             init_flag as u64
         });
         __bindgen_bitfield_unit.set_const::<39usize, 1u8>({
-            let reg_ext: u32 = unsafe { ::std::mem::transmute(reg_ext) };
+            let reg_ext: u32 = unsafe { ::core::mem::transmute(reg_ext) };
             reg_ext as u64
         });
         __bindgen_bitfield_unit.set_const::<40usize, 5u8>({
-            let shft_cnt: u32 = unsafe { ::std::mem::transmute(shft_cnt) };
+            let shft_cnt: u32 = unsafe { ::core::mem::transmute(shft_cnt) };
             shft_cnt as u64
         });
         __bindgen_bitfield_unit.set_const::<45usize, 3u8>({
-            let shft_mode: u32 = unsafe { ::std::mem::transmute(shft_mode) };
+            let shft_mode: u32 = unsafe { ::core::mem::transmute(shft_mode) };
             shft_mode as u64
         });
         __bindgen_bitfield_unit.set_const::<48usize, 3u8>({
-            let src_2: u32 = unsafe { ::std::mem::transmute(src_2) };
+            let src_2: u32 = unsafe { ::core::mem::transmute(src_2) };
             src_2 as u64
         });
         __bindgen_bitfield_unit.set_const::<51usize, 4u8>({
-            let src_1: u32 = unsafe { ::std::mem::transmute(src_1) };
+            let src_1: u32 = unsafe { ::core::mem::transmute(src_1) };
             src_1 as u64
         });
         __bindgen_bitfield_unit.set_const::<55usize, 3u8>({
-            let sub_opcode3: u32 = unsafe { ::std::mem::transmute(sub_opcode3) };
+            let sub_opcode3: u32 = unsafe { ::core::mem::transmute(sub_opcode3) };
             sub_opcode3 as u64
         });
         __bindgen_bitfield_unit.set_const::<58usize, 1u8>({
-            let control: u32 = unsafe { ::std::mem::transmute(control) };
+            let control: u32 = unsafe { ::core::mem::transmute(control) };
             control as u64
         });
         __bindgen_bitfield_unit.set_const::<64usize, 7u8>({
-            let hr_data: u32 = unsafe { ::std::mem::transmute(hr_data) };
+            let hr_data: u32 = unsafe { ::core::mem::transmute(hr_data) };
             hr_data as u64
         });
         __bindgen_bitfield_unit.set_const::<71usize, 25u8>({
-            let data: u32 = unsafe { ::std::mem::transmute(data) };
+            let data: u32 = unsafe { ::core::mem::transmute(data) };
             data as u64
         });
         __bindgen_bitfield_unit
@@ -9305,12 +9305,12 @@ pub union SUB_INSTRUCTION {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of SUB_INSTRUCTION"][::std::mem::size_of::<SUB_INSTRUCTION>() - 16usize];
-    ["Alignment of SUB_INSTRUCTION"][::std::mem::align_of::<SUB_INSTRUCTION>() - 4usize];
+    ["Size of SUB_INSTRUCTION"][::core::mem::size_of::<SUB_INSTRUCTION>() - 16usize];
+    ["Alignment of SUB_INSTRUCTION"][::core::mem::align_of::<SUB_INSTRUCTION>() - 4usize];
     ["Offset of field: SUB_INSTRUCTION::sub"]
-        [::std::mem::offset_of!(SUB_INSTRUCTION, sub) - 0usize];
+        [::core::mem::offset_of!(SUB_INSTRUCTION, sub) - 0usize];
     ["Offset of field: SUB_INSTRUCTION::memory"]
-        [::std::mem::offset_of!(SUB_INSTRUCTION, memory) - 0usize];
+        [::core::mem::offset_of!(SUB_INSTRUCTION, memory) - 0usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -9320,20 +9320,20 @@ pub struct SBB_format {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of SBB_format"][::std::mem::size_of::<SBB_format>() - 12usize];
-    ["Alignment of SBB_format"][::std::mem::align_of::<SBB_format>() - 4usize];
+    ["Size of SBB_format"][::core::mem::size_of::<SBB_format>() - 12usize];
+    ["Alignment of SBB_format"][::core::mem::align_of::<SBB_format>() - 4usize];
 };
 impl SBB_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn remote_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_remote_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 9u8>(val as u64)
         }
     }
@@ -9341,20 +9341,20 @@ impl SBB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn remote_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<0usize, 9u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                0usize,
+                9u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_remote_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<0usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9362,13 +9362,13 @@ impl SBB_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn op_code(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_op_code(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<9usize, 4u8>(val as u64)
         }
     }
@@ -9376,20 +9376,20 @@ impl SBB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn op_code_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<9usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                9usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_op_code_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<9usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9397,13 +9397,13 @@ impl SBB_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn next_program_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_next_program_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<13usize, 9u8>(val as u64)
         }
     }
@@ -9411,10 +9411,10 @@ impl SBB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn next_program_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 13usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -9422,9 +9422,9 @@ impl SBB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_next_program_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<13usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9432,13 +9432,13 @@ impl SBB_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn brk(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_brk(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -9446,10 +9446,10 @@ impl SBB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn brk_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 22usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -9457,9 +9457,9 @@ impl SBB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_brk_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9467,13 +9467,13 @@ impl SBB_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn reg(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<33usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<33usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_reg(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<33usize, 2u8>(val as u64)
         }
     }
@@ -9481,10 +9481,10 @@ impl SBB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn reg_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 33usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -9492,9 +9492,9 @@ impl SBB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_reg_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<33usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9502,13 +9502,13 @@ impl SBB_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn rem_dest(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<35usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<35usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_rem_dest(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<35usize, 2u8>(val as u64)
         }
     }
@@ -9516,10 +9516,10 @@ impl SBB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn rem_dest_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 35usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -9527,9 +9527,9 @@ impl SBB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_rem_dest_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<35usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9537,13 +9537,13 @@ impl SBB_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn sub_opcode1(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<37usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<37usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_sub_opcode1(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<37usize, 1u8>(val as u64)
         }
     }
@@ -9551,10 +9551,10 @@ impl SBB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn sub_opcode1_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 37usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -9562,9 +9562,9 @@ impl SBB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_sub_opcode1_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<37usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9572,13 +9572,13 @@ impl SBB_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn init_flag(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<38usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<38usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_init_flag(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<38usize, 1u8>(val as u64)
         }
     }
@@ -9586,10 +9586,10 @@ impl SBB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn init_flag_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 38usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -9597,9 +9597,9 @@ impl SBB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_init_flag_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<38usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9607,13 +9607,13 @@ impl SBB_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn reg_ext(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<39usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<39usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_reg_ext(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<39usize, 1u8>(val as u64)
         }
     }
@@ -9621,10 +9621,10 @@ impl SBB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn reg_ext_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 39usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -9632,9 +9632,9 @@ impl SBB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_reg_ext_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<39usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9642,13 +9642,13 @@ impl SBB_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn shft_cnt(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_shft_cnt(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<40usize, 5u8>(val as u64)
         }
     }
@@ -9656,10 +9656,10 @@ impl SBB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn shft_cnt_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 40usize,
                 5u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -9667,9 +9667,9 @@ impl SBB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_shft_cnt_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<40usize, 5u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9677,13 +9677,13 @@ impl SBB_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn shft_mode(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<45usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<45usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_shft_mode(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<45usize, 3u8>(val as u64)
         }
     }
@@ -9691,10 +9691,10 @@ impl SBB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn shft_mode_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 45usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -9702,9 +9702,9 @@ impl SBB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_shft_mode_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<45usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9712,13 +9712,13 @@ impl SBB_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn src_2(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<48usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<48usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_src_2(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<48usize, 3u8>(val as u64)
         }
     }
@@ -9726,10 +9726,10 @@ impl SBB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn src_2_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 48usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -9737,9 +9737,9 @@ impl SBB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_src_2_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<48usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9747,13 +9747,13 @@ impl SBB_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn src_1(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<51usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<51usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_src_1(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<51usize, 4u8>(val as u64)
         }
     }
@@ -9761,10 +9761,10 @@ impl SBB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn src_1_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 51usize,
                 4u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -9772,9 +9772,9 @@ impl SBB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_src_1_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<51usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9782,13 +9782,13 @@ impl SBB_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn sub_opcode3(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<55usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<55usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_sub_opcode3(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<55usize, 3u8>(val as u64)
         }
     }
@@ -9796,10 +9796,10 @@ impl SBB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn sub_opcode3_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 55usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -9807,9 +9807,9 @@ impl SBB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_sub_opcode3_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<55usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9817,13 +9817,13 @@ impl SBB_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn control(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_control(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<58usize, 1u8>(val as u64)
         }
     }
@@ -9831,10 +9831,10 @@ impl SBB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn control_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 58usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -9842,9 +9842,9 @@ impl SBB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_control_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<58usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9852,13 +9852,13 @@ impl SBB_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn hr_data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_hr_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<64usize, 7u8>(val as u64)
         }
     }
@@ -9866,10 +9866,10 @@ impl SBB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn hr_data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 64usize,
                 7u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -9877,9 +9877,9 @@ impl SBB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_hr_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<64usize, 7u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9887,13 +9887,13 @@ impl SBB_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<71usize, 25u8>(val as u64)
         }
     }
@@ -9901,10 +9901,10 @@ impl SBB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 71usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -9912,9 +9912,9 @@ impl SBB_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<71usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -9942,71 +9942,71 @@ impl SBB_format {
     ) -> __BindgenBitfieldUnit<[u8; 12usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 12usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 9u8>({
-            let remote_address: u32 = unsafe { ::std::mem::transmute(remote_address) };
+            let remote_address: u32 = unsafe { ::core::mem::transmute(remote_address) };
             remote_address as u64
         });
         __bindgen_bitfield_unit.set_const::<9usize, 4u8>({
-            let op_code: u32 = unsafe { ::std::mem::transmute(op_code) };
+            let op_code: u32 = unsafe { ::core::mem::transmute(op_code) };
             op_code as u64
         });
         __bindgen_bitfield_unit.set_const::<13usize, 9u8>({
-            let next_program_address: u32 = unsafe { ::std::mem::transmute(next_program_address) };
+            let next_program_address: u32 = unsafe { ::core::mem::transmute(next_program_address) };
             next_program_address as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let brk: u32 = unsafe { ::std::mem::transmute(brk) };
+            let brk: u32 = unsafe { ::core::mem::transmute(brk) };
             brk as u64
         });
         __bindgen_bitfield_unit.set_const::<33usize, 2u8>({
-            let reg: u32 = unsafe { ::std::mem::transmute(reg) };
+            let reg: u32 = unsafe { ::core::mem::transmute(reg) };
             reg as u64
         });
         __bindgen_bitfield_unit.set_const::<35usize, 2u8>({
-            let rem_dest: u32 = unsafe { ::std::mem::transmute(rem_dest) };
+            let rem_dest: u32 = unsafe { ::core::mem::transmute(rem_dest) };
             rem_dest as u64
         });
         __bindgen_bitfield_unit.set_const::<37usize, 1u8>({
-            let sub_opcode1: u32 = unsafe { ::std::mem::transmute(sub_opcode1) };
+            let sub_opcode1: u32 = unsafe { ::core::mem::transmute(sub_opcode1) };
             sub_opcode1 as u64
         });
         __bindgen_bitfield_unit.set_const::<38usize, 1u8>({
-            let init_flag: u32 = unsafe { ::std::mem::transmute(init_flag) };
+            let init_flag: u32 = unsafe { ::core::mem::transmute(init_flag) };
             init_flag as u64
         });
         __bindgen_bitfield_unit.set_const::<39usize, 1u8>({
-            let reg_ext: u32 = unsafe { ::std::mem::transmute(reg_ext) };
+            let reg_ext: u32 = unsafe { ::core::mem::transmute(reg_ext) };
             reg_ext as u64
         });
         __bindgen_bitfield_unit.set_const::<40usize, 5u8>({
-            let shft_cnt: u32 = unsafe { ::std::mem::transmute(shft_cnt) };
+            let shft_cnt: u32 = unsafe { ::core::mem::transmute(shft_cnt) };
             shft_cnt as u64
         });
         __bindgen_bitfield_unit.set_const::<45usize, 3u8>({
-            let shft_mode: u32 = unsafe { ::std::mem::transmute(shft_mode) };
+            let shft_mode: u32 = unsafe { ::core::mem::transmute(shft_mode) };
             shft_mode as u64
         });
         __bindgen_bitfield_unit.set_const::<48usize, 3u8>({
-            let src_2: u32 = unsafe { ::std::mem::transmute(src_2) };
+            let src_2: u32 = unsafe { ::core::mem::transmute(src_2) };
             src_2 as u64
         });
         __bindgen_bitfield_unit.set_const::<51usize, 4u8>({
-            let src_1: u32 = unsafe { ::std::mem::transmute(src_1) };
+            let src_1: u32 = unsafe { ::core::mem::transmute(src_1) };
             src_1 as u64
         });
         __bindgen_bitfield_unit.set_const::<55usize, 3u8>({
-            let sub_opcode3: u32 = unsafe { ::std::mem::transmute(sub_opcode3) };
+            let sub_opcode3: u32 = unsafe { ::core::mem::transmute(sub_opcode3) };
             sub_opcode3 as u64
         });
         __bindgen_bitfield_unit.set_const::<58usize, 1u8>({
-            let control: u32 = unsafe { ::std::mem::transmute(control) };
+            let control: u32 = unsafe { ::core::mem::transmute(control) };
             control as u64
         });
         __bindgen_bitfield_unit.set_const::<64usize, 7u8>({
-            let hr_data: u32 = unsafe { ::std::mem::transmute(hr_data) };
+            let hr_data: u32 = unsafe { ::core::mem::transmute(hr_data) };
             hr_data as u64
         });
         __bindgen_bitfield_unit.set_const::<71usize, 25u8>({
-            let data: u32 = unsafe { ::std::mem::transmute(data) };
+            let data: u32 = unsafe { ::core::mem::transmute(data) };
             data as u64
         });
         __bindgen_bitfield_unit
@@ -10021,12 +10021,12 @@ pub union SBB_INSTRUCTION {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of SBB_INSTRUCTION"][::std::mem::size_of::<SBB_INSTRUCTION>() - 16usize];
-    ["Alignment of SBB_INSTRUCTION"][::std::mem::align_of::<SBB_INSTRUCTION>() - 4usize];
+    ["Size of SBB_INSTRUCTION"][::core::mem::size_of::<SBB_INSTRUCTION>() - 16usize];
+    ["Alignment of SBB_INSTRUCTION"][::core::mem::align_of::<SBB_INSTRUCTION>() - 4usize];
     ["Offset of field: SBB_INSTRUCTION::sbb"]
-        [::std::mem::offset_of!(SBB_INSTRUCTION, sbb) - 0usize];
+        [::core::mem::offset_of!(SBB_INSTRUCTION, sbb) - 0usize];
     ["Offset of field: SBB_INSTRUCTION::memory"]
-        [::std::mem::offset_of!(SBB_INSTRUCTION, memory) - 0usize];
+        [::core::mem::offset_of!(SBB_INSTRUCTION, memory) - 0usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -10036,20 +10036,20 @@ pub struct AND_format {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of AND_format"][::std::mem::size_of::<AND_format>() - 12usize];
-    ["Alignment of AND_format"][::std::mem::align_of::<AND_format>() - 4usize];
+    ["Size of AND_format"][::core::mem::size_of::<AND_format>() - 12usize];
+    ["Alignment of AND_format"][::core::mem::align_of::<AND_format>() - 4usize];
 };
 impl AND_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn remote_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_remote_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 9u8>(val as u64)
         }
     }
@@ -10057,20 +10057,20 @@ impl AND_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn remote_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<0usize, 9u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                0usize,
+                9u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_remote_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<0usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10078,13 +10078,13 @@ impl AND_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn op_code(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_op_code(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<9usize, 4u8>(val as u64)
         }
     }
@@ -10092,20 +10092,20 @@ impl AND_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn op_code_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<9usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                9usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_op_code_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<9usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10113,13 +10113,13 @@ impl AND_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn next_program_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_next_program_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<13usize, 9u8>(val as u64)
         }
     }
@@ -10127,10 +10127,10 @@ impl AND_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn next_program_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 13usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -10138,9 +10138,9 @@ impl AND_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_next_program_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<13usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10148,13 +10148,13 @@ impl AND_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn brk(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_brk(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -10162,10 +10162,10 @@ impl AND_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn brk_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 22usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -10173,9 +10173,9 @@ impl AND_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_brk_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10183,13 +10183,13 @@ impl AND_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn reg(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<33usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<33usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_reg(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<33usize, 2u8>(val as u64)
         }
     }
@@ -10197,10 +10197,10 @@ impl AND_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn reg_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 33usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -10208,9 +10208,9 @@ impl AND_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_reg_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<33usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10218,13 +10218,13 @@ impl AND_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn rem_dest(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<35usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<35usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_rem_dest(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<35usize, 2u8>(val as u64)
         }
     }
@@ -10232,10 +10232,10 @@ impl AND_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn rem_dest_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 35usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -10243,9 +10243,9 @@ impl AND_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_rem_dest_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<35usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10253,13 +10253,13 @@ impl AND_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn sub_opcode1(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<37usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<37usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_sub_opcode1(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<37usize, 1u8>(val as u64)
         }
     }
@@ -10267,10 +10267,10 @@ impl AND_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn sub_opcode1_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 37usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -10278,9 +10278,9 @@ impl AND_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_sub_opcode1_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<37usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10288,13 +10288,13 @@ impl AND_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn init_flag(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<38usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<38usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_init_flag(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<38usize, 1u8>(val as u64)
         }
     }
@@ -10302,10 +10302,10 @@ impl AND_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn init_flag_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 38usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -10313,9 +10313,9 @@ impl AND_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_init_flag_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<38usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10323,13 +10323,13 @@ impl AND_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn reg_ext(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<39usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<39usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_reg_ext(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<39usize, 1u8>(val as u64)
         }
     }
@@ -10337,10 +10337,10 @@ impl AND_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn reg_ext_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 39usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -10348,9 +10348,9 @@ impl AND_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_reg_ext_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<39usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10358,13 +10358,13 @@ impl AND_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn shft_cnt(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_shft_cnt(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<40usize, 5u8>(val as u64)
         }
     }
@@ -10372,10 +10372,10 @@ impl AND_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn shft_cnt_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 40usize,
                 5u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -10383,9 +10383,9 @@ impl AND_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_shft_cnt_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<40usize, 5u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10393,13 +10393,13 @@ impl AND_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn shft_mode(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<45usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<45usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_shft_mode(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<45usize, 3u8>(val as u64)
         }
     }
@@ -10407,10 +10407,10 @@ impl AND_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn shft_mode_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 45usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -10418,9 +10418,9 @@ impl AND_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_shft_mode_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<45usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10428,13 +10428,13 @@ impl AND_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn src_2(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<48usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<48usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_src_2(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<48usize, 3u8>(val as u64)
         }
     }
@@ -10442,10 +10442,10 @@ impl AND_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn src_2_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 48usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -10453,9 +10453,9 @@ impl AND_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_src_2_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<48usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10463,13 +10463,13 @@ impl AND_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn src_1(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<51usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<51usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_src_1(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<51usize, 4u8>(val as u64)
         }
     }
@@ -10477,10 +10477,10 @@ impl AND_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn src_1_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 51usize,
                 4u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -10488,9 +10488,9 @@ impl AND_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_src_1_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<51usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10498,13 +10498,13 @@ impl AND_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn sub_opcode3(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<55usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<55usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_sub_opcode3(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<55usize, 3u8>(val as u64)
         }
     }
@@ -10512,10 +10512,10 @@ impl AND_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn sub_opcode3_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 55usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -10523,9 +10523,9 @@ impl AND_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_sub_opcode3_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<55usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10533,13 +10533,13 @@ impl AND_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn control(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_control(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<58usize, 1u8>(val as u64)
         }
     }
@@ -10547,10 +10547,10 @@ impl AND_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn control_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 58usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -10558,9 +10558,9 @@ impl AND_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_control_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<58usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10568,13 +10568,13 @@ impl AND_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn hr_data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_hr_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<64usize, 7u8>(val as u64)
         }
     }
@@ -10582,10 +10582,10 @@ impl AND_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn hr_data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 64usize,
                 7u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -10593,9 +10593,9 @@ impl AND_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_hr_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<64usize, 7u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10603,13 +10603,13 @@ impl AND_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<71usize, 25u8>(val as u64)
         }
     }
@@ -10617,10 +10617,10 @@ impl AND_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 71usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -10628,9 +10628,9 @@ impl AND_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<71usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10658,71 +10658,71 @@ impl AND_format {
     ) -> __BindgenBitfieldUnit<[u8; 12usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 12usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 9u8>({
-            let remote_address: u32 = unsafe { ::std::mem::transmute(remote_address) };
+            let remote_address: u32 = unsafe { ::core::mem::transmute(remote_address) };
             remote_address as u64
         });
         __bindgen_bitfield_unit.set_const::<9usize, 4u8>({
-            let op_code: u32 = unsafe { ::std::mem::transmute(op_code) };
+            let op_code: u32 = unsafe { ::core::mem::transmute(op_code) };
             op_code as u64
         });
         __bindgen_bitfield_unit.set_const::<13usize, 9u8>({
-            let next_program_address: u32 = unsafe { ::std::mem::transmute(next_program_address) };
+            let next_program_address: u32 = unsafe { ::core::mem::transmute(next_program_address) };
             next_program_address as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let brk: u32 = unsafe { ::std::mem::transmute(brk) };
+            let brk: u32 = unsafe { ::core::mem::transmute(brk) };
             brk as u64
         });
         __bindgen_bitfield_unit.set_const::<33usize, 2u8>({
-            let reg: u32 = unsafe { ::std::mem::transmute(reg) };
+            let reg: u32 = unsafe { ::core::mem::transmute(reg) };
             reg as u64
         });
         __bindgen_bitfield_unit.set_const::<35usize, 2u8>({
-            let rem_dest: u32 = unsafe { ::std::mem::transmute(rem_dest) };
+            let rem_dest: u32 = unsafe { ::core::mem::transmute(rem_dest) };
             rem_dest as u64
         });
         __bindgen_bitfield_unit.set_const::<37usize, 1u8>({
-            let sub_opcode1: u32 = unsafe { ::std::mem::transmute(sub_opcode1) };
+            let sub_opcode1: u32 = unsafe { ::core::mem::transmute(sub_opcode1) };
             sub_opcode1 as u64
         });
         __bindgen_bitfield_unit.set_const::<38usize, 1u8>({
-            let init_flag: u32 = unsafe { ::std::mem::transmute(init_flag) };
+            let init_flag: u32 = unsafe { ::core::mem::transmute(init_flag) };
             init_flag as u64
         });
         __bindgen_bitfield_unit.set_const::<39usize, 1u8>({
-            let reg_ext: u32 = unsafe { ::std::mem::transmute(reg_ext) };
+            let reg_ext: u32 = unsafe { ::core::mem::transmute(reg_ext) };
             reg_ext as u64
         });
         __bindgen_bitfield_unit.set_const::<40usize, 5u8>({
-            let shft_cnt: u32 = unsafe { ::std::mem::transmute(shft_cnt) };
+            let shft_cnt: u32 = unsafe { ::core::mem::transmute(shft_cnt) };
             shft_cnt as u64
         });
         __bindgen_bitfield_unit.set_const::<45usize, 3u8>({
-            let shft_mode: u32 = unsafe { ::std::mem::transmute(shft_mode) };
+            let shft_mode: u32 = unsafe { ::core::mem::transmute(shft_mode) };
             shft_mode as u64
         });
         __bindgen_bitfield_unit.set_const::<48usize, 3u8>({
-            let src_2: u32 = unsafe { ::std::mem::transmute(src_2) };
+            let src_2: u32 = unsafe { ::core::mem::transmute(src_2) };
             src_2 as u64
         });
         __bindgen_bitfield_unit.set_const::<51usize, 4u8>({
-            let src_1: u32 = unsafe { ::std::mem::transmute(src_1) };
+            let src_1: u32 = unsafe { ::core::mem::transmute(src_1) };
             src_1 as u64
         });
         __bindgen_bitfield_unit.set_const::<55usize, 3u8>({
-            let sub_opcode3: u32 = unsafe { ::std::mem::transmute(sub_opcode3) };
+            let sub_opcode3: u32 = unsafe { ::core::mem::transmute(sub_opcode3) };
             sub_opcode3 as u64
         });
         __bindgen_bitfield_unit.set_const::<58usize, 1u8>({
-            let control: u32 = unsafe { ::std::mem::transmute(control) };
+            let control: u32 = unsafe { ::core::mem::transmute(control) };
             control as u64
         });
         __bindgen_bitfield_unit.set_const::<64usize, 7u8>({
-            let hr_data: u32 = unsafe { ::std::mem::transmute(hr_data) };
+            let hr_data: u32 = unsafe { ::core::mem::transmute(hr_data) };
             hr_data as u64
         });
         __bindgen_bitfield_unit.set_const::<71usize, 25u8>({
-            let data: u32 = unsafe { ::std::mem::transmute(data) };
+            let data: u32 = unsafe { ::core::mem::transmute(data) };
             data as u64
         });
         __bindgen_bitfield_unit
@@ -10737,12 +10737,12 @@ pub union AND_INSTRUCTION {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of AND_INSTRUCTION"][::std::mem::size_of::<AND_INSTRUCTION>() - 16usize];
-    ["Alignment of AND_INSTRUCTION"][::std::mem::align_of::<AND_INSTRUCTION>() - 4usize];
+    ["Size of AND_INSTRUCTION"][::core::mem::size_of::<AND_INSTRUCTION>() - 16usize];
+    ["Alignment of AND_INSTRUCTION"][::core::mem::align_of::<AND_INSTRUCTION>() - 4usize];
     ["Offset of field: AND_INSTRUCTION::and"]
-        [::std::mem::offset_of!(AND_INSTRUCTION, and) - 0usize];
+        [::core::mem::offset_of!(AND_INSTRUCTION, and) - 0usize];
     ["Offset of field: AND_INSTRUCTION::memory"]
-        [::std::mem::offset_of!(AND_INSTRUCTION, memory) - 0usize];
+        [::core::mem::offset_of!(AND_INSTRUCTION, memory) - 0usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -10752,20 +10752,20 @@ pub struct OR_format {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of OR_format"][::std::mem::size_of::<OR_format>() - 12usize];
-    ["Alignment of OR_format"][::std::mem::align_of::<OR_format>() - 4usize];
+    ["Size of OR_format"][::core::mem::size_of::<OR_format>() - 12usize];
+    ["Alignment of OR_format"][::core::mem::align_of::<OR_format>() - 4usize];
 };
 impl OR_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn remote_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_remote_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 9u8>(val as u64)
         }
     }
@@ -10773,20 +10773,20 @@ impl OR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn remote_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<0usize, 9u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                0usize,
+                9u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_remote_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<0usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10794,13 +10794,13 @@ impl OR_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn op_code(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_op_code(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<9usize, 4u8>(val as u64)
         }
     }
@@ -10808,20 +10808,20 @@ impl OR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn op_code_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<9usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                9usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_op_code_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<9usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10829,13 +10829,13 @@ impl OR_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn next_program_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_next_program_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<13usize, 9u8>(val as u64)
         }
     }
@@ -10843,10 +10843,10 @@ impl OR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn next_program_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 13usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -10854,9 +10854,9 @@ impl OR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_next_program_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<13usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10864,13 +10864,13 @@ impl OR_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn brk(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_brk(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -10878,10 +10878,10 @@ impl OR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn brk_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 22usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -10889,9 +10889,9 @@ impl OR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_brk_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10899,13 +10899,13 @@ impl OR_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn reg(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<33usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<33usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_reg(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<33usize, 2u8>(val as u64)
         }
     }
@@ -10913,10 +10913,10 @@ impl OR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn reg_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 33usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -10924,9 +10924,9 @@ impl OR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_reg_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<33usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10934,13 +10934,13 @@ impl OR_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn rem_dest(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<35usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<35usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_rem_dest(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<35usize, 2u8>(val as u64)
         }
     }
@@ -10948,10 +10948,10 @@ impl OR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn rem_dest_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 35usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -10959,9 +10959,9 @@ impl OR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_rem_dest_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<35usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -10969,13 +10969,13 @@ impl OR_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn sub_opcode1(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<37usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<37usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_sub_opcode1(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<37usize, 1u8>(val as u64)
         }
     }
@@ -10983,10 +10983,10 @@ impl OR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn sub_opcode1_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 37usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -10994,9 +10994,9 @@ impl OR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_sub_opcode1_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<37usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -11004,13 +11004,13 @@ impl OR_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn init_flag(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<38usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<38usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_init_flag(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<38usize, 1u8>(val as u64)
         }
     }
@@ -11018,10 +11018,10 @@ impl OR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn init_flag_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 38usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -11029,9 +11029,9 @@ impl OR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_init_flag_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<38usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -11039,13 +11039,13 @@ impl OR_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn reg_ext(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<39usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<39usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_reg_ext(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<39usize, 1u8>(val as u64)
         }
     }
@@ -11053,10 +11053,10 @@ impl OR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn reg_ext_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 39usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -11064,9 +11064,9 @@ impl OR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_reg_ext_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<39usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -11074,13 +11074,13 @@ impl OR_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn shft_cnt(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_shft_cnt(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<40usize, 5u8>(val as u64)
         }
     }
@@ -11088,10 +11088,10 @@ impl OR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn shft_cnt_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 40usize,
                 5u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -11099,9 +11099,9 @@ impl OR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_shft_cnt_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<40usize, 5u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -11109,13 +11109,13 @@ impl OR_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn shft_mode(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<45usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<45usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_shft_mode(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<45usize, 3u8>(val as u64)
         }
     }
@@ -11123,10 +11123,10 @@ impl OR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn shft_mode_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 45usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -11134,9 +11134,9 @@ impl OR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_shft_mode_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<45usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -11144,13 +11144,13 @@ impl OR_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn src_2(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<48usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<48usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_src_2(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<48usize, 3u8>(val as u64)
         }
     }
@@ -11158,10 +11158,10 @@ impl OR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn src_2_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 48usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -11169,9 +11169,9 @@ impl OR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_src_2_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<48usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -11179,13 +11179,13 @@ impl OR_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn src_1(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<51usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<51usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_src_1(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<51usize, 4u8>(val as u64)
         }
     }
@@ -11193,10 +11193,10 @@ impl OR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn src_1_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 51usize,
                 4u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -11204,9 +11204,9 @@ impl OR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_src_1_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<51usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -11214,13 +11214,13 @@ impl OR_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn sub_opcode3(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<55usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<55usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_sub_opcode3(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<55usize, 3u8>(val as u64)
         }
     }
@@ -11228,10 +11228,10 @@ impl OR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn sub_opcode3_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 55usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -11239,9 +11239,9 @@ impl OR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_sub_opcode3_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<55usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -11249,13 +11249,13 @@ impl OR_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn control(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_control(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<58usize, 1u8>(val as u64)
         }
     }
@@ -11263,10 +11263,10 @@ impl OR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn control_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 58usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -11274,9 +11274,9 @@ impl OR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_control_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<58usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -11284,13 +11284,13 @@ impl OR_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn hr_data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_hr_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<64usize, 7u8>(val as u64)
         }
     }
@@ -11298,10 +11298,10 @@ impl OR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn hr_data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 64usize,
                 7u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -11309,9 +11309,9 @@ impl OR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_hr_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<64usize, 7u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -11319,13 +11319,13 @@ impl OR_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<71usize, 25u8>(val as u64)
         }
     }
@@ -11333,10 +11333,10 @@ impl OR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 71usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -11344,9 +11344,9 @@ impl OR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<71usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -11374,71 +11374,71 @@ impl OR_format {
     ) -> __BindgenBitfieldUnit<[u8; 12usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 12usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 9u8>({
-            let remote_address: u32 = unsafe { ::std::mem::transmute(remote_address) };
+            let remote_address: u32 = unsafe { ::core::mem::transmute(remote_address) };
             remote_address as u64
         });
         __bindgen_bitfield_unit.set_const::<9usize, 4u8>({
-            let op_code: u32 = unsafe { ::std::mem::transmute(op_code) };
+            let op_code: u32 = unsafe { ::core::mem::transmute(op_code) };
             op_code as u64
         });
         __bindgen_bitfield_unit.set_const::<13usize, 9u8>({
-            let next_program_address: u32 = unsafe { ::std::mem::transmute(next_program_address) };
+            let next_program_address: u32 = unsafe { ::core::mem::transmute(next_program_address) };
             next_program_address as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let brk: u32 = unsafe { ::std::mem::transmute(brk) };
+            let brk: u32 = unsafe { ::core::mem::transmute(brk) };
             brk as u64
         });
         __bindgen_bitfield_unit.set_const::<33usize, 2u8>({
-            let reg: u32 = unsafe { ::std::mem::transmute(reg) };
+            let reg: u32 = unsafe { ::core::mem::transmute(reg) };
             reg as u64
         });
         __bindgen_bitfield_unit.set_const::<35usize, 2u8>({
-            let rem_dest: u32 = unsafe { ::std::mem::transmute(rem_dest) };
+            let rem_dest: u32 = unsafe { ::core::mem::transmute(rem_dest) };
             rem_dest as u64
         });
         __bindgen_bitfield_unit.set_const::<37usize, 1u8>({
-            let sub_opcode1: u32 = unsafe { ::std::mem::transmute(sub_opcode1) };
+            let sub_opcode1: u32 = unsafe { ::core::mem::transmute(sub_opcode1) };
             sub_opcode1 as u64
         });
         __bindgen_bitfield_unit.set_const::<38usize, 1u8>({
-            let init_flag: u32 = unsafe { ::std::mem::transmute(init_flag) };
+            let init_flag: u32 = unsafe { ::core::mem::transmute(init_flag) };
             init_flag as u64
         });
         __bindgen_bitfield_unit.set_const::<39usize, 1u8>({
-            let reg_ext: u32 = unsafe { ::std::mem::transmute(reg_ext) };
+            let reg_ext: u32 = unsafe { ::core::mem::transmute(reg_ext) };
             reg_ext as u64
         });
         __bindgen_bitfield_unit.set_const::<40usize, 5u8>({
-            let shft_cnt: u32 = unsafe { ::std::mem::transmute(shft_cnt) };
+            let shft_cnt: u32 = unsafe { ::core::mem::transmute(shft_cnt) };
             shft_cnt as u64
         });
         __bindgen_bitfield_unit.set_const::<45usize, 3u8>({
-            let shft_mode: u32 = unsafe { ::std::mem::transmute(shft_mode) };
+            let shft_mode: u32 = unsafe { ::core::mem::transmute(shft_mode) };
             shft_mode as u64
         });
         __bindgen_bitfield_unit.set_const::<48usize, 3u8>({
-            let src_2: u32 = unsafe { ::std::mem::transmute(src_2) };
+            let src_2: u32 = unsafe { ::core::mem::transmute(src_2) };
             src_2 as u64
         });
         __bindgen_bitfield_unit.set_const::<51usize, 4u8>({
-            let src_1: u32 = unsafe { ::std::mem::transmute(src_1) };
+            let src_1: u32 = unsafe { ::core::mem::transmute(src_1) };
             src_1 as u64
         });
         __bindgen_bitfield_unit.set_const::<55usize, 3u8>({
-            let sub_opcode3: u32 = unsafe { ::std::mem::transmute(sub_opcode3) };
+            let sub_opcode3: u32 = unsafe { ::core::mem::transmute(sub_opcode3) };
             sub_opcode3 as u64
         });
         __bindgen_bitfield_unit.set_const::<58usize, 1u8>({
-            let control: u32 = unsafe { ::std::mem::transmute(control) };
+            let control: u32 = unsafe { ::core::mem::transmute(control) };
             control as u64
         });
         __bindgen_bitfield_unit.set_const::<64usize, 7u8>({
-            let hr_data: u32 = unsafe { ::std::mem::transmute(hr_data) };
+            let hr_data: u32 = unsafe { ::core::mem::transmute(hr_data) };
             hr_data as u64
         });
         __bindgen_bitfield_unit.set_const::<71usize, 25u8>({
-            let data: u32 = unsafe { ::std::mem::transmute(data) };
+            let data: u32 = unsafe { ::core::mem::transmute(data) };
             data as u64
         });
         __bindgen_bitfield_unit
@@ -11453,11 +11453,11 @@ pub union OR_INSTRUCTION {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of OR_INSTRUCTION"][::std::mem::size_of::<OR_INSTRUCTION>() - 16usize];
-    ["Alignment of OR_INSTRUCTION"][::std::mem::align_of::<OR_INSTRUCTION>() - 4usize];
-    ["Offset of field: OR_INSTRUCTION::or"][::std::mem::offset_of!(OR_INSTRUCTION, or) - 0usize];
+    ["Size of OR_INSTRUCTION"][::core::mem::size_of::<OR_INSTRUCTION>() - 16usize];
+    ["Alignment of OR_INSTRUCTION"][::core::mem::align_of::<OR_INSTRUCTION>() - 4usize];
+    ["Offset of field: OR_INSTRUCTION::or"][::core::mem::offset_of!(OR_INSTRUCTION, or) - 0usize];
     ["Offset of field: OR_INSTRUCTION::memory"]
-        [::std::mem::offset_of!(OR_INSTRUCTION, memory) - 0usize];
+        [::core::mem::offset_of!(OR_INSTRUCTION, memory) - 0usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -11467,20 +11467,20 @@ pub struct XOR_format {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of XOR_format"][::std::mem::size_of::<XOR_format>() - 12usize];
-    ["Alignment of XOR_format"][::std::mem::align_of::<XOR_format>() - 4usize];
+    ["Size of XOR_format"][::core::mem::size_of::<XOR_format>() - 12usize];
+    ["Alignment of XOR_format"][::core::mem::align_of::<XOR_format>() - 4usize];
 };
 impl XOR_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn remote_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_remote_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 9u8>(val as u64)
         }
     }
@@ -11488,20 +11488,20 @@ impl XOR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn remote_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<0usize, 9u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                0usize,
+                9u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_remote_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<0usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -11509,13 +11509,13 @@ impl XOR_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn op_code(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_op_code(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<9usize, 4u8>(val as u64)
         }
     }
@@ -11523,20 +11523,20 @@ impl XOR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn op_code_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<9usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                9usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_op_code_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<9usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -11544,13 +11544,13 @@ impl XOR_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn next_program_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_next_program_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<13usize, 9u8>(val as u64)
         }
     }
@@ -11558,10 +11558,10 @@ impl XOR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn next_program_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 13usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -11569,9 +11569,9 @@ impl XOR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_next_program_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<13usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -11579,13 +11579,13 @@ impl XOR_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn brk(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_brk(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -11593,10 +11593,10 @@ impl XOR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn brk_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 22usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -11604,9 +11604,9 @@ impl XOR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_brk_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -11614,13 +11614,13 @@ impl XOR_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn reg(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<33usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<33usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_reg(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<33usize, 2u8>(val as u64)
         }
     }
@@ -11628,10 +11628,10 @@ impl XOR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn reg_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 33usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -11639,9 +11639,9 @@ impl XOR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_reg_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<33usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -11649,13 +11649,13 @@ impl XOR_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn rem_dest(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<35usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<35usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_rem_dest(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<35usize, 2u8>(val as u64)
         }
     }
@@ -11663,10 +11663,10 @@ impl XOR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn rem_dest_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 35usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -11674,9 +11674,9 @@ impl XOR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_rem_dest_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<35usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -11684,13 +11684,13 @@ impl XOR_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn sub_opcode1(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<37usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<37usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_sub_opcode1(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<37usize, 1u8>(val as u64)
         }
     }
@@ -11698,10 +11698,10 @@ impl XOR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn sub_opcode1_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 37usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -11709,9 +11709,9 @@ impl XOR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_sub_opcode1_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<37usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -11719,13 +11719,13 @@ impl XOR_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn init_flag(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<38usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<38usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_init_flag(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<38usize, 1u8>(val as u64)
         }
     }
@@ -11733,10 +11733,10 @@ impl XOR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn init_flag_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 38usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -11744,9 +11744,9 @@ impl XOR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_init_flag_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<38usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -11754,13 +11754,13 @@ impl XOR_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn reg_ext(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<39usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<39usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_reg_ext(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<39usize, 1u8>(val as u64)
         }
     }
@@ -11768,10 +11768,10 @@ impl XOR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn reg_ext_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 39usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -11779,9 +11779,9 @@ impl XOR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_reg_ext_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<39usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -11789,13 +11789,13 @@ impl XOR_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn shft_cnt(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_shft_cnt(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<40usize, 5u8>(val as u64)
         }
     }
@@ -11803,10 +11803,10 @@ impl XOR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn shft_cnt_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 40usize,
                 5u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -11814,9 +11814,9 @@ impl XOR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_shft_cnt_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<40usize, 5u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -11824,13 +11824,13 @@ impl XOR_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn shft_mode(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<45usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<45usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_shft_mode(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<45usize, 3u8>(val as u64)
         }
     }
@@ -11838,10 +11838,10 @@ impl XOR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn shft_mode_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 45usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -11849,9 +11849,9 @@ impl XOR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_shft_mode_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<45usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -11859,13 +11859,13 @@ impl XOR_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn src_2(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<48usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<48usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_src_2(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<48usize, 3u8>(val as u64)
         }
     }
@@ -11873,10 +11873,10 @@ impl XOR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn src_2_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 48usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -11884,9 +11884,9 @@ impl XOR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_src_2_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<48usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -11894,13 +11894,13 @@ impl XOR_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn src_1(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<51usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<51usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_src_1(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<51usize, 4u8>(val as u64)
         }
     }
@@ -11908,10 +11908,10 @@ impl XOR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn src_1_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 51usize,
                 4u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -11919,9 +11919,9 @@ impl XOR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_src_1_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<51usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -11929,13 +11929,13 @@ impl XOR_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn sub_opcode3(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<55usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<55usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_sub_opcode3(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<55usize, 3u8>(val as u64)
         }
     }
@@ -11943,10 +11943,10 @@ impl XOR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn sub_opcode3_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 55usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -11954,9 +11954,9 @@ impl XOR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_sub_opcode3_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<55usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -11964,13 +11964,13 @@ impl XOR_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn control(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_control(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<58usize, 1u8>(val as u64)
         }
     }
@@ -11978,10 +11978,10 @@ impl XOR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn control_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 58usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -11989,9 +11989,9 @@ impl XOR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_control_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<58usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -11999,13 +11999,13 @@ impl XOR_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn hr_data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_hr_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<64usize, 7u8>(val as u64)
         }
     }
@@ -12013,10 +12013,10 @@ impl XOR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn hr_data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 64usize,
                 7u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -12024,9 +12024,9 @@ impl XOR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_hr_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<64usize, 7u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -12034,13 +12034,13 @@ impl XOR_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<71usize, 25u8>(val as u64)
         }
     }
@@ -12048,10 +12048,10 @@ impl XOR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 71usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -12059,9 +12059,9 @@ impl XOR_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<71usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -12089,71 +12089,71 @@ impl XOR_format {
     ) -> __BindgenBitfieldUnit<[u8; 12usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 12usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 9u8>({
-            let remote_address: u32 = unsafe { ::std::mem::transmute(remote_address) };
+            let remote_address: u32 = unsafe { ::core::mem::transmute(remote_address) };
             remote_address as u64
         });
         __bindgen_bitfield_unit.set_const::<9usize, 4u8>({
-            let op_code: u32 = unsafe { ::std::mem::transmute(op_code) };
+            let op_code: u32 = unsafe { ::core::mem::transmute(op_code) };
             op_code as u64
         });
         __bindgen_bitfield_unit.set_const::<13usize, 9u8>({
-            let next_program_address: u32 = unsafe { ::std::mem::transmute(next_program_address) };
+            let next_program_address: u32 = unsafe { ::core::mem::transmute(next_program_address) };
             next_program_address as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let brk: u32 = unsafe { ::std::mem::transmute(brk) };
+            let brk: u32 = unsafe { ::core::mem::transmute(brk) };
             brk as u64
         });
         __bindgen_bitfield_unit.set_const::<33usize, 2u8>({
-            let reg: u32 = unsafe { ::std::mem::transmute(reg) };
+            let reg: u32 = unsafe { ::core::mem::transmute(reg) };
             reg as u64
         });
         __bindgen_bitfield_unit.set_const::<35usize, 2u8>({
-            let rem_dest: u32 = unsafe { ::std::mem::transmute(rem_dest) };
+            let rem_dest: u32 = unsafe { ::core::mem::transmute(rem_dest) };
             rem_dest as u64
         });
         __bindgen_bitfield_unit.set_const::<37usize, 1u8>({
-            let sub_opcode1: u32 = unsafe { ::std::mem::transmute(sub_opcode1) };
+            let sub_opcode1: u32 = unsafe { ::core::mem::transmute(sub_opcode1) };
             sub_opcode1 as u64
         });
         __bindgen_bitfield_unit.set_const::<38usize, 1u8>({
-            let init_flag: u32 = unsafe { ::std::mem::transmute(init_flag) };
+            let init_flag: u32 = unsafe { ::core::mem::transmute(init_flag) };
             init_flag as u64
         });
         __bindgen_bitfield_unit.set_const::<39usize, 1u8>({
-            let reg_ext: u32 = unsafe { ::std::mem::transmute(reg_ext) };
+            let reg_ext: u32 = unsafe { ::core::mem::transmute(reg_ext) };
             reg_ext as u64
         });
         __bindgen_bitfield_unit.set_const::<40usize, 5u8>({
-            let shft_cnt: u32 = unsafe { ::std::mem::transmute(shft_cnt) };
+            let shft_cnt: u32 = unsafe { ::core::mem::transmute(shft_cnt) };
             shft_cnt as u64
         });
         __bindgen_bitfield_unit.set_const::<45usize, 3u8>({
-            let shft_mode: u32 = unsafe { ::std::mem::transmute(shft_mode) };
+            let shft_mode: u32 = unsafe { ::core::mem::transmute(shft_mode) };
             shft_mode as u64
         });
         __bindgen_bitfield_unit.set_const::<48usize, 3u8>({
-            let src_2: u32 = unsafe { ::std::mem::transmute(src_2) };
+            let src_2: u32 = unsafe { ::core::mem::transmute(src_2) };
             src_2 as u64
         });
         __bindgen_bitfield_unit.set_const::<51usize, 4u8>({
-            let src_1: u32 = unsafe { ::std::mem::transmute(src_1) };
+            let src_1: u32 = unsafe { ::core::mem::transmute(src_1) };
             src_1 as u64
         });
         __bindgen_bitfield_unit.set_const::<55usize, 3u8>({
-            let sub_opcode3: u32 = unsafe { ::std::mem::transmute(sub_opcode3) };
+            let sub_opcode3: u32 = unsafe { ::core::mem::transmute(sub_opcode3) };
             sub_opcode3 as u64
         });
         __bindgen_bitfield_unit.set_const::<58usize, 1u8>({
-            let control: u32 = unsafe { ::std::mem::transmute(control) };
+            let control: u32 = unsafe { ::core::mem::transmute(control) };
             control as u64
         });
         __bindgen_bitfield_unit.set_const::<64usize, 7u8>({
-            let hr_data: u32 = unsafe { ::std::mem::transmute(hr_data) };
+            let hr_data: u32 = unsafe { ::core::mem::transmute(hr_data) };
             hr_data as u64
         });
         __bindgen_bitfield_unit.set_const::<71usize, 25u8>({
-            let data: u32 = unsafe { ::std::mem::transmute(data) };
+            let data: u32 = unsafe { ::core::mem::transmute(data) };
             data as u64
         });
         __bindgen_bitfield_unit
@@ -12168,12 +12168,12 @@ pub union XOR_INSTRUCTION {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of XOR_INSTRUCTION"][::std::mem::size_of::<XOR_INSTRUCTION>() - 16usize];
-    ["Alignment of XOR_INSTRUCTION"][::std::mem::align_of::<XOR_INSTRUCTION>() - 4usize];
+    ["Size of XOR_INSTRUCTION"][::core::mem::size_of::<XOR_INSTRUCTION>() - 16usize];
+    ["Alignment of XOR_INSTRUCTION"][::core::mem::align_of::<XOR_INSTRUCTION>() - 4usize];
     ["Offset of field: XOR_INSTRUCTION::xor"]
-        [::std::mem::offset_of!(XOR_INSTRUCTION, xor) - 0usize];
+        [::core::mem::offset_of!(XOR_INSTRUCTION, xor) - 0usize];
     ["Offset of field: XOR_INSTRUCTION::memory"]
-        [::std::mem::offset_of!(XOR_INSTRUCTION, memory) - 0usize];
+        [::core::mem::offset_of!(XOR_INSTRUCTION, memory) - 0usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -12183,20 +12183,20 @@ pub struct CNT_format {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of CNT_format"][::std::mem::size_of::<CNT_format>() - 12usize];
-    ["Alignment of CNT_format"][::std::mem::align_of::<CNT_format>() - 4usize];
+    ["Size of CNT_format"][::core::mem::size_of::<CNT_format>() - 12usize];
+    ["Alignment of CNT_format"][::core::mem::align_of::<CNT_format>() - 4usize];
 };
 impl CNT_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn interrupt_enable(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_interrupt_enable(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 1u8>(val as u64)
         }
     }
@@ -12204,20 +12204,20 @@ impl CNT_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn interrupt_enable_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<0usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                0usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_interrupt_enable_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<0usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -12225,13 +12225,13 @@ impl CNT_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn ab_register_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<5usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<5usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_ab_register_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<5usize, 1u8>(val as u64)
         }
     }
@@ -12239,20 +12239,20 @@ impl CNT_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn ab_register_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<5usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                5usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_ab_register_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<5usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -12260,13 +12260,13 @@ impl CNT_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn t_register_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<6usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<6usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_t_register_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<6usize, 1u8>(val as u64)
         }
     }
@@ -12274,20 +12274,20 @@ impl CNT_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn t_register_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<6usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                6usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_t_register_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<6usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -12295,13 +12295,13 @@ impl CNT_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn angle_cnt(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<7usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<7usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_angle_cnt(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<7usize, 1u8>(val as u64)
         }
     }
@@ -12309,20 +12309,20 @@ impl CNT_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn angle_cnt_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<7usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                7usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_angle_cnt_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<7usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -12330,13 +12330,13 @@ impl CNT_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn op_code(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<8usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<8usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_op_code(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<8usize, 4u8>(val as u64)
         }
     }
@@ -12344,20 +12344,20 @@ impl CNT_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn op_code_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<8usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                8usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_op_code_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<8usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -12365,13 +12365,13 @@ impl CNT_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn next_program_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<12usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<12usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_next_program_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<12usize, 9u8>(val as u64)
         }
     }
@@ -12379,10 +12379,10 @@ impl CNT_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn next_program_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 12usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -12390,9 +12390,9 @@ impl CNT_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_next_program_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<12usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -12400,13 +12400,13 @@ impl CNT_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn brk(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<21usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<21usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_brk(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<21usize, 1u8>(val as u64)
         }
     }
@@ -12414,10 +12414,10 @@ impl CNT_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn brk_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 21usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -12425,9 +12425,9 @@ impl CNT_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_brk_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<21usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -12435,13 +12435,13 @@ impl CNT_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn max(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<32usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<32usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_max(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<32usize, 25u8>(val as u64)
         }
     }
@@ -12449,10 +12449,10 @@ impl CNT_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn max_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 32usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -12460,9 +12460,9 @@ impl CNT_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_max_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<32usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -12470,13 +12470,13 @@ impl CNT_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn auto_read_clear(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_auto_read_clear(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<58usize, 1u8>(val as u64)
         }
     }
@@ -12484,10 +12484,10 @@ impl CNT_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn auto_read_clear_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 58usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -12495,9 +12495,9 @@ impl CNT_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_auto_read_clear_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<58usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -12505,13 +12505,13 @@ impl CNT_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn request(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_request(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<59usize, 2u8>(val as u64)
         }
     }
@@ -12519,10 +12519,10 @@ impl CNT_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn request_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 59usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -12530,9 +12530,9 @@ impl CNT_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_request_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<59usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -12540,13 +12540,13 @@ impl CNT_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<71usize, 25u8>(val as u64)
         }
     }
@@ -12554,10 +12554,10 @@ impl CNT_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 71usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -12565,9 +12565,9 @@ impl CNT_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<71usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -12589,47 +12589,47 @@ impl CNT_format {
     ) -> __BindgenBitfieldUnit<[u8; 12usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 12usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 1u8>({
-            let interrupt_enable: u32 = unsafe { ::std::mem::transmute(interrupt_enable) };
+            let interrupt_enable: u32 = unsafe { ::core::mem::transmute(interrupt_enable) };
             interrupt_enable as u64
         });
         __bindgen_bitfield_unit.set_const::<5usize, 1u8>({
-            let ab_register_select: u32 = unsafe { ::std::mem::transmute(ab_register_select) };
+            let ab_register_select: u32 = unsafe { ::core::mem::transmute(ab_register_select) };
             ab_register_select as u64
         });
         __bindgen_bitfield_unit.set_const::<6usize, 1u8>({
-            let t_register_select: u32 = unsafe { ::std::mem::transmute(t_register_select) };
+            let t_register_select: u32 = unsafe { ::core::mem::transmute(t_register_select) };
             t_register_select as u64
         });
         __bindgen_bitfield_unit.set_const::<7usize, 1u8>({
-            let angle_cnt: u32 = unsafe { ::std::mem::transmute(angle_cnt) };
+            let angle_cnt: u32 = unsafe { ::core::mem::transmute(angle_cnt) };
             angle_cnt as u64
         });
         __bindgen_bitfield_unit.set_const::<8usize, 4u8>({
-            let op_code: u32 = unsafe { ::std::mem::transmute(op_code) };
+            let op_code: u32 = unsafe { ::core::mem::transmute(op_code) };
             op_code as u64
         });
         __bindgen_bitfield_unit.set_const::<12usize, 9u8>({
-            let next_program_address: u32 = unsafe { ::std::mem::transmute(next_program_address) };
+            let next_program_address: u32 = unsafe { ::core::mem::transmute(next_program_address) };
             next_program_address as u64
         });
         __bindgen_bitfield_unit.set_const::<21usize, 1u8>({
-            let brk: u32 = unsafe { ::std::mem::transmute(brk) };
+            let brk: u32 = unsafe { ::core::mem::transmute(brk) };
             brk as u64
         });
         __bindgen_bitfield_unit.set_const::<32usize, 25u8>({
-            let max: u32 = unsafe { ::std::mem::transmute(max) };
+            let max: u32 = unsafe { ::core::mem::transmute(max) };
             max as u64
         });
         __bindgen_bitfield_unit.set_const::<58usize, 1u8>({
-            let auto_read_clear: u32 = unsafe { ::std::mem::transmute(auto_read_clear) };
+            let auto_read_clear: u32 = unsafe { ::core::mem::transmute(auto_read_clear) };
             auto_read_clear as u64
         });
         __bindgen_bitfield_unit.set_const::<59usize, 2u8>({
-            let request: u32 = unsafe { ::std::mem::transmute(request) };
+            let request: u32 = unsafe { ::core::mem::transmute(request) };
             request as u64
         });
         __bindgen_bitfield_unit.set_const::<71usize, 25u8>({
-            let data: u32 = unsafe { ::std::mem::transmute(data) };
+            let data: u32 = unsafe { ::core::mem::transmute(data) };
             data as u64
         });
         __bindgen_bitfield_unit
@@ -12644,12 +12644,12 @@ pub union CNT_INSTRUCTION {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of CNT_INSTRUCTION"][::std::mem::size_of::<CNT_INSTRUCTION>() - 16usize];
-    ["Alignment of CNT_INSTRUCTION"][::std::mem::align_of::<CNT_INSTRUCTION>() - 4usize];
+    ["Size of CNT_INSTRUCTION"][::core::mem::size_of::<CNT_INSTRUCTION>() - 16usize];
+    ["Alignment of CNT_INSTRUCTION"][::core::mem::align_of::<CNT_INSTRUCTION>() - 4usize];
     ["Offset of field: CNT_INSTRUCTION::cnt"]
-        [::std::mem::offset_of!(CNT_INSTRUCTION, cnt) - 0usize];
+        [::core::mem::offset_of!(CNT_INSTRUCTION, cnt) - 0usize];
     ["Offset of field: CNT_INSTRUCTION::memory"]
-        [::std::mem::offset_of!(CNT_INSTRUCTION, memory) - 0usize];
+        [::core::mem::offset_of!(CNT_INSTRUCTION, memory) - 0usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -12659,20 +12659,20 @@ pub struct apcnt_format {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of apcnt_format"][::std::mem::size_of::<apcnt_format>() - 12usize];
-    ["Alignment of apcnt_format"][::std::mem::align_of::<apcnt_format>() - 4usize];
+    ["Size of apcnt_format"][::core::mem::size_of::<apcnt_format>() - 12usize];
+    ["Alignment of apcnt_format"][::core::mem::align_of::<apcnt_format>() - 4usize];
 };
 impl apcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn edge_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<6usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<6usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_edge_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<6usize, 2u8>(val as u64)
         }
     }
@@ -12680,20 +12680,20 @@ impl apcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn edge_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<6usize, 2u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                6usize,
+                2u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_edge_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<6usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -12701,13 +12701,13 @@ impl apcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn interrupt_enable(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<8usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<8usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_interrupt_enable(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<8usize, 1u8>(val as u64)
         }
     }
@@ -12715,20 +12715,20 @@ impl apcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn interrupt_enable_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<8usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                8usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_interrupt_enable_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<8usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -12736,13 +12736,13 @@ impl apcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn op_code(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_op_code(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<9usize, 4u8>(val as u64)
         }
     }
@@ -12750,20 +12750,20 @@ impl apcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn op_code_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<9usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                9usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_op_code_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<9usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -12771,13 +12771,13 @@ impl apcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn next_program_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_next_program_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<13usize, 9u8>(val as u64)
         }
     }
@@ -12785,10 +12785,10 @@ impl apcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn next_program_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 13usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -12796,9 +12796,9 @@ impl apcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_next_program_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<13usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -12806,13 +12806,13 @@ impl apcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn brk(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_brk(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -12820,10 +12820,10 @@ impl apcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn brk_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 22usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -12831,9 +12831,9 @@ impl apcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_brk_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -12841,13 +12841,13 @@ impl apcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn reqnum(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<23usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<23usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_reqnum(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<23usize, 3u8>(val as u64)
         }
     }
@@ -12855,10 +12855,10 @@ impl apcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn reqnum_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 23usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -12866,9 +12866,9 @@ impl apcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_reqnum_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<23usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -12876,13 +12876,13 @@ impl apcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn count(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<32usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<32usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_count(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<32usize, 25u8>(val as u64)
         }
     }
@@ -12890,10 +12890,10 @@ impl apcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn count_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 32usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -12901,9 +12901,9 @@ impl apcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_count_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<32usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -12911,13 +12911,13 @@ impl apcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn previous_bit(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<57usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<57usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_previous_bit(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<57usize, 1u8>(val as u64)
         }
     }
@@ -12925,10 +12925,10 @@ impl apcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn previous_bit_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 57usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -12936,9 +12936,9 @@ impl apcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_previous_bit_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<57usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -12946,13 +12946,13 @@ impl apcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn auto_read_clear(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_auto_read_clear(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<58usize, 1u8>(val as u64)
         }
     }
@@ -12960,10 +12960,10 @@ impl apcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn auto_read_clear_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 58usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -12971,9 +12971,9 @@ impl apcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_auto_read_clear_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<58usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -12981,13 +12981,13 @@ impl apcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn request(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_request(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<59usize, 2u8>(val as u64)
         }
     }
@@ -12995,10 +12995,10 @@ impl apcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn request_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 59usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -13006,9 +13006,9 @@ impl apcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_request_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<59usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -13016,13 +13016,13 @@ impl apcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<71usize, 25u8>(val as u64)
         }
     }
@@ -13030,10 +13030,10 @@ impl apcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 71usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -13041,9 +13041,9 @@ impl apcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<71usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -13065,47 +13065,47 @@ impl apcnt_format {
     ) -> __BindgenBitfieldUnit<[u8; 12usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 12usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<6usize, 2u8>({
-            let edge_select: u32 = unsafe { ::std::mem::transmute(edge_select) };
+            let edge_select: u32 = unsafe { ::core::mem::transmute(edge_select) };
             edge_select as u64
         });
         __bindgen_bitfield_unit.set_const::<8usize, 1u8>({
-            let interrupt_enable: u32 = unsafe { ::std::mem::transmute(interrupt_enable) };
+            let interrupt_enable: u32 = unsafe { ::core::mem::transmute(interrupt_enable) };
             interrupt_enable as u64
         });
         __bindgen_bitfield_unit.set_const::<9usize, 4u8>({
-            let op_code: u32 = unsafe { ::std::mem::transmute(op_code) };
+            let op_code: u32 = unsafe { ::core::mem::transmute(op_code) };
             op_code as u64
         });
         __bindgen_bitfield_unit.set_const::<13usize, 9u8>({
-            let next_program_address: u32 = unsafe { ::std::mem::transmute(next_program_address) };
+            let next_program_address: u32 = unsafe { ::core::mem::transmute(next_program_address) };
             next_program_address as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let brk: u32 = unsafe { ::std::mem::transmute(brk) };
+            let brk: u32 = unsafe { ::core::mem::transmute(brk) };
             brk as u64
         });
         __bindgen_bitfield_unit.set_const::<23usize, 3u8>({
-            let reqnum: u32 = unsafe { ::std::mem::transmute(reqnum) };
+            let reqnum: u32 = unsafe { ::core::mem::transmute(reqnum) };
             reqnum as u64
         });
         __bindgen_bitfield_unit.set_const::<32usize, 25u8>({
-            let count: u32 = unsafe { ::std::mem::transmute(count) };
+            let count: u32 = unsafe { ::core::mem::transmute(count) };
             count as u64
         });
         __bindgen_bitfield_unit.set_const::<57usize, 1u8>({
-            let previous_bit: u32 = unsafe { ::std::mem::transmute(previous_bit) };
+            let previous_bit: u32 = unsafe { ::core::mem::transmute(previous_bit) };
             previous_bit as u64
         });
         __bindgen_bitfield_unit.set_const::<58usize, 1u8>({
-            let auto_read_clear: u32 = unsafe { ::std::mem::transmute(auto_read_clear) };
+            let auto_read_clear: u32 = unsafe { ::core::mem::transmute(auto_read_clear) };
             auto_read_clear as u64
         });
         __bindgen_bitfield_unit.set_const::<59usize, 2u8>({
-            let request: u32 = unsafe { ::std::mem::transmute(request) };
+            let request: u32 = unsafe { ::core::mem::transmute(request) };
             request as u64
         });
         __bindgen_bitfield_unit.set_const::<71usize, 25u8>({
-            let data: u32 = unsafe { ::std::mem::transmute(data) };
+            let data: u32 = unsafe { ::core::mem::transmute(data) };
             data as u64
         });
         __bindgen_bitfield_unit
@@ -13120,12 +13120,12 @@ pub union APCNT_INSTRUCTION {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of APCNT_INSTRUCTION"][::std::mem::size_of::<APCNT_INSTRUCTION>() - 16usize];
-    ["Alignment of APCNT_INSTRUCTION"][::std::mem::align_of::<APCNT_INSTRUCTION>() - 4usize];
+    ["Size of APCNT_INSTRUCTION"][::core::mem::size_of::<APCNT_INSTRUCTION>() - 16usize];
+    ["Alignment of APCNT_INSTRUCTION"][::core::mem::align_of::<APCNT_INSTRUCTION>() - 4usize];
     ["Offset of field: APCNT_INSTRUCTION::apcnt"]
-        [::std::mem::offset_of!(APCNT_INSTRUCTION, apcnt) - 0usize];
+        [::core::mem::offset_of!(APCNT_INSTRUCTION, apcnt) - 0usize];
     ["Offset of field: APCNT_INSTRUCTION::memory"]
-        [::std::mem::offset_of!(APCNT_INSTRUCTION, memory) - 0usize];
+        [::core::mem::offset_of!(APCNT_INSTRUCTION, memory) - 0usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -13135,20 +13135,20 @@ pub struct pcnt_format {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of pcnt_format"][::std::mem::size_of::<pcnt_format>() - 12usize];
-    ["Alignment of pcnt_format"][::std::mem::align_of::<pcnt_format>() - 4usize];
+    ["Size of pcnt_format"][::core::mem::size_of::<pcnt_format>() - 12usize];
+    ["Alignment of pcnt_format"][::core::mem::align_of::<pcnt_format>() - 4usize];
 };
 impl pcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn pin_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 5u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 5u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_pin_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 5u8>(val as u64)
         }
     }
@@ -13156,20 +13156,20 @@ impl pcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn pin_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<0usize, 5u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                0usize,
+                5u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_pin_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<0usize, 5u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -13177,13 +13177,13 @@ impl pcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn period_pulse_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<6usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<6usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_period_pulse_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<6usize, 2u8>(val as u64)
         }
     }
@@ -13191,20 +13191,20 @@ impl pcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn period_pulse_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<6usize, 2u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                6usize,
+                2u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_period_pulse_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<6usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -13212,13 +13212,13 @@ impl pcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn interrupt_enable(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<8usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<8usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_interrupt_enable(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<8usize, 1u8>(val as u64)
         }
     }
@@ -13226,20 +13226,20 @@ impl pcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn interrupt_enable_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<8usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                8usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_interrupt_enable_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<8usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -13247,13 +13247,13 @@ impl pcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn op_code(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_op_code(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<9usize, 4u8>(val as u64)
         }
     }
@@ -13261,20 +13261,20 @@ impl pcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn op_code_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<9usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                9usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_op_code_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<9usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -13282,13 +13282,13 @@ impl pcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn next_program_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_next_program_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<13usize, 9u8>(val as u64)
         }
     }
@@ -13296,10 +13296,10 @@ impl pcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn next_program_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 13usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -13307,9 +13307,9 @@ impl pcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_next_program_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<13usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -13317,13 +13317,13 @@ impl pcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn brk(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_brk(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -13331,10 +13331,10 @@ impl pcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn brk_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 22usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -13342,9 +13342,9 @@ impl pcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_brk_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -13352,13 +13352,13 @@ impl pcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn reqnum(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<23usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<23usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_reqnum(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<23usize, 3u8>(val as u64)
         }
     }
@@ -13366,10 +13366,10 @@ impl pcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn reqnum_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 23usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -13377,9 +13377,9 @@ impl pcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_reqnum_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<23usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -13387,13 +13387,13 @@ impl pcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn count(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<32usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<32usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_count(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<32usize, 25u8>(val as u64)
         }
     }
@@ -13401,10 +13401,10 @@ impl pcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn count_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 32usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -13412,9 +13412,9 @@ impl pcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_count_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<32usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -13422,13 +13422,13 @@ impl pcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn previous_bit(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<57usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<57usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_previous_bit(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<57usize, 1u8>(val as u64)
         }
     }
@@ -13436,10 +13436,10 @@ impl pcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn previous_bit_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 57usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -13447,9 +13447,9 @@ impl pcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_previous_bit_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<57usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -13457,13 +13457,13 @@ impl pcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn auto_read_clear(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_auto_read_clear(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<58usize, 1u8>(val as u64)
         }
     }
@@ -13471,10 +13471,10 @@ impl pcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn auto_read_clear_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 58usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -13482,9 +13482,9 @@ impl pcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_auto_read_clear_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<58usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -13492,13 +13492,13 @@ impl pcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn request(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_request(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<59usize, 2u8>(val as u64)
         }
     }
@@ -13506,10 +13506,10 @@ impl pcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn request_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 59usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -13517,9 +13517,9 @@ impl pcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_request_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<59usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -13527,13 +13527,13 @@ impl pcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn hr_data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_hr_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<64usize, 7u8>(val as u64)
         }
     }
@@ -13541,10 +13541,10 @@ impl pcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn hr_data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 64usize,
                 7u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -13552,9 +13552,9 @@ impl pcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_hr_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<64usize, 7u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -13562,13 +13562,13 @@ impl pcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<71usize, 25u8>(val as u64)
         }
     }
@@ -13576,10 +13576,10 @@ impl pcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 71usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -13587,9 +13587,9 @@ impl pcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<71usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -13613,55 +13613,55 @@ impl pcnt_format {
     ) -> __BindgenBitfieldUnit<[u8; 12usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 12usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 5u8>({
-            let pin_select: u32 = unsafe { ::std::mem::transmute(pin_select) };
+            let pin_select: u32 = unsafe { ::core::mem::transmute(pin_select) };
             pin_select as u64
         });
         __bindgen_bitfield_unit.set_const::<6usize, 2u8>({
-            let period_pulse_select: u32 = unsafe { ::std::mem::transmute(period_pulse_select) };
+            let period_pulse_select: u32 = unsafe { ::core::mem::transmute(period_pulse_select) };
             period_pulse_select as u64
         });
         __bindgen_bitfield_unit.set_const::<8usize, 1u8>({
-            let interrupt_enable: u32 = unsafe { ::std::mem::transmute(interrupt_enable) };
+            let interrupt_enable: u32 = unsafe { ::core::mem::transmute(interrupt_enable) };
             interrupt_enable as u64
         });
         __bindgen_bitfield_unit.set_const::<9usize, 4u8>({
-            let op_code: u32 = unsafe { ::std::mem::transmute(op_code) };
+            let op_code: u32 = unsafe { ::core::mem::transmute(op_code) };
             op_code as u64
         });
         __bindgen_bitfield_unit.set_const::<13usize, 9u8>({
-            let next_program_address: u32 = unsafe { ::std::mem::transmute(next_program_address) };
+            let next_program_address: u32 = unsafe { ::core::mem::transmute(next_program_address) };
             next_program_address as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let brk: u32 = unsafe { ::std::mem::transmute(brk) };
+            let brk: u32 = unsafe { ::core::mem::transmute(brk) };
             brk as u64
         });
         __bindgen_bitfield_unit.set_const::<23usize, 3u8>({
-            let reqnum: u32 = unsafe { ::std::mem::transmute(reqnum) };
+            let reqnum: u32 = unsafe { ::core::mem::transmute(reqnum) };
             reqnum as u64
         });
         __bindgen_bitfield_unit.set_const::<32usize, 25u8>({
-            let count: u32 = unsafe { ::std::mem::transmute(count) };
+            let count: u32 = unsafe { ::core::mem::transmute(count) };
             count as u64
         });
         __bindgen_bitfield_unit.set_const::<57usize, 1u8>({
-            let previous_bit: u32 = unsafe { ::std::mem::transmute(previous_bit) };
+            let previous_bit: u32 = unsafe { ::core::mem::transmute(previous_bit) };
             previous_bit as u64
         });
         __bindgen_bitfield_unit.set_const::<58usize, 1u8>({
-            let auto_read_clear: u32 = unsafe { ::std::mem::transmute(auto_read_clear) };
+            let auto_read_clear: u32 = unsafe { ::core::mem::transmute(auto_read_clear) };
             auto_read_clear as u64
         });
         __bindgen_bitfield_unit.set_const::<59usize, 2u8>({
-            let request: u32 = unsafe { ::std::mem::transmute(request) };
+            let request: u32 = unsafe { ::core::mem::transmute(request) };
             request as u64
         });
         __bindgen_bitfield_unit.set_const::<64usize, 7u8>({
-            let hr_data: u32 = unsafe { ::std::mem::transmute(hr_data) };
+            let hr_data: u32 = unsafe { ::core::mem::transmute(hr_data) };
             hr_data as u64
         });
         __bindgen_bitfield_unit.set_const::<71usize, 25u8>({
-            let data: u32 = unsafe { ::std::mem::transmute(data) };
+            let data: u32 = unsafe { ::core::mem::transmute(data) };
             data as u64
         });
         __bindgen_bitfield_unit
@@ -13676,12 +13676,12 @@ pub union PCNT_INSTRUCTION {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of PCNT_INSTRUCTION"][::std::mem::size_of::<PCNT_INSTRUCTION>() - 16usize];
-    ["Alignment of PCNT_INSTRUCTION"][::std::mem::align_of::<PCNT_INSTRUCTION>() - 4usize];
+    ["Size of PCNT_INSTRUCTION"][::core::mem::size_of::<PCNT_INSTRUCTION>() - 16usize];
+    ["Alignment of PCNT_INSTRUCTION"][::core::mem::align_of::<PCNT_INSTRUCTION>() - 4usize];
     ["Offset of field: PCNT_INSTRUCTION::pcnt"]
-        [::std::mem::offset_of!(PCNT_INSTRUCTION, pcnt) - 0usize];
+        [::core::mem::offset_of!(PCNT_INSTRUCTION, pcnt) - 0usize];
     ["Offset of field: PCNT_INSTRUCTION::memory"]
-        [::std::mem::offset_of!(PCNT_INSTRUCTION, memory) - 0usize];
+        [::core::mem::offset_of!(PCNT_INSTRUCTION, memory) - 0usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -13691,20 +13691,20 @@ pub struct scnt_format {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of scnt_format"][::std::mem::size_of::<scnt_format>() - 12usize];
-    ["Alignment of scnt_format"][::std::mem::align_of::<scnt_format>() - 4usize];
+    ["Size of scnt_format"][::core::mem::size_of::<scnt_format>() - 12usize];
+    ["Alignment of scnt_format"][::core::mem::align_of::<scnt_format>() - 4usize];
 };
 impl scnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn step_width(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<4usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<4usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_step_width(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<4usize, 2u8>(val as u64)
         }
     }
@@ -13712,20 +13712,20 @@ impl scnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn step_width_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<4usize, 2u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                4usize,
+                2u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_step_width_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<4usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -13733,13 +13733,13 @@ impl scnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn count_mode(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<6usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<6usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_count_mode(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<6usize, 2u8>(val as u64)
         }
     }
@@ -13747,20 +13747,20 @@ impl scnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn count_mode_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<6usize, 2u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                6usize,
+                2u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_count_mode_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<6usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -13768,13 +13768,13 @@ impl scnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn op_code(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_op_code(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<9usize, 4u8>(val as u64)
         }
     }
@@ -13782,20 +13782,20 @@ impl scnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn op_code_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<9usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                9usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_op_code_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<9usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -13803,13 +13803,13 @@ impl scnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn next_program_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_next_program_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<13usize, 9u8>(val as u64)
         }
     }
@@ -13817,10 +13817,10 @@ impl scnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn next_program_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 13usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -13828,9 +13828,9 @@ impl scnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_next_program_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<13usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -13838,13 +13838,13 @@ impl scnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn brk(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_brk(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -13852,10 +13852,10 @@ impl scnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn brk_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 22usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -13863,9 +13863,9 @@ impl scnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_brk_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -13873,13 +13873,13 @@ impl scnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn gap_start(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<32usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<32usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_gap_start(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<32usize, 25u8>(val as u64)
         }
     }
@@ -13887,10 +13887,10 @@ impl scnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn gap_start_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 32usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -13898,9 +13898,9 @@ impl scnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_gap_start_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<32usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -13908,13 +13908,13 @@ impl scnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn auto_read_clear(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_auto_read_clear(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<58usize, 1u8>(val as u64)
         }
     }
@@ -13922,10 +13922,10 @@ impl scnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn auto_read_clear_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 58usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -13933,9 +13933,9 @@ impl scnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_auto_read_clear_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<58usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -13943,13 +13943,13 @@ impl scnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<71usize, 25u8>(val as u64)
         }
     }
@@ -13957,10 +13957,10 @@ impl scnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 71usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -13968,9 +13968,9 @@ impl scnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<71usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -13989,35 +13989,35 @@ impl scnt_format {
     ) -> __BindgenBitfieldUnit<[u8; 12usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 12usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<4usize, 2u8>({
-            let step_width: u32 = unsafe { ::std::mem::transmute(step_width) };
+            let step_width: u32 = unsafe { ::core::mem::transmute(step_width) };
             step_width as u64
         });
         __bindgen_bitfield_unit.set_const::<6usize, 2u8>({
-            let count_mode: u32 = unsafe { ::std::mem::transmute(count_mode) };
+            let count_mode: u32 = unsafe { ::core::mem::transmute(count_mode) };
             count_mode as u64
         });
         __bindgen_bitfield_unit.set_const::<9usize, 4u8>({
-            let op_code: u32 = unsafe { ::std::mem::transmute(op_code) };
+            let op_code: u32 = unsafe { ::core::mem::transmute(op_code) };
             op_code as u64
         });
         __bindgen_bitfield_unit.set_const::<13usize, 9u8>({
-            let next_program_address: u32 = unsafe { ::std::mem::transmute(next_program_address) };
+            let next_program_address: u32 = unsafe { ::core::mem::transmute(next_program_address) };
             next_program_address as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let brk: u32 = unsafe { ::std::mem::transmute(brk) };
+            let brk: u32 = unsafe { ::core::mem::transmute(brk) };
             brk as u64
         });
         __bindgen_bitfield_unit.set_const::<32usize, 25u8>({
-            let gap_start: u32 = unsafe { ::std::mem::transmute(gap_start) };
+            let gap_start: u32 = unsafe { ::core::mem::transmute(gap_start) };
             gap_start as u64
         });
         __bindgen_bitfield_unit.set_const::<58usize, 1u8>({
-            let auto_read_clear: u32 = unsafe { ::std::mem::transmute(auto_read_clear) };
+            let auto_read_clear: u32 = unsafe { ::core::mem::transmute(auto_read_clear) };
             auto_read_clear as u64
         });
         __bindgen_bitfield_unit.set_const::<71usize, 25u8>({
-            let data: u32 = unsafe { ::std::mem::transmute(data) };
+            let data: u32 = unsafe { ::core::mem::transmute(data) };
             data as u64
         });
         __bindgen_bitfield_unit
@@ -14032,12 +14032,12 @@ pub union SCNT_INSTRUCTION {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of SCNT_INSTRUCTION"][::std::mem::size_of::<SCNT_INSTRUCTION>() - 16usize];
-    ["Alignment of SCNT_INSTRUCTION"][::std::mem::align_of::<SCNT_INSTRUCTION>() - 4usize];
+    ["Size of SCNT_INSTRUCTION"][::core::mem::size_of::<SCNT_INSTRUCTION>() - 16usize];
+    ["Alignment of SCNT_INSTRUCTION"][::core::mem::align_of::<SCNT_INSTRUCTION>() - 4usize];
     ["Offset of field: SCNT_INSTRUCTION::scnt"]
-        [::std::mem::offset_of!(SCNT_INSTRUCTION, scnt) - 0usize];
+        [::core::mem::offset_of!(SCNT_INSTRUCTION, scnt) - 0usize];
     ["Offset of field: SCNT_INSTRUCTION::memory"]
-        [::std::mem::offset_of!(SCNT_INSTRUCTION, memory) - 0usize];
+        [::core::mem::offset_of!(SCNT_INSTRUCTION, memory) - 0usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -14047,20 +14047,20 @@ pub struct acnt_format {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of acnt_format"][::std::mem::size_of::<acnt_format>() - 12usize];
-    ["Alignment of acnt_format"][::std::mem::align_of::<acnt_format>() - 4usize];
+    ["Size of acnt_format"][::core::mem::size_of::<acnt_format>() - 12usize];
+    ["Alignment of acnt_format"][::core::mem::align_of::<acnt_format>() - 4usize];
 };
 impl acnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn interrupt_enable(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_interrupt_enable(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 1u8>(val as u64)
         }
     }
@@ -14068,20 +14068,20 @@ impl acnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn interrupt_enable_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<0usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                0usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_interrupt_enable_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<0usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -14089,13 +14089,13 @@ impl acnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn edge_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<8usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<8usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_edge_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<8usize, 1u8>(val as u64)
         }
     }
@@ -14103,20 +14103,20 @@ impl acnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn edge_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<8usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                8usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_edge_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<8usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -14124,13 +14124,13 @@ impl acnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn op_code(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_op_code(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<9usize, 4u8>(val as u64)
         }
     }
@@ -14138,20 +14138,20 @@ impl acnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn op_code_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<9usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                9usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_op_code_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<9usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -14159,13 +14159,13 @@ impl acnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn next_program_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_next_program_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<13usize, 9u8>(val as u64)
         }
     }
@@ -14173,10 +14173,10 @@ impl acnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn next_program_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 13usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -14184,9 +14184,9 @@ impl acnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_next_program_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<13usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -14194,13 +14194,13 @@ impl acnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn brk(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_brk(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -14208,10 +14208,10 @@ impl acnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn brk_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 22usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -14219,9 +14219,9 @@ impl acnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_brk_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -14229,13 +14229,13 @@ impl acnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn reqnum(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<23usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<23usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_reqnum(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<23usize, 3u8>(val as u64)
         }
     }
@@ -14243,10 +14243,10 @@ impl acnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn reqnum_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 23usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -14254,9 +14254,9 @@ impl acnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_reqnum_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<23usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -14264,13 +14264,13 @@ impl acnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn gap_end(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<32usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<32usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_gap_end(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<32usize, 25u8>(val as u64)
         }
     }
@@ -14278,10 +14278,10 @@ impl acnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn gap_end_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 32usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -14289,9 +14289,9 @@ impl acnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_gap_end_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<32usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -14299,13 +14299,13 @@ impl acnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn previous_bit(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<57usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<57usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_previous_bit(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<57usize, 1u8>(val as u64)
         }
     }
@@ -14313,10 +14313,10 @@ impl acnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn previous_bit_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 57usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -14324,9 +14324,9 @@ impl acnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_previous_bit_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<57usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -14334,13 +14334,13 @@ impl acnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn auto_read_clear(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_auto_read_clear(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<58usize, 1u8>(val as u64)
         }
     }
@@ -14348,10 +14348,10 @@ impl acnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn auto_read_clear_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 58usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -14359,9 +14359,9 @@ impl acnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_auto_read_clear_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<58usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -14369,13 +14369,13 @@ impl acnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn request(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_request(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<59usize, 2u8>(val as u64)
         }
     }
@@ -14383,10 +14383,10 @@ impl acnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn request_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 59usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -14394,9 +14394,9 @@ impl acnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_request_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<59usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -14404,13 +14404,13 @@ impl acnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<71usize, 25u8>(val as u64)
         }
     }
@@ -14418,10 +14418,10 @@ impl acnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 71usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -14429,9 +14429,9 @@ impl acnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<71usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -14453,47 +14453,47 @@ impl acnt_format {
     ) -> __BindgenBitfieldUnit<[u8; 12usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 12usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 1u8>({
-            let interrupt_enable: u32 = unsafe { ::std::mem::transmute(interrupt_enable) };
+            let interrupt_enable: u32 = unsafe { ::core::mem::transmute(interrupt_enable) };
             interrupt_enable as u64
         });
         __bindgen_bitfield_unit.set_const::<8usize, 1u8>({
-            let edge_select: u32 = unsafe { ::std::mem::transmute(edge_select) };
+            let edge_select: u32 = unsafe { ::core::mem::transmute(edge_select) };
             edge_select as u64
         });
         __bindgen_bitfield_unit.set_const::<9usize, 4u8>({
-            let op_code: u32 = unsafe { ::std::mem::transmute(op_code) };
+            let op_code: u32 = unsafe { ::core::mem::transmute(op_code) };
             op_code as u64
         });
         __bindgen_bitfield_unit.set_const::<13usize, 9u8>({
-            let next_program_address: u32 = unsafe { ::std::mem::transmute(next_program_address) };
+            let next_program_address: u32 = unsafe { ::core::mem::transmute(next_program_address) };
             next_program_address as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let brk: u32 = unsafe { ::std::mem::transmute(brk) };
+            let brk: u32 = unsafe { ::core::mem::transmute(brk) };
             brk as u64
         });
         __bindgen_bitfield_unit.set_const::<23usize, 3u8>({
-            let reqnum: u32 = unsafe { ::std::mem::transmute(reqnum) };
+            let reqnum: u32 = unsafe { ::core::mem::transmute(reqnum) };
             reqnum as u64
         });
         __bindgen_bitfield_unit.set_const::<32usize, 25u8>({
-            let gap_end: u32 = unsafe { ::std::mem::transmute(gap_end) };
+            let gap_end: u32 = unsafe { ::core::mem::transmute(gap_end) };
             gap_end as u64
         });
         __bindgen_bitfield_unit.set_const::<57usize, 1u8>({
-            let previous_bit: u32 = unsafe { ::std::mem::transmute(previous_bit) };
+            let previous_bit: u32 = unsafe { ::core::mem::transmute(previous_bit) };
             previous_bit as u64
         });
         __bindgen_bitfield_unit.set_const::<58usize, 1u8>({
-            let auto_read_clear: u32 = unsafe { ::std::mem::transmute(auto_read_clear) };
+            let auto_read_clear: u32 = unsafe { ::core::mem::transmute(auto_read_clear) };
             auto_read_clear as u64
         });
         __bindgen_bitfield_unit.set_const::<59usize, 2u8>({
-            let request: u32 = unsafe { ::std::mem::transmute(request) };
+            let request: u32 = unsafe { ::core::mem::transmute(request) };
             request as u64
         });
         __bindgen_bitfield_unit.set_const::<71usize, 25u8>({
-            let data: u32 = unsafe { ::std::mem::transmute(data) };
+            let data: u32 = unsafe { ::core::mem::transmute(data) };
             data as u64
         });
         __bindgen_bitfield_unit
@@ -14508,12 +14508,12 @@ pub union ACNT_INSTRUCTION {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of ACNT_INSTRUCTION"][::std::mem::size_of::<ACNT_INSTRUCTION>() - 16usize];
-    ["Alignment of ACNT_INSTRUCTION"][::std::mem::align_of::<ACNT_INSTRUCTION>() - 4usize];
+    ["Size of ACNT_INSTRUCTION"][::core::mem::size_of::<ACNT_INSTRUCTION>() - 16usize];
+    ["Alignment of ACNT_INSTRUCTION"][::core::mem::align_of::<ACNT_INSTRUCTION>() - 4usize];
     ["Offset of field: ACNT_INSTRUCTION::acnt"]
-        [::std::mem::offset_of!(ACNT_INSTRUCTION, acnt) - 0usize];
+        [::core::mem::offset_of!(ACNT_INSTRUCTION, acnt) - 0usize];
     ["Offset of field: ACNT_INSTRUCTION::memory"]
-        [::std::mem::offset_of!(ACNT_INSTRUCTION, memory) - 0usize];
+        [::core::mem::offset_of!(ACNT_INSTRUCTION, memory) - 0usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -14523,20 +14523,20 @@ pub struct ecnt_format {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of ecnt_format"][::std::mem::size_of::<ecnt_format>() - 12usize];
-    ["Alignment of ecnt_format"][::std::mem::align_of::<ecnt_format>() - 4usize];
+    ["Size of ecnt_format"][::core::mem::size_of::<ecnt_format>() - 12usize];
+    ["Alignment of ecnt_format"][::core::mem::align_of::<ecnt_format>() - 4usize];
 };
 impl ecnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn count_mode(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<6usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<6usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_count_mode(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<6usize, 2u8>(val as u64)
         }
     }
@@ -14544,20 +14544,20 @@ impl ecnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn count_mode_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<6usize, 2u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                6usize,
+                2u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_count_mode_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<6usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -14565,13 +14565,13 @@ impl ecnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn op_code(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_op_code(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<9usize, 4u8>(val as u64)
         }
     }
@@ -14579,20 +14579,20 @@ impl ecnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn op_code_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<9usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                9usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_op_code_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<9usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -14600,13 +14600,13 @@ impl ecnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn next_program_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_next_program_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<13usize, 9u8>(val as u64)
         }
     }
@@ -14614,10 +14614,10 @@ impl ecnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn next_program_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 13usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -14625,9 +14625,9 @@ impl ecnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_next_program_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<13usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -14635,13 +14635,13 @@ impl ecnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn brk(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_brk(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -14649,10 +14649,10 @@ impl ecnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn brk_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 22usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -14660,9 +14660,9 @@ impl ecnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_brk_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -14670,13 +14670,13 @@ impl ecnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn reqnum(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<23usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<23usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_reqnum(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<23usize, 3u8>(val as u64)
         }
     }
@@ -14684,10 +14684,10 @@ impl ecnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn reqnum_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 23usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -14695,9 +14695,9 @@ impl ecnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_reqnum_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<23usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -14705,13 +14705,13 @@ impl ecnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn interrupt_enable(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<32usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<32usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_interrupt_enable(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<32usize, 1u8>(val as u64)
         }
     }
@@ -14719,10 +14719,10 @@ impl ecnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn interrupt_enable_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 32usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -14730,9 +14730,9 @@ impl ecnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_interrupt_enable_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<32usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -14740,13 +14740,13 @@ impl ecnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn ab_register_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<33usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<33usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_ab_register_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<33usize, 1u8>(val as u64)
         }
     }
@@ -14754,10 +14754,10 @@ impl ecnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn ab_register_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 33usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -14765,9 +14765,9 @@ impl ecnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_ab_register_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<33usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -14775,13 +14775,13 @@ impl ecnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn t_register_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<34usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<34usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_t_register_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<34usize, 1u8>(val as u64)
         }
     }
@@ -14789,10 +14789,10 @@ impl ecnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn t_register_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 34usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -14800,9 +14800,9 @@ impl ecnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_t_register_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<34usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -14810,13 +14810,13 @@ impl ecnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn count_cond(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<36usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<36usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_count_cond(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<36usize, 3u8>(val as u64)
         }
     }
@@ -14824,10 +14824,10 @@ impl ecnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn count_cond_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 36usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -14835,9 +14835,9 @@ impl ecnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_count_cond_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<36usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -14845,13 +14845,13 @@ impl ecnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn pin_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_pin_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<40usize, 5u8>(val as u64)
         }
     }
@@ -14859,10 +14859,10 @@ impl ecnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn pin_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 40usize,
                 5u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -14870,9 +14870,9 @@ impl ecnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_pin_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<40usize, 5u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -14880,13 +14880,13 @@ impl ecnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn cond_addr(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<45usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<45usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_cond_addr(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<45usize, 9u8>(val as u64)
         }
     }
@@ -14894,10 +14894,10 @@ impl ecnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn cond_addr_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 45usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -14905,9 +14905,9 @@ impl ecnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_cond_addr_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<45usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -14915,13 +14915,13 @@ impl ecnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn previous_bit(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<57usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<57usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_previous_bit(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<57usize, 1u8>(val as u64)
         }
     }
@@ -14929,10 +14929,10 @@ impl ecnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn previous_bit_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 57usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -14940,9 +14940,9 @@ impl ecnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_previous_bit_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<57usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -14950,13 +14950,13 @@ impl ecnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn auto_read_clear(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_auto_read_clear(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<58usize, 1u8>(val as u64)
         }
     }
@@ -14964,10 +14964,10 @@ impl ecnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn auto_read_clear_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 58usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -14975,9 +14975,9 @@ impl ecnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_auto_read_clear_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<58usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -14985,13 +14985,13 @@ impl ecnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn request(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_request(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<59usize, 2u8>(val as u64)
         }
     }
@@ -14999,10 +14999,10 @@ impl ecnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn request_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 59usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -15010,9 +15010,9 @@ impl ecnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_request_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<59usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -15020,13 +15020,13 @@ impl ecnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<71usize, 25u8>(val as u64)
         }
     }
@@ -15034,10 +15034,10 @@ impl ecnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 71usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -15045,9 +15045,9 @@ impl ecnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<71usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -15073,63 +15073,63 @@ impl ecnt_format {
     ) -> __BindgenBitfieldUnit<[u8; 12usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 12usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<6usize, 2u8>({
-            let count_mode: u32 = unsafe { ::std::mem::transmute(count_mode) };
+            let count_mode: u32 = unsafe { ::core::mem::transmute(count_mode) };
             count_mode as u64
         });
         __bindgen_bitfield_unit.set_const::<9usize, 4u8>({
-            let op_code: u32 = unsafe { ::std::mem::transmute(op_code) };
+            let op_code: u32 = unsafe { ::core::mem::transmute(op_code) };
             op_code as u64
         });
         __bindgen_bitfield_unit.set_const::<13usize, 9u8>({
-            let next_program_address: u32 = unsafe { ::std::mem::transmute(next_program_address) };
+            let next_program_address: u32 = unsafe { ::core::mem::transmute(next_program_address) };
             next_program_address as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let brk: u32 = unsafe { ::std::mem::transmute(brk) };
+            let brk: u32 = unsafe { ::core::mem::transmute(brk) };
             brk as u64
         });
         __bindgen_bitfield_unit.set_const::<23usize, 3u8>({
-            let reqnum: u32 = unsafe { ::std::mem::transmute(reqnum) };
+            let reqnum: u32 = unsafe { ::core::mem::transmute(reqnum) };
             reqnum as u64
         });
         __bindgen_bitfield_unit.set_const::<32usize, 1u8>({
-            let interrupt_enable: u32 = unsafe { ::std::mem::transmute(interrupt_enable) };
+            let interrupt_enable: u32 = unsafe { ::core::mem::transmute(interrupt_enable) };
             interrupt_enable as u64
         });
         __bindgen_bitfield_unit.set_const::<33usize, 1u8>({
-            let ab_register_select: u32 = unsafe { ::std::mem::transmute(ab_register_select) };
+            let ab_register_select: u32 = unsafe { ::core::mem::transmute(ab_register_select) };
             ab_register_select as u64
         });
         __bindgen_bitfield_unit.set_const::<34usize, 1u8>({
-            let t_register_select: u32 = unsafe { ::std::mem::transmute(t_register_select) };
+            let t_register_select: u32 = unsafe { ::core::mem::transmute(t_register_select) };
             t_register_select as u64
         });
         __bindgen_bitfield_unit.set_const::<36usize, 3u8>({
-            let count_cond: u32 = unsafe { ::std::mem::transmute(count_cond) };
+            let count_cond: u32 = unsafe { ::core::mem::transmute(count_cond) };
             count_cond as u64
         });
         __bindgen_bitfield_unit.set_const::<40usize, 5u8>({
-            let pin_select: u32 = unsafe { ::std::mem::transmute(pin_select) };
+            let pin_select: u32 = unsafe { ::core::mem::transmute(pin_select) };
             pin_select as u64
         });
         __bindgen_bitfield_unit.set_const::<45usize, 9u8>({
-            let cond_addr: u32 = unsafe { ::std::mem::transmute(cond_addr) };
+            let cond_addr: u32 = unsafe { ::core::mem::transmute(cond_addr) };
             cond_addr as u64
         });
         __bindgen_bitfield_unit.set_const::<57usize, 1u8>({
-            let previous_bit: u32 = unsafe { ::std::mem::transmute(previous_bit) };
+            let previous_bit: u32 = unsafe { ::core::mem::transmute(previous_bit) };
             previous_bit as u64
         });
         __bindgen_bitfield_unit.set_const::<58usize, 1u8>({
-            let auto_read_clear: u32 = unsafe { ::std::mem::transmute(auto_read_clear) };
+            let auto_read_clear: u32 = unsafe { ::core::mem::transmute(auto_read_clear) };
             auto_read_clear as u64
         });
         __bindgen_bitfield_unit.set_const::<59usize, 2u8>({
-            let request: u32 = unsafe { ::std::mem::transmute(request) };
+            let request: u32 = unsafe { ::core::mem::transmute(request) };
             request as u64
         });
         __bindgen_bitfield_unit.set_const::<71usize, 25u8>({
-            let data: u32 = unsafe { ::std::mem::transmute(data) };
+            let data: u32 = unsafe { ::core::mem::transmute(data) };
             data as u64
         });
         __bindgen_bitfield_unit
@@ -15144,12 +15144,12 @@ pub union ECNT_INSTRUCTION {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of ECNT_INSTRUCTION"][::std::mem::size_of::<ECNT_INSTRUCTION>() - 16usize];
-    ["Alignment of ECNT_INSTRUCTION"][::std::mem::align_of::<ECNT_INSTRUCTION>() - 4usize];
+    ["Size of ECNT_INSTRUCTION"][::core::mem::size_of::<ECNT_INSTRUCTION>() - 16usize];
+    ["Alignment of ECNT_INSTRUCTION"][::core::mem::align_of::<ECNT_INSTRUCTION>() - 4usize];
     ["Offset of field: ECNT_INSTRUCTION::ecnt"]
-        [::std::mem::offset_of!(ECNT_INSTRUCTION, ecnt) - 0usize];
+        [::core::mem::offset_of!(ECNT_INSTRUCTION, ecnt) - 0usize];
     ["Offset of field: ECNT_INSTRUCTION::memory"]
-        [::std::mem::offset_of!(ECNT_INSTRUCTION, memory) - 0usize];
+        [::core::mem::offset_of!(ECNT_INSTRUCTION, memory) - 0usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -15159,20 +15159,20 @@ pub struct rcnt_format {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of rcnt_format"][::std::mem::size_of::<rcnt_format>() - 12usize];
-    ["Alignment of rcnt_format"][::std::mem::align_of::<rcnt_format>() - 4usize];
+    ["Size of rcnt_format"][::core::mem::size_of::<rcnt_format>() - 12usize];
+    ["Alignment of rcnt_format"][::core::mem::align_of::<rcnt_format>() - 4usize];
 };
 impl rcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn count_mode1(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_count_mode1(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 1u8>(val as u64)
         }
     }
@@ -15180,20 +15180,20 @@ impl rcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn count_mode1_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<0usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                0usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_count_mode1_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<0usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -15201,13 +15201,13 @@ impl rcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn count_mode(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<6usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<6usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_count_mode(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<6usize, 2u8>(val as u64)
         }
     }
@@ -15215,20 +15215,20 @@ impl rcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn count_mode_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<6usize, 2u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                6usize,
+                2u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_count_mode_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<6usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -15236,13 +15236,13 @@ impl rcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn op_code(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_op_code(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<9usize, 4u8>(val as u64)
         }
     }
@@ -15250,20 +15250,20 @@ impl rcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn op_code_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<9usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                9usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_op_code_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<9usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -15271,13 +15271,13 @@ impl rcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn next_program_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_next_program_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<13usize, 9u8>(val as u64)
         }
     }
@@ -15285,10 +15285,10 @@ impl rcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn next_program_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 13usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -15296,9 +15296,9 @@ impl rcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_next_program_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<13usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -15306,13 +15306,13 @@ impl rcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn brk(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_brk(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -15320,10 +15320,10 @@ impl rcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn brk_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 22usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -15331,9 +15331,9 @@ impl rcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_brk_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -15341,13 +15341,13 @@ impl rcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn reqnum(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<23usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<23usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_reqnum(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<23usize, 3u8>(val as u64)
         }
     }
@@ -15355,10 +15355,10 @@ impl rcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn reqnum_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 23usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -15366,9 +15366,9 @@ impl rcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_reqnum_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<23usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -15376,13 +15376,13 @@ impl rcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn divisor(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<32usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<32usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_divisor(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<32usize, 25u8>(val as u64)
         }
     }
@@ -15390,10 +15390,10 @@ impl rcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn divisor_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 32usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -15401,9 +15401,9 @@ impl rcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_divisor_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<32usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -15411,13 +15411,13 @@ impl rcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn control(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_control(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<58usize, 1u8>(val as u64)
         }
     }
@@ -15425,10 +15425,10 @@ impl rcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn control_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 58usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -15436,9 +15436,9 @@ impl rcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_control_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<58usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -15446,13 +15446,13 @@ impl rcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<71usize, 25u8>(val as u64)
         }
     }
@@ -15460,10 +15460,10 @@ impl rcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 71usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -15471,9 +15471,9 @@ impl rcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<71usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -15493,39 +15493,39 @@ impl rcnt_format {
     ) -> __BindgenBitfieldUnit<[u8; 12usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 12usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 1u8>({
-            let count_mode1: u32 = unsafe { ::std::mem::transmute(count_mode1) };
+            let count_mode1: u32 = unsafe { ::core::mem::transmute(count_mode1) };
             count_mode1 as u64
         });
         __bindgen_bitfield_unit.set_const::<6usize, 2u8>({
-            let count_mode: u32 = unsafe { ::std::mem::transmute(count_mode) };
+            let count_mode: u32 = unsafe { ::core::mem::transmute(count_mode) };
             count_mode as u64
         });
         __bindgen_bitfield_unit.set_const::<9usize, 4u8>({
-            let op_code: u32 = unsafe { ::std::mem::transmute(op_code) };
+            let op_code: u32 = unsafe { ::core::mem::transmute(op_code) };
             op_code as u64
         });
         __bindgen_bitfield_unit.set_const::<13usize, 9u8>({
-            let next_program_address: u32 = unsafe { ::std::mem::transmute(next_program_address) };
+            let next_program_address: u32 = unsafe { ::core::mem::transmute(next_program_address) };
             next_program_address as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let brk: u32 = unsafe { ::std::mem::transmute(brk) };
+            let brk: u32 = unsafe { ::core::mem::transmute(brk) };
             brk as u64
         });
         __bindgen_bitfield_unit.set_const::<23usize, 3u8>({
-            let reqnum: u32 = unsafe { ::std::mem::transmute(reqnum) };
+            let reqnum: u32 = unsafe { ::core::mem::transmute(reqnum) };
             reqnum as u64
         });
         __bindgen_bitfield_unit.set_const::<32usize, 25u8>({
-            let divisor: u32 = unsafe { ::std::mem::transmute(divisor) };
+            let divisor: u32 = unsafe { ::core::mem::transmute(divisor) };
             divisor as u64
         });
         __bindgen_bitfield_unit.set_const::<58usize, 1u8>({
-            let control: u32 = unsafe { ::std::mem::transmute(control) };
+            let control: u32 = unsafe { ::core::mem::transmute(control) };
             control as u64
         });
         __bindgen_bitfield_unit.set_const::<71usize, 25u8>({
-            let data: u32 = unsafe { ::std::mem::transmute(data) };
+            let data: u32 = unsafe { ::core::mem::transmute(data) };
             data as u64
         });
         __bindgen_bitfield_unit
@@ -15540,12 +15540,12 @@ pub union RCNT_INSTRUCTION {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of RCNT_INSTRUCTION"][::std::mem::size_of::<RCNT_INSTRUCTION>() - 16usize];
-    ["Alignment of RCNT_INSTRUCTION"][::std::mem::align_of::<RCNT_INSTRUCTION>() - 4usize];
+    ["Size of RCNT_INSTRUCTION"][::core::mem::size_of::<RCNT_INSTRUCTION>() - 16usize];
+    ["Alignment of RCNT_INSTRUCTION"][::core::mem::align_of::<RCNT_INSTRUCTION>() - 4usize];
     ["Offset of field: RCNT_INSTRUCTION::rcnt"]
-        [::std::mem::offset_of!(RCNT_INSTRUCTION, rcnt) - 0usize];
+        [::core::mem::offset_of!(RCNT_INSTRUCTION, rcnt) - 0usize];
     ["Offset of field: RCNT_INSTRUCTION::memory"]
-        [::std::mem::offset_of!(RCNT_INSTRUCTION, memory) - 0usize];
+        [::core::mem::offset_of!(RCNT_INSTRUCTION, memory) - 0usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -15555,20 +15555,20 @@ pub struct djnz_format {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of djnz_format"][::std::mem::size_of::<djnz_format>() - 12usize];
-    ["Alignment of djnz_format"][::std::mem::align_of::<djnz_format>() - 4usize];
+    ["Size of djnz_format"][::core::mem::size_of::<djnz_format>() - 12usize];
+    ["Alignment of djnz_format"][::core::mem::align_of::<djnz_format>() - 4usize];
 };
 impl djnz_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn sub_opcode(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<6usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<6usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_sub_opcode(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<6usize, 2u8>(val as u64)
         }
     }
@@ -15576,20 +15576,20 @@ impl djnz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn sub_opcode_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<6usize, 2u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                6usize,
+                2u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_sub_opcode_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<6usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -15597,13 +15597,13 @@ impl djnz_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn op_code(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_op_code(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<9usize, 4u8>(val as u64)
         }
     }
@@ -15611,20 +15611,20 @@ impl djnz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn op_code_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<9usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                9usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_op_code_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<9usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -15632,13 +15632,13 @@ impl djnz_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn next_program_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_next_program_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<13usize, 9u8>(val as u64)
         }
     }
@@ -15646,10 +15646,10 @@ impl djnz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn next_program_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 13usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -15657,9 +15657,9 @@ impl djnz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_next_program_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<13usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -15667,13 +15667,13 @@ impl djnz_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn brk(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_brk(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -15681,10 +15681,10 @@ impl djnz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn brk_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 22usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -15692,9 +15692,9 @@ impl djnz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_brk_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -15702,13 +15702,13 @@ impl djnz_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn reqnum(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<23usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<23usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_reqnum(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<23usize, 3u8>(val as u64)
         }
     }
@@ -15716,10 +15716,10 @@ impl djnz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn reqnum_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 23usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -15727,9 +15727,9 @@ impl djnz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_reqnum_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<23usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -15737,13 +15737,13 @@ impl djnz_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn interrupt_enable(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<32usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<32usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_interrupt_enable(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<32usize, 1u8>(val as u64)
         }
     }
@@ -15751,10 +15751,10 @@ impl djnz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn interrupt_enable_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 32usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -15762,9 +15762,9 @@ impl djnz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_interrupt_enable_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<32usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -15772,13 +15772,13 @@ impl djnz_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn ab_register_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<33usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<33usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_ab_register_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<33usize, 1u8>(val as u64)
         }
     }
@@ -15786,10 +15786,10 @@ impl djnz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn ab_register_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 33usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -15797,9 +15797,9 @@ impl djnz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_ab_register_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<33usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -15807,13 +15807,13 @@ impl djnz_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn t_register_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<34usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<34usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_t_register_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<34usize, 1u8>(val as u64)
         }
     }
@@ -15821,10 +15821,10 @@ impl djnz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn t_register_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 34usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -15832,9 +15832,9 @@ impl djnz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_t_register_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<34usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -15842,13 +15842,13 @@ impl djnz_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn cond_addr(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<45usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<45usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_cond_addr(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<45usize, 9u8>(val as u64)
         }
     }
@@ -15856,10 +15856,10 @@ impl djnz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn cond_addr_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 45usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -15867,9 +15867,9 @@ impl djnz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_cond_addr_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<45usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -15877,13 +15877,13 @@ impl djnz_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn auto_read_clear(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_auto_read_clear(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<58usize, 1u8>(val as u64)
         }
     }
@@ -15891,10 +15891,10 @@ impl djnz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn auto_read_clear_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 58usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -15902,9 +15902,9 @@ impl djnz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_auto_read_clear_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<58usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -15912,13 +15912,13 @@ impl djnz_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn request(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_request(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<59usize, 2u8>(val as u64)
         }
     }
@@ -15926,10 +15926,10 @@ impl djnz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn request_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 59usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -15937,9 +15937,9 @@ impl djnz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_request_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<59usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -15947,13 +15947,13 @@ impl djnz_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<71usize, 25u8>(val as u64)
         }
     }
@@ -15961,10 +15961,10 @@ impl djnz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 71usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -15972,9 +15972,9 @@ impl djnz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<71usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -15997,51 +15997,51 @@ impl djnz_format {
     ) -> __BindgenBitfieldUnit<[u8; 12usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 12usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<6usize, 2u8>({
-            let sub_opcode: u32 = unsafe { ::std::mem::transmute(sub_opcode) };
+            let sub_opcode: u32 = unsafe { ::core::mem::transmute(sub_opcode) };
             sub_opcode as u64
         });
         __bindgen_bitfield_unit.set_const::<9usize, 4u8>({
-            let op_code: u32 = unsafe { ::std::mem::transmute(op_code) };
+            let op_code: u32 = unsafe { ::core::mem::transmute(op_code) };
             op_code as u64
         });
         __bindgen_bitfield_unit.set_const::<13usize, 9u8>({
-            let next_program_address: u32 = unsafe { ::std::mem::transmute(next_program_address) };
+            let next_program_address: u32 = unsafe { ::core::mem::transmute(next_program_address) };
             next_program_address as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let brk: u32 = unsafe { ::std::mem::transmute(brk) };
+            let brk: u32 = unsafe { ::core::mem::transmute(brk) };
             brk as u64
         });
         __bindgen_bitfield_unit.set_const::<23usize, 3u8>({
-            let reqnum: u32 = unsafe { ::std::mem::transmute(reqnum) };
+            let reqnum: u32 = unsafe { ::core::mem::transmute(reqnum) };
             reqnum as u64
         });
         __bindgen_bitfield_unit.set_const::<32usize, 1u8>({
-            let interrupt_enable: u32 = unsafe { ::std::mem::transmute(interrupt_enable) };
+            let interrupt_enable: u32 = unsafe { ::core::mem::transmute(interrupt_enable) };
             interrupt_enable as u64
         });
         __bindgen_bitfield_unit.set_const::<33usize, 1u8>({
-            let ab_register_select: u32 = unsafe { ::std::mem::transmute(ab_register_select) };
+            let ab_register_select: u32 = unsafe { ::core::mem::transmute(ab_register_select) };
             ab_register_select as u64
         });
         __bindgen_bitfield_unit.set_const::<34usize, 1u8>({
-            let t_register_select: u32 = unsafe { ::std::mem::transmute(t_register_select) };
+            let t_register_select: u32 = unsafe { ::core::mem::transmute(t_register_select) };
             t_register_select as u64
         });
         __bindgen_bitfield_unit.set_const::<45usize, 9u8>({
-            let cond_addr: u32 = unsafe { ::std::mem::transmute(cond_addr) };
+            let cond_addr: u32 = unsafe { ::core::mem::transmute(cond_addr) };
             cond_addr as u64
         });
         __bindgen_bitfield_unit.set_const::<58usize, 1u8>({
-            let auto_read_clear: u32 = unsafe { ::std::mem::transmute(auto_read_clear) };
+            let auto_read_clear: u32 = unsafe { ::core::mem::transmute(auto_read_clear) };
             auto_read_clear as u64
         });
         __bindgen_bitfield_unit.set_const::<59usize, 2u8>({
-            let request: u32 = unsafe { ::std::mem::transmute(request) };
+            let request: u32 = unsafe { ::core::mem::transmute(request) };
             request as u64
         });
         __bindgen_bitfield_unit.set_const::<71usize, 25u8>({
-            let data: u32 = unsafe { ::std::mem::transmute(data) };
+            let data: u32 = unsafe { ::core::mem::transmute(data) };
             data as u64
         });
         __bindgen_bitfield_unit
@@ -16056,12 +16056,12 @@ pub union DJNZ_INSTRUCTION {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of DJNZ_INSTRUCTION"][::std::mem::size_of::<DJNZ_INSTRUCTION>() - 16usize];
-    ["Alignment of DJNZ_INSTRUCTION"][::std::mem::align_of::<DJNZ_INSTRUCTION>() - 4usize];
+    ["Size of DJNZ_INSTRUCTION"][::core::mem::size_of::<DJNZ_INSTRUCTION>() - 16usize];
+    ["Alignment of DJNZ_INSTRUCTION"][::core::mem::align_of::<DJNZ_INSTRUCTION>() - 4usize];
     ["Offset of field: DJNZ_INSTRUCTION::djnz"]
-        [::std::mem::offset_of!(DJNZ_INSTRUCTION, djnz) - 0usize];
+        [::core::mem::offset_of!(DJNZ_INSTRUCTION, djnz) - 0usize];
     ["Offset of field: DJNZ_INSTRUCTION::memory"]
-        [::std::mem::offset_of!(DJNZ_INSTRUCTION, memory) - 0usize];
+        [::core::mem::offset_of!(DJNZ_INSTRUCTION, memory) - 0usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -16071,20 +16071,20 @@ pub struct djz_format {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of djz_format"][::std::mem::size_of::<djz_format>() - 12usize];
-    ["Alignment of djz_format"][::std::mem::align_of::<djz_format>() - 4usize];
+    ["Size of djz_format"][::core::mem::size_of::<djz_format>() - 12usize];
+    ["Alignment of djz_format"][::core::mem::align_of::<djz_format>() - 4usize];
 };
 impl djz_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn sub_opcode(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<6usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<6usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_sub_opcode(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<6usize, 2u8>(val as u64)
         }
     }
@@ -16092,20 +16092,20 @@ impl djz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn sub_opcode_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<6usize, 2u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                6usize,
+                2u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_sub_opcode_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<6usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -16113,13 +16113,13 @@ impl djz_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn op_code(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_op_code(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<9usize, 4u8>(val as u64)
         }
     }
@@ -16127,20 +16127,20 @@ impl djz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn op_code_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<9usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                9usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_op_code_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<9usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -16148,13 +16148,13 @@ impl djz_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn next_program_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_next_program_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<13usize, 9u8>(val as u64)
         }
     }
@@ -16162,10 +16162,10 @@ impl djz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn next_program_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 13usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -16173,9 +16173,9 @@ impl djz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_next_program_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<13usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -16183,13 +16183,13 @@ impl djz_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn brk(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_brk(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -16197,10 +16197,10 @@ impl djz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn brk_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 22usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -16208,9 +16208,9 @@ impl djz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_brk_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -16218,13 +16218,13 @@ impl djz_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn reqnum(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<23usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<23usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_reqnum(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<23usize, 3u8>(val as u64)
         }
     }
@@ -16232,10 +16232,10 @@ impl djz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn reqnum_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 23usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -16243,9 +16243,9 @@ impl djz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_reqnum_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<23usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -16253,13 +16253,13 @@ impl djz_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn interrupt_enable(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<32usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<32usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_interrupt_enable(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<32usize, 1u8>(val as u64)
         }
     }
@@ -16267,10 +16267,10 @@ impl djz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn interrupt_enable_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 32usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -16278,9 +16278,9 @@ impl djz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_interrupt_enable_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<32usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -16288,13 +16288,13 @@ impl djz_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn ab_register_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<33usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<33usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_ab_register_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<33usize, 1u8>(val as u64)
         }
     }
@@ -16302,10 +16302,10 @@ impl djz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn ab_register_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 33usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -16313,9 +16313,9 @@ impl djz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_ab_register_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<33usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -16323,13 +16323,13 @@ impl djz_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn t_register_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<34usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<34usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_t_register_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<34usize, 1u8>(val as u64)
         }
     }
@@ -16337,10 +16337,10 @@ impl djz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn t_register_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 34usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -16348,9 +16348,9 @@ impl djz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_t_register_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<34usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -16358,13 +16358,13 @@ impl djz_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn cond_addr(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<45usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<45usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_cond_addr(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<45usize, 9u8>(val as u64)
         }
     }
@@ -16372,10 +16372,10 @@ impl djz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn cond_addr_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 45usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -16383,9 +16383,9 @@ impl djz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_cond_addr_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<45usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -16393,13 +16393,13 @@ impl djz_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn auto_read_clear(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_auto_read_clear(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<58usize, 1u8>(val as u64)
         }
     }
@@ -16407,10 +16407,10 @@ impl djz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn auto_read_clear_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 58usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -16418,9 +16418,9 @@ impl djz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_auto_read_clear_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<58usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -16428,13 +16428,13 @@ impl djz_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn request(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_request(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<59usize, 2u8>(val as u64)
         }
     }
@@ -16442,10 +16442,10 @@ impl djz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn request_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 59usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -16453,9 +16453,9 @@ impl djz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_request_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<59usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -16463,13 +16463,13 @@ impl djz_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<71usize, 25u8>(val as u64)
         }
     }
@@ -16477,10 +16477,10 @@ impl djz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 71usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -16488,9 +16488,9 @@ impl djz_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<71usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -16513,51 +16513,51 @@ impl djz_format {
     ) -> __BindgenBitfieldUnit<[u8; 12usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 12usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<6usize, 2u8>({
-            let sub_opcode: u32 = unsafe { ::std::mem::transmute(sub_opcode) };
+            let sub_opcode: u32 = unsafe { ::core::mem::transmute(sub_opcode) };
             sub_opcode as u64
         });
         __bindgen_bitfield_unit.set_const::<9usize, 4u8>({
-            let op_code: u32 = unsafe { ::std::mem::transmute(op_code) };
+            let op_code: u32 = unsafe { ::core::mem::transmute(op_code) };
             op_code as u64
         });
         __bindgen_bitfield_unit.set_const::<13usize, 9u8>({
-            let next_program_address: u32 = unsafe { ::std::mem::transmute(next_program_address) };
+            let next_program_address: u32 = unsafe { ::core::mem::transmute(next_program_address) };
             next_program_address as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let brk: u32 = unsafe { ::std::mem::transmute(brk) };
+            let brk: u32 = unsafe { ::core::mem::transmute(brk) };
             brk as u64
         });
         __bindgen_bitfield_unit.set_const::<23usize, 3u8>({
-            let reqnum: u32 = unsafe { ::std::mem::transmute(reqnum) };
+            let reqnum: u32 = unsafe { ::core::mem::transmute(reqnum) };
             reqnum as u64
         });
         __bindgen_bitfield_unit.set_const::<32usize, 1u8>({
-            let interrupt_enable: u32 = unsafe { ::std::mem::transmute(interrupt_enable) };
+            let interrupt_enable: u32 = unsafe { ::core::mem::transmute(interrupt_enable) };
             interrupt_enable as u64
         });
         __bindgen_bitfield_unit.set_const::<33usize, 1u8>({
-            let ab_register_select: u32 = unsafe { ::std::mem::transmute(ab_register_select) };
+            let ab_register_select: u32 = unsafe { ::core::mem::transmute(ab_register_select) };
             ab_register_select as u64
         });
         __bindgen_bitfield_unit.set_const::<34usize, 1u8>({
-            let t_register_select: u32 = unsafe { ::std::mem::transmute(t_register_select) };
+            let t_register_select: u32 = unsafe { ::core::mem::transmute(t_register_select) };
             t_register_select as u64
         });
         __bindgen_bitfield_unit.set_const::<45usize, 9u8>({
-            let cond_addr: u32 = unsafe { ::std::mem::transmute(cond_addr) };
+            let cond_addr: u32 = unsafe { ::core::mem::transmute(cond_addr) };
             cond_addr as u64
         });
         __bindgen_bitfield_unit.set_const::<58usize, 1u8>({
-            let auto_read_clear: u32 = unsafe { ::std::mem::transmute(auto_read_clear) };
+            let auto_read_clear: u32 = unsafe { ::core::mem::transmute(auto_read_clear) };
             auto_read_clear as u64
         });
         __bindgen_bitfield_unit.set_const::<59usize, 2u8>({
-            let request: u32 = unsafe { ::std::mem::transmute(request) };
+            let request: u32 = unsafe { ::core::mem::transmute(request) };
             request as u64
         });
         __bindgen_bitfield_unit.set_const::<71usize, 25u8>({
-            let data: u32 = unsafe { ::std::mem::transmute(data) };
+            let data: u32 = unsafe { ::core::mem::transmute(data) };
             data as u64
         });
         __bindgen_bitfield_unit
@@ -16572,12 +16572,12 @@ pub union DJZ_INSTRUCTION {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of DJZ_INSTRUCTION"][::std::mem::size_of::<DJZ_INSTRUCTION>() - 16usize];
-    ["Alignment of DJZ_INSTRUCTION"][::std::mem::align_of::<DJZ_INSTRUCTION>() - 4usize];
+    ["Size of DJZ_INSTRUCTION"][::core::mem::size_of::<DJZ_INSTRUCTION>() - 16usize];
+    ["Alignment of DJZ_INSTRUCTION"][::core::mem::align_of::<DJZ_INSTRUCTION>() - 4usize];
     ["Offset of field: DJZ_INSTRUCTION::djz"]
-        [::std::mem::offset_of!(DJZ_INSTRUCTION, djz) - 0usize];
+        [::core::mem::offset_of!(DJZ_INSTRUCTION, djz) - 0usize];
     ["Offset of field: DJZ_INSTRUCTION::memory"]
-        [::std::mem::offset_of!(DJZ_INSTRUCTION, memory) - 0usize];
+        [::core::mem::offset_of!(DJZ_INSTRUCTION, memory) - 0usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -16587,20 +16587,20 @@ pub struct pwcnt_format {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of pwcnt_format"][::std::mem::size_of::<pwcnt_format>() - 12usize];
-    ["Alignment of pwcnt_format"][::std::mem::align_of::<pwcnt_format>() - 4usize];
+    ["Size of pwcnt_format"][::core::mem::size_of::<pwcnt_format>() - 12usize];
+    ["Alignment of pwcnt_format"][::core::mem::align_of::<pwcnt_format>() - 4usize];
 };
 impl pwcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn count_mode(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<6usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<6usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_count_mode(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<6usize, 2u8>(val as u64)
         }
     }
@@ -16608,20 +16608,20 @@ impl pwcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn count_mode_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<6usize, 2u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                6usize,
+                2u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_count_mode_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<6usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -16629,13 +16629,13 @@ impl pwcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn hr_lr(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<8usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<8usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_hr_lr(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<8usize, 1u8>(val as u64)
         }
     }
@@ -16643,20 +16643,20 @@ impl pwcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn hr_lr_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<8usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                8usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_hr_lr_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<8usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -16664,13 +16664,13 @@ impl pwcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn op_code(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_op_code(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<9usize, 4u8>(val as u64)
         }
     }
@@ -16678,20 +16678,20 @@ impl pwcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn op_code_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<9usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                9usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_op_code_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<9usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -16699,13 +16699,13 @@ impl pwcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn next_program_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_next_program_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<13usize, 9u8>(val as u64)
         }
     }
@@ -16713,10 +16713,10 @@ impl pwcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn next_program_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 13usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -16724,9 +16724,9 @@ impl pwcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_next_program_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<13usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -16734,13 +16734,13 @@ impl pwcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn brk(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_brk(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -16748,10 +16748,10 @@ impl pwcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn brk_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 22usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -16759,9 +16759,9 @@ impl pwcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_brk_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -16769,13 +16769,13 @@ impl pwcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn reqnum(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<23usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<23usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_reqnum(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<23usize, 3u8>(val as u64)
         }
     }
@@ -16783,10 +16783,10 @@ impl pwcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn reqnum_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 23usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -16794,9 +16794,9 @@ impl pwcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_reqnum_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<23usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -16804,13 +16804,13 @@ impl pwcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn interrupt_enable(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<32usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<32usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_interrupt_enable(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<32usize, 1u8>(val as u64)
         }
     }
@@ -16818,10 +16818,10 @@ impl pwcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn interrupt_enable_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 32usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -16829,9 +16829,9 @@ impl pwcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_interrupt_enable_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<32usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -16839,13 +16839,13 @@ impl pwcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn ab_register_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<33usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<33usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_ab_register_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<33usize, 1u8>(val as u64)
         }
     }
@@ -16853,10 +16853,10 @@ impl pwcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn ab_register_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 33usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -16864,9 +16864,9 @@ impl pwcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_ab_register_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<33usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -16874,13 +16874,13 @@ impl pwcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn t_register_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<34usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<34usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_t_register_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<34usize, 1u8>(val as u64)
         }
     }
@@ -16888,10 +16888,10 @@ impl pwcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn t_register_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 34usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -16899,9 +16899,9 @@ impl pwcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_t_register_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<34usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -16909,13 +16909,13 @@ impl pwcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn opposite_action(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<35usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<35usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_opposite_action(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<35usize, 1u8>(val as u64)
         }
     }
@@ -16923,10 +16923,10 @@ impl pwcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn opposite_action_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 35usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -16934,9 +16934,9 @@ impl pwcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_opposite_action_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<35usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -16944,13 +16944,13 @@ impl pwcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn pin_action(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<36usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<36usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_pin_action(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<36usize, 1u8>(val as u64)
         }
     }
@@ -16958,10 +16958,10 @@ impl pwcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn pin_action_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 36usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -16969,9 +16969,9 @@ impl pwcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_pin_action_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<36usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -16979,13 +16979,13 @@ impl pwcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn pin_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_pin_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<40usize, 5u8>(val as u64)
         }
     }
@@ -16993,10 +16993,10 @@ impl pwcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn pin_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 40usize,
                 5u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -17004,9 +17004,9 @@ impl pwcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_pin_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<40usize, 5u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -17014,13 +17014,13 @@ impl pwcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn cond_addr(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<45usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<45usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_cond_addr(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<45usize, 9u8>(val as u64)
         }
     }
@@ -17028,10 +17028,10 @@ impl pwcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn cond_addr_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 45usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -17039,9 +17039,9 @@ impl pwcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_cond_addr_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<45usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -17049,13 +17049,13 @@ impl pwcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn en_pin_action(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<54usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<54usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_en_pin_action(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<54usize, 1u8>(val as u64)
         }
     }
@@ -17063,10 +17063,10 @@ impl pwcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn en_pin_action_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 54usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -17074,9 +17074,9 @@ impl pwcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_en_pin_action_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<54usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -17084,13 +17084,13 @@ impl pwcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn auto_read_clear(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_auto_read_clear(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<58usize, 1u8>(val as u64)
         }
     }
@@ -17098,10 +17098,10 @@ impl pwcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn auto_read_clear_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 58usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -17109,9 +17109,9 @@ impl pwcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_auto_read_clear_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<58usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -17119,13 +17119,13 @@ impl pwcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn request(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_request(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<59usize, 2u8>(val as u64)
         }
     }
@@ -17133,10 +17133,10 @@ impl pwcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn request_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 59usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -17144,9 +17144,9 @@ impl pwcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_request_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<59usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -17154,13 +17154,13 @@ impl pwcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn hr_data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_hr_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<64usize, 7u8>(val as u64)
         }
     }
@@ -17168,10 +17168,10 @@ impl pwcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn hr_data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 64usize,
                 7u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -17179,9 +17179,9 @@ impl pwcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_hr_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<64usize, 7u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -17189,13 +17189,13 @@ impl pwcnt_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<71usize, 25u8>(val as u64)
         }
     }
@@ -17203,10 +17203,10 @@ impl pwcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 71usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -17214,9 +17214,9 @@ impl pwcnt_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<71usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -17245,75 +17245,75 @@ impl pwcnt_format {
     ) -> __BindgenBitfieldUnit<[u8; 12usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 12usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<6usize, 2u8>({
-            let count_mode: u32 = unsafe { ::std::mem::transmute(count_mode) };
+            let count_mode: u32 = unsafe { ::core::mem::transmute(count_mode) };
             count_mode as u64
         });
         __bindgen_bitfield_unit.set_const::<8usize, 1u8>({
-            let hr_lr: u32 = unsafe { ::std::mem::transmute(hr_lr) };
+            let hr_lr: u32 = unsafe { ::core::mem::transmute(hr_lr) };
             hr_lr as u64
         });
         __bindgen_bitfield_unit.set_const::<9usize, 4u8>({
-            let op_code: u32 = unsafe { ::std::mem::transmute(op_code) };
+            let op_code: u32 = unsafe { ::core::mem::transmute(op_code) };
             op_code as u64
         });
         __bindgen_bitfield_unit.set_const::<13usize, 9u8>({
-            let next_program_address: u32 = unsafe { ::std::mem::transmute(next_program_address) };
+            let next_program_address: u32 = unsafe { ::core::mem::transmute(next_program_address) };
             next_program_address as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let brk: u32 = unsafe { ::std::mem::transmute(brk) };
+            let brk: u32 = unsafe { ::core::mem::transmute(brk) };
             brk as u64
         });
         __bindgen_bitfield_unit.set_const::<23usize, 3u8>({
-            let reqnum: u32 = unsafe { ::std::mem::transmute(reqnum) };
+            let reqnum: u32 = unsafe { ::core::mem::transmute(reqnum) };
             reqnum as u64
         });
         __bindgen_bitfield_unit.set_const::<32usize, 1u8>({
-            let interrupt_enable: u32 = unsafe { ::std::mem::transmute(interrupt_enable) };
+            let interrupt_enable: u32 = unsafe { ::core::mem::transmute(interrupt_enable) };
             interrupt_enable as u64
         });
         __bindgen_bitfield_unit.set_const::<33usize, 1u8>({
-            let ab_register_select: u32 = unsafe { ::std::mem::transmute(ab_register_select) };
+            let ab_register_select: u32 = unsafe { ::core::mem::transmute(ab_register_select) };
             ab_register_select as u64
         });
         __bindgen_bitfield_unit.set_const::<34usize, 1u8>({
-            let t_register_select: u32 = unsafe { ::std::mem::transmute(t_register_select) };
+            let t_register_select: u32 = unsafe { ::core::mem::transmute(t_register_select) };
             t_register_select as u64
         });
         __bindgen_bitfield_unit.set_const::<35usize, 1u8>({
-            let opposite_action: u32 = unsafe { ::std::mem::transmute(opposite_action) };
+            let opposite_action: u32 = unsafe { ::core::mem::transmute(opposite_action) };
             opposite_action as u64
         });
         __bindgen_bitfield_unit.set_const::<36usize, 1u8>({
-            let pin_action: u32 = unsafe { ::std::mem::transmute(pin_action) };
+            let pin_action: u32 = unsafe { ::core::mem::transmute(pin_action) };
             pin_action as u64
         });
         __bindgen_bitfield_unit.set_const::<40usize, 5u8>({
-            let pin_select: u32 = unsafe { ::std::mem::transmute(pin_select) };
+            let pin_select: u32 = unsafe { ::core::mem::transmute(pin_select) };
             pin_select as u64
         });
         __bindgen_bitfield_unit.set_const::<45usize, 9u8>({
-            let cond_addr: u32 = unsafe { ::std::mem::transmute(cond_addr) };
+            let cond_addr: u32 = unsafe { ::core::mem::transmute(cond_addr) };
             cond_addr as u64
         });
         __bindgen_bitfield_unit.set_const::<54usize, 1u8>({
-            let en_pin_action: u32 = unsafe { ::std::mem::transmute(en_pin_action) };
+            let en_pin_action: u32 = unsafe { ::core::mem::transmute(en_pin_action) };
             en_pin_action as u64
         });
         __bindgen_bitfield_unit.set_const::<58usize, 1u8>({
-            let auto_read_clear: u32 = unsafe { ::std::mem::transmute(auto_read_clear) };
+            let auto_read_clear: u32 = unsafe { ::core::mem::transmute(auto_read_clear) };
             auto_read_clear as u64
         });
         __bindgen_bitfield_unit.set_const::<59usize, 2u8>({
-            let request: u32 = unsafe { ::std::mem::transmute(request) };
+            let request: u32 = unsafe { ::core::mem::transmute(request) };
             request as u64
         });
         __bindgen_bitfield_unit.set_const::<64usize, 7u8>({
-            let hr_data: u32 = unsafe { ::std::mem::transmute(hr_data) };
+            let hr_data: u32 = unsafe { ::core::mem::transmute(hr_data) };
             hr_data as u64
         });
         __bindgen_bitfield_unit.set_const::<71usize, 25u8>({
-            let data: u32 = unsafe { ::std::mem::transmute(data) };
+            let data: u32 = unsafe { ::core::mem::transmute(data) };
             data as u64
         });
         __bindgen_bitfield_unit
@@ -17328,12 +17328,12 @@ pub union PWCNT_INSTRUCTION {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of PWCNT_INSTRUCTION"][::std::mem::size_of::<PWCNT_INSTRUCTION>() - 16usize];
-    ["Alignment of PWCNT_INSTRUCTION"][::std::mem::align_of::<PWCNT_INSTRUCTION>() - 4usize];
+    ["Size of PWCNT_INSTRUCTION"][::core::mem::size_of::<PWCNT_INSTRUCTION>() - 16usize];
+    ["Alignment of PWCNT_INSTRUCTION"][::core::mem::align_of::<PWCNT_INSTRUCTION>() - 4usize];
     ["Offset of field: PWCNT_INSTRUCTION::pwcnt"]
-        [::std::mem::offset_of!(PWCNT_INSTRUCTION, pwcnt) - 0usize];
+        [::core::mem::offset_of!(PWCNT_INSTRUCTION, pwcnt) - 0usize];
     ["Offset of field: PWCNT_INSTRUCTION::memory"]
-        [::std::mem::offset_of!(PWCNT_INSTRUCTION, memory) - 0usize];
+        [::core::mem::offset_of!(PWCNT_INSTRUCTION, memory) - 0usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -17343,20 +17343,20 @@ pub struct wcap_format {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of wcap_format"][::std::mem::size_of::<wcap_format>() - 12usize];
-    ["Alignment of wcap_format"][::std::mem::align_of::<wcap_format>() - 4usize];
+    ["Size of wcap_format"][::core::mem::size_of::<wcap_format>() - 12usize];
+    ["Alignment of wcap_format"][::core::mem::align_of::<wcap_format>() - 4usize];
 };
 impl wcap_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn hr_lr(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<8usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<8usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_hr_lr(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<8usize, 1u8>(val as u64)
         }
     }
@@ -17364,20 +17364,20 @@ impl wcap_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn hr_lr_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<8usize, 1u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                8usize,
+                1u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_hr_lr_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<8usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -17385,13 +17385,13 @@ impl wcap_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn op_code(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_op_code(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<9usize, 4u8>(val as u64)
         }
     }
@@ -17399,20 +17399,20 @@ impl wcap_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn op_code_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<9usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                9usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_op_code_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<9usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -17420,13 +17420,13 @@ impl wcap_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn next_program_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_next_program_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<13usize, 9u8>(val as u64)
         }
     }
@@ -17434,10 +17434,10 @@ impl wcap_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn next_program_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 13usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -17445,9 +17445,9 @@ impl wcap_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_next_program_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<13usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -17455,13 +17455,13 @@ impl wcap_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn brk(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_brk(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -17469,10 +17469,10 @@ impl wcap_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn brk_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 22usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -17480,9 +17480,9 @@ impl wcap_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_brk_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -17490,13 +17490,13 @@ impl wcap_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn reqnum(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<23usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<23usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_reqnum(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<23usize, 3u8>(val as u64)
         }
     }
@@ -17504,10 +17504,10 @@ impl wcap_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn reqnum_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 23usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -17515,9 +17515,9 @@ impl wcap_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_reqnum_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<23usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -17525,13 +17525,13 @@ impl wcap_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn interrupt_enable(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<32usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<32usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_interrupt_enable(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<32usize, 1u8>(val as u64)
         }
     }
@@ -17539,10 +17539,10 @@ impl wcap_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn interrupt_enable_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 32usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -17550,9 +17550,9 @@ impl wcap_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_interrupt_enable_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<32usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -17560,13 +17560,13 @@ impl wcap_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn ab_register_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<33usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<33usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_ab_register_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<33usize, 1u8>(val as u64)
         }
     }
@@ -17574,10 +17574,10 @@ impl wcap_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn ab_register_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 33usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -17585,9 +17585,9 @@ impl wcap_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_ab_register_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<33usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -17595,13 +17595,13 @@ impl wcap_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn t_register_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<34usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<34usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_t_register_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<34usize, 1u8>(val as u64)
         }
     }
@@ -17609,10 +17609,10 @@ impl wcap_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn t_register_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 34usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -17620,9 +17620,9 @@ impl wcap_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_t_register_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<34usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -17630,13 +17630,13 @@ impl wcap_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn capture_condition(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<37usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<37usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_capture_condition(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<37usize, 2u8>(val as u64)
         }
     }
@@ -17644,10 +17644,10 @@ impl wcap_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn capture_condition_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 37usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -17655,9 +17655,9 @@ impl wcap_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_capture_condition_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<37usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -17665,13 +17665,13 @@ impl wcap_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn pin_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_pin_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<40usize, 5u8>(val as u64)
         }
     }
@@ -17679,10 +17679,10 @@ impl wcap_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn pin_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 40usize,
                 5u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -17690,9 +17690,9 @@ impl wcap_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_pin_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<40usize, 5u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -17700,13 +17700,13 @@ impl wcap_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn cond_addr(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<45usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<45usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_cond_addr(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<45usize, 9u8>(val as u64)
         }
     }
@@ -17714,10 +17714,10 @@ impl wcap_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn cond_addr_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 45usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -17725,9 +17725,9 @@ impl wcap_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_cond_addr_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<45usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -17735,13 +17735,13 @@ impl wcap_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn previous_bit(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<57usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<57usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_previous_bit(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<57usize, 1u8>(val as u64)
         }
     }
@@ -17749,10 +17749,10 @@ impl wcap_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn previous_bit_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 57usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -17760,9 +17760,9 @@ impl wcap_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_previous_bit_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<57usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -17770,13 +17770,13 @@ impl wcap_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn auto_read_clear(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_auto_read_clear(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<58usize, 1u8>(val as u64)
         }
     }
@@ -17784,10 +17784,10 @@ impl wcap_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn auto_read_clear_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 58usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -17795,9 +17795,9 @@ impl wcap_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_auto_read_clear_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<58usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -17805,13 +17805,13 @@ impl wcap_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn request(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_request(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<59usize, 2u8>(val as u64)
         }
     }
@@ -17819,10 +17819,10 @@ impl wcap_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn request_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 59usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -17830,9 +17830,9 @@ impl wcap_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_request_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<59usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -17840,13 +17840,13 @@ impl wcap_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn hr_data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_hr_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<64usize, 7u8>(val as u64)
         }
     }
@@ -17854,10 +17854,10 @@ impl wcap_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn hr_data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 64usize,
                 7u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -17865,9 +17865,9 @@ impl wcap_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_hr_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<64usize, 7u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -17875,13 +17875,13 @@ impl wcap_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<71usize, 25u8>(val as u64)
         }
     }
@@ -17889,10 +17889,10 @@ impl wcap_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 71usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -17900,9 +17900,9 @@ impl wcap_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<71usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -17929,67 +17929,67 @@ impl wcap_format {
     ) -> __BindgenBitfieldUnit<[u8; 12usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 12usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<8usize, 1u8>({
-            let hr_lr: u32 = unsafe { ::std::mem::transmute(hr_lr) };
+            let hr_lr: u32 = unsafe { ::core::mem::transmute(hr_lr) };
             hr_lr as u64
         });
         __bindgen_bitfield_unit.set_const::<9usize, 4u8>({
-            let op_code: u32 = unsafe { ::std::mem::transmute(op_code) };
+            let op_code: u32 = unsafe { ::core::mem::transmute(op_code) };
             op_code as u64
         });
         __bindgen_bitfield_unit.set_const::<13usize, 9u8>({
-            let next_program_address: u32 = unsafe { ::std::mem::transmute(next_program_address) };
+            let next_program_address: u32 = unsafe { ::core::mem::transmute(next_program_address) };
             next_program_address as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let brk: u32 = unsafe { ::std::mem::transmute(brk) };
+            let brk: u32 = unsafe { ::core::mem::transmute(brk) };
             brk as u64
         });
         __bindgen_bitfield_unit.set_const::<23usize, 3u8>({
-            let reqnum: u32 = unsafe { ::std::mem::transmute(reqnum) };
+            let reqnum: u32 = unsafe { ::core::mem::transmute(reqnum) };
             reqnum as u64
         });
         __bindgen_bitfield_unit.set_const::<32usize, 1u8>({
-            let interrupt_enable: u32 = unsafe { ::std::mem::transmute(interrupt_enable) };
+            let interrupt_enable: u32 = unsafe { ::core::mem::transmute(interrupt_enable) };
             interrupt_enable as u64
         });
         __bindgen_bitfield_unit.set_const::<33usize, 1u8>({
-            let ab_register_select: u32 = unsafe { ::std::mem::transmute(ab_register_select) };
+            let ab_register_select: u32 = unsafe { ::core::mem::transmute(ab_register_select) };
             ab_register_select as u64
         });
         __bindgen_bitfield_unit.set_const::<34usize, 1u8>({
-            let t_register_select: u32 = unsafe { ::std::mem::transmute(t_register_select) };
+            let t_register_select: u32 = unsafe { ::core::mem::transmute(t_register_select) };
             t_register_select as u64
         });
         __bindgen_bitfield_unit.set_const::<37usize, 2u8>({
-            let capture_condition: u32 = unsafe { ::std::mem::transmute(capture_condition) };
+            let capture_condition: u32 = unsafe { ::core::mem::transmute(capture_condition) };
             capture_condition as u64
         });
         __bindgen_bitfield_unit.set_const::<40usize, 5u8>({
-            let pin_select: u32 = unsafe { ::std::mem::transmute(pin_select) };
+            let pin_select: u32 = unsafe { ::core::mem::transmute(pin_select) };
             pin_select as u64
         });
         __bindgen_bitfield_unit.set_const::<45usize, 9u8>({
-            let cond_addr: u32 = unsafe { ::std::mem::transmute(cond_addr) };
+            let cond_addr: u32 = unsafe { ::core::mem::transmute(cond_addr) };
             cond_addr as u64
         });
         __bindgen_bitfield_unit.set_const::<57usize, 1u8>({
-            let previous_bit: u32 = unsafe { ::std::mem::transmute(previous_bit) };
+            let previous_bit: u32 = unsafe { ::core::mem::transmute(previous_bit) };
             previous_bit as u64
         });
         __bindgen_bitfield_unit.set_const::<58usize, 1u8>({
-            let auto_read_clear: u32 = unsafe { ::std::mem::transmute(auto_read_clear) };
+            let auto_read_clear: u32 = unsafe { ::core::mem::transmute(auto_read_clear) };
             auto_read_clear as u64
         });
         __bindgen_bitfield_unit.set_const::<59usize, 2u8>({
-            let request: u32 = unsafe { ::std::mem::transmute(request) };
+            let request: u32 = unsafe { ::core::mem::transmute(request) };
             request as u64
         });
         __bindgen_bitfield_unit.set_const::<64usize, 7u8>({
-            let hr_data: u32 = unsafe { ::std::mem::transmute(hr_data) };
+            let hr_data: u32 = unsafe { ::core::mem::transmute(hr_data) };
             hr_data as u64
         });
         __bindgen_bitfield_unit.set_const::<71usize, 25u8>({
-            let data: u32 = unsafe { ::std::mem::transmute(data) };
+            let data: u32 = unsafe { ::core::mem::transmute(data) };
             data as u64
         });
         __bindgen_bitfield_unit
@@ -18004,12 +18004,12 @@ pub union WCAP_INSTRUCTION {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of WCAP_INSTRUCTION"][::std::mem::size_of::<WCAP_INSTRUCTION>() - 16usize];
-    ["Alignment of WCAP_INSTRUCTION"][::std::mem::align_of::<WCAP_INSTRUCTION>() - 4usize];
+    ["Size of WCAP_INSTRUCTION"][::core::mem::size_of::<WCAP_INSTRUCTION>() - 16usize];
+    ["Alignment of WCAP_INSTRUCTION"][::core::mem::align_of::<WCAP_INSTRUCTION>() - 4usize];
     ["Offset of field: WCAP_INSTRUCTION::wcap"]
-        [::std::mem::offset_of!(WCAP_INSTRUCTION, wcap) - 0usize];
+        [::core::mem::offset_of!(WCAP_INSTRUCTION, wcap) - 0usize];
     ["Offset of field: WCAP_INSTRUCTION::memory"]
-        [::std::mem::offset_of!(WCAP_INSTRUCTION, memory) - 0usize];
+        [::core::mem::offset_of!(WCAP_INSTRUCTION, memory) - 0usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -18019,20 +18019,20 @@ pub struct wcape_format {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of wcape_format"][::std::mem::size_of::<wcape_format>() - 12usize];
-    ["Alignment of wcape_format"][::std::mem::align_of::<wcape_format>() - 4usize];
+    ["Size of wcape_format"][::core::mem::size_of::<wcape_format>() - 12usize];
+    ["Alignment of wcape_format"][::core::mem::align_of::<wcape_format>() - 4usize];
 };
 impl wcape_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn op_code(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_op_code(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<9usize, 4u8>(val as u64)
         }
     }
@@ -18040,20 +18040,20 @@ impl wcape_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn op_code_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<9usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                9usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_op_code_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<9usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -18061,13 +18061,13 @@ impl wcape_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn next_program_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_next_program_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<13usize, 9u8>(val as u64)
         }
     }
@@ -18075,10 +18075,10 @@ impl wcape_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn next_program_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 13usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -18086,9 +18086,9 @@ impl wcape_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_next_program_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<13usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -18096,13 +18096,13 @@ impl wcape_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn brk(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_brk(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -18110,10 +18110,10 @@ impl wcape_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn brk_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 22usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -18121,9 +18121,9 @@ impl wcape_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_brk_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -18131,13 +18131,13 @@ impl wcape_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn reqnum(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<23usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<23usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_reqnum(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<23usize, 3u8>(val as u64)
         }
     }
@@ -18145,10 +18145,10 @@ impl wcape_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn reqnum_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 23usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -18156,9 +18156,9 @@ impl wcape_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_reqnum_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<23usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -18166,13 +18166,13 @@ impl wcape_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn interrupt_enable(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<32usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<32usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_interrupt_enable(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<32usize, 1u8>(val as u64)
         }
     }
@@ -18180,10 +18180,10 @@ impl wcape_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn interrupt_enable_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 32usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -18191,9 +18191,9 @@ impl wcape_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_interrupt_enable_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<32usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -18201,13 +18201,13 @@ impl wcape_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn ab_register_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<33usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<33usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_ab_register_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<33usize, 1u8>(val as u64)
         }
     }
@@ -18215,10 +18215,10 @@ impl wcape_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn ab_register_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 33usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -18226,9 +18226,9 @@ impl wcape_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_ab_register_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<33usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -18236,13 +18236,13 @@ impl wcape_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn t_register_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<34usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<34usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_t_register_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<34usize, 1u8>(val as u64)
         }
     }
@@ -18250,10 +18250,10 @@ impl wcape_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn t_register_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 34usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -18261,9 +18261,9 @@ impl wcape_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_t_register_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<34usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -18271,13 +18271,13 @@ impl wcape_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn capture_condition(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<37usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<37usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_capture_condition(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<37usize, 2u8>(val as u64)
         }
     }
@@ -18285,10 +18285,10 @@ impl wcape_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn capture_condition_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 37usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -18296,9 +18296,9 @@ impl wcape_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_capture_condition_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<37usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -18306,13 +18306,13 @@ impl wcape_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn pin_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_pin_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<40usize, 5u8>(val as u64)
         }
     }
@@ -18320,10 +18320,10 @@ impl wcape_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn pin_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 40usize,
                 5u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -18331,9 +18331,9 @@ impl wcape_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_pin_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<40usize, 5u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -18341,13 +18341,13 @@ impl wcape_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn cond_addr(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<45usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<45usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_cond_addr(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<45usize, 9u8>(val as u64)
         }
     }
@@ -18355,10 +18355,10 @@ impl wcape_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn cond_addr_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 45usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -18366,9 +18366,9 @@ impl wcape_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_cond_addr_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<45usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -18376,13 +18376,13 @@ impl wcape_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn previous_bit(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<54usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<54usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_previous_bit(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<54usize, 1u8>(val as u64)
         }
     }
@@ -18390,10 +18390,10 @@ impl wcape_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn previous_bit_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 54usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -18401,9 +18401,9 @@ impl wcape_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_previous_bit_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<54usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -18411,13 +18411,13 @@ impl wcape_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn auto_read_clear(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<55usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<55usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_auto_read_clear(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<55usize, 1u8>(val as u64)
         }
     }
@@ -18425,10 +18425,10 @@ impl wcape_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn auto_read_clear_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 55usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -18436,9 +18436,9 @@ impl wcape_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_auto_read_clear_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<55usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -18446,13 +18446,13 @@ impl wcape_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn request(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<56usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<56usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_request(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<56usize, 2u8>(val as u64)
         }
     }
@@ -18460,10 +18460,10 @@ impl wcape_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn request_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 56usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -18471,9 +18471,9 @@ impl wcape_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_request_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<56usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -18481,13 +18481,13 @@ impl wcape_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn ec_data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_ec_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<64usize, 7u8>(val as u64)
         }
     }
@@ -18495,10 +18495,10 @@ impl wcape_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn ec_data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 64usize,
                 7u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -18506,9 +18506,9 @@ impl wcape_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_ec_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<64usize, 7u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -18516,13 +18516,13 @@ impl wcape_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn ts_data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_ts_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<71usize, 25u8>(val as u64)
         }
     }
@@ -18530,10 +18530,10 @@ impl wcape_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn ts_data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 71usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -18541,9 +18541,9 @@ impl wcape_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_ts_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<71usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -18569,63 +18569,63 @@ impl wcape_format {
     ) -> __BindgenBitfieldUnit<[u8; 12usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 12usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<9usize, 4u8>({
-            let op_code: u32 = unsafe { ::std::mem::transmute(op_code) };
+            let op_code: u32 = unsafe { ::core::mem::transmute(op_code) };
             op_code as u64
         });
         __bindgen_bitfield_unit.set_const::<13usize, 9u8>({
-            let next_program_address: u32 = unsafe { ::std::mem::transmute(next_program_address) };
+            let next_program_address: u32 = unsafe { ::core::mem::transmute(next_program_address) };
             next_program_address as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let brk: u32 = unsafe { ::std::mem::transmute(brk) };
+            let brk: u32 = unsafe { ::core::mem::transmute(brk) };
             brk as u64
         });
         __bindgen_bitfield_unit.set_const::<23usize, 3u8>({
-            let reqnum: u32 = unsafe { ::std::mem::transmute(reqnum) };
+            let reqnum: u32 = unsafe { ::core::mem::transmute(reqnum) };
             reqnum as u64
         });
         __bindgen_bitfield_unit.set_const::<32usize, 1u8>({
-            let interrupt_enable: u32 = unsafe { ::std::mem::transmute(interrupt_enable) };
+            let interrupt_enable: u32 = unsafe { ::core::mem::transmute(interrupt_enable) };
             interrupt_enable as u64
         });
         __bindgen_bitfield_unit.set_const::<33usize, 1u8>({
-            let ab_register_select: u32 = unsafe { ::std::mem::transmute(ab_register_select) };
+            let ab_register_select: u32 = unsafe { ::core::mem::transmute(ab_register_select) };
             ab_register_select as u64
         });
         __bindgen_bitfield_unit.set_const::<34usize, 1u8>({
-            let t_register_select: u32 = unsafe { ::std::mem::transmute(t_register_select) };
+            let t_register_select: u32 = unsafe { ::core::mem::transmute(t_register_select) };
             t_register_select as u64
         });
         __bindgen_bitfield_unit.set_const::<37usize, 2u8>({
-            let capture_condition: u32 = unsafe { ::std::mem::transmute(capture_condition) };
+            let capture_condition: u32 = unsafe { ::core::mem::transmute(capture_condition) };
             capture_condition as u64
         });
         __bindgen_bitfield_unit.set_const::<40usize, 5u8>({
-            let pin_select: u32 = unsafe { ::std::mem::transmute(pin_select) };
+            let pin_select: u32 = unsafe { ::core::mem::transmute(pin_select) };
             pin_select as u64
         });
         __bindgen_bitfield_unit.set_const::<45usize, 9u8>({
-            let cond_addr: u32 = unsafe { ::std::mem::transmute(cond_addr) };
+            let cond_addr: u32 = unsafe { ::core::mem::transmute(cond_addr) };
             cond_addr as u64
         });
         __bindgen_bitfield_unit.set_const::<54usize, 1u8>({
-            let previous_bit: u32 = unsafe { ::std::mem::transmute(previous_bit) };
+            let previous_bit: u32 = unsafe { ::core::mem::transmute(previous_bit) };
             previous_bit as u64
         });
         __bindgen_bitfield_unit.set_const::<55usize, 1u8>({
-            let auto_read_clear: u32 = unsafe { ::std::mem::transmute(auto_read_clear) };
+            let auto_read_clear: u32 = unsafe { ::core::mem::transmute(auto_read_clear) };
             auto_read_clear as u64
         });
         __bindgen_bitfield_unit.set_const::<56usize, 2u8>({
-            let request: u32 = unsafe { ::std::mem::transmute(request) };
+            let request: u32 = unsafe { ::core::mem::transmute(request) };
             request as u64
         });
         __bindgen_bitfield_unit.set_const::<64usize, 7u8>({
-            let ec_data: u32 = unsafe { ::std::mem::transmute(ec_data) };
+            let ec_data: u32 = unsafe { ::core::mem::transmute(ec_data) };
             ec_data as u64
         });
         __bindgen_bitfield_unit.set_const::<71usize, 25u8>({
-            let ts_data: u32 = unsafe { ::std::mem::transmute(ts_data) };
+            let ts_data: u32 = unsafe { ::core::mem::transmute(ts_data) };
             ts_data as u64
         });
         __bindgen_bitfield_unit
@@ -18640,12 +18640,12 @@ pub union WCAPE_INSTRUCTION {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of WCAPE_INSTRUCTION"][::std::mem::size_of::<WCAPE_INSTRUCTION>() - 16usize];
-    ["Alignment of WCAPE_INSTRUCTION"][::std::mem::align_of::<WCAPE_INSTRUCTION>() - 4usize];
+    ["Size of WCAPE_INSTRUCTION"][::core::mem::size_of::<WCAPE_INSTRUCTION>() - 16usize];
+    ["Alignment of WCAPE_INSTRUCTION"][::core::mem::align_of::<WCAPE_INSTRUCTION>() - 4usize];
     ["Offset of field: WCAPE_INSTRUCTION::wcape"]
-        [::std::mem::offset_of!(WCAPE_INSTRUCTION, wcape) - 0usize];
+        [::core::mem::offset_of!(WCAPE_INSTRUCTION, wcape) - 0usize];
     ["Offset of field: WCAPE_INSTRUCTION::memory"]
-        [::std::mem::offset_of!(WCAPE_INSTRUCTION, memory) - 0usize];
+        [::core::mem::offset_of!(WCAPE_INSTRUCTION, memory) - 0usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -18655,20 +18655,20 @@ pub struct br_format {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of br_format"][::std::mem::size_of::<br_format>() - 12usize];
-    ["Alignment of br_format"][::std::mem::align_of::<br_format>() - 4usize];
+    ["Size of br_format"][::core::mem::size_of::<br_format>() - 12usize];
+    ["Alignment of br_format"][::core::mem::align_of::<br_format>() - 4usize];
 };
 impl br_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn op_code(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_op_code(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<9usize, 4u8>(val as u64)
         }
     }
@@ -18676,20 +18676,20 @@ impl br_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn op_code_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<9usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                9usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_op_code_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<9usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -18697,13 +18697,13 @@ impl br_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn next_program_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_next_program_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<13usize, 9u8>(val as u64)
         }
     }
@@ -18711,10 +18711,10 @@ impl br_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn next_program_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 13usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -18722,9 +18722,9 @@ impl br_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_next_program_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<13usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -18732,13 +18732,13 @@ impl br_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn brk(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_brk(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -18746,10 +18746,10 @@ impl br_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn brk_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 22usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -18757,9 +18757,9 @@ impl br_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_brk_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -18767,13 +18767,13 @@ impl br_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn reqnum(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<23usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<23usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_reqnum(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<23usize, 3u8>(val as u64)
         }
     }
@@ -18781,10 +18781,10 @@ impl br_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn reqnum_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 23usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -18792,9 +18792,9 @@ impl br_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_reqnum_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<23usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -18802,13 +18802,13 @@ impl br_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn interrupt_enable(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<32usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<32usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_interrupt_enable(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<32usize, 1u8>(val as u64)
         }
     }
@@ -18816,10 +18816,10 @@ impl br_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn interrupt_enable_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 32usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -18827,9 +18827,9 @@ impl br_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_interrupt_enable_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<32usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -18837,13 +18837,13 @@ impl br_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn branch_condition(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<37usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<37usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_branch_condition(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<37usize, 3u8>(val as u64)
         }
     }
@@ -18851,10 +18851,10 @@ impl br_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn branch_condition_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 37usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -18862,9 +18862,9 @@ impl br_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_branch_condition_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<37usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -18872,13 +18872,13 @@ impl br_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn pin_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_pin_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<40usize, 5u8>(val as u64)
         }
     }
@@ -18886,10 +18886,10 @@ impl br_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn pin_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 40usize,
                 5u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -18897,9 +18897,9 @@ impl br_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_pin_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<40usize, 5u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -18907,13 +18907,13 @@ impl br_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn cond_addr(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<45usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<45usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_cond_addr(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<45usize, 9u8>(val as u64)
         }
     }
@@ -18921,10 +18921,10 @@ impl br_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn cond_addr_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 45usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -18932,9 +18932,9 @@ impl br_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_cond_addr_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<45usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -18942,13 +18942,13 @@ impl br_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn previous_bit(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<57usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<57usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_previous_bit(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<57usize, 1u8>(val as u64)
         }
     }
@@ -18956,10 +18956,10 @@ impl br_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn previous_bit_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 57usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -18967,9 +18967,9 @@ impl br_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_previous_bit_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<57usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -18977,13 +18977,13 @@ impl br_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn auto_read_clear(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_auto_read_clear(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<58usize, 1u8>(val as u64)
         }
     }
@@ -18991,10 +18991,10 @@ impl br_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn auto_read_clear_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 58usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -19002,9 +19002,9 @@ impl br_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_auto_read_clear_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<58usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -19012,13 +19012,13 @@ impl br_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn request(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_request(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<59usize, 2u8>(val as u64)
         }
     }
@@ -19026,10 +19026,10 @@ impl br_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn request_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 59usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -19037,9 +19037,9 @@ impl br_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_request_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<59usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -19047,13 +19047,13 @@ impl br_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn hr_data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<64usize, 7u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_hr_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<64usize, 7u8>(val as u64)
         }
     }
@@ -19061,10 +19061,10 @@ impl br_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn hr_data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 64usize,
                 7u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -19072,9 +19072,9 @@ impl br_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_hr_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<64usize, 7u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -19082,13 +19082,13 @@ impl br_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<71usize, 25u8>(val as u64)
         }
     }
@@ -19096,10 +19096,10 @@ impl br_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 71usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -19107,9 +19107,9 @@ impl br_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<71usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -19133,55 +19133,55 @@ impl br_format {
     ) -> __BindgenBitfieldUnit<[u8; 12usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 12usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<9usize, 4u8>({
-            let op_code: u32 = unsafe { ::std::mem::transmute(op_code) };
+            let op_code: u32 = unsafe { ::core::mem::transmute(op_code) };
             op_code as u64
         });
         __bindgen_bitfield_unit.set_const::<13usize, 9u8>({
-            let next_program_address: u32 = unsafe { ::std::mem::transmute(next_program_address) };
+            let next_program_address: u32 = unsafe { ::core::mem::transmute(next_program_address) };
             next_program_address as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let brk: u32 = unsafe { ::std::mem::transmute(brk) };
+            let brk: u32 = unsafe { ::core::mem::transmute(brk) };
             brk as u64
         });
         __bindgen_bitfield_unit.set_const::<23usize, 3u8>({
-            let reqnum: u32 = unsafe { ::std::mem::transmute(reqnum) };
+            let reqnum: u32 = unsafe { ::core::mem::transmute(reqnum) };
             reqnum as u64
         });
         __bindgen_bitfield_unit.set_const::<32usize, 1u8>({
-            let interrupt_enable: u32 = unsafe { ::std::mem::transmute(interrupt_enable) };
+            let interrupt_enable: u32 = unsafe { ::core::mem::transmute(interrupt_enable) };
             interrupt_enable as u64
         });
         __bindgen_bitfield_unit.set_const::<37usize, 3u8>({
-            let branch_condition: u32 = unsafe { ::std::mem::transmute(branch_condition) };
+            let branch_condition: u32 = unsafe { ::core::mem::transmute(branch_condition) };
             branch_condition as u64
         });
         __bindgen_bitfield_unit.set_const::<40usize, 5u8>({
-            let pin_select: u32 = unsafe { ::std::mem::transmute(pin_select) };
+            let pin_select: u32 = unsafe { ::core::mem::transmute(pin_select) };
             pin_select as u64
         });
         __bindgen_bitfield_unit.set_const::<45usize, 9u8>({
-            let cond_addr: u32 = unsafe { ::std::mem::transmute(cond_addr) };
+            let cond_addr: u32 = unsafe { ::core::mem::transmute(cond_addr) };
             cond_addr as u64
         });
         __bindgen_bitfield_unit.set_const::<57usize, 1u8>({
-            let previous_bit: u32 = unsafe { ::std::mem::transmute(previous_bit) };
+            let previous_bit: u32 = unsafe { ::core::mem::transmute(previous_bit) };
             previous_bit as u64
         });
         __bindgen_bitfield_unit.set_const::<58usize, 1u8>({
-            let auto_read_clear: u32 = unsafe { ::std::mem::transmute(auto_read_clear) };
+            let auto_read_clear: u32 = unsafe { ::core::mem::transmute(auto_read_clear) };
             auto_read_clear as u64
         });
         __bindgen_bitfield_unit.set_const::<59usize, 2u8>({
-            let request: u32 = unsafe { ::std::mem::transmute(request) };
+            let request: u32 = unsafe { ::core::mem::transmute(request) };
             request as u64
         });
         __bindgen_bitfield_unit.set_const::<64usize, 7u8>({
-            let hr_data: u32 = unsafe { ::std::mem::transmute(hr_data) };
+            let hr_data: u32 = unsafe { ::core::mem::transmute(hr_data) };
             hr_data as u64
         });
         __bindgen_bitfield_unit.set_const::<71usize, 25u8>({
-            let data: u32 = unsafe { ::std::mem::transmute(data) };
+            let data: u32 = unsafe { ::core::mem::transmute(data) };
             data as u64
         });
         __bindgen_bitfield_unit
@@ -19196,11 +19196,11 @@ pub union BR_INSTRUCTION {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of BR_INSTRUCTION"][::std::mem::size_of::<BR_INSTRUCTION>() - 16usize];
-    ["Alignment of BR_INSTRUCTION"][::std::mem::align_of::<BR_INSTRUCTION>() - 4usize];
-    ["Offset of field: BR_INSTRUCTION::br"][::std::mem::offset_of!(BR_INSTRUCTION, br) - 0usize];
+    ["Size of BR_INSTRUCTION"][::core::mem::size_of::<BR_INSTRUCTION>() - 16usize];
+    ["Alignment of BR_INSTRUCTION"][::core::mem::align_of::<BR_INSTRUCTION>() - 4usize];
+    ["Offset of field: BR_INSTRUCTION::br"][::core::mem::offset_of!(BR_INSTRUCTION, br) - 0usize];
     ["Offset of field: BR_INSTRUCTION::memory"]
-        [::std::mem::offset_of!(BR_INSTRUCTION, memory) - 0usize];
+        [::core::mem::offset_of!(BR_INSTRUCTION, memory) - 0usize];
 };
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
@@ -19210,20 +19210,20 @@ pub struct shft_format {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of shft_format"][::std::mem::size_of::<shft_format>() - 12usize];
-    ["Alignment of shft_format"][::std::mem::align_of::<shft_format>() - 4usize];
+    ["Size of shft_format"][::core::mem::size_of::<shft_format>() - 12usize];
+    ["Alignment of shft_format"][::core::mem::align_of::<shft_format>() - 4usize];
 };
 impl shft_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn shift_mode(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<0usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<0usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_shift_mode(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<0usize, 4u8>(val as u64)
         }
     }
@@ -19231,20 +19231,20 @@ impl shft_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn shift_mode_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<0usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                0usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_shift_mode_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<0usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -19252,13 +19252,13 @@ impl shft_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn op_code(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<9usize, 4u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_op_code(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<9usize, 4u8>(val as u64)
         }
     }
@@ -19266,20 +19266,20 @@ impl shft_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn op_code_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(
-                <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<9usize, 4u8>(
-                    ::std::ptr::addr_of!((*this)._bitfield_1),
-                ) as u32,
-            )
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+                9usize,
+                4u8,
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
+                as u32)
         }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_op_code_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<9usize, 4u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -19287,13 +19287,13 @@ impl shft_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn next_program_address(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<13usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_next_program_address(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<13usize, 9u8>(val as u64)
         }
     }
@@ -19301,10 +19301,10 @@ impl shft_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn next_program_address_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 13usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -19312,9 +19312,9 @@ impl shft_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_next_program_address_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<13usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -19322,13 +19322,13 @@ impl shft_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn brk(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<22usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_brk(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<22usize, 1u8>(val as u64)
         }
     }
@@ -19336,10 +19336,10 @@ impl shft_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn brk_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 22usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -19347,9 +19347,9 @@ impl shft_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_brk_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<22usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -19357,13 +19357,13 @@ impl shft_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn reqnum(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<23usize, 3u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<23usize, 3u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_reqnum(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<23usize, 3u8>(val as u64)
         }
     }
@@ -19371,10 +19371,10 @@ impl shft_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn reqnum_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 23usize,
                 3u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -19382,9 +19382,9 @@ impl shft_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_reqnum_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<23usize, 3u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -19392,13 +19392,13 @@ impl shft_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn interrupt_enable(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<32usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<32usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_interrupt_enable(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<32usize, 1u8>(val as u64)
         }
     }
@@ -19406,10 +19406,10 @@ impl shft_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn interrupt_enable_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 32usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -19417,9 +19417,9 @@ impl shft_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_interrupt_enable_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<32usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -19427,13 +19427,13 @@ impl shft_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn ab_register_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<33usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<33usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_ab_register_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<33usize, 1u8>(val as u64)
         }
     }
@@ -19441,10 +19441,10 @@ impl shft_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn ab_register_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 33usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -19452,9 +19452,9 @@ impl shft_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_ab_register_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<33usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -19462,13 +19462,13 @@ impl shft_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn t_register_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<34usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<34usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_t_register_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<34usize, 1u8>(val as u64)
         }
     }
@@ -19476,10 +19476,10 @@ impl shft_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn t_register_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 34usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -19487,9 +19487,9 @@ impl shft_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_t_register_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<34usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -19497,13 +19497,13 @@ impl shft_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn shift_condition(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<37usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<37usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_shift_condition(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<37usize, 2u8>(val as u64)
         }
     }
@@ -19511,10 +19511,10 @@ impl shft_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn shift_condition_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 37usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -19522,9 +19522,9 @@ impl shft_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_shift_condition_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<37usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -19532,13 +19532,13 @@ impl shft_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn pin_select(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<40usize, 5u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_pin_select(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<40usize, 5u8>(val as u64)
         }
     }
@@ -19546,10 +19546,10 @@ impl shft_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn pin_select_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 40usize,
                 5u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -19557,9 +19557,9 @@ impl shft_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_pin_select_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<40usize, 5u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -19567,13 +19567,13 @@ impl shft_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn cond_addr(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<45usize, 9u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<45usize, 9u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_cond_addr(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<45usize, 9u8>(val as u64)
         }
     }
@@ -19581,10 +19581,10 @@ impl shft_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn cond_addr_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 45usize,
                 9u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -19592,9 +19592,9 @@ impl shft_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_cond_addr_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<45usize, 9u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -19602,13 +19602,13 @@ impl shft_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn previous_bit(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<57usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<57usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_previous_bit(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<57usize, 1u8>(val as u64)
         }
     }
@@ -19616,10 +19616,10 @@ impl shft_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn previous_bit_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 57usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -19627,9 +19627,9 @@ impl shft_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_previous_bit_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<57usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -19637,13 +19637,13 @@ impl shft_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn auto_read_clear(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<58usize, 1u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_auto_read_clear(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<58usize, 1u8>(val as u64)
         }
     }
@@ -19651,10 +19651,10 @@ impl shft_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn auto_read_clear_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 58usize,
                 1u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -19662,9 +19662,9 @@ impl shft_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_auto_read_clear_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<58usize, 1u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -19672,13 +19672,13 @@ impl shft_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn request(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<59usize, 2u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_request(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<59usize, 2u8>(val as u64)
         }
     }
@@ -19686,10 +19686,10 @@ impl shft_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn request_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 59usize,
                 2u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -19697,9 +19697,9 @@ impl shft_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_request_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<59usize, 2u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -19707,13 +19707,13 @@ impl shft_format {
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn data(&self) -> uint32 {
-        unsafe { ::std::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
+        unsafe { ::core::mem::transmute(self._bitfield_1.get_const::<71usize, 25u8>() as u32) }
     }
     #[inline]
     #[allow(unnecessary_transmutes)]
     pub fn set_data(&mut self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             self._bitfield_1.set_const::<71usize, 25u8>(val as u64)
         }
     }
@@ -19721,10 +19721,10 @@ impl shft_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn data_raw(this: *const Self) -> uint32 {
         unsafe {
-            ::std::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
+            ::core::mem::transmute(<__BindgenBitfieldUnit<[u8; 12usize]>>::raw_get_const::<
                 71usize,
                 25u8,
-            >(::std::ptr::addr_of!((*this)._bitfield_1))
+            >(::core::ptr::addr_of!((*this)._bitfield_1))
                 as u32)
         }
     }
@@ -19732,9 +19732,9 @@ impl shft_format {
     #[allow(unnecessary_transmutes)]
     pub unsafe fn set_data_raw(this: *mut Self, val: uint32) {
         unsafe {
-            let val: u32 = ::std::mem::transmute(val);
+            let val: u32 = ::core::mem::transmute(val);
             <__BindgenBitfieldUnit<[u8; 12usize]>>::raw_set_const::<71usize, 25u8>(
-                ::std::ptr::addr_of_mut!((*this)._bitfield_1),
+                ::core::ptr::addr_of_mut!((*this)._bitfield_1),
                 val as u64,
             )
         }
@@ -19760,63 +19760,63 @@ impl shft_format {
     ) -> __BindgenBitfieldUnit<[u8; 12usize]> {
         let mut __bindgen_bitfield_unit: __BindgenBitfieldUnit<[u8; 12usize]> = Default::default();
         __bindgen_bitfield_unit.set_const::<0usize, 4u8>({
-            let shift_mode: u32 = unsafe { ::std::mem::transmute(shift_mode) };
+            let shift_mode: u32 = unsafe { ::core::mem::transmute(shift_mode) };
             shift_mode as u64
         });
         __bindgen_bitfield_unit.set_const::<9usize, 4u8>({
-            let op_code: u32 = unsafe { ::std::mem::transmute(op_code) };
+            let op_code: u32 = unsafe { ::core::mem::transmute(op_code) };
             op_code as u64
         });
         __bindgen_bitfield_unit.set_const::<13usize, 9u8>({
-            let next_program_address: u32 = unsafe { ::std::mem::transmute(next_program_address) };
+            let next_program_address: u32 = unsafe { ::core::mem::transmute(next_program_address) };
             next_program_address as u64
         });
         __bindgen_bitfield_unit.set_const::<22usize, 1u8>({
-            let brk: u32 = unsafe { ::std::mem::transmute(brk) };
+            let brk: u32 = unsafe { ::core::mem::transmute(brk) };
             brk as u64
         });
         __bindgen_bitfield_unit.set_const::<23usize, 3u8>({
-            let reqnum: u32 = unsafe { ::std::mem::transmute(reqnum) };
+            let reqnum: u32 = unsafe { ::core::mem::transmute(reqnum) };
             reqnum as u64
         });
         __bindgen_bitfield_unit.set_const::<32usize, 1u8>({
-            let interrupt_enable: u32 = unsafe { ::std::mem::transmute(interrupt_enable) };
+            let interrupt_enable: u32 = unsafe { ::core::mem::transmute(interrupt_enable) };
             interrupt_enable as u64
         });
         __bindgen_bitfield_unit.set_const::<33usize, 1u8>({
-            let ab_register_select: u32 = unsafe { ::std::mem::transmute(ab_register_select) };
+            let ab_register_select: u32 = unsafe { ::core::mem::transmute(ab_register_select) };
             ab_register_select as u64
         });
         __bindgen_bitfield_unit.set_const::<34usize, 1u8>({
-            let t_register_select: u32 = unsafe { ::std::mem::transmute(t_register_select) };
+            let t_register_select: u32 = unsafe { ::core::mem::transmute(t_register_select) };
             t_register_select as u64
         });
         __bindgen_bitfield_unit.set_const::<37usize, 2u8>({
-            let shift_condition: u32 = unsafe { ::std::mem::transmute(shift_condition) };
+            let shift_condition: u32 = unsafe { ::core::mem::transmute(shift_condition) };
             shift_condition as u64
         });
         __bindgen_bitfield_unit.set_const::<40usize, 5u8>({
-            let pin_select: u32 = unsafe { ::std::mem::transmute(pin_select) };
+            let pin_select: u32 = unsafe { ::core::mem::transmute(pin_select) };
             pin_select as u64
         });
         __bindgen_bitfield_unit.set_const::<45usize, 9u8>({
-            let cond_addr: u32 = unsafe { ::std::mem::transmute(cond_addr) };
+            let cond_addr: u32 = unsafe { ::core::mem::transmute(cond_addr) };
             cond_addr as u64
         });
         __bindgen_bitfield_unit.set_const::<57usize, 1u8>({
-            let previous_bit: u32 = unsafe { ::std::mem::transmute(previous_bit) };
+            let previous_bit: u32 = unsafe { ::core::mem::transmute(previous_bit) };
             previous_bit as u64
         });
         __bindgen_bitfield_unit.set_const::<58usize, 1u8>({
-            let auto_read_clear: u32 = unsafe { ::std::mem::transmute(auto_read_clear) };
+            let auto_read_clear: u32 = unsafe { ::core::mem::transmute(auto_read_clear) };
             auto_read_clear as u64
         });
         __bindgen_bitfield_unit.set_const::<59usize, 2u8>({
-            let request: u32 = unsafe { ::std::mem::transmute(request) };
+            let request: u32 = unsafe { ::core::mem::transmute(request) };
             request as u64
         });
         __bindgen_bitfield_unit.set_const::<71usize, 25u8>({
-            let data: u32 = unsafe { ::std::mem::transmute(data) };
+            let data: u32 = unsafe { ::core::mem::transmute(data) };
             data as u64
         });
         __bindgen_bitfield_unit
@@ -19831,10 +19831,10 @@ pub union SHFT_INSTRUCTION {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of SHFT_INSTRUCTION"][::std::mem::size_of::<SHFT_INSTRUCTION>() - 16usize];
-    ["Alignment of SHFT_INSTRUCTION"][::std::mem::align_of::<SHFT_INSTRUCTION>() - 4usize];
+    ["Size of SHFT_INSTRUCTION"][::core::mem::size_of::<SHFT_INSTRUCTION>() - 16usize];
+    ["Alignment of SHFT_INSTRUCTION"][::core::mem::align_of::<SHFT_INSTRUCTION>() - 4usize];
     ["Offset of field: SHFT_INSTRUCTION::shft"]
-        [::std::mem::offset_of!(SHFT_INSTRUCTION, shft) - 0usize];
+        [::core::mem::offset_of!(SHFT_INSTRUCTION, shft) - 0usize];
     ["Offset of field: SHFT_INSTRUCTION::memory"]
-        [::std::mem::offset_of!(SHFT_INSTRUCTION, memory) - 0usize];
+        [::core::mem::offset_of!(SHFT_INSTRUCTION, memory) - 0usize];
 };

@@ -67,38 +67,38 @@ pub const STD_OFF: u32 = 0;
 pub const TRUE: u32 = 1;
 pub const FALSE: u32 = 0;
 pub const __little_endian__: u32 = 1;
-pub type __int8_t = ::std::os::raw::c_schar;
-pub type __uint8_t = ::std::os::raw::c_uchar;
-pub type __int16_t = ::std::os::raw::c_short;
-pub type __uint16_t = ::std::os::raw::c_ushort;
-pub type __int32_t = ::std::os::raw::c_int;
-pub type __uint32_t = ::std::os::raw::c_uint;
-pub type __int64_t = ::std::os::raw::c_longlong;
-pub type __uint64_t = ::std::os::raw::c_ulonglong;
-pub type __int_least8_t = ::std::os::raw::c_schar;
-pub type __uint_least8_t = ::std::os::raw::c_uchar;
-pub type __int_least16_t = ::std::os::raw::c_short;
-pub type __uint_least16_t = ::std::os::raw::c_ushort;
-pub type __int_least32_t = ::std::os::raw::c_int;
-pub type __uint_least32_t = ::std::os::raw::c_uint;
-pub type __int_least64_t = ::std::os::raw::c_longlong;
-pub type __uint_least64_t = ::std::os::raw::c_ulonglong;
-pub type __int_fast8_t = ::std::os::raw::c_schar;
-pub type __uint_fast8_t = ::std::os::raw::c_uchar;
-pub type __int_fast16_t = ::std::os::raw::c_short;
-pub type __uint_fast16_t = ::std::os::raw::c_ushort;
-pub type __int_fast32_t = ::std::os::raw::c_int;
-pub type __uint_fast32_t = ::std::os::raw::c_uint;
-pub type __int_fast64_t = ::std::os::raw::c_longlong;
-pub type __uint_fast64_t = ::std::os::raw::c_ulonglong;
-pub type __intmax_t = ::std::os::raw::c_longlong;
-pub type __uintmax_t = ::std::os::raw::c_ulonglong;
-pub type __intptr_t = ::std::os::raw::c_int;
-pub type __uintptr_t = ::std::os::raw::c_uint;
-pub type __ptrdiff_t = ::std::os::raw::c_int;
-pub type __wchar_t = ::std::os::raw::c_uint;
-pub type __char16_t = ::std::os::raw::c_ushort;
-pub type __char32_t = ::std::os::raw::c_uint;
+pub type __int8_t = ::core::ffi::c_schar;
+pub type __uint8_t = ::core::ffi::c_uchar;
+pub type __int16_t = ::core::ffi::c_short;
+pub type __uint16_t = ::core::ffi::c_ushort;
+pub type __int32_t = ::core::ffi::c_int;
+pub type __uint32_t = ::core::ffi::c_uint;
+pub type __int64_t = ::core::ffi::c_longlong;
+pub type __uint64_t = ::core::ffi::c_ulonglong;
+pub type __int_least8_t = ::core::ffi::c_schar;
+pub type __uint_least8_t = ::core::ffi::c_uchar;
+pub type __int_least16_t = ::core::ffi::c_short;
+pub type __uint_least16_t = ::core::ffi::c_ushort;
+pub type __int_least32_t = ::core::ffi::c_int;
+pub type __uint_least32_t = ::core::ffi::c_uint;
+pub type __int_least64_t = ::core::ffi::c_longlong;
+pub type __uint_least64_t = ::core::ffi::c_ulonglong;
+pub type __int_fast8_t = ::core::ffi::c_schar;
+pub type __uint_fast8_t = ::core::ffi::c_uchar;
+pub type __int_fast16_t = ::core::ffi::c_short;
+pub type __uint_fast16_t = ::core::ffi::c_ushort;
+pub type __int_fast32_t = ::core::ffi::c_int;
+pub type __uint_fast32_t = ::core::ffi::c_uint;
+pub type __int_fast64_t = ::core::ffi::c_longlong;
+pub type __uint_fast64_t = ::core::ffi::c_ulonglong;
+pub type __intmax_t = ::core::ffi::c_longlong;
+pub type __uintmax_t = ::core::ffi::c_ulonglong;
+pub type __intptr_t = ::core::ffi::c_int;
+pub type __uintptr_t = ::core::ffi::c_uint;
+pub type __ptrdiff_t = ::core::ffi::c_int;
+pub type __wchar_t = ::core::ffi::c_uint;
+pub type __char16_t = ::core::ffi::c_ushort;
+pub type __char32_t = ::core::ffi::c_uint;
 pub type intmax_t = __intmax_t;
 pub type uintmax_t = __uintmax_t;
 pub type int_least8_t = __int_least8_t;
@@ -141,33 +141,33 @@ pub struct Std_VersionInfoType {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of Std_VersionInfoType"][::std::mem::size_of::<Std_VersionInfoType>() - 8usize];
-    ["Alignment of Std_VersionInfoType"][::std::mem::align_of::<Std_VersionInfoType>() - 2usize];
+    ["Size of Std_VersionInfoType"][::core::mem::size_of::<Std_VersionInfoType>() - 8usize];
+    ["Alignment of Std_VersionInfoType"][::core::mem::align_of::<Std_VersionInfoType>() - 2usize];
     ["Offset of field: Std_VersionInfoType::vendorID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, vendorID) - 0usize];
     ["Offset of field: Std_VersionInfoType::moduleID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, moduleID) - 2usize];
     ["Offset of field: Std_VersionInfoType::instanceID"]
-        [::std::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, instanceID) - 4usize];
     ["Offset of field: Std_VersionInfoType::sw_major_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_major_version) - 5usize];
     ["Offset of field: Std_VersionInfoType::sw_minor_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_minor_version) - 6usize];
     ["Offset of field: Std_VersionInfoType::sw_patch_version"]
-        [::std::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
+        [::core::mem::offset_of!(Std_VersionInfoType, sw_patch_version) - 7usize];
 };
-pub type StatusType = ::std::os::raw::c_uchar;
+pub type StatusType = ::core::ffi::c_uchar;
 pub type tBoolean = boolean;
 pub const loopBackType_Digital_Lbk: loopBackType = 0;
 pub const loopBackType_Analog_Lbk: loopBackType = 1;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
-pub type loopBackType = ::std::os::raw::c_uint;
+pub type loopBackType = ::core::ffi::c_uint;
 #[doc = " @enum loopBackType\n   @brief Loopback type definition\n/\n/** @typedef loopBackType_t\n   @brief Loopback type Type Definition\n\n   This type is used to select the module Loopback type Digital or Analog loopback."]
 pub use self::loopBackType as loopBackType_t;
 pub const config_value_type_InitialValue: config_value_type = 0;
 pub const config_value_type_CurrentValue: config_value_type = 1;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
-pub type config_value_type = ::std::os::raw::c_uint;
+pub type config_value_type = ::core::ffi::c_uint;
 #[doc = " @enum config_value_type\n   @brief config type definition\n/\n/** @typedef config_value_type_t\n   @brief config type Type Definition\n\n   This type is used to specify the Initial and Current value."]
 pub use self::config_value_type as config_value_type_t;
 #[doc = " @struct esmBase\n   @brief Esm Register Frame Definition\n\n   This type is used to access the Esm Registers.\n/\n/** @typedef esmBASE_t\n   @brief Esm Register Frame Type Definition\n\n   This type is used to access the Esm Registers."]
@@ -198,29 +198,29 @@ pub struct esmBase {
 }
 #[allow(clippy::unnecessary_operation, clippy::identity_op)]
 const _: () = {
-    ["Size of esmBase"][::std::mem::size_of::<esmBase>() - 100usize];
-    ["Alignment of esmBase"][::std::mem::align_of::<esmBase>() - 4usize];
-    ["Offset of field: esmBase::EEPAPR1"][::std::mem::offset_of!(esmBase, EEPAPR1) - 0usize];
-    ["Offset of field: esmBase::DEPAPR1"][::std::mem::offset_of!(esmBase, DEPAPR1) - 4usize];
-    ["Offset of field: esmBase::IESR1"][::std::mem::offset_of!(esmBase, IESR1) - 8usize];
-    ["Offset of field: esmBase::IECR1"][::std::mem::offset_of!(esmBase, IECR1) - 12usize];
-    ["Offset of field: esmBase::ILSR1"][::std::mem::offset_of!(esmBase, ILSR1) - 16usize];
-    ["Offset of field: esmBase::ILCR1"][::std::mem::offset_of!(esmBase, ILCR1) - 20usize];
-    ["Offset of field: esmBase::SR1"][::std::mem::offset_of!(esmBase, SR1) - 24usize];
-    ["Offset of field: esmBase::EPSR"][::std::mem::offset_of!(esmBase, EPSR) - 36usize];
-    ["Offset of field: esmBase::IOFFHR"][::std::mem::offset_of!(esmBase, IOFFHR) - 40usize];
-    ["Offset of field: esmBase::IOFFLR"][::std::mem::offset_of!(esmBase, IOFFLR) - 44usize];
-    ["Offset of field: esmBase::LTCR"][::std::mem::offset_of!(esmBase, LTCR) - 48usize];
-    ["Offset of field: esmBase::LTCPR"][::std::mem::offset_of!(esmBase, LTCPR) - 52usize];
-    ["Offset of field: esmBase::EKR"][::std::mem::offset_of!(esmBase, EKR) - 56usize];
-    ["Offset of field: esmBase::SSR2"][::std::mem::offset_of!(esmBase, SSR2) - 60usize];
-    ["Offset of field: esmBase::IEPSR4"][::std::mem::offset_of!(esmBase, IEPSR4) - 64usize];
-    ["Offset of field: esmBase::IEPCR4"][::std::mem::offset_of!(esmBase, IEPCR4) - 68usize];
-    ["Offset of field: esmBase::IESR4"][::std::mem::offset_of!(esmBase, IESR4) - 72usize];
-    ["Offset of field: esmBase::IECR4"][::std::mem::offset_of!(esmBase, IECR4) - 76usize];
-    ["Offset of field: esmBase::ILSR4"][::std::mem::offset_of!(esmBase, ILSR4) - 80usize];
-    ["Offset of field: esmBase::ILCR4"][::std::mem::offset_of!(esmBase, ILCR4) - 84usize];
-    ["Offset of field: esmBase::SR4"][::std::mem::offset_of!(esmBase, SR4) - 88usize];
+    ["Size of esmBase"][::core::mem::size_of::<esmBase>() - 100usize];
+    ["Alignment of esmBase"][::core::mem::align_of::<esmBase>() - 4usize];
+    ["Offset of field: esmBase::EEPAPR1"][::core::mem::offset_of!(esmBase, EEPAPR1) - 0usize];
+    ["Offset of field: esmBase::DEPAPR1"][::core::mem::offset_of!(esmBase, DEPAPR1) - 4usize];
+    ["Offset of field: esmBase::IESR1"][::core::mem::offset_of!(esmBase, IESR1) - 8usize];
+    ["Offset of field: esmBase::IECR1"][::core::mem::offset_of!(esmBase, IECR1) - 12usize];
+    ["Offset of field: esmBase::ILSR1"][::core::mem::offset_of!(esmBase, ILSR1) - 16usize];
+    ["Offset of field: esmBase::ILCR1"][::core::mem::offset_of!(esmBase, ILCR1) - 20usize];
+    ["Offset of field: esmBase::SR1"][::core::mem::offset_of!(esmBase, SR1) - 24usize];
+    ["Offset of field: esmBase::EPSR"][::core::mem::offset_of!(esmBase, EPSR) - 36usize];
+    ["Offset of field: esmBase::IOFFHR"][::core::mem::offset_of!(esmBase, IOFFHR) - 40usize];
+    ["Offset of field: esmBase::IOFFLR"][::core::mem::offset_of!(esmBase, IOFFLR) - 44usize];
+    ["Offset of field: esmBase::LTCR"][::core::mem::offset_of!(esmBase, LTCR) - 48usize];
+    ["Offset of field: esmBase::LTCPR"][::core::mem::offset_of!(esmBase, LTCPR) - 52usize];
+    ["Offset of field: esmBase::EKR"][::core::mem::offset_of!(esmBase, EKR) - 56usize];
+    ["Offset of field: esmBase::SSR2"][::core::mem::offset_of!(esmBase, SSR2) - 60usize];
+    ["Offset of field: esmBase::IEPSR4"][::core::mem::offset_of!(esmBase, IEPSR4) - 64usize];
+    ["Offset of field: esmBase::IEPCR4"][::core::mem::offset_of!(esmBase, IEPCR4) - 68usize];
+    ["Offset of field: esmBase::IESR4"][::core::mem::offset_of!(esmBase, IESR4) - 72usize];
+    ["Offset of field: esmBase::IECR4"][::core::mem::offset_of!(esmBase, IECR4) - 76usize];
+    ["Offset of field: esmBase::ILSR4"][::core::mem::offset_of!(esmBase, ILSR4) - 80usize];
+    ["Offset of field: esmBase::ILCR4"][::core::mem::offset_of!(esmBase, ILCR4) - 84usize];
+    ["Offset of field: esmBase::SR4"][::core::mem::offset_of!(esmBase, SR4) - 88usize];
 };
 #[doc = " @struct esmBase\n   @brief Esm Register Frame Definition\n\n   This type is used to access the Esm Registers.\n/\n/** @typedef esmBASE_t\n   @brief Esm Register Frame Type Definition\n\n   This type is used to access the Esm Registers."]
 pub type esmBASE_t = esmBase;
